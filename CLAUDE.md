@@ -146,7 +146,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   duration; `06` initiator effects; `07` Fearon framing (regret, costs, predictability,
   pre-war power shifts); `08` GDP after war against pre-war trend with a peacetime placebo;
   `09` figures and the multiple-test table; `10` describes the wars added after 2003;
-  `11` pre-war build-up against peacetime years; `12` energy use as a stand-in for GDP and spending. `notebooks/war_economy.ipynb` only reads
+  `11` pre-war build-up against peacetime years; `12` energy use as a stand-in for GDP and spending;
+  `13` whether a shift in the spending balance before the war predicts the winner. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.

@@ -34,11 +34,24 @@ earlier hand-built supplement to the first of these (see its own README).
 
 ## War economy
 
-A first pass on 77 decided interstate wars since 1816. The side with more iron and steel
-production won 75% of them, more energy consumption 73%, more military spending 71%; the
-side with more soldiers won 58%, which is not distinguishable from a coin flip. The
-advantage of the industrially stronger side has shrunk over time. The research question
-here is a reconstruction of the original project and may change.
+The original project asked how the ratio of GDP and the ratio of military spending between
+two sides affect who wins an interstate war. On 95 wars from 1823 to 2003:
+
+- **The stronger side usually wins, but not by much.** The side with more military spending
+  won 72% of decided wars and the side with more GDP 65%. The two move together so closely
+  that neither can be said to matter more.
+- **Material strength decides short wars, not long ones.** Two wars in three end within a
+  year. In those the stronger side won seven or eight times in ten; in longer wars, about
+  half.
+- **Starting a war has paid less over time.** Initiators won 76% of 19th-century wars and
+  34% of wars since 1945.
+- **In hindsight, close to half of initiators should not have attacked**, and most losers
+  on either side were visibly the weaker party beforehand.
+- **The typical war leaves little mark on GDP.** Losers end about 6% below their pre-war
+  path; winners are indistinguishable from peacetime.
+
+Most of these results are near the conventional threshold of significance; the notebook
+says which.
 
 Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 6.0, and the
 Maddison Project Database 2023.

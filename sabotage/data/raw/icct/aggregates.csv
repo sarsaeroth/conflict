@@ -1,0 +1,24 @@
+# ICCT monitoring of Russian kinetic hybrid operations in Europe, 24 Feb 2022 to 10 Sep 2026.
+# Incident-level data is not published. These are the totals stated in the text of:
+# CTC Sentinel, November/December 2026, "Russia's Kinetic Hybrid Warfare in Europe: Tactics, Targets, and Disposable Agents"
+# https://ctc.westpoint.edu/russias-kinetic-hybrid-warfare-in-europe-tactics-targets-and-disposable-agents/
+# Scope: EU-27, United Kingdom, Norway; officially attributed incidents only. Transcribed 2026-12-14.
+dimension,category,incidents
+total,all,186
+status,executed,141
+status,foiled,41
+status,failed during execution,4
+year,2022,13
+type,arson and explosive attacks,58
+type,vandalism,53
+type,public disturbance,42
+type,sabotage,17
+type,assassination plots,13
+type,assault,2
+type,abduction plot,1
+country,Poland,42
+country,France,27
+country,Germany,22
+country,Lithuania,18
+country,Estonia,15
+country,United Kingdom,15

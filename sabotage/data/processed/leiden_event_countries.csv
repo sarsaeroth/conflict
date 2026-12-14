@@ -1,0 +1,249 @@
+event_id,place,is_sea
+1,North Sea,True
+1,Baltic Sea,True
+2,Austria,False
+2,Germany,False
+3,Estonia,False
+4,Germany,False
+4,Greece,False
+4,Ireland,False
+4,Cyprus,False
+5,Latvia,False
+6,Germany,False
+6,France,False
+6,United Kingdom,False
+6,Italy,False
+6,United States,False
+6,Ukraine,False
+6,Latvia,False
+6,Poland,False
+6,Netherlands,False
+7,Germany,False
+8,Bulgaria,False
+9,Germany,False
+10,Norway,False
+11,United Kingdom,False
+11,Germany,False
+12,Spain,False
+13,France,False
+14,Germany,False
+15,Netherlands,False
+15,Belgium,False
+15,France,False
+15,Spain,False
+16,Germany,False
+16,France,False
+16,United Kingdom,False
+16,Italy,False
+16,United States,False
+16,Ukraine,False
+16,Latvia,False
+16,Poland,False
+16,Netherlands,False
+17,North Sea,True
+17,Baltic Sea,True
+18,Netherlands,False
+19,Germany,False
+20,Germany,False
+21,Poland,False
+22,Bulgaria,False
+23,Germany,False
+23,Belgium,False
+23,France,False
+23,Czechia,False
+23,Netherlands,False
+24,Estonia,False
+25,France,False
+25,Germany,False
+25,Austria,False
+25,Switzerland,False
+25,Poland,False
+25,Spain,False
+25,United Kingdom,False
+25,United States,False
+26,Sweden,False
+27,Baltic Sea,True
+27,Finland,False
+27,Latvia,False
+27,Lithuania,False
+27,Poland,False
+27,Romania,False
+27,Bulgaria,False
+28,Latvia,False
+29,France,False
+30,Baltic Sea,True
+31,France,False
+32,Estonia,False
+32,Latvia,False
+32,Lithuania,False
+33,France,False
+34,Finland,False
+35,Estonia,False
+36,Estonia,False
+37,Estonia,False
+38,Finland,False
+39,Poland,False
+40,France,False
+41,Lithuania,False
+42,Poland,False
+43,France,False
+43,Germany,False
+43,Austria,False
+43,Switzerland,False
+43,Poland,False
+43,Spain,False
+43,United Kingdom,False
+43,United States,False
+44,Poland,False
+45,Germany,False
+45,France,False
+45,United Kingdom,False
+45,Italy,False
+45,United States,False
+45,Ukraine,False
+45,Latvia,False
+45,Poland,False
+45,Netherlands,False
+46,North Sea,True
+46,Baltic Sea,True
+47,Netherlands,False
+48,Germany,False
+49,Baltic Sea,True
+49,Finland,False
+49,Latvia,False
+49,Lithuania,False
+49,Poland,False
+49,Romania,False
+49,Bulgaria,False
+50,Estonia,False
+51,Germany,False
+51,Belgium,False
+51,France,False
+51,Czechia,False
+51,Netherlands,False
+52,Spain,False
+53,Latvia,False
+54,Poland,False
+55,United Kingdom,False
+56,Spain,False
+57,France,False
+58,France,False
+59,France,False
+60,France,False
+61,Germany,False
+62,Germany,False
+63,Poland,False
+64,Spain,False
+65,Poland,False
+66,France,False
+67,Poland,False
+68,Lithuania,False
+69,Estonia,False
+70,Slovakia,False
+71,Poland,False
+72,Germany,False
+73,Poland,False
+74,Poland,False
+75,Czechia,False
+76,France,False
+77,France,False
+78,Finland,False
+79,Germany,False
+79,France,False
+79,Italy,False
+80,Netherlands,False
+81,Switzerland,False
+82,France,False
+83,United Kingdom,False
+84,Germany,False
+85,France,False
+86,Poland,False
+87,Romania,False
+88,Poland,False
+89,Poland,False
+90,Poland,False
+90,Lithuania,False
+90,Germany,False
+91,Germany,False
+92,Germany,False
+93,Netherlands,False
+94,Sweden,False
+95,Czechia,False
+96,Lithuania,False
+97,Sweden,False
+98,Finland,False
+99,Baltic Sea,True
+100,Germany,False
+101,Netherlands,False
+102,Romania,False
+103,Baltic Sea,True
+104,Germany,False
+105,Denmark,False
+106,Netherlands,False
+107,Germany,False
+108,Baltic Sea,True
+109,France,False
+109,Germany,False
+109,Austria,False
+109,Switzerland,False
+109,Poland,False
+109,Spain,False
+109,United Kingdom,False
+109,United States,False
+110,Germany,False
+111,Poland,False
+112,Poland,False
+113,Germany,False
+113,France,False
+113,United Kingdom,False
+113,Italy,False
+113,United States,False
+113,Ukraine,False
+113,Latvia,False
+113,Poland,False
+113,Netherlands,False
+114,Netherlands,False
+115,Baltic Sea,True
+115,Finland,False
+115,Latvia,False
+115,Lithuania,False
+115,Poland,False
+115,Romania,False
+115,Bulgaria,False
+116,Estonia,False
+117,Germany,False
+118,Denmark,False
+119,Sweden,False
+120,Germany,False
+121,Norway,False
+122,Germany,False
+122,United Kingdom,False
+122,France,False
+123,France,False
+124,Germany,False
+125,Romania,False
+125,Italy,False
+125,Czechia,False
+126,Italy,False
+127,Netherlands,False
+128,France,False
+129,Denmark,False
+130,Denmark,False
+131,Norway,False
+132,Germany,False
+133,France,False
+134,Poland,False
+135,Germany,False
+136,Belgium,False
+137,Poland,False
+137,Romania,False
+138,Belgium,False
+139,Belgium,False
+140,Lithuania,False
+141,Belgium,False
+142,Belgium,False
+143,Belgium,False
+143,Sweden,False
+144,Poland,False
+145,Ireland,False
+146,Finland,False

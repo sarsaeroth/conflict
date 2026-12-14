@@ -1,12 +1,21 @@
 # Gray-zone sabotage as a sequence
 
-**Status:** not started; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.1` (`bd show conflict-zdj.1`).
+**Status:** data collection started; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.1` (`bd show conflict-zdj.1`).
 
 **General question.** How do states answer deniable coercion below the threshold of war, and does answering deter it? Russian sabotage in Europe is one case; cyber operations (cyber/) are another. Others: Chinese air and maritime pressure on Taiwan and in the South China Sea, Iranian plots abroad, North Korean provocations.
 
 **Starting case.** Cable cuts, arson, jamming and similar acts attributed to states in Europe since 2022 form an incident series. Are they answered, in kind or otherwise? Do they follow decisions on aid to Ukraine? Do the published incident lists agree with each other?
 
-**Data to find or build.** Incident lists found by search, none downloaded yet: Leiden's Russian Operations Against Europe (raw data said to be public), ACLED's suspected-Russian-activity tag (needs a free account), the ICCT list of officially attributed operations (February 2022 to September 2026), the AP database (145 incidents), and the Eurovision News Spotlight 2026 collection. Trigger and response series (aid decisions, sanctions, expulsions, arrests) are to be hand-built.
+**Data.**
+
+| Source | State | What it is |
+|---|---|---|
+| Leiden, *Russian Operations Against Europe* (Schuurman 2026, Harvard Dataverse doi:10.7910/DVN/TQ0FMQ, v4, CC BY 4.0) | In `data/raw/leiden/`; loaded by `scripts/01_load_leiden.py` | 146 operations, 2022-2025, dated to the month; 49 are spans of months; 79 excluded incidents with reasons |
+| ICCT monitoring (CTC Sentinel, Nov/Dec 2026) | Totals only, in `data/raw/icct/aggregates.csv` | 186 officially attributed incidents to September 2026; the incident list is not published |
+| ACLED, events tagged as suspected Russian activity | Not obtained: needs a free account and key | Day-level dates |
+| IISS database, Soufan Center, Sahaidachnyi Security Center, AP, Eurovision News Spotlight | Not checked for downloads | Other lists named in the literature |
+
+The Leiden list has no day-level dates, and only 51 of its events are both physically destructive and dated to a single month. Tests of what follows an incident need exact dates, from ACLED or from dating the Leiden events by hand out of their source links.
 
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),

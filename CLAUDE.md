@@ -158,6 +158,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   per claim from every step and corrects them together (`headline_tests_adjusted.csv`). A new
   analysis step takes the next number below 99; a new headline test goes into `99`. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
+- `sabotage/` — started. `scripts/01_load_leiden.py` loads the Leiden event list
+  (`sabotage/data/raw/leiden/`, CC BY 4.0) into `sabotage/data/processed/leiden_events.csv`. Dates there are
+  year and month only, and a third of rows are spans of months: never run a day-level
+  sequence test on it.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.
 - `economy/data/raw/wars_extension_2004_2026.csv` is a hand-coded source file (wars since

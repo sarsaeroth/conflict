@@ -18,9 +18,11 @@ kept when members with data in both years hold 90% of its capability.
 2. Groups: how often the initiator won when the balance had been moving its way and when
    it had been moving toward the target; and how targets that closed the gap fared.
 3. The same for armed forces, energy use and iron and steel.
+4. Stock against flow: ten years of past spending, depreciated, against the last year's
+   budget, and the last year's budget relative to the stock (a recent surge).
 
-Reads data/processed/war_sides.csv, wars.csv, nmc.csv.
-Writes artifacts/buildup_models.csv, buildup_groups.csv, fig_buildup_outcome.png.
+Reads data/processed/war_sides.csv, wars.csv, nmc.csv; data/raw/prices/.
+Writes artifacts/buildup_models.csv, buildup_groups.csv, buildup_stock.csv, fig_buildup_outcome.png.
 """
 from __future__ import annotations
 
@@ -36,11 +38,13 @@ import statsmodels.api as sm
 from scipy import stats
 
 HERE = Path(__file__).resolve().parent
-PROC, ART = HERE.parent / "data" / "processed", HERE.parent / "artifacts"
+PROC, ART, RAW = HERE.parent / "data" / "processed", HERE.parent / "artifacts", HERE.parent / "data" / "raw"
 spec = importlib.util.spec_from_file_location("core", HERE / "04_core.py")
 core = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(core)
 COVERAGE = 0.9
+SWITCH, PARITY = 1914, 4.8665
+STOCK_YEARS, RATES = 10, (0.1, 0.25)
 INDICATORS = {"milex": "military spending", "milper": "military personnel", "pec": "energy consumption",
               "irst": "iron and steel"}
 BLUE, RED, GREY = "#2a6f97", "#bc4749", "#9a9a9a"
@@ -125,6 +129,71 @@ def groups(d: pd.DataFrame) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
+def stock_tests(s: pd.DataFrame) -> pd.DataFrame:
+    """A stock of past spending against the last year's flow.
+
+    Stock in the year before the war: the last STOCK_YEARS years of spending in constant
+    dollars, each year older counting DEPRECIATION less. Pounds before 1914 are converted at
+    the gold parity so that a stock can run across the change of currency. A state needs
+    seven of the ten years; a side is kept on the usual 90% rule."""
+    wars, nmc = pd.read_csv(PROC / "wars.csv"), pd.read_csv(PROC / "nmc.csv")
+    us = pd.read_csv(RAW / "prices" / "us_cpi_long_run.csv", comment="#").set_index("year")["index"]
+    nmc["real"] = nmc["milex"] * np.where(nmc["year"] < SWITCH, PARITY, 1.0) / nmc["year"].map(us)
+    real = nmc[nmc["real"] > 0].set_index(["ccode", "year"])["real"]
+    cinc = nmc.set_index(["ccode", "year"])["cinc"]
+
+    def state(c: int, y1: int, rate: float) -> tuple[float, float]:
+        vals = [(k, real.get((c, y1 - k))) for k in range(STOCK_YEARS)]
+        vals = [(k, v) for k, v in vals if v is not None]
+        if len(vals) < 7 or (c, y1) not in real.index:
+            return np.nan, np.nan
+        w = np.array([(1 - rate) ** k for k, _ in vals])
+        full = sum((1 - rate) ** k for k in range(STOCK_YEARS))
+        return float(np.average([v for _, v in vals], weights=w) * full), float(real[(c, y1)])
+
+    rows = []
+    for r in s.itertuples():
+        g, y1 = wars[wars["war_num"] == r.war_num], r.start_year - 1
+        row = {"war_num": r.war_num}
+        for rate in RATES:
+            tot = {}
+            for is_init in (True, False):
+                members = sorted(set(g[(g["side"] == r.initiator_side) == is_init]["ccode"]))
+                got = {c: state(c, y1, rate) for c in members}
+                have = [c for c in members if not np.isnan(got[c][0])]
+                c_all = sum(cinc.get((c, y1), 0) for c in members)
+                if have and c_all > 0 and sum(cinc.get((c, y1), 0) for c in have) / c_all >= COVERAGE:
+                    tot[is_init] = (sum(got[c][0] for c in have), sum(got[c][1] for c in have))
+            if len(tot) == 2:
+                row[f"stock_{rate}"] = np.log(tot[True][0] / tot[False][0])
+                row[f"flow_{rate}"] = np.log(tot[True][1] / tot[False][1])
+        rows.append(row)
+    d = s.merge(pd.DataFrame(rows), on="war_num")
+
+    out = []
+    for rate in RATES:
+        for sample, x in (("all decided wars", d), ("wars under a year", d[d["days"] < 365]), ("wars of a year or more", d[d["days"] >= 365])):
+            x = x.dropna(subset=[f"stock_{rate}", f"flow_{rate}"])
+            st, fl = x[f"stock_{rate}"], x[f"flow_{rate}"]
+            row = {"depreciation_per_year": rate, "wars": sample, "n_wars": len(x), "correlation_stock_flow": st.corr(fl),
+                   "bigger_stock_won": ((st > 0) == (x["init_won"] == 1)).mean(),
+                   "bigger_flow_won": ((fl > 0) == (x["init_won"] == 1)).mean(),
+                   "wars_where_they_disagree": int((np.sign(st) != np.sign(fl)).sum()),
+                   "of_those_bigger_stock_won": int((((st > 0) == (x["init_won"] == 1)) & (np.sign(st) != np.sign(fl))).sum())}
+            try:
+                for name, col in (("stock", st), ("flow", fl)):
+                    fit = sm.Logit(x["init_won"], sm.add_constant(col / np.log(2))).fit(disp=0)
+                    row[f"odds_ratio_{name}_alone"], row[f"p_{name}_alone"] = np.exp(fit.params.iloc[1]), fit.pvalues.iloc[1]
+                X = sm.add_constant(pd.DataFrame({"stock": st, "recent": fl - st}) / np.log(2))
+                fit = sm.Logit(x["init_won"], X).fit(disp=0)
+                row.update({"odds_ratio_stock_with_recent": np.exp(fit.params["stock"]), "p_stock_with_recent": fit.pvalues["stock"],
+                            "odds_ratio_recent_surge": np.exp(fit.params["recent"]), "p_recent_surge": fit.pvalues["recent"]})
+            except Exception as e:  # separation in a small sample
+                row["note"] = type(e).__name__
+            out.append(row)
+    return pd.DataFrame(out)
+
+
 def figure(g: pd.DataFrame) -> None:
     x = g[g["indicator"] == "military spending"].reset_index(drop=True)
     fig, ax = plt.subplots(figsize=(7.5, 3.6))
@@ -147,6 +216,9 @@ def main() -> None:
     g.to_csv(ART / "buildup_groups.csv", index=False)
     print(m.round(3).to_string(index=False))
     print(g.round(3).to_string(index=False))
+    st = stock_tests(s[s["decided"]])
+    st.to_csv(ART / "buildup_stock.csv", index=False)
+    print(st.round(3).T.to_string())
     figure(g)
     print("""
 Caveats

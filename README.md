@@ -64,11 +64,15 @@ two sides affect who wins an interstate war. On 96 finished wars from 1823 to 20
   greater mobilization in long wars is a fact about the two world wars, not a general one.
 - **Outside backing points the expected way and proves nothing.** Targets with a major
   power's defense pact lost less often (47% against 71%), on 15 cases.
+- **Most states come out of a war no smaller than they went in; those cut down take
+  years to rearm.** Losers end a war below their pre-war military spending nearly twice
+  as often as winners (40% against 23%). Economies cut down by a war are back in about
+  four years, military budgets in about nine.
 - **Energy use can stand in for GDP** when comparing two sides (it adds twelve wars and
   changes nothing), but not for changes in spending over time.
 
 Most of these results are near the conventional threshold of significance. Corrected
-together, 8 of 29 headline tests survive; the notebook says which.
+together, 10 of 34 headline tests survive; the notebook says which.
 
 Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 7.0, and the
 Maddison Project Database 2023, Correlates of War Formal Alliances 4.1, and the Major

@@ -153,8 +153,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `13` whether a shift in the spending balance before the war predicts the winner; `14`
   economies year by year during a war (winners against losers, Germany in the world wars);
   `15` outside backing (COW alliances in `data/raw/alliances/`, Major Protégé Dataset in
-  `data/raw/protege/`); `16` collects one test per claim from steps 4-15 and corrects them
-  together (`headline_tests_adjusted.csv`). A new headline test goes into `16`. `notebooks/war_economy.ipynb` only reads
+  `data/raw/protege/`); `16` rebuilding after a war (was a state below its pre-war level
+  at the peace, and years to regain it; reuses `14`'s level series); `99` collects one test
+  per claim from every step and corrects them together (`headline_tests_adjusted.csv`). A new
+  analysis step takes the next number below 99; a new headline test goes into `99`. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.

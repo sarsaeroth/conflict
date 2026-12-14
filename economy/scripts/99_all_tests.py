@@ -1,10 +1,10 @@
-"""P2 step 16: every headline test in one table, corrected together.
+"""P2 last step (99): every headline test in one table, corrected together.
 
 Each analysis step reports its own p-values. This collects the one test per claim that
-the notebook leans on, from steps 4 to 15, and applies a Benjamini-Hochberg correction
+the notebook leans on, from every analysis step, and applies a Benjamini-Hochberg correction
 across all of them. A result that does not survive is reported in the notebook as such.
 
-Reads artifacts/*.csv written by steps 4-15.
+Reads artifacts/*.csv written by the analysis steps. Numbered 99 so that it always runs last.
 Writes artifacts/headline_tests_adjusted.csv.
 """
 from __future__ import annotations
@@ -38,6 +38,7 @@ def main() -> None:
     mob = read("wartime_mobilization_tests").set_index(["measure", "sample"])
     so = read("support_outcomes").set_index(["question", "group"])
     sm_, sp = read("support_models").set_index(["model", "term"]), read("support_protege").set_index("question")
+    rd, rt = read("rebuilding_depletion").set_index(["indicator", "group"]), read("rebuilding_time").set_index(["indicator", "group"])
     spend = "military spending, constant prices"
     tests = [
         (4, "Side with more GDP wins more than half", allw.loc["GDP", "p"]),
@@ -73,6 +74,11 @@ def main() -> None:
         (15, "Pact partners' capability adds to the prediction", sm_.loc[("own, and what pact partners add", "what backers add to the ratio"), "p"]),
         (15, "Targets that won had more major-power support (1950-2012)",
          sp.loc["decided wars: target's support where the initiator won against where it lost", "p"]),
+        (16, "States end a war below 90% of pre-war GDP more often than peacetime spans do", rd.loc[("GDP", "all"), "p_all_vs_peacetime"]),
+        (16, "States end a war below 90% of pre-war military spending more often than peacetime spans do", rd.loc[(spend, "all"), "p_all_vs_peacetime"]),
+        (16, "Losers end a war below pre-war military spending more often than winners", rd.loc[(spend, "losers"), "p_winners_vs_losers"]),
+        (16, "Depleted winners regain pre-war military spending sooner than depleted losers", rt.loc[(spend, "winners"), "p_first_two_groups"]),
+        (16, "Depleted winners regain pre-war GDP sooner than depleted losers", rt.loc[("GDP", "winners"), "p_first_two_groups"]),
     ]
     h = pd.DataFrame(tests, columns=["step", "test", "p"]).sort_values("p", kind="stable").reset_index(drop=True)
     n = len(h)

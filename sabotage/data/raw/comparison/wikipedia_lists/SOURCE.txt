@@ -1,0 +1,17 @@
+Source: English Wikipedia, article wikitext through the public API.
+URL pattern: https://en.wikipedia.org/w/api.php?action=query&prop=revisions&rvprop=ids|timestamp|content&rvslots=main&titles=<title>&format=json&formatversion=2
+Date downloaded: 2026-12-14
+Licence as stated by Wikipedia: CC BY-SA 4.0 (attribution and share-alike; cite the article and revision id).
+Each file is the API's JSON reply; the wikitext is at .query.pages[0].revisions[0].slots.main.content. Nothing was parsed into tables.
+File, revision id, revision time, size, rough structure:
+  List_of_Israeli_assassinations.json  rev 1391382322  2026-12-14  200k chars, 8 tables by decade, about 300 table rows (date, place, target, method)
+  Mossad_assassinations_following_the_Munich_massacre.json  rev 1388038759  2026-11-26  prose
+  Assassinations_of_Iranian_nuclear_scientists.json  rev 1387991313  2026-11-26  1 table, about 20 rows
+  Mossad_activities_in_Iran.json  rev 1383629434  2026-11-03  prose
+  2020_Iran_explosions.json  rev 1384334993  2026-11-07  prose with dates
+  Iranian_external_operations.json  rev 1391508828  2026-12-14  prose by country, dates in text (stand-in for the Washington Institute map, which could not be fetched)
+  Transnational_repression_by_China.json  rev 1389463875  2026-12-03  prose
+  List_of_US_arms_sales_to_Taiwan.json  rev 1366602289  2026-07-29  9 tables, about 145 table rows (last edited July 2026)
+  List_of_North_Korean_missile_tests.json  rev 1390438264  2026-12-09  1 table, about 147 rows
+  List_of_border_incidents_involving_North_and_South_Korea.json  rev 1387413837  2026-11-23  118 dated bullet points
+Doubtful: volunteer-edited and uneven; attribution of Israeli and Iranian operations is often alleged, not established; the lists mix wartime strikes with peacetime covert acts and need hand filtering against the project's inclusion rule; date precision varies by row. No Wikipedia list was found for alleged Indian killings in Pakistan, Taiwan cable faults, or US official visits to Taiwan.

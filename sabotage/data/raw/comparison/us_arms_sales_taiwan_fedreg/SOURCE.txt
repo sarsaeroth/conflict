@@ -1,0 +1,8 @@
+Source: US Federal Register, Department of Defense "Arms Sales Notification" notices (Arms Export Control Act section 36(b)(1)) naming the Taipei Economic and Cultural Representative Office.
+URLs: search https://www.federalregister.gov/api/v1/documents.json?conditions[term]="Taipei Economic and Cultural"&conditions[agencies][]=defense-department&per_page=1000&order=oldest (saved as federal_register_search.json); each notice's text from the raw_text_url in that file (saved in raw_text/<document number>.txt)
+How obtained: the Federal Register's public API. dsca.mil itself refused automated access (403) and was not used.
+Date downloaded: 2026-12-14
+Licence: US government work, public domain (not stated in the files).
+Row: one notice. 67 notices published 1997-02-27 to 2026-01-12. By publication year: 1997 2, 2011 3, 2016 8, 2017 7, 2018 1, 2019 7, 2020 8, 2023 2, 2024 19, 2025 8, 2026 2.
+derived_notices_parsed.csv: NOT a source file; pulled from the texts here: document number, publication date, transmittal number, "Date Report Delivered to Congress" as printed (found in 64 of 67), purchaser line, total value line where found.
+Doubtful: INCOMPLETE. There is nothing for 1998-2010, 2012-2015 or 2021-2022 although sales were notified in those years, and the December 2025 package is absent. Publication lags the notification by weeks to over a year (a notice delivered 2024-12-20 was printed 2026-01-12), so use the delivery date, never the publication date, as the trigger. One notice is a withdrawal. A few notices may name Taiwan only in passing; the purchaser line is blank in 9 rows and those need reading. For a fuller list see ../wikipedia_lists/List_of_US_arms_sales_to_Taiwan.json.

@@ -1,0 +1,6 @@
+Source: James Martin Center for Nonproliferation Studies (CNS) North Korea Missile Test Database, hosted by NTI.
+URL: https://www.nti.org/wp-content/uploads/2021/10/north_korea_missile_test_database.xlsx (linked from the Beyond Parallel page through an Internet Archive copy; fetched from nti.org directly, robots.txt allows)
+Date downloaded: 2026-12-14
+Licence: not stated in the file.
+Row (sheet "Missile Tests"): one missile launch; header on the second row. 303 launches, 1984-04-09 to 2024-11-04, with launch time, missile name and type, facility, coordinates, outcome. Other sheets are summaries and a facility list (49 facilities).
+Doubtful: stops in November 2024; overt tests, so a control series, not deniable events.

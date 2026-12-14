@@ -1,0 +1,7 @@
+Source: Harvard Dataverse, "Taiwan Political event and PLA sorties", Chen, Yenming, doi:10.7910/DVN/AFVGDV, version 1.0 (released 2026-02-20).
+URLs: https://doi.org/10.7910/DVN/AFVGDV ; files via https://dataverse.harvard.edu/api/access/datafile/13303544?format=original (csv) and /13303543 (README)
+Date downloaded: 2026-12-14
+Licence as stated: CC0 1.0
+Row: one event record (a date with a PLA sortie count and/or a US-Taiwan interaction, political statement, or foreign warship transit). 16 columns, bilingual text.
+Coverage: 2020-02-15 to 2025-11-25, 265 rows on 247 distinct dates (so some dates repeat). 151 rows with pla_aircraft_sorties > 0; only 9 rows with a US-Taiwan interaction; 12 foreign warship transits; 35 political statements.
+Doubtful: an individual's selective event list, not a daily series; inclusion rule not documented; numeric blanks were filled with 0 by the author, so 0 sorties is not a real zero. Usable as a source of candidate trigger dates only after checking each against news.

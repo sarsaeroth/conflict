@@ -1,0 +1,7 @@
+Source: Taiwan Ministry of Digital Affairs (MODA), "2025 Analysis Report on Causes of Submarine Communication Cable Damage in Taiwan and Improvement Strategies" (public version, March 2026), English.
+URLs: https://www-api.moda.gov.tw/File/Get/moda/zh-tw/kvoO9EgPeK2nDIu (the PDF) ; press release https://moda.gov.tw/en/press/press-releases/19392 (saved as press_release_19392.html)
+Date downloaded: 2026-12-14
+Licence: not stated in the PDF.
+Content: a 33-page PDF with a text layer. Tables 4-6 list every 2025 fault: Table 4 domestic cables (4 faults), Table 5 international cables within 24 nm (3), Table 6 international cables beyond 24 nm (25), each with month, cable, rough location, category and cause. Tables 7-8 give counts by cause for 2022-2025 (domestic and within 24 nm).
+What a row is: no table was extracted; 32 fault rows for 2025 can be read from the PDF.
+Doubtful: month only, no day, no vessel names; 2025 only at incident level; earlier years are annual counts by cause. Day-level dates and vessel names for the January-February 2025 cases exist only in press and think-tank lists (for example https://globaltaiwan.org/2025/06/taiwans-digital-vulnerabilities/, not downloaded).

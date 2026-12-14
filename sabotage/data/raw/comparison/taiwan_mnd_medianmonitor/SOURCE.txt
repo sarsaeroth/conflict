@@ -1,0 +1,10 @@
+Source: Median Monitor (medianmonitor.com), a third-party compilation of Taiwan Ministry of National Defense daily reports on PLA activity.
+URLs: https://medianmonitor.com/days.json ; https://medianmonitor.com/bulletins.json ; page https://medianmonitor.com/ (saved as index.html)
+How obtained: plain public JSON files linked from the public page; robots.txt allows all. Not taken: adiz.geojson (1.6 MB, diagram polygons) and overlay images.
+Date downloaded: 2026-12-14
+Licence as stated (in the files' metadata): Open Government Data License v1.0 (Taiwan), https://data.gov.tw/license ; attribution to MND, R.O.C. The metadata says OGDL is satisfied by complying with CC BY 4.0.
+days.json: one record per activity day (06:00-06:00 UTC+8). Fields: date, publication_date, aircraft_sorties, adiz_violation_sorties, median_line_crossings, adiz_sectors, plan_vessels, official_ships, has_diagram.
+  Coverage 2024-08-31 to 2026-12-01, 823 days, no duplicate dates (2024: 123, 2025: 365, 2026: 335).
+  Non-null: aircraft 817, adiz_violation 691, median_line_crossings 690, plan_vessels 822, official_ships 472. Null means not stated, not zero.
+bulletins.json: 798 records, verbatim English text of each daily bulletin (date, published, title, paragraphs). Balloons are mentioned only in this text; there is no balloon column.
+Doubtful: figures were read automatically from MND text and diagrams by the site (it says to double-check). MND's windows for 2024-10-13 and 2024-10-14 overlap. Nothing before 2024-08-31: the Sept 2020 - Aug 2024 daily series was NOT obtained (see the parent report).

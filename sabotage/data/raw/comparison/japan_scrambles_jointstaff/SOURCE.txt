@@ -1,0 +1,8 @@
+Source: Japan Joint Staff (Ministry of Defense) press releases on scrambles by the Air Self-Defense Force, by country of the aircraft.
+URLs: index https://www.mod.go.jp/js/press/index.html (saved as press_index.html); the 146 scramble-related links on it are listed in scramble_links_from_index.tsv; PDFs are at https://www.mod.go.jp<path in that list>.
+Date downloaded: 2026-12-14 (about 85 requests, 1.5 s apart; robots.txt does not disallow /js/)
+Licence: not stated in the PDFs; the Ministry's terms of use were not read.
+periodic/: 67 PDFs. Annual releases for FY2006-FY2010 (published 2007-2011), then quarterly cumulative releases (Q1, first half, Q1-Q3, full year) from FY2011 to the first half of FY2026 (published 2026-10-16). Each gives fiscal-year-to-date counts by country (Russia, China, Taiwan, North Korea, other) and by air defence region; the full-year ones add a quarter-by-quarter table and lists of published airspace violations and unusual flights with dates.
+monthly/: 7 PDFs, the monthly release published each April (2021-2026, each holding all twelve months of the fiscal year just ended, by country) and the latest one (2026-12-11, April-November 2026). Monthly counts by country therefore run from April 2020 to November 2026. The other 72 monthly releases on the index were not downloaded because each repeats the earlier months of its year.
+What a row is: no table was extracted. Counts must be read from the PDFs; all 74 have a text layer. Quarterly counts by country need differencing of the cumulative figures.
+Doubtful: fiscal years run April to March; "China" includes estimates; monthly figures are preliminary and are revised in later releases; the folder is 69 MB (largest file 7.5 MB).

@@ -1,0 +1,9 @@
+Source: Japan Coast Guard, daily numbers of China Coast Guard (and other Chinese government) vessels entering the contiguous zone and intruding into the territorial sea around the Senkaku Islands.
+URLs: index https://www.kaiho.mlit.go.jp/mission/senkaku/senkaku.html (saved as senkaku_index.html); one PDF per month at https://www.kaiho.mlit.go.jp/mission/senkaku/<file>, e.g. data_h24_09.pdf ... data_R8_12.pdf (file names as in pdf/).
+Date downloaded: 2026-12-14 (172 requests, 1.5 s apart; the site has no robots.txt)
+Licence: not stated on the page or in the PDFs. The site's terms page (https://www.kaiho.mlit.go.jp/questions/post-1.html) was not read.
+pdf/: 172 monthly PDFs, September 2012 to December 2026 (the last is marked "as of 12/13"). Each is a table of days with two counts: vessels entering the contiguous zone, and of those, vessels entering the territorial sea.
+derived/senkaku_daily_parsed.csv: NOT a source file. Parsed here from the PDFs (pdftotext -bbox; parser kept at .work/comparison/scripts/parse_jcg.py). One row per day, 2012-09-01 to 2026-12-13, 5217 rows; columns date, contiguous_zone_vessels, territorial_sea_vessels, source_pdf. A blank cell in the PDF is written as 0.
+derived/senkaku_monthly_check.csv: per month, the parsed day counts and vessel totals against the totals printed at the foot of each PDF. All 172 months match on all four numbers.
+Yearly contiguous-zone vessel totals from the parse: 2013 819, 2018 615, 2019 1097, 2020 1161, 2021 1222, 2022 1201, 2023 1282, 2024 1352, 2025 1380.
+Doubtful: the series starts in September 2012 (days 1-13 of that month are blank in the PDF and appear as 0); the 2008-2012 incidents are not in these files. In August 2016 some cells carry a bracketed number, e.g. "6[11]", which is the number of intrusions; only the vessel count is kept. Territorial-sea vessels are a subset of contiguous-zone vessels. Weather stops entries, so zeros are not all choices.

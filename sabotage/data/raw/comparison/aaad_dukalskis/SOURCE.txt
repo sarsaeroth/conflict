@@ -1,0 +1,9 @@
+Source: Authoritarian Actions Abroad Database (AAAD, Alexander Dukalskis), as deposited in the replication files for Dukalskis, Furstenberg, Hellmeier and Scales, "The Long Arm and the Iron Fist: Authoritarian Crackdowns and Transnational Repression", Journal of Conflict Resolution. Harvard Dataverse doi:10.7910/DVN/WIXVLJ, version 1.0 (2023-07-06).
+URLs: https://doi.org/10.7910/DVN/WIXVLJ ; files via https://dataverse.harvard.edu/api/access/datafile/<id>: 7226204 (AAAD online appendix csv), 7226226 (AAAD_merged.csv), 7226185 (AAAD_countries_years.csv), 7226191 (Readme.rtf), 7226193 (01_dataprep.R)
+Date downloaded: 2026-12-14
+Licence as stated: CC0 1.0
+AAAD_online_appendix_Sheet1.csv: the incident list. One row per incident: ID, country (perpetrator), target_country, action, target, target_name, year, month, persons involved, source. 1205 rows, 1990 to 2019. Year missing or not a number on 19 rows; month given on 795 rows; no day.
+  Perpetrators with most rows: Uzbekistan 199, China 168, North Korea 156, Turkey 113, Russia 74, Iran 73, Tajikistan 73.
+  Actions: threatened 234, arrested/detained 215, extradition_attempt 206, family_threatened 183, extradited 176, abducted 70, assassinated 52, assassination_attempt 30, attacked 27, abduction_attempt 11.
+AAAD_merged.csv: 853 country-year rows with counts per action type. AAAD_countries_years.csv: the country-year frame.
+Doubtful: month-level at best and a third of rows have year only, so no day-level sequence test; ends 2019; press-based, so coverage follows reporting; most actions are against the state's own exiles, with the host state's police often doing the arrest. The other replication inputs (REIGN 35 MB, Diplometrics 22 MB, and others) were not downloaded.

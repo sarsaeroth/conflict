@@ -1,0 +1,8 @@
+Source: CSIS Beyond Parallel, "Database: North Korean Provocations".
+URL: https://beyondparallel.csis.org/database-north-korean-provocations/ (saved as database-north-korean-provocations.html)
+How obtained: one request for the public page; the whole table is in the page's HTML (a wpDataTables table). robots.txt allows all with a 10 s crawl delay.
+Date downloaded: 2026-12-14
+Licence: not stated on the page (CSIS copyright applies by default; cite Beyond Parallel / Victor Cha).
+nk_provocations_parsed.csv: NOT a source file; the table cut out of the saved HTML. One row per provocation: Date, Type, Event, Description, Resources. 528 rows, 1958-02-16 to 2026-12-10, every date a full YYYY-MM-DD.
+Types: Missile Provocation 267, Other Provocation 255, Nuclear Provocation 6. By decade: 1950s 2, 1960s 49, 1970s 27, 1980s 21, 1990s 39, 2000s 39, 2010s 112, 2020s 239.
+Doubtful: some dates are placeholders (one description says a test known only to the month "was written as July 1"); most rows are overt missile tests, not deniable acts, so filter on Type and Event; density before 2010 is thin and reflects what was reported.

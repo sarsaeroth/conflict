@@ -1,0 +1,7 @@
+Source: a cleaned event-level version of the AAAD from the replication files for Zhang, Yang, "Choosing Repression Abroad: Host Legal Constraint and Authoritarian Repertoire Selection". Harvard Dataverse doi:10.7910/DVN/KPGQPB, version 1.0 (2026-06-25).
+URLs: https://doi.org/10.7910/DVN/KPGQPB ; https://dataverse.harvard.edu/api/access/datafile/14023915?format=original and /14023913?format=original
+Date downloaded: 2026-12-14
+Licence as stated: CC0 1.0
+aaad_event_level_full_archive.csv: 1177 rows, one per AAAD event, with ISO3 codes for origin and host, cleaned action and tactic family, event_year, event_month and event_date_quality (year_month_exact 790, year_exact_month_missing 335, other 52), and flags for lethal, physical violence, attempt, completed.
+aaad_event_level_clean.csv: 1100 rows, the author's analysis subset.
+Doubtful: a third party's re-coding (apparently read from the AAAD PDF appendix: note the pdf_page columns), 28 fewer rows than the original list in ../aaad_dukalskis; same date limits (month at best, ends 2019). Not downloaded: three panel files of 53-62 MB each (over the 30 MB limit) and "R code.zip".

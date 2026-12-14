@@ -1,0 +1,8 @@
+Source: GitHub repository wasonisgood/nmd_plaactlist, a third-party scraper of Taiwan MND daily PLA activity bulletins (Chinese text kept).
+URLs: https://raw.githubusercontent.com/wasonisgood/nmd_plaactlist/master/pla_data.json ; https://raw.githubusercontent.com/wasonisgood/nmd_plaactlist/master/pla_activity.csv
+Commit at download: 6cf29676d0a571c1fab00d094885fd2a29f47a6b (last push 2026-11-08)
+Date downloaded: 2026-12-14
+Licence: not stated (no licence file).
+pla_data.json: 257 records, one per activity day, 2025-05-19 to 2026-01-30. Fields: activity_date, publish_date, title, link, aircraft_total, aircraft_crossing, vessels_total, official_ships_total, balloons_total, original_text, image_file, pla_flight_events. balloons_total > 0 on 19 days. This is the only file obtained with a balloon count.
+pla_activity.csv: 257 rows (date, roc_date, title, link), 2025-05-20 to 2026-01-31 (publication dates); an index of bulletins only.
+Doubtful: short window; counts were parsed (partly by OCR) by the repository owner and are unchecked here; zero and missing may not be distinguished.

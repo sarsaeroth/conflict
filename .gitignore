@@ -30,4 +30,5 @@ markets/data/raw/street_yemeni_rial/*
 !markets/data/raw/street_*/SOURCE.txt
 !markets/data/raw/street_worldbank_rtfx/urls.txt
 # Cross-sender comparison downloads: ignored until each source and licence has been reviewed
-sabotage/data/raw/comparison/*/
+sabotage/data/raw/comparison/*/*
+!sabotage/data/raw/comparison/*/SOURCE.txt

@@ -1,0 +1,8 @@
+Source: GitHub repository ypcat/plavis, a third-party scraper of Taiwan MND daily PLA activity bulletins.
+URLs: https://raw.githubusercontent.com/ypcat/plavis/main/data/pla_activity.csv ; https://raw.githubusercontent.com/ypcat/plavis/main/README.md (saved as README_upstream.md)
+Commit at download: 17c1028e82e14026439dc47fe9c9c60cb3f16eff
+Date downloaded: 2026-12-14
+Licence: not stated (repository has no licence file). Underlying data are MND bulletins.
+Row: one per date. Columns: date, source_id (MND bulletin id), total_aircraft, median_crossings, sw_adiz, n_adiz, e_adiz, se_adiz, plan_vessels, official_ships.
+Coverage: 2025-01-01 to 2026-12-14, 713 rows, no duplicate dates.
+Doubtful: total_aircraft filled on 558 rows only, plan_vessels 657, official_ships 416; median_crossings is blank on every row (the upstream parser does not capture it). Blank is missing, not zero. No balloon column. Use mainly as a cross-check on Median Monitor.

@@ -14,3 +14,6 @@ cyber/extension/data/attack_enterprise.json
 materials/
 economy/data/raw/NMC*.zip
 sabotage/data/raw/kiel/*.xlsx
+# Other agents' tool folders (removed 2026-12-14; not used here)
+.codex/
+.cursor/

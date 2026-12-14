@@ -1,0 +1,31 @@
+# Candidate countries for the cross-perpetrator comparison (conflict-zdj.1.20). Hand-written 2026-12-14 FROM MEMORY: provisional, every cell to be verified against sources before use.
+# Rule for inclusion (so the list is not picked on the outcome): period 2000-2026; a state is listed if it (a) has a foreign intelligence or special-operations service
+# with reach abroad and (b) either has a widely reported deniable act abroad in the period, or is a capable state with none (group = control).
+# violent_vs_state: deniable violence against another state's people, forces or infrastructure outside declared war. violent_vs_dissidents: against its own exiles or critics abroad.
+# nonviolent_deniable: unacknowledged pressure without violence (militia swarms, cable cuts, jamming, informal trade blocks, engineered migration, intrusions held in reserve).
+# Values: yes / alleged (asserted by a government or prosecutors, contested) / no / past (before 2000 only). regime is a rough label; replace with V-Dem.
+country,group,regime,in_conflict_with_main_target,heavily_sanctioned,violent_vs_state,violent_vs_dissidents,nonviolent_deniable,main_targets,example,candidate_source
+Russia,core,autocracy,yes (since 2022),yes,yes,yes,yes,European states backing Ukraine; defectors,Czech depot explosions 2014; arson and parcel plots 2024,Leiden list (in repo); ACLED
+China,core,autocracy,no,no,no,no,yes,Taiwan; Japan; Philippines; critics abroad,Matsu cable cuts 2023; balloons 2024,Taiwan defence ministry daily reports; Japan Coast Guard
+Iran,core,autocracy,yes (Israel; Gulf at times),yes,yes,yes,yes,Israel; Gulf shipping; exiles in Europe and North America,tanker mines 2019; Paris rally bomb plot 2018,Washington Institute map of Iranian external operations
+North Korea,core,autocracy,yes (armistice),yes,yes,yes,yes,South Korea; defectors; banks,warship sinking 2010; Kuala Lumpur killing 2017,CSIS Beyond Parallel provocations database
+Israel,core,democracy,yes (Iran; Syria; Lebanon),no,yes,no,yes,Iran's nuclear programme; Hezbollah; Hamas abroad,scientist killings 2010-2020; Syria strikes,ACLED; press chronologies
+Pakistan,core,hybrid (army-led),yes (India),no,yes,alleged,no,India; Afghanistan,Mumbai 2008 through proxies,South Asia Terrorism Portal; Global Terrorism Database (to 2020)
+India,core,democracy,yes (Pakistan),no,alleged,alleged,no,Pakistan-based militants; Sikh separatists abroad,killing in Canada 2023 (alleged),court filings; press chronologies
+United States,core,democracy,varies,no,yes,no,yes,Iran's nuclear programme; militant groups,Stuxnet (with Israel),DCID (in repo); Bureau of Investigative Journalism strike data
+Ukraine,wartime,democracy,yes (since 2014),no,yes,no,no,Russia,killings and sabotage inside Russia since 2022,ACLED
+Belarus,core,autocracy,no,yes,no,yes,yes,Poland; Lithuania; Latvia; exiles,engineered border crossings 2021; balloons 2025,Leiden list (several rows blame Belarus)
+Saudi Arabia,dissidents,autocracy,no,no,no,yes,no,exiles,Istanbul consulate killing 2018,Freedom House transnational repression data
+Rwanda,dissidents,autocracy,yes (DR Congo at times),no,alleged,yes,no,exiles; eastern Congo,exile killings in South Africa,Freedom House transnational repression data
+Turkey,dissidents,hybrid,no,no,no,yes,no,exiles (renditions); Kurdish groups abroad,renditions from Kosovo and Moldova 2018,Freedom House transnational repression data
+United Arab Emirates,dissidents,autocracy,no,no,no,alleged,yes,critics abroad; regional rivals,hired foreign hackers,press investigations
+Syria,historic,autocracy,varies,yes,yes,yes,no,Lebanon,Lebanese political killings 2005 (with Hezbollah),UN tribunal records
+United Kingdom,control,democracy,no,no,no,no,no,,,
+France,control,democracy,no,no,past,no,no,,ship sinking in New Zealand 1985,
+Germany,control,democracy,no,no,no,no,no,,,
+Japan,control,democracy,no,no,no,no,no,,,
+South Korea,control,democracy,yes (armistice),no,no,no,no,,,
+Australia,control,democracy,no,no,no,no,no,,,
+Brazil,control,democracy,no,no,no,no,no,,,
+Egypt,control,autocracy,no,no,no,alleged,no,,,
+Vietnam,control,autocracy,no,no,no,yes,no,exiles,abduction in Berlin 2017,German court record

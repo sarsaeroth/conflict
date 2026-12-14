@@ -1,0 +1,18 @@
+measure,sample,n_winners,n_losers,median_winners,median_losers,p_states,n_wars,wars_where_winners_expanded_more,p_wars
+military personnel: index in fourth year,states that fought four calendar years or more,22.0,25.0,4.197303921568627,1.5490196078431373,0.038629987512071653,10.0,6.0,0.75390625
+military personnel: index in fourth year,"the same, without the world wars",9.0,16.0,1.74609375,1.3263023020894251,0.650550227024201,8.0,4.0,1.0
+military personnel: highest index while at war,every state in a war of four years or more,40.0,28.0,2.786923363095238,2.4607843137254903,0.9205874909489093,10.0,5.0,1.0
+military personnel: highest index while at war,"the same, without the world wars",12.0,17.0,1.657326822570644,1.5430463576158941,0.9118527704321069,8.0,5.0,0.7265625
+military personnel: index in second year,states that fought two calendar years or more,62.0,54.0,1.3952427398294684,1.0648144519769582,0.015089691005235075,37.0,21.0,0.5113757815852296
+"military spending, constant prices: index in fourth year",states that fought four calendar years or more,22.0,21.0,2.4710501469242216,1.5662513990644662,0.12888089710933232,7.0,2.0,0.453125
+"military spending, constant prices: index in fourth year","the same, without the world wars",6.0,14.0,1.784274689864505,1.5478273132539706,0.7180598555211559,5.0,1.0,0.375
+"military spending, constant prices: highest index while at war",every state in a war of four years or more,38.0,23.0,2.1240385169157587,2.1413845157223816,0.46135269036180593,8.0,2.0,0.2890625
+"military spending, constant prices: highest index while at war","the same, without the world wars",10.0,14.0,1.9171518181420062,2.100531682823129,0.6186891374327621,6.0,2.0,0.6875
+"military spending, constant prices: index in second year",states that fought two calendar years or more,58.0,42.0,1.6184644631623761,1.2836982141980253,0.12701790838956373,21.0,14.0,0.18924713134765625
+GDP: index in fourth year,states that fought four calendar years or more,15.0,18.0,1.1402707762426574,1.153123901564382,0.814202527119371,4.0,2.0,1.0
+GDP: index in fourth year,"the same, without the world wars",4.0,11.0,1.2070544916297594,1.2170709463142153,0.8512820512820513,2.0,0.0,0.5
+GDP: highest index while at war,every state in a war of four years or more,29.0,21.0,1.0716498538866248,1.1558098126872243,0.26254483481472035,5.0,3.0,1.0
+GDP: highest index while at war,"the same, without the world wars",7.0,12.0,1.1835136421355656,1.366329892290624,0.195562435500516,3.0,2.0,1.0
+GDP: index in second year,states that fought two calendar years or more,49.0,34.0,1.0366060050473858,1.0151135276688894,0.319512131496551,16.0,11.0,0.210113525390625
+share of states in wars of four years or more that fought fewer than four,eventual winners,44.0,,0.4318181818181818,,,,,
+share of states in wars of four years or more that fought fewer than four,eventual losers,,29.0,,0.034482758620689655,,,,

@@ -1,0 +1,24 @@
+REACH Afghanistan Joint Market Monitoring Initiative (JMMI): monthly datasets, May 2020 to December 2021
+Downloaded 2026-12-14 with curl from HDX; files unmodified. 20 xlsx workbooks, 19 MB in total.
+
+What: monthly trader survey run by REACH with the Afghanistan Cash and Voucher Working Group. Each workbook has a README,
+an item list, median price per item by district (AFN), and (to May 2021) the trader-level data and questionnaire.
+Covers the months before and after the Taliban takeover of August 2021.
+Priced: food and non-food basket items, fuel, and a question on USD-AFN exchange within the marketplace
+(usd_afn_exchange; whether a rate value is recorded was not checked).
+Units: Afghanis (AFN) per item unit as given in the "Item list" sheet.
+Coverage: districts across Afghanistan; rounds 1-19, May 2020 to December 2021; one extra workbook combines
+June-August 2020. No file for March 2021 is listed on HDX.
+Frequency: monthly. Rows: not counted.
+
+Dataset page: https://data.humdata.org/dataset/joint-market-monitoring-initiative-jmmi-r
+File URLs: https://data.humdata.org/dataset/ed26ec85-8d71-4041-b730-dcfaa5c2c9ba/resource/<resource id>/download/<file name>
+(listed by https://data.humdata.org/api/3/action/package_show?id=joint-market-monitoring-initiative-jmmi-r)
+A January 2022 round is a separate HDX dataset (afghanistan-joint-market-monitoring-initiative-jmmi-2022); not downloaded.
+
+Licence: Public Domain / No restrictions (CC0), as stated on HDX.
+
+Known problems:
+  - Layout changes in April 2021 (sheet names and columns); trader-level data absent from June 2021 on.
+  - Open-market retail prices; not informal-market prices as such. Kept for the August 2021 takeover.
+  - Sheet names were read from each workbook (all 20 open as zip archives); cell contents were not examined.

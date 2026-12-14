@@ -1,0 +1,54 @@
+WFP food, fuel and exchange-rate prices by market (WFP VAM "Food Prices", per-country files from HDX)
+Downloaded 2026-12-14 with curl; files unmodified.
+
+What: one row per date x market x commodity x unit x price type. Columns: date, admin1, admin2, market,
+market_id, latitude, longitude, category, commodity, commodity_id, unit, priceflag, pricetype, currency,
+price (local currency), usdprice. wfp_markets_<iso3>.csv lists the markets with coordinates.
+Units: price in the currency column per the unit column (KG, L, etc.); usdprice is WFP's conversion.
+Frequency: monthly; every date is the 15th of the month (a label for the month, not a collection day).
+
+Files, rows, first and last date, number of markets (counted by opening each file):
+  afg  46,210 rows  2000-01 to 2026-12   40 markets   (80% of rows flagged "aggregate")
+  lbn  41,009       2012-08 to 2026-11   27
+  lby  72,114       2017-06 to 2026-10   39
+  pse  27,596       2007-01 to 2026-10   13
+  sdn  23,726       2001-01 to 2026-11   19
+  som  19,250       1995-01 to 2021-11   31           (stops November 2021)
+  ssd  58,089       2006-01 to 2026-11   42           (83% "aggregate")
+  syr 289,905       2011-04 to 2026-11  100           (35 MB)
+  ukr 116,735       2014-03 to 2026-10   28
+  yem  62,373       2009-03 to 2026-10   28
+
+Informal-market items present (commodity names as in the files):
+  "Exchange rate (unofficial)": yem 2,544 rows; ssd 1,684; sdn 153; lby 105; lbn 79.
+  "Exchange rate" (not labelled unofficial): afg 3,224; som 1,373.
+  Parallel-market fuel: ssd "Fuel (petrol-gasoline, parallel market)" 1,552 and "Fuel (diesel, parallel market)" 1,491;
+  syr "Fuel (diesel, transport, parallel market)" 4,743, "Fuel (gas, parallel market)" 4,608,
+  "Fuel (diesel, heating, parallel market)" 4,189, and "Bread (bakery, parallel market)".
+  Ordinary fuel, wages, water and hygiene items are in most files.
+
+URLs (dataset pages are https://data.humdata.org/dataset/wfp-food-prices-for-<country>):
+  https://data.humdata.org/dataset/a246cbac-42d5-47b2-ba75-ac66f69e83de/resource/03e6ce5d-03a2-4e60-8d04-afa39c5972f4/download/wfp_food_prices_afg.csv
+  https://data.humdata.org/dataset/db0b4fb1-ce11-458e-94e0-3342365a117a/resource/772bc34e-1327-4ada-b2eb-e72020a546f2/download/wfp_food_prices_lbn.csv
+  https://data.humdata.org/dataset/dc632a15-d376-496f-976f-c3282e67bc28/resource/49e3a2ae-629e-46f3-8529-7e1fd0277b24/download/wfp_food_prices_lby.csv
+  https://data.humdata.org/dataset/7d06b059-5831-4101-aa68-6d9123ad65b7/resource/b82509ec-d48e-41d7-b376-af51c7f66737/download/wfp_food_prices_pse.csv
+  https://data.humdata.org/dataset/369e003b-f0af-4e48-99d7-34fc85b44635/resource/8fea18b2-615f-4af5-9bd5-85cc31a25ffd/download/wfp_food_prices_sdn.csv
+  https://data.humdata.org/dataset/26727d1b-af49-4323-9215-c2ac479abb87/resource/39614bfb-0f9c-4800-8997-e68e41a38ced/download/wfp_food_prices_som.csv
+  https://data.humdata.org/dataset/4f48c45b-1a20-4478-b62d-bf637b8d4666/resource/5a3e103d-f352-41f6-94e9-acaad13c66a5/download/wfp_food_prices_ssd.csv
+  https://data.humdata.org/dataset/aa40b3a8-2bc4-4826-9d82-82189bc5f392/resource/0819dc1a-4e91-44ac-956b-f93af8fd3fe5/download/wfp_food_prices_syr.csv
+  https://data.humdata.org/dataset/9b95de1b-d4e9-4c81-b2bb-db35bd9620e8/resource/1730560f-8e9f-4999-bec8-72118ac0ee5f/download/wfp_food_prices_ukr.csv
+  https://data.humdata.org/dataset/98574e10-6866-4f13-a2b1-3c8312801af5/resource/2f0c1d18-d42d-4e43-b928-1bd1fc7f6c90/download/wfp_food_prices_yem.csv
+  (the wfp_markets_<iso3>.csv files are the second resource of the same dataset pages)
+
+Licence: Creative Commons Attribution for Intergovernmental Organisations (CC BY-IGO), as stated on HDX. Credit WFP.
+
+Known problems:
+  - Monthly only, dated the 15th: no use for day-level event tests.
+  - priceflag "aggregate" rows are averages over markets or sources, not single observations; afg and ssd are mostly aggregate.
+  - Most rows are ordinary retail prices in open markets, not informal-market prices; only the items listed above are
+    informal or parallel-market quotes. Which side of a front line a market is on is not coded.
+  - Market panels are unbalanced: markets enter and leave, and coverage inside besieged or contested areas is thin.
+  - Afghanistan's last date (2026-12) is later than the download month's 15th; not checked whether those rows are forecasts.
+  - Somalia ends in 2021. In the pse file the three Gaza city markets stop in December 2021; from 2022 Gaza is one
+    "Gaza Strip" aggregate (33 rows a month, to October 2026), so there is no within-Gaza variation during the war.
+  - Live dataset: WFP revises history, so a later download will differ.

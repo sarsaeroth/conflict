@@ -1,0 +1,29 @@
+Small Arms Survey 2013, chapter 11: monthly illicit-market prices of arms and ammunition, Lebanon, Pakistan, Somalia
+Downloaded 2026-12-14; PDF unmodified.
+
+Files:
+  Small-Arms-Survey-2013-Chapter-11-EN.pdf   Florquin, N., "Price Watch: Arms and Ammunition at Illicit Markets",
+      Small Arms Survey 2013: Everyday Dangers, chapter 11 (32-page PDF).
+      URL: https://smallarmssurvey.org/sites/default/files/resources/Small-Arms-Survey-2013-Chapter-11-EN.pdf
+  transcribed_annexe_11_1_monthly_prices.csv   Annexe 11.1 (printed pages 275-279, PDF pages 26-30), long format,
+      748 data rows = every printed cell of the five tables.
+
+What is priced: asking/reported prices at illicit markets, per weapon or per cartridge, monthly averages collected by
+field researchers. Lebanon (USD; 6 weapons, 6 calibres), Pakistan (PKR; 8 weapons and 8 calibres, imported and
+locally made), Somalia/Mogadishu (USD; 4 weapons, 4 calibres), Puntland and Somaliland (USD; 2 rifles, 2 calibres).
+Coverage: February 2011 to September 2012, monthly. Lebanon 16 rows (2012 is printed as January, February-March,
+March-April, May-June, September); Pakistan 20 months; Somalia 20 months; Puntland October 2011-April 2012 (7);
+Somaliland October 2011-September 2012 (12).
+This is the same series used in Florquin (2014), "Arms prices and conflict onset: insights from Lebanon and Syria",
+European Journal on Criminal Policy and Research 20(3); no separate replication file was found for that article.
+
+Licence: not stated in the chapter. Copyright Small Arms Survey; the PDF is free to download from the publisher.
+
+Known problems:
+  - Twenty months, one or a few sources per location; monthly averages of a small number of quotes (numbers of quotes not given).
+  - Many values repeat month to month, which suggests carried-forward or rounded quotes.
+  - Lebanon's 2012 labels overlap (February-March and March-April) and skip July-August; transcribed as printed.
+  - "n/a" cells are blank in the CSV (Pakistan February 2011 Makarov; Somalia Makarov and 9 x 18 mm before October 2011).
+  - Transcription made from pdftotext output and checked against the page images of all five annexe pages;
+    cell counts match (Lebanon 192, Pakistan 320, Somalia 160, Puntland 28, Somaliland 48).
+  - Tables 11.1 and 11.5 of the chapter (period averages) were not transcribed; they derive from this annexe.

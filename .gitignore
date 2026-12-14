@@ -17,3 +17,9 @@ sabotage/data/raw/kiel/*.xlsx
 # Other agents' tool folders (removed 2026-12-14; not used here)
 .codex/
 .cursor/
+# Large downloaded price files; each folder's SOURCE.txt (tracked) says where to get them again
+markets/data/raw/informal_reach_syria_market_monitoring/*
+markets/data/raw/informal_reach_yemen_jmmi/*
+markets/data/raw/informal_reach_afghanistan_jmmi/*
+markets/data/raw/informal_wfp_food_prices/*
+!markets/data/raw/informal_*/SOURCE.txt

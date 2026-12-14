@@ -1,0 +1,36 @@
+Killicoat (2007): Kalashnikov (AK-47 type) prices by country and five-year period, 1986-2005
+Downloaded 2026-12-14; source files unmodified.
+
+Files:
+  wps4202.pdf, wps4202.txt   Killicoat, P. (2007), "Weaponomics: The Global Market for Assault Rifles", World Bank
+      Policy Research Working Paper 4202 (PDF and the repository's own text rendering). Contains the method and
+      regressions but NOT the country price table.
+      URL (PDF): https://openknowledge.worldbank.org/server/api/core/bitstreams/6c5d8d79-b2df-5df0-8da8-10a22b8915e0/content
+      URL (txt): https://openknowledge.worldbank.org/server/api/core/bitstreams/1f28c849-b76d-5b70-8749-748c5c27f3ac/content
+      Record: https://openknowledge.worldbank.org/entities/publication/4111557e-617a-55ec-a228-a0f70dc8ca9f (hdl 10986/7024)
+  Small-Arms-Survey-2007-Chapter-08-EN.pdf   Killicoat, P., "What Price the Kalashnikov? The Economics of Small Arms",
+      Small Arms Survey 2007: Guns and the City, chapter 8. Its Annexe 2 prints the full price table.
+      URL: https://www.smallarmssurvey.org/sites/default/files/resources/Small-Arms-Survey-2007-Chapter-08-EN.pdf
+  transcribed_sas2007_annexe2_kalashnikov_prices.csv   Annexe 2 (printed pages 274-280, PDF pages 19-25): 207 countries
+      and territories, 115 of them with at least one price, 330 price cells.
+
+What is priced: one Kalashnikov-type assault rifle, USD, collated by the author from field reports and journalists'
+accounts and coded to country x period. Periods: 1986-90, 1991-95, 1996-2000, 2001-05. Not a black-market price only:
+the paper mixes legal, grey and illicit purchases, whatever was reported.
+Coverage: world; 45 / 81 / 105 / 99 cells in the four periods.
+
+Licence: World Bank working paper: the Open Knowledge Repository normally applies CC BY 3.0 IGO, but the licence file
+attached to this record is a placeholder, so treat as "not stated" for this item. Small Arms Survey chapter: not stated.
+
+Known problems:
+  - Four observations per country at most; five-year bins. Useless for timing, usable for cross-section and slow change.
+  - One figure per cell, source and number of underlying reports not given in the table.
+  - Column means of the transcription equal the chapter's Table 8.2 exactly (402, 393, 538, 495), but the cell counts are
+    45/81/105/99 against Table 8.2's 45/78/103/100 (326 observations in the text against 330 printed cells). The printed
+    annexe and the printed summary disagree; the transcription follows the annexe.
+  - Several printed region codes look wrong (Ethiopia, Eritrea, Ghana, Gabon, Egypt, Greece coded 1 = Asia; Costa Rica,
+    Cyprus coded 3). Transcribed as printed.
+  - Repeated values (e.g. 609, 982/1,080/1,200, 185/320 shared by Oman and Yemen) suggest regional figures assigned to
+    several countries.
+  - Transcription made from pdftotext with columns assigned by character position, then checked against the page images
+    of all seven pages.

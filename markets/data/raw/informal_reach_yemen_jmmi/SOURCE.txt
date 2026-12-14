@@ -1,0 +1,37 @@
+REACH Yemen Joint Market Monitoring Initiative (JMMI): monthly datasets, March 2018 to October 2026
+Downloaded 2026-12-14 with curl; files unmodified. 85 xlsx workbooks, 37 MB in total, largest 1.4 MB.
+
+What: monthly vendor survey led by REACH with the Yemen WASH Cluster and the Cash and Market Working Group. Workbooks
+(checked in the August 2021 file) hold a READ ME, cleaned and raw vendor-level data, a cleaning log, and district,
+governorate and national medians and SMEB (minimum basket) costs.
+Priced: petrol, diesel, cooking gas, water trucking, bottled water, hygiene items, food basket items, and the exchange
+rate quoted by the vendor or local exchange shops (fields exchange_rate, exchange_rate_result), which differs between
+Houthi-held and government-held areas. The strings "Black market" / "black market" occur in the August 2021 data;
+which question they answer was not checked.
+Units: Yemeni rials per unit (per litre for fuel); YER per USD for the exchange rate.
+Coverage: districts in both government-held and Houthi-held governorates. 77 of the files are JMMI monthly rounds:
+2018 (March-November), 2019 (January, March, April, June, July, September-December), 2020 (January, March, April,
+June-December), 2021 (January-May, July-December), 2022 (February-June, August, October-December), 2023 (January-
+November), 2024 (January-March, June, August-November), 2025 (January, May), 2026 (February, April, September, October).
+The other 8 files are Al Hudaydah rapid market monitoring (weekly, June-August 2018, during the offensive on the port)
+and two "Joint Rapid Assessment of Markets" rounds.
+Frequency: monthly with gaps; from 2025 roughly quarterly. Rows: not counted.
+
+Listing page: https://www.impact-initiatives.org/where-we-work/yemen/ (59 pages, ?paging=1..59, read 2026-12-14)
+File URLs: https://repository.impact-initiatives.org/document/<impact|reach>/<8-character id>/<file name>; the exact
+85 URLs are in /home/peter/conflict/.work/informal/imp/yem_dl.txt (scratch, git-ignored), for example
+  https://repository.impact-initiatives.org/document/impact/16f6b3ac/88.REACH_YEM_Dataset_Joint-Market-Monitoring-Initiative-JMMI_Oct_2026_for_partners-1.xlsx
+  https://repository.impact-initiatives.org/document/impact/66c19bfc/86.REACH_YEM_Dataset_Joint-Market-Monitoring-Initiative-JMMI_Apr_2026-1.xlsx
+
+Licence: not stated on the listing page. REACH's READ ME sheets normally ask for citation of REACH; not read here.
+
+Known problems:
+  - Months are missing where no dataset was linked on the listing pages (the file numbers skip 18, 24, 27, 32, 47, 53,
+    55, 70, 74, 75, 77, 82); whether those rounds were run is not known.
+  - Duplicates and drafts: July 2020 has two "Draft" files and a final (29a, 29a-1, 29b); August 2020 has 30a and 30b;
+    March 2018 appears twice (reach_yem_jmmi_dataset_march2018.xlsx and reach_yem_jmmi_march_dataset_eng_0.xlsx).
+  - The September and October 2026 files are named "for_partners"; they were linked on the public page.
+  - Layouts change over eight years; columns must be mapped per period.
+  - Medians of a few vendor quotes per district; monthly snapshot.
+  - All 85 files open as zip archives and their sheet names were listed; cell contents were examined only in the
+    August 2021 workbook.

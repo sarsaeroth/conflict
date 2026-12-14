@@ -1,0 +1,28 @@
+Small Arms Survey / ARES: asking prices for arms and ammunition in Libyan social-media trading groups, 2014-2015
+Downloaded 2026-12-14; PDFs unmodified. Published research reports only; no marketplace was visited.
+
+Files:
+  SAS-SANA-WP26-Libya-web-trafficking.pdf   Jenzen-Jones, N.R. and McCollum, I. (2017), "Web Trafficking: Analysing the
+      Online Trade of Small Arms and Light Weapons in Libya", Small Arms Survey Working Paper 26.
+      URL: https://www.smallarmssurvey.org/sites/default/files/resources/SAS-SANA-WP26-Libya-web-trafficking.pdf
+  SANA-Dispatch6-Online-trade.pdf   "The Online Trade of Light Weapons in Libya", Security Assessment in North Africa
+      Dispatch 6 (April 2016). A few asking prices in the text; no price table. Not transcribed.
+      URL: https://www.smallarmssurvey.org/sites/default/files/resources/SANA-Dispatch6-Online-trade.pdf
+  transcribed_wp26_libya_asking_prices.csv   Tables 6, 11, 12 and 13 of Working Paper 26 (PDF pages 36, 40, 42, 44):
+      61 rows.
+
+What is priced: average asking prices in Libyan dinars by weapon type, rifle family, model, and calibre (per cartridge),
+from a research database of listings, mid-November 2014 to mid-November 2015; plus the historical comparison column
+of Table 12 (2012, 2013, 2014 figures from earlier field studies, some in USD).
+Coverage: Libya; one average per item for the twelve-month window (not a time series); 2-4 dated points per item in Table 12.
+Frequency: none (cross-section).
+
+Licence: not stated in the reports. Copyright Small Arms Survey; free download from the publisher.
+
+Known problems:
+  - Averages over a year; sample sizes from 1 to 112 and stated per row where printed.
+  - Asking prices, not sale prices; most listings in the database had no asking price at all (Dispatch 6).
+  - LYD prices; the report gives only an approximate black-market rate of LYD 3.60 per USD for November 2014 and 2015.
+  - The report prints two FAL averages (LYD 2,240 in Table 6, LYD 2,180 in Table 12); both kept.
+  - The underlying listing-level database is not published.
+  - Transcribed by hand from pdftotext output; not re-checked against page images.

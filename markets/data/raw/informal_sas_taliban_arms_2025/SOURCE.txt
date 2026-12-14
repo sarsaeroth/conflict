@@ -1,0 +1,17 @@
+Small Arms Survey briefing paper (March 2025) on arms availability and prices in Afghanistan and the Pakistan border areas
+Downloaded 2026-12-14; PDF unmodified.
+
+File: NA_SAS-BP-2025-Taliban-Arms-Markets-EN.pdf
+URL: https://repository.graduateinstitute.ch/record/320195/files/NA_SAS-BP-2025-Taliban-Arms-Markets-EN.pdf
+Blancafort, M., LeBrun, E. and Varisco, A.E. (2025), "Open Markets: Documenting Arms Availability in Afghanistan under the Taliban", Small Arms Survey Briefing Paper, March 2025.
+
+What is priced: benchmark weapons (US M4, US M16, Russian AK-pattern, Chinese Type 56, RPG-pattern launcher, night-vision
+device) at informal markets, average USD, by province: Helmand, Kandahar, Nangarhar, Kunar, Kunduz (November-December 2022),
+Balkh (October-December 2023), eastern Afghanistan and Pakistan border areas.
+Coverage: 2022-2024 field rounds; cross-sections, not a series.
+
+NOT TRANSCRIBED: the prices are printed only as bar charts (Figures 1-4) without value labels; a handful of averages
+appear in the running text (e.g. US M4 average of USD 2,310). No price table exists in the document.
+
+Licence: not stated.
+Known problems: chart-only; values would have to be read off the bars.

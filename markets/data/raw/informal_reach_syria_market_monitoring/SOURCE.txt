@@ -1,0 +1,34 @@
+REACH Syria Market Monitoring Exercise: monthly datasets, August 2018 to March 2020 (northwest and northeast Syria)
+Downloaded 2026-12-14 with curl from HDX; files unmodified. 26 xlsx workbooks, 137 MB in total, largest 31 MB.
+
+What: REACH and the Cash-Based Responses Technical Working Group survey vendors each month in markets in opposition-held
+northwest Syria (NWS) and Kurdish-held northeast Syria (NES). Each workbook has a ReadmeFirst sheet, median prices at
+community, subdistrict, district, governorate and region level, the Survival Minimum Expenditure Basket (SMEB) cost,
+the vendor-level Base_data sheet, and a cleaning log. From November 2018 the workbooks also carry *_Time Series
+sheets with earlier months.
+Priced: food, fuel (including manually refined diesel and petrol, the informal product in these areas), water, hygiene
+items, and the USD/SYP and TRY/SYP exchange rates quoted in the market (buy and sell; fields Price_USD_SYP, Price_TRY_SYP;
+government-supplied and manually refined fuel are priced separately).
+Units: Syrian pounds per unit stated in each sheet; SMEB in SYP and USD.
+Coverage: about 20 monthly rounds, August 2018 to March 2020, plus two rapid rounds (21 October 2019, 1 March 2020).
+From December 2019 NWS and NES are separate files. Government-held areas are not covered.
+Frequency: monthly. Rows: not counted (vendor-level sheets run to thousands of rows per month).
+
+Dataset page: https://data.humdata.org/dataset/reach-syria-market-monitoring
+File URLs: https://data.humdata.org/dataset/42983e1d-829b-44ba-a980-8ab1dd14b8d4/resource/<resource id>/download/<file name>
+(the 27 resource URLs are listed by https://data.humdata.org/api/3/action/package_show?id=reach-syria-market-monitoring)
+
+Licence: Creative Commons Attribution International (CC BY), as stated on HDX. Credit REACH Initiative.
+
+Known problems:
+  - HDX lists 27 resources; two have the same file name (northeast-syria-market-monitoring-dataset-march-2020.xlsx,
+    2,778,887 and 2,778,848 bytes). The second overwrote the first here, so the folder has 26 files.
+  - The HDX series stops in March 2020. Later rounds (to 2026) exist as "JMMI" datasets on REACH's own repository,
+    e.g. https://repository.impact-initiatives.org/document/impact/1b06c113/CWG_SYR_Dataset_JMMI_Northeast-Syria_Oct_final_updated.xlsx
+    (seen in a search result; not downloaded, and no complete list of them was found).
+  - Sheet layout changes three times (August-October 2018; November 2018; 2019 "redesign"); column names differ.
+  - Medians of a few vendor quotes per community; a monthly snapshot collected over about a week.
+  - Sheet names were read from each workbook (all 26 open as zip archives); cell contents were only sampled in one
+    workbook (March 2020 NWS), where the fields Price_USD_SYP and "USD/SYP Exchange rate" are present.
+  - Earlier 2015 and February-July 2018 rounds are separate HDX datasets (syria-market-monitoring-exercise-*,
+    syria-market-monitoring-february-2018, ...); not downloaded.

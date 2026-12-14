@@ -1,0 +1,30 @@
+The Migrants' Files, "The Money Trail - South": prices paid to smugglers and facilitators to reach Europe
+Downloaded 2026-12-14; file unmodified.
+
+File: the_money_trail_south_prices.csv (2,412 data rows + header; some quoted cells contain line breaks)
+URL: https://docs.google.com/spreadsheets/d/1cynO8lp6crS4p9kJZUqYUigEB15F2cAwGm7aD9cwoZU/export?format=csv&id=1cynO8lp6crS4p9kJZUqYUigEB15F2cAwGm7aD9cwoZU&gid=0
+Listed on HDX: https://data.humdata.org/dataset/amounts-paid-by-refugees-and-migrants-to-facilitators-to-reach-europe
+Method: https://github.com/jplusplus/themigrantsfiles.com/wiki/TMF-Money-Trails:-Methodology (not opened)
+
+What: one row per reported price for a smuggling service, compiled by a consortium of European journalists from press
+reports, court and police statements and NGO data. Columns: author (the compiler's handle), Start, End (places), Price,
+lower bound, upper bound, route (Frontex route name), Currency, Price EUR 2014 (converted and inflation-corrected),
+Service (boat, truck, documents...), Year, Source, Comment.
+Units: Price in the stated Currency; "Price EUR 2014" in 2014 euros. 2,326 rows have the EUR 2014 value.
+Coverage: 2000 to 2016 by year (no finer date). Rows per year: 2000-2006 6 to 22 each; 2007 1,795; 2008-2012 10 to 47;
+2013 74; 2014 148; 2015 179; 2016 2. Routes: West African 1,791; Central Mediterranean 124; Eastern Mediterranean
+(sea, land) about 100; Western Balkans 16; 347 rows without a route.
+Frequency: irregular; annual at best.
+
+Licence: Creative Commons Attribution International (CC BY), as stated on HDX. Credit The Migrants' Files.
+
+Known problems:
+  - 1,783 of the 2,412 rows are a single block, "Seat on a boat from Mauritania", year 2007 (individual payments from
+    one survey, in MRO and XAF). Outside that block there are about 630 rows over 16 years.
+  - A few rows are industry revenue totals, not per-person prices (e.g. USD 303,000,000 "diverse"); filter on Service
+    and on size before use.
+  - Year only; a mix of asking prices, court evidence and journalists' estimates; per person, per family and per boat
+    are mixed (see Comment).
+  - Not specific to people fleeing a war: all migrants on the routes. Syrians and Eritreans can be picked out only from
+    the Start and Comment text.
+  - Stops in 2016; the project is no longer updated. The spreadsheet is a live Google Sheet and could change or vanish.

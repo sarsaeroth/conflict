@@ -13,3 +13,4 @@ cyber/extension/data/attack_enterprise.json
 *.gate.lock*
 materials/
 economy/data/raw/NMC*.zip
+sabotage/data/raw/kiel/*.xlsx

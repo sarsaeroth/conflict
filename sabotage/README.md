@@ -12,6 +12,7 @@
 |---|---|---|
 | Leiden, *Russian Operations Against Europe* (Schuurman 2026, Harvard Dataverse doi:10.7910/DVN/TQ0FMQ, v4, CC BY 4.0) | In `data/raw/leiden/`; loaded by `scripts/01_load_leiden.py` | 146 operations, 2022-2025, dated to the month; 49 are spans of months; 79 excluded incidents with reasons |
 | ICCT monitoring (CTC Sentinel, Nov/Dec 2026) | Totals only, in `data/raw/icct/aggregates.csv` | 186 officially attributed incidents to September 2026; the incident list is not published |
+| Kiel Institute, Ukraine Support Tracker, release 32 (to October 2026) | Spreadsheet git-ignored in `data/raw/kiel/`; `scripts/02_aid_announcements.py` | 1,752 aid announcements by 44 donors, dated to the day; the first trigger series |
 | ACLED, events tagged as suspected Russian activity | Not obtained: needs a free account and key | Day-level dates |
 | IISS database, Soufan Center, Sahaidachnyi Security Center, AP, Eurovision News Spotlight | Not checked for downloads | Other lists named in the literature |
 

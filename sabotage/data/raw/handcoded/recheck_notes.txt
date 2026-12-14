@@ -1,0 +1,9 @@
+Blind re-check, 2026-12-14. A second coder, who saw only the list's description of 14 events drawn at random (seed 2026) from the 70 dated to the day,
+dated them independently (recheck_blind_sample.csv).
+Incident date: 12 of 14 the same day. The two differences are about which act to date, not about a fact:
+  33 (Stars of David): painted the night of 30-31 Oct 2023 (coded); the re-check gave 27 Oct, the day of the first arrests after an earlier round.
+  116 (Estonian arsons): two fires, Osula 17 Jan 2025 and Tallinn 31 Jan 2025; coded on the second, re-check on the first.
+First official attribution: both gave a date for 6 events; 5 the same day, the sixth three days apart (140).
+  Coder only: 128, 145. Re-check only: 130 (a prime minister's speech calling Russia the main threat; the coder judged that no attribution).
+Arrest date: both gave a date for 3 events, all the same day. Re-check only: 116 (12 Feb 2025, from a search summary).
+Reading: the days are reliable; whether a statement counts as an official attribution is the soft judgement.

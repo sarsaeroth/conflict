@@ -54,6 +54,15 @@ two sides affect who wins an interstate war. On 96 finished wars from 1823 to 20
   pattern above. Russia–Ukraine and the 2026 war with Iran, both unfinished and in no
   test, were started by the far stronger side and have outlasted the period in which
   strength has decided wars.
+- **A build-up before a war is barely visible and does not predict the winner.** Initiators'
+  spending rises slightly faster than peacetime states' in the years before; as a warning
+  sign it is no better than the base rate. A late gain in the spending balance did not
+  help the side that made it.
+- **Long wars go to the side that keeps mobilizing.** By the fourth year the eventual
+  winners had four times their pre-war forces and the losers one and a half. GDP rises
+  on both sides until the loser's collapses at the end.
+- **Energy use can stand in for GDP** when comparing two sides (it adds twelve wars and
+  changes nothing), but not for changes in spending over time.
 
 Most of these results are near the conventional threshold of significance; the notebook
 says which.

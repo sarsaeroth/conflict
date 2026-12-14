@@ -29,7 +29,10 @@ ROOT = Path(__file__).resolve().parents[1]
 PROC, ART = ROOT / "data" / "processed", ROOT / "artifacts"
 NAMES = {"gdp": "GDP", "milex": "military spending", "milper": "military personnel", "pec": "energy consumption",
          "irst": "iron and steel", "tpop": "population", "cinc": "CINC composite"}
-VARIANTS = {"milex5": "military spending, five-year pre-war average", "milex_per_soldier": "military spending per soldier"}
+VARIANTS = {"milex5": "military spending, five-year pre-war average", "milex_per_soldier": "military spending per soldier",
+            "milex_burden": "military spending as a share of GDP",
+            "milex_ppp25": "military spending at purchasing power (income elasticity 0.25)",
+            "milex_ppp100": "military spending in units of own average income"}
 ERAS = [(1816, 1913, "1816-1913"), (1914, 1945, "1914-1945"), (1946, 2003, "1946-2003")]
 WORLD_WARS = ("World War I", "World War II")
 
@@ -105,6 +108,10 @@ def main() -> None:
     for i in ("gdp", "milex"):
         rows += logit(both, [i], f"{NAMES[i]} alone", "wars with both GDP and military spending")
     rows += logit(both, ["gdp", "milex"], "GDP and military spending together", "wars with both GDP and military spending")
+    # The same joint model written as size and effort: spending = GDP x (spending / GDP).
+    NAMES["milex_burden"] = "military spending as a share of GDP"
+    rows += logit(both, ["gdp", "milex_burden"], "GDP and share of GDP spent on the military",
+                  "wars with both GDP and military spending")
     m = pd.DataFrame(rows)
     m.to_csv(ART / "core_models.csv", index=False)
     print(m.round(3).to_string(index=False))

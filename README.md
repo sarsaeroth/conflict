@@ -38,8 +38,8 @@ The original project asked how the ratio of GDP and the ratio of military spendi
 two sides affect who wins an interstate war. On 95 wars from 1823 to 2003:
 
 - **The stronger side usually wins, but not by much.** The side with more military spending
-  won 72% of decided wars and the side with more GDP 65%. The two move together so closely
-  that neither can be said to matter more.
+  won 72% of decided wars and the side with more GDP 65%. The size of the economy
+  predicts the winner; the share of it spent on the military does not.
 - **Material strength decides short wars, not long ones.** Two wars in three end within a
   year. In those the stronger side won seven or eight times in ten; in longer wars, about
   half.
@@ -83,6 +83,8 @@ developed, including the original headline and the tests that overturned it.
 - **Correlates of War**: Militarized Interstate Disputes 5.0, Inter-State War Data 4.0,
   National Material Capabilities 6.0.
 - **Maddison Project Database 2023**: Bolt and van Zanden.
+- **Price indices**: UK Office for National Statistics long-run Retail Prices Index (Open
+  Government Licence); Federal Reserve Bank of Minneapolis Consumer Price Index 1800-.
 - **World Bank**: Individuals using the Internet (% of population), indicator
   IT.NET.USER.ZS, licensed CC BY 4.0.
 - **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.

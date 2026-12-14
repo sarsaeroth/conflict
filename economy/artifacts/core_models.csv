@@ -20,3 +20,6 @@ military spending alone,wars with both GDP and military spending,military spendi
 GDP and military spending together,wars with both GDP and military spending,initiator's chance at parity,40,0.6355933379309242,0.4601451029977703,0.7811422889963465,0.12784054536062434
 GDP and military spending together,wars with both GDP and military spending,GDP: odds ratio per doubling,40,1.115166435280424,0.7168662629119162,1.734767337668467,0.6287419133731149
 GDP and military spending together,wars with both GDP and military spending,military spending: odds ratio per doubling,40,1.140545676480039,0.7749317917273568,1.6786566947236357,0.504835377185608
+GDP and share of GDP spent on the military,wars with both GDP and military spending,initiator's chance at parity,40,0.6355933379309242,0.4601451029977703,0.7811422889963465,0.12784054536062434
+GDP and share of GDP spent on the military,wars with both GDP and military spending,GDP: odds ratio per doubling,40,1.271898256314745,1.0196858881593769,1.5864936380914572,0.03293769481177491
+GDP and share of GDP spent on the military,wars with both GDP and military spending,military spending as a share of GDP: odds ratio per doubling,40,1.140545676480039,0.7749317917273569,1.6786566947236354,0.5048353771856079

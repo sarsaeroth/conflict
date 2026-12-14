@@ -13,7 +13,9 @@ import numpy as np
 import pandas as pd
 
 PROC = Path(__file__).resolve().parents[1] / "data" / "processed"
-INDICATORS = ["cinc", "milex", "milex5", "milper", "irst", "pec", "tpop", "gdp"]
+INDICATORS = ["cinc", "milex", "milex5", "milex_ppp25", "milex_ppp100", "milper", "irst", "pec", "tpop", "gdp"]
+RAW = PROC.parent / "raw"
+SWITCH = 1914  # NMC reports military spending in pounds before this year and dollars from it
 WINDOW = range(-5, 11)
 COVERAGE = 0.9
 
@@ -32,6 +34,19 @@ def main() -> None:
     wars = pd.read_csv(PROC / "wars.csv", parse_dates=["start_date", "end_date"])
     sy = nmc.merge(gdp[["ccode", "year", "gdp", "gdppc", "gdp_interpolated"]], on=["ccode", "year"], how="left")
     sy = sy.set_index(["ccode", "year"]).sort_index()
+    # Military spending at something closer to purchasing power. There is no nominal GDP
+    # for these years from which to compute price levels, so spending is divided by GDP
+    # per capita to a power: 0.25 (roughly how price levels rise with income) and 1.0
+    # (spending counted in units of the state's own average income, as if the whole
+    # budget bought local labour). Only ratios between sides in one year are meaningful.
+    sy["milex_ppp25"] = sy["milex"] / sy["gdppc"] ** 0.25
+    sy["milex_ppp100"] = sy["milex"] / sy["gdppc"]
+    # Constant prices: UK retail prices for the pound years, US consumer prices after.
+    uk = pd.read_csv(RAW / "prices" / "uk_rpi_long_run.csv", comment="#").set_index("year")["index"]
+    us = pd.read_csv(RAW / "prices" / "us_cpi_long_run.csv", comment="#").set_index("year")["index"]
+    yr = sy.index.get_level_values("year")
+    deflator = pd.Series(np.where(yr < SWITCH, yr.map(uk), yr.map(us)), index=sy.index)
+    sy["milex_real"] = sy["milex"] / deflator
     # milex5: military spending averaged over the five years up to and including each year,
     # so that the pre-war value (taken at t-1) covers t-5..t-1 and is less affected by a
     # build-up for the war itself. Needs at least three of the five years. Nominal values are
@@ -96,6 +111,9 @@ def main() -> None:
         sides[f"{ind}_init_logratio"] = sides[f"{ind}_logratio"] * sign
     # spending per soldier: a rough measure of quality that is not just size
     sides["milex_per_soldier_init_logratio"] = sides["milex_init_logratio"] - sides["milper_init_logratio"]
+    # burden: spending as a share of GDP. The units of the two series differ, but they
+    # cancel when one side's share is divided by the other's.
+    sides["milex_burden_init_logratio"] = sides["milex_init_logratio"] - sides["gdp_init_logratio"]
     for name, own in (("initiator", sides["initiator_side"]), ("target", 3 - sides["initiator_side"])):
         for col in ("deaths", "milper", "tpop", "gdp"):
             sides[f"{col}_{name}"] = np.where(own == 1, sides[f"{col}_side1"], sides[f"{col}_side2"])
@@ -122,9 +140,12 @@ def main() -> None:
             rec = {"war_num": r["war_num"], "war_name": r["war_name"], "ccode": c, "state": r["state"],
                    "outcome": r["outcome"], "start_year": start, "end_year": int(r["end_year"]),
                    "rel_year": k, "at_war": start <= start + k <= int(r["end_year"])}
-            for ind in ["milex", "milper", "irst", "pec", "gdp", "gdppc"]:
+            for ind in ["milex", "milex_real", "milper", "irst", "pec", "gdp", "gdppc"]:
                 b0 = base[ind]
                 rec[f"{ind}_idx"] = cur[ind] / b0 if pd.notna(b0) and b0 > 0 else np.nan
+                # spending before and after the currency switch cannot be compared
+                if ind.startswith("milex") and (start - 1 < SWITCH) != (start + k < SWITCH):
+                    rec[f"{ind}_idx"] = np.nan
             recs.append(rec)
     panel = pd.DataFrame(recs)
     panel.to_csv(PROC / "war_panel.csv", index=False)

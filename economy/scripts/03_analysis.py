@@ -113,8 +113,8 @@ def q1(sides: pd.DataFrame) -> pd.DataFrame:
 def q2(panel: pd.DataFrame) -> None:
     # Mobilization: peak index during the war, relative to the pre-war year.
     war = panel[panel["at_war"]]
-    peak = war.groupby(["war_num", "ccode", "outcome"])[["milper_idx", "milex_idx", "pec_idx", "irst_idx"]].max().reset_index()
-    mob = peak[["milper_idx", "milex_idx", "pec_idx", "irst_idx"]].describe(percentiles=[.25, .5, .75]).T
+    peak = war.groupby(["war_num", "ccode", "outcome"])[["milper_idx", "milex_idx", "milex_real_idx", "pec_idx", "irst_idx"]].max().reset_index()
+    mob = peak[["milper_idx", "milex_idx", "milex_real_idx", "pec_idx", "irst_idx"]].describe(percentiles=[.25, .5, .75]).T
     mob.to_csv(ART / "mobilization_peak.csv")
     print("\npeak wartime level relative to pre-war year (1.0 = unchanged):")
     print(mob[["count", "25%", "50%", "75%"]].round(2).to_string())

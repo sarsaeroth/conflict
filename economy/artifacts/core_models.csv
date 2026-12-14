@@ -1,0 +1,22 @@
+model,sample,term,n_wars,estimate,ci_low,ci_high,p
+GDP alone,all decided wars with data,initiator's chance at parity,52,0.6805213195594032,0.5335495371211479,0.7986594884156771,0.017143041600483223
+GDP alone,all decided wars with data,GDP: odds ratio per doubling,52,1.2491654086967627,1.0210711691045102,1.5282129840695131,0.030566812607331326
+military spending alone,all decided wars with data,initiator's chance at parity,53,0.5685014496548916,0.4228936377306048,0.703158773066684,0.35692646109379433
+military spending alone,all decided wars with data,military spending: odds ratio per doubling,53,1.2005532048597536,1.0152210130189354,1.4197184447679891,0.03263528208363031
+military personnel alone,all decided wars with data,initiator's chance at parity,73,0.665561547837034,0.5466487814321587,0.7666010202722644,0.007102157717944602
+military personnel alone,all decided wars with data,military personnel: odds ratio per doubling,73,1.1983558434059822,0.9871488991115279,1.4547518907408694,0.06736793833168919
+energy consumption alone,all decided wars with data,initiator's chance at parity,58,0.5992367069891511,0.45760500930389675,0.7260273838001997,0.1682722564334519
+energy consumption alone,all decided wars with data,energy consumption: odds ratio per doubling,58,1.1246236418335758,1.0015502933643217,1.2628205933847618,0.04701549829900829
+iron and steel alone,all decided wars with data,initiator's chance at parity,36,0.5766055765822135,0.38923844054905166,0.7442588443238239,0.42535442968535253
+iron and steel alone,all decided wars with data,iron and steel: odds ratio per doubling,36,1.1865677463165416,1.02170969234843,1.37802648554945,0.025002077174285892
+population alone,all decided wars with data,initiator's chance at parity,77,0.6532167266893265,0.5382758804165224,0.7526906360692542,0.009692666816778482
+population alone,all decided wars with data,population: odds ratio per doubling,77,1.1410072211428792,0.9566099354105777,1.3609491502316666,0.1424500041570662
+CINC composite alone,all decided wars with data,initiator's chance at parity,77,0.6392489625097661,0.5204362146030472,0.7431530081659068,0.022201125865177713
+CINC composite alone,all decided wars with data,CINC composite: odds ratio per doubling,77,1.2109949849954391,1.0166491850409258,1.442492528654384,0.0319552492489321
+GDP alone,wars with both GDP and military spending,initiator's chance at parity,40,0.6471201635656186,0.47631722444292457,0.7871130915276272,0.09007924363749666
+GDP alone,wars with both GDP and military spending,GDP: odds ratio per doubling,40,1.273610711484981,1.0213011526156517,1.5882526326881783,0.03178696396455552
+military spending alone,wars with both GDP and military spending,initiator's chance at parity,40,0.6285706136673097,0.45655585450772285,0.7731870093315728,0.14091795223098227
+military spending alone,wars with both GDP and military spending,military spending: odds ratio per doubling,40,1.240464120778428,1.0228948560785551,1.5043102678584854,0.028522383700370857
+GDP and military spending together,wars with both GDP and military spending,initiator's chance at parity,40,0.6355933379309242,0.4601451029977703,0.7811422889963465,0.12784054536062434
+GDP and military spending together,wars with both GDP and military spending,GDP: odds ratio per doubling,40,1.115166435280424,0.7168662629119162,1.734767337668467,0.6287419133731149
+GDP and military spending together,wars with both GDP and military spending,military spending: odds ratio per doubling,40,1.140545676480039,0.7749317917273568,1.6786566947236357,0.504835377185608

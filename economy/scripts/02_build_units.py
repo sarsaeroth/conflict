@@ -15,6 +15,7 @@ import pandas as pd
 PROC = Path(__file__).resolve().parents[1] / "data" / "processed"
 INDICATORS = ["cinc", "milex", "milper", "irst", "pec", "tpop", "gdp"]
 WINDOW = range(-5, 11)
+COVERAGE = 0.9
 
 
 def baseline(sy: pd.DataFrame, ccode: int, start: int) -> pd.Series:
@@ -28,8 +29,8 @@ def baseline(sy: pd.DataFrame, ccode: int, start: int) -> pd.Series:
 def main() -> None:
     nmc = pd.read_csv(PROC / "nmc.csv")
     gdp = pd.read_csv(PROC / "gdp.csv")
-    wars = pd.read_csv(PROC / "wars.csv")
-    sy = nmc.merge(gdp[["ccode", "year", "gdp", "gdppc"]], on=["ccode", "year"], how="left")
+    wars = pd.read_csv(PROC / "wars.csv", parse_dates=["start_date", "end_date"])
+    sy = nmc.merge(gdp[["ccode", "year", "gdp", "gdppc", "gdp_interpolated"]], on=["ccode", "year"], how="left")
     sy = sy.set_index(["ccode", "year"]).sort_index()
 
     war_start = wars.groupby("war_num")["start_year"].min().rename("war_start")
@@ -46,8 +47,16 @@ def main() -> None:
         for side in (1, 2):
             members = g.loc[g["side"] == side, "ccode"].unique()
             b = pd.DataFrame([baseline(sy[INDICATORS], c, start) for c in members])
-            # A side's total is missing if any member is missing, so sums stay comparable.
-            caps[side] = b.sum(skipna=False) if len(b) else pd.Series(np.nan, index=INDICATORS)
+            # A side's total is the sum over members with data, and is kept only if those
+            # members hold at least COVERAGE of the side's combined capability (CINC), so
+            # a missing minor ally does not discard the war and a missing major one does.
+            if len(b):
+                weight = b["cinc"].fillna(0)
+                share = pd.Series({i: weight[b[i].notna()].sum() / weight.sum() if weight.sum() > 0 else
+                                   float(b[i].notna().all()) for i in INDICATORS})
+                caps[side] = b.sum(min_count=1).where(share >= COVERAGE)
+            else:
+                caps[side] = pd.Series(np.nan, index=INDICATORS)
         won = {s: (g.loc[g["side"] == s, "outcome"] == "win").any() for s in (1, 2)}
         lost = {s: (g.loc[g["side"] == s, "outcome"] == "lose").any() for s in (1, 2)}
         if won[1] and lost[2] and not won[2]:
@@ -61,7 +70,13 @@ def main() -> None:
             "end_year": int(g["end_year"].max()), "n_states": g["ccode"].nunique(),
             "initiator_side": int(g.loc[g["initiator"], "side"].mode().iloc[0]) if g["initiator"].any() else 0,
             "winner_side": winner, "bat_death": g["bat_death"].sum(min_count=1),
+            "start_date": g["start_date"].min(), "end_date": g["end_date"].max(),
         }
+        row["days"] = (row["end_date"] - row["start_date"]).days + 1
+        for side in (1, 2):
+            row[f"deaths_side{side}"] = g.loc[g["side"] == side, "bat_death"].sum(min_count=1)
+        interp = sy.reindex([(c, y) for c in g["ccode"].unique() for y in (start - 1, start)])["gdp_interpolated"]
+        row["gdp_interpolated"] = bool(interp.fillna(False).astype(bool).any())
         for ind in INDICATORS:
             a, b = caps[1][ind], caps[2][ind]
             ok = pd.notna(a) and pd.notna(b) and a > 0 and b > 0
@@ -69,6 +84,17 @@ def main() -> None:
             row[f"{ind}_logratio"] = np.log(a / b) if ok else np.nan  # side 1 over side 2
         rows.append(row)
     sides = pd.DataFrame(rows)
+    # The same ratios with the initiator on top. COW's side label is not neutral (side 1 is
+    # the winner in nearly every war), so every model is oriented by who started the war.
+    sign = sides["initiator_side"].map({1: 1.0, 2: -1.0})
+    for ind in INDICATORS:
+        sides[f"{ind}_init_logratio"] = sides[f"{ind}_logratio"] * sign
+    for name, own in (("initiator", sides["initiator_side"]), ("target", 3 - sides["initiator_side"])):
+        for col in ("deaths", "milper", "tpop", "gdp"):
+            sides[f"{col}_{name}"] = np.where(own == 1, sides[f"{col}_side1"], sides[f"{col}_side2"])
+    sides["result"] = np.select(
+        [sides["winner_side"] == 0, sides["winner_side"] == sides["initiator_side"]],
+        ["no decision", "initiator wins"], default="target wins")
     sides.to_csv(PROC / "war_sides.csv", index=False)
     decided = sides[sides["winner_side"] > 0]
     print(f"wars: {len(sides)}; decided (one side won, the other lost): {len(decided)}")

@@ -63,7 +63,17 @@ def load_wars() -> pd.DataFrame:
         "initiator": df["Initiator"] == 1,
         "outcome_code": df["Outcome"],
         "bat_death": df["BatDeath"].where(df["BatDeath"] >= 0),
+        "where_fought": df["WhereFought"],
     })
+    # Exact dates. A participant can have two spells of fighting; days_at_war adds them.
+    def date(prefix: str, n: int) -> pd.Series:
+        y, m, d = (df[f"{prefix}{part}{n}"] for part in ("Year", "Month", "Day"))
+        ok = y > 0
+        return pd.to_datetime(dict(year=y.where(ok), month=m.where(m > 0, 1).where(ok), day=d.where(d > 0, 1).where(ok)),
+                              errors="coerce")
+    s1, e1, s2, e2 = date("Start", 1), date("End", 1), date("Start", 2), date("End", 2)
+    out["start_date"], out["end_date"] = s1, e2.fillna(e1)
+    out["days_at_war"] = (e1 - s1).dt.days + 1 + ((e2 - s2).dt.days + 1).fillna(0)
     out["outcome"] = out["outcome_code"].map({1: "win", 2: "lose"}).fillna("other")
     return out
 
@@ -82,7 +92,20 @@ def load_gdp() -> pd.DataFrame:
     m = m.dropna(subset=["ccode"]).copy()
     m["ccode"] = m["ccode"].astype(int)
     m["gdp"] = m["gdppc"] * m["pop"] / 1000.0  # millions of 2011 international dollars
-    return m[["ccode", "year", "gdppc", "pop", "gdp"]].sort_values(["ccode", "year"])
+    m = m[["ccode", "year", "gdppc", "pop", "gdp"]].sort_values(["ccode", "year"])
+    # Before 1950 Maddison often has only benchmark years (1820, 1850, 1870...). Fill the
+    # years between two observations of the same state at a constant growth rate, and flag
+    # them. Nothing is extrapolated beyond a state's first or last observation.
+    out = []
+    for ccode, g in m.dropna(subset=["gdp"]).groupby("ccode"):
+        g = g.drop_duplicates("year").set_index("year")
+        full = g.reindex(range(g.index.min(), g.index.max() + 1))
+        full["gdp_interpolated"] = full["gdp"].isna()
+        for col in ("gdp", "gdppc", "pop"):
+            full[col] = np.exp(np.log(full[col].where(full[col] > 0)).interpolate())
+        full["ccode"] = ccode
+        out.append(full.reset_index())
+    return pd.concat(out, ignore_index=True)[["ccode", "year", "gdppc", "pop", "gdp", "gdp_interpolated"]]
 
 
 def main() -> None:

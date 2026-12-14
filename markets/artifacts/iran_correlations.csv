@@ -1,0 +1,16 @@
+series_a,series_b,days,rank_correlation,p_rotation
+prediction exchange: strike and ground-operation contracts,prediction exchange: truce contracts,75,-0.22314525708428615,0.0791920807919208
+prediction exchange: strike and ground-operation contracts,street dollar in Tehran,173,0.2420607618480718,9.999000099990002e-05
+prediction exchange: strike and ground-operation contracts,"oil, round-the-clock contract",172,0.1513408470766916,0.036196380361963806
+prediction exchange: strike and ground-operation contracts,"gold, round-the-clock contract",173,0.04212885491653959,0.5162483751624838
+prediction exchange: strike and ground-operation contracts,bitcoin,173,0.011261710185369745,0.9003099690030997
+prediction exchange: truce contracts,street dollar in Tehran,198,-0.23626166355028871,9.999000099990002e-05
+prediction exchange: truce contracts,"oil, round-the-clock contract",198,-0.20721683113066577,0.005499450054994501
+prediction exchange: truce contracts,"gold, round-the-clock contract",198,0.10439457446583152,0.1232876712328767
+prediction exchange: truce contracts,bitcoin,198,0.10968711399417977,0.1250874912508749
+street dollar in Tehran,"oil, round-the-clock contract",341,0.13234433677273652,0.0091990800919908
+street dollar in Tehran,"gold, round-the-clock contract",342,-0.027389080647854294,0.642935706429357
+street dollar in Tehran,bitcoin,342,-0.039803152337470525,0.42445755424457554
+"oil, round-the-clock contract","gold, round-the-clock contract",341,-0.2180350722901247,9.999000099990002e-05
+"oil, round-the-clock contract",bitcoin,341,-0.192211049288278,9.999000099990002e-05
+"gold, round-the-clock contract",bitcoin,342,0.39418091537576744,9.999000099990002e-05

@@ -29,7 +29,7 @@ dataset, that claim does not hold. What does:
   suggestive.
 
 Data: the Dyadic Cyber Incident Dataset 2.0, the European Repository of Cyber Incidents
-1.3, and Correlates of War militarized-dispute incidents. `cyber/extension/` holds an
+1.3, Correlates of War militarized-dispute incidents, and World Bank Internet-use figures. `cyber/extension/` holds an
 earlier hand-built supplement to the first of these (see its own README).
 
 ## War economy
@@ -70,4 +70,6 @@ developed, including the original headline and the tests that overturned it.
 - **Correlates of War**: Militarized Interstate Disputes 5.0, Inter-State War Data 4.0,
   National Material Capabilities 6.0.
 - **Maddison Project Database 2023**: Bolt and van Zanden.
+- **World Bank**: Individuals using the Internet (% of population), indicator
+  IT.NET.USER.ZS, licensed CC BY 4.0.
 - **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.

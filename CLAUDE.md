@@ -123,6 +123,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 - `scripts/17` — comparison with Kostyuk and Gartzke (2024): leave-one-dyad-out on the
   90-day cyber/military clustering, and the same question in their directed dyad-year
   design. Both of their papers are in `materials/` and were read in full.
+- `scripts/18..20` — `18` tests visibility (speed of attribution) as the reason coercive
+  operations are answered more; `19` measures DCID/EuRepoC overlap, repeats the EuRepoC
+  tests on 2021-on incidents, and adds a fixed-window reply measure; `20` tests the
+  Internet-access argument with `data/raw/worldbank/internet_users_pct.csv`.
 - `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
 - `notebooks/working_log.ipynb` — the chronological record, including the original

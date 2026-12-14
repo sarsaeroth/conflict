@@ -75,6 +75,15 @@ Maddison Project Database 2023, Correlates of War Formal Alliances 4.1, and the 
 Protégé Dataset 1.1 (McManus and Nieman 2019). Wars since 2003 are hand-coded and provisional
 (`economy/data/raw/wars_extension_2004_2026.csv`, with a source note on every row).
 
+## Planned
+
+Eight further projects have a folder and a statement of their question, and no analysis yet:
+`sabotage/` (gray-zone sabotage in Europe as a sequence), `markets/` (do bond and
+prediction markets know who will win), `climate/` (climate shocks, food scarcity and
+political change), `drafting/` (who bears Russia's war deaths), `chokepoints/` (closed
+straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),
+`training/` (military training as influence) and `trade/` (did joining the WTO raise trade).
+
 ## Running it
 
 ```bash

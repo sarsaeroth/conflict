@@ -102,6 +102,9 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
+eight project folders not yet started (`sabotage/`, `markets/`, `climate/`, `drafting/`,
+`chokepoints/`, `fishing/`, `training/`, `trade/`; each has a README with its question and
+beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
 start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/pgclark/conflict`.
 

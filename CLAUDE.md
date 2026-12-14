@@ -161,7 +161,11 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 - `sabotage/` — started. `scripts/01_load_leiden.py` loads the Leiden event list
   (`sabotage/data/raw/leiden/`, CC BY 4.0) into `sabotage/data/processed/leiden_events.csv`. Dates there are
   year and month only, and a third of rows are spans of months: never run a day-level
-  sequence test on it.
+  sequence test on it. `02`-`04` are aid announcements, targeting and timing against aid; `05`
+  compares the list's two editions. `sabotage/data/raw/handcoded/` (batches, `flags.csv`, coder notes)
+  is a hand-coded source file: day-level dates and official responses per event. `06` merges
+  it into `incidents.csv`; day-level tests use rows with `clean` and `discrete` set (43 acts).
+  `07` tests how often and how fast acts are answered and whether fewer follow.
 - `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and
   Manifold; their snapshots in `markets/data/raw/` are source files and a re-run changes them, so
   the reproducibility check covers only `03` (contracts coded by kind) and `05` (calibration).

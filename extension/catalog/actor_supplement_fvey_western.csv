@@ -1,0 +1,10 @@
+canonical_name,aliases,country_cc,attribution_confidence,first_observed,disclosure_year,primary_source,notes
+Equation Group,EQGRP|Equation|EquationDrug|EquationLaser|GrayFish|DoubleFantasy|TAO|Tailored Access Operations,US,high,2001,2015,Kaspersky 2015 'Equation Group: Questions and Answers',NSA Tailored Access Operations; attribution via tool reuse with NSA-disclosed implants and Stuxnet/Flame code sharing
+Longhorn,The Lambert|Lamberts|Vault 7|White Lambert|Pink Lambert|Gray Lambert|Black Lambert,US,high,2011,2017,Symantec 2017 'Longhorn: Tools used by cyberespionage group linked to Vault 7',CIA Center for Cyber Intelligence; Symantec linked Longhorn tooling to Vault 7 WikiLeaks documents
+Slingshot,Slingshot APT,US,moderate,2012,2018,Kaspersky 2018 'The Slingshot APT FAQ',Later refined by reporting to be JSOC/SOCOM not NSA; targeted ISIS/AQ jihadist networks via Mikrotik routers
+Animal Farm,SNOWGLOBE|Babar|Bunny|Casper|Dino|EvilBunny|NBOT|Tafacalou,FR,high,2009,2014,GCSE/CSE 2014 Snowden disclosure + Kaspersky/G DATA 2015,French DGSE attribution via Snowden-disclosed CSE slide deck
+Careto,The Mask|Mask|Ugly Face,ES,moderate,2007,2014,Kaspersky 2014 'The Mask: Unveiling the world's most sophisticated APT campaign',Spanish-language artifacts; targeting included Spain-aligned interests
+Regin,Regin malware|Prax|WarriorPride|QWERTY,GB,high,2008,2014,Symantec 2014 + Kaspersky 2015 + Intercept Snowden disclosure,NSA/GCHQ joint operation per Snowden docs; targeted Belgacom (UK GCHQ) and EU institutions
+Stuxnet operators,Olympic Games|Equation Group co-op,US,high,2007,2010,Multiple including Sanger NYT 2012,US-Israel joint operation per public reporting; not formally cataloged as a standalone actor in MITRE/MSTIC
+GossipGirl,SuperGroup|Stuxnet+Flame+Duqu+Equation co-development,US,high,2007,2019,Chronicle Security 2019,Five Eyes 'supra-threat actor' cluster spanning Stuxnet/Flame/Duqu/Equation/Animal Farm tooling
+Project Sauron,Strider|ProjectSauron|Remsec,US,suspected,2011,2016,Symantec 2016 + Kaspersky 2016,No definitive attribution; analytical consensus points to FVEY origin per Kaspersky+Symantec joint reporting

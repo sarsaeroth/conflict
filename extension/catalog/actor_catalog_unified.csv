@@ -1,0 +1,271 @@
+country_cc,country_source,country_conflict,country_mitre,country_mstic,mitre_id,mitre_name,mstic_name,mstic_family,category,attribution_confidence_mitre,motivation,all_aliases,matched_via
+BR,mitre_only_suspected,False,BR,,G1026,Malteiro,,,nation-state,suspected,financial,malteiro,
+CN,mstic_only,False,,CN,,,Antique Typhoon,Typhoon,nation-state,,,antique typhoon|storm-0558,
+CN,mstic_only,False,,CN,,,Circle Typhoon,Typhoon,nation-state,,,apt27|apt6|circle typhoon|dev-0322|emissary panda,
+CN,mstic_only,False,,CN,,,Clay Typhoon,Typhoon,nation-state,,,clay typhoon|storm-2416,
+CN,mstic_only,False,,CN,,,Crescent Typhoon,Typhoon,nation-state,,,cesium|crescent typhoon,
+CN,mstic_only,False,,CN,,,Flax Typhoon,Typhoon,nation-state,,,ethereal panda|flax typhoon|storm-0919,
+CN,mstic_only,False,,CN,,,Houndstooth Typhoon,Typhoon,nation-state,,,deepclif|dragnet panda|hassium|houndstooth typhoon|isoon,
+CN,mstic_only,False,,CN,,,Lilac Typhoon,Typhoon,nation-state,,,dev-0234|lilac typhoon,
+CN,mstic_only,False,,CN,,,Pepper Typhoon,Typhoon,nation-state,,,cl-sta-0969|liminal panda|pepper typhoon,
+CN,mstic_only,False,,CN,,,Salmon Typhoon,Typhoon,nation-state,,,apt4|maverick panda|salmon typhoon|sodium,
+CN,mstic_only,False,,CN,,,Shadow Typhoon,Typhoon,nation-state,,,darkshadow|oro0lxy|shadow typhoon|storm-0062,
+CN,mstic_only,False,,CN,,,Storm-0940,Storm,nation-state,,,storm-0940,
+CN,mstic_only,False,,CN,,,Storm-1175,Storm,nation-state,,,storm-1175,
+CN,mstic_only,False,,CN,,,Storm-1982,Storm,nation-state,,,sneakycheff|storm-1982|unk_sweetspecter,
+CN,mstic_only,False,,CN,,,Storm-2077,Storm,nation-state,,,storm-2077|tag-100,
+CN,mstic_only,False,,CN,,,Storm-2470,Storm,nation-state,,,storm-2470,
+CN,mstic_only,False,,CN,,,Storm-2603,Storm,nation-state,,,storm-2603,
+CN,mstic_only,False,,CN,,,Taffeta Typhoon,Typhoon,nation-state,,,apt26|bearclaw|jerseymikes|red kobold|taffeta typhoon|technetium|tg-0055|turbine panda,
+CN,mstic_only,False,,CN,,,Taizi Flood,Flood,nation-state,,,dragonbridge|spamouflage|taizi flood,
+CN,mstic_only,False,,CN,,,Tumbleweed Typhoon,Typhoon,nation-state,,,karst|thorium|tumbleweed typhoon,
+CN,mstic_only,False,,CN,,,Yulong Flood,Flood,nation-state,,,storm-1852|yulong flood,
+CN,mitre_only_high,False,CN,,G0006,APT1,,,nation-state,high,,apt1|comment crew|comment group|comment panda,
+CN,mitre_high,False,CN,CN,G0005,APT12,Hexagon Typhoon,Typhoon,nation-state,high,,apt12|calc team|dns-calc|dnscalc|dyncalc|hexagon typhoon|horde|hydrogen|ixeshe|numbered panda|red anubis,apt12;numbered panda
+CN,mitre_only_high,False,CN,,G0023,APT16,,,nation-state,high,,apt16,
+CN,mitre_high,False,CN,CN,G0025,APT17,Heart Typhoon,Typhoon,nation-state,high,,apt17|atg3|aurora panda|deputy dog|deputydog|heart typhoon|helium|hidden lynx|kaos|red typhoon|sportsfans|tailgater|tg-8153,apt17
+CN,mstic,False,ZZ,CN,G0026,APT18,Satin Typhoon,Typhoon,nation-state,unattributed,,apt18|combine|dynamite panda|elderwood group|red wraith|satin typhoon|scandium|silverviper|tg-0416|threat group-0416|wekby,apt18;dynamite panda;tg-0416
+CN,mitre_high,False,CN,CN,G0073,APT19,Checkered Typhoon,Typhoon,nation-state,high,espionage,apt19|atg50|c0d0so0|checkered typhoon|chlorine|codoso|codoso team|deep panda|red gargoyle|sunshop group|tg-3551,apt19
+CN,mitre_high,False,CN,CN,G0022,APT3,Brocade Typhoon,Typhoon,nation-state,high,,apt3|boron|brocade typhoon|buckeye|cybran|gothic panda|oldcarp|pirpi|red sylvan|tg-0110|threat group-0110|ups|ups team,apt3;gothic panda;tg-0110
+CN,mstic,False,CN,CN,G0013,APT30,Raspberry Typhoon,Typhoon,nation-state,suspected,,apt30|lotus panda|lotusblossom|radium|raspberry typhoon,apt30
+CN,mitre_high,False,CN,CN,G0096,APT41,Brass Typhoon,Typhoon,nation-state,high,espionage,apt41|barium|brass typhoon|wicked panda,apt41;barium;brass typhoon;wicked panda
+CN,mitre_high,False,CN,CN,G1023,APT5,Mulberry Typhoon,Typhoon,nation-state,high,espionage,apt5|atg48|auriga|backdoor-dpd|bottle|bronze fleetwood|covenant|cyservice|keyhole panda|manganese|mulberry typhoon|red horus|red naga|tabcteng|tg-2754|unc2630,apt5;keyhole panda;manganese;mulberry typhoon
+CN,mitre_only_suspected,False,CN,,G1007,Aoqin Dragon,,,nation-state,suspected,espionage,aoqin dragon,
+CN,mstic,False,CN,CN,G0143,Aquatic Panda,Charcoal Typhoon,Typhoon,nation-state,suspected,espionage,aquatic panda|bronze university|charcoal typhoon|chromium|controlx|redhotel,aquatic panda
+CN,mitre_only_suspected,False,CN,,G0001,Axiom,,,nation-state,suspected,espionage,axiom|group 72,
+CN,mstic,False,CN,CN,G0060,BRONZE BUTLER,Swirl Typhoon,Typhoon,nation-state,suspected,espionage,bronze butler|redbaldknight|stalker panda|swirl typhoon|tellurium|tick,bronze butler;redbaldknight;tick
+CN,mstic,False,CN,CN,G0098,BlackTech,Canary Typhoon,Typhoon,nation-state,suspected,espionage|financial,apt24|blacktech|canary typhoon|circuit panda|palmerworm,blacktech;palmerworm
+CN,mitre_only_suspected,False,CN,,G0114,Chimera,,,nation-state,suspected,,chimera,
+CN,mstic,False,CN,CN,G1021,Cinnamon Tempest,Cinnamon Tempest,Tempest,nation-state,suspected,financial,bronze starlight|cinnamon tempest|dev-0401|emperor dragonfly|highground,cinnamon tempest;dev-0401
+CN,mitre_only_moderate,False,CN,,G1034,Daggerfly,,,nation-state,moderate,,bronze highland|daggerfly|evasive panda,
+CN,mstic,False,CN,CN,G0009,Deep Panda,Checkered Typhoon,Typhoon,nation-state,suspected,espionage|financial,apt19|atg50|black vine|checkered typhoon|chlorine|deep panda|kungfu kittens|pinkpanther|red gargoyle|shell crew|tg-3551|webmasters,deep panda
+CN,mstic,False,CN,CN,G1006,Earth Lusca,Charcoal Typhoon,Typhoon,nation-state,suspected,espionage|financial,aquatic panda|bronze university|charcoal typhoon|chromium|controlx|earth lusca|redhotel|tag-22,charcoal typhoon;chromium;controlx
+CN,mitre_only_suspected,False,CN,,G0066,Elderwood,,,nation-state,suspected,espionage,beijing group|elderwood|elderwood gang|sneaky panda,
+CN,mstic,False,CN,CN,G0093,GALLIUM,Granite Typhoon,Typhoon,nation-state,suspected,financial,gallium|granite typhoon|phantom panda,gallium;granite typhoon
+CN,mstic,False,CN,CN,G0125,HAFNIUM,Silk Typhoon,Typhoon,nation-state,suspected,espionage,hafnium|murky panda|operation exchange marauder|silk typhoon|timmy,hafnium;silk typhoon
+CN,mitre_only_suspected,False,CN,,G0136,IndigoZebra,,,nation-state,suspected,espionage,indigozebra,
+CN,mitre_high,False,CN,CN,G0004,Ke3chang,Nylon Typhoon,Typhoon,nation-state,high,,apt15|gref|ke3chang|mirage|nickel|nylon typhoon|playful dragon|redriver|royalapt|vixen panda,apt15;ke3chang;mirage;nickel;nylon typhoon;playful dragon;vixen panda
+CN,mitre_high,False,CN,CN,G0065,Leviathan,Gingham Typhoon,Typhoon,nation-state,high,espionage,apt40|bronze mohawk|feverdream|gadolinium|gingham typhoon|jjdoor|kryptonite panda|leviathan|mudcarp|temp jumper|temp periscope,apt40;gadolinium;gingham typhoon;kryptonite panda;leviathan;temp periscope
+CN,mstic,False,ZZ,CN,G0030,Lotus Blossom,Raspberry Typhoon,Typhoon,nation-state,unattributed,,apt30|bilbug|dragonfish|lotus blossom|lotus panda|lotusblossom|radium|raspberry typhoon|spring dragon|thrip,radium;raspberry typhoon
+CN,mstic,False,ZZ,CN,G1014,LuminousMoth,Twill Typhoon,Typhoon,nation-state,unattributed,espionage,bronze president|luminousmoth|mustang panda|tantalum|twill typhoon,luminousmoth
+CN,mitre_only_suspected,False,CN,,G0103,Mofang,,,nation-state,suspected,espionage,mofang,
+CN,mitre_high,False,CN,CN,G0129,Mustang Panda,Twill Typhoon,Typhoon,nation-state,high,espionage,bronze president|camaro dragon|clumsytoad|earth preta|fireant|hive0154|luminous moth|luminousmoth|mustang panda|red lich|reddelta|stately taurus|ta416|tantalum|temp hex|twill typhoon|unc6384,bronze president;mustang panda;tantalum;twill typhoon
+CN,mitre_only_high,False,CN,,G0116,Operation Wocao,,,nation-state,high,espionage,operation wocao,
+CN,mitre_only_high,False,CN,,G0024,Putter Panda,,,nation-state,high,,apt2|msupdater|putter panda,
+CN,mstic,False,ZZ,CN,G1045,Salt Typhoon,Salt Typhoon,Typhoon,nation-state,unattributed,,famoussparrow|ghostemperor|operator panda|salt typhoon,salt typhoon
+CN,mitre_only_moderate,False,CN,,G0029,Scarlet Mimic,,,nation-state,moderate,,scarlet mimic,
+CN,mitre_only_high,False,CN,,G0039,Suckfly,,,nation-state,high,,suckfly,
+CN,mitre_high,False,CN,CN,G0027,Threat Group-3390,Linen Typhoon,Typhoon,nation-state,high,,apt27|bowser|bronze union|earth smilodon|emissary panda|hippo|iodine|iron tiger|linen typhoon|lucky mouse|luckymouse|red phoenix|tg-3390|threat group-3390|unc215|wekby2,apt27;emissary panda;linen typhoon;tg-3390
+CN,mstic,False,ZZ,CN,G1022,ToddyCat,Storm-0247,Storm,nation-state,unattributed,,storm-0247|toddycat|websiic,toddycat
+CN,mstic,False,CN,CN,G0131,Tonto Team,Copper Typhoon,Typhoon,nation-state,suspected,espionage|financial,bronze huntley|cactuspete|copper typhoon|earth akhlut|karma panda|sharp-r|tonto team,earth akhlut;tonto team
+CN,mitre_only_high,False,CN,,G1048,UNC3886,,,nation-state,high,,unc3886,
+CN,mstic,False,ZZ,CN,G1017,Volt Typhoon,Volt Typhoon,Typhoon,nation-state,unattributed,destructive,bronze silhouette|dazedtoad|dev-0391|insidious taurus|unc3236|vanguard panda|volt typhoon|voltzite,bronze silhouette;vanguard panda;volt typhoon
+CN,mstic,False,CN,CN,G0044,Winnti Group,Leopard Typhoon,Typhoon,nation-state,moderate,,blackfly|kaos|lead|leopard typhoon|mana|red diablo|tg-2633|tg-3279|wicked panda|winnti group,winnti group
+CN,mstic,False,CN,CN,G0128,ZIRCONIUM,Violet Typhoon,Typhoon,nation-state,moderate,,apt31|chameleon|judgment panda|violet typhoon|webfans|zirconium,apt31;violet typhoon;zirconium
+CN,mitre_only_high,False,CN,,G0018,admin@338,,,nation-state,high,financial,admin 338,
+CN,mitre_high,False,CN,CN,G0045,menuPass,Purple Typhoon,Typhoon,nation-state,high,,aeon|apt10|bronze riverside|chches|cicada|cvnx|evilgrab|foxmail|foxtrot|golem|haymaker|hogfish|livesafe|menupass|potassium|purple typhoon|red apollo|stone panda|webmonder,apt10;menupass;potassium;red apollo;stone panda
+IN,mitre_only_suspected,False,IN,,G0121,Sidewinder,,,nation-state,suspected,,rattlesnake|sidewinder|t-apt-04,
+IR,mstic_only,False,,IR,,,Berry Sandstorm,Sandstorm,nation-state,,,berry sandstorm|storm-0852,
+IR,mstic_only,False,,IR,,,Cotton Sandstorm,Sandstorm,nation-state,,,cotton sandstorm|haywire kitten|neptunium|vice leaker,
+IR,mstic_only,False,,IR,,,Cuboid Sandstorm,Sandstorm,nation-state,,,cuboid sandstorm|dev-0228|imperial kitten,
+IR,mstic_only,False,,IR,,,Gray Sandstorm,Sandstorm,nation-state,,,dev-0343|gray sandstorm,
+IR,mstic_only,False,,IR,,,Pumpkin Sandstorm,Sandstorm,nation-state,,,dev-0146|pumpkin sandstorm,
+IR,mstic_only,False,,IR,,,Sefid Flood,Flood,nation-state,,,sefid flood,
+IR,mstic_only,False,,IR,,,Smoke Sandstorm,Sandstorm,nation-state,,,imperial kitten|smoke sandstorm|unc1549,
+IR,mstic_only,False,,IR,,,Storm-2035,Storm,nation-state,,,storm-2035,
+IR,mstic,False,IR,IR,G0064,APT33,Peach Sandstorm,Sandstorm,nation-state,suspected,,apt33|elfin|holmium|peach sandstorm|refined kitten,apt33;elfin;holmium;peach sandstorm
+IR,mitre_high,False,IR,IR,G0087,APT39,Burgundy Sandstorm,Sandstorm,nation-state,high,espionage,apt39|burgundy sandstorm|cadelle|chafer|itg07|remix kitten,chafer;remix kitten
+IR,mitre_only_moderate,False,IR,,G1044,APT42,,,nation-state,moderate,espionage,apt42,
+IR,mitre_high,False,IR,IR,G1030,Agrius,Pink Sandstorm,Sandstorm,nation-state,high,financial|destructive,agonizing serpens|agrius|americium|blackshadow|deadwood|fireant|justice blade|pink sandstorm|sharpboys|spectral kitten,agrius;americium;blackshadow;pink sandstorm
+IR,mitre_only_moderate,False,IR,,G0130,Ajax Security Team,,,nation-state,moderate,espionage,ajax security team|ajaxtm|flying kitten|operation saffron rose|operation woolen-goldfish|rocket kitten,
+IR,mitre_high,False,IR,IR,G1012,CURIUM,Crimson Sandstorm,Sandstorm,nation-state,high,,crimson sandstorm|curium|houseblend|imperial kitten|ta456|tortoise shell|yellow liderc,crimson sandstorm;curium;ta456;tortoise shell
+IR,mitre_only_moderate,False,IR,,G0003,Cleaver,,,nation-state,moderate,,cleaver|tg-2889|threat group 2889,
+IR,mitre_only_high,False,IR,,G0052,CopyKittens,,,nation-state,high,espionage,copykittens,
+IR,mstic,False,IR,IR,G0117,Fox Kitten,Lemon Sandstorm,Sandstorm,nation-state,suspected,,fox kitten|lemon sandstorm|parisite|pioneer kitten|rubidium|unc757,lemon sandstorm;pioneer kitten;rubidium
+IR,mstic,False,ZZ,IR,G1001,HEXANE,Storm-0133,Storm,nation-state,unattributed,espionage,hexane|lyceum|siamesekitten|spirlin|storm-0133,hexane;lyceum;siamesekitten;spirlin
+IR,mitre_only_high,False,IR,,G0077,Leafminer,,,nation-state,high,,leafminer|raspite,
+IR,mstic,False,IR,IR,G0059,Magic Hound,Mint Sandstorm,Sandstorm,nation-state,suspected,espionage,apt35|charming kitten|cobalt illusion|itg18|magic hound|mint sandstorm|newscaster|parastoo|phosphorus|ta453,apt35;charming kitten;mint sandstorm;newscaster;phosphorus
+IR,mstic,False,IR,IR,G1009,Moses Staff,Marigold Sandstorm,Sandstorm,nation-state,suspected,,dev-0500|dev-500|marigold sandstorm|moses staff|vengeful kitten,marigold sandstorm
+IR,mitre_high,False,IR,IR,G0069,MuddyWater,Mango Sandstorm,Sandstorm,nation-state,high,espionage,earth vetala|mango sandstorm|mercury|muddykrill|muddywater|seedworm|static kitten|ta450|temp zagros,mango sandstorm;mercury;muddywater;seedworm;static kitten;temp zagros
+IR,mstic,False,IR,IR,G0049,OilRig,Hazel Sandstorm,Sandstorm,nation-state,suspected,financial,apt34|cobalt gypsy|crambus|earth simnavaz|europium|evasive serpens|hazel sandstorm|helix kitten|irn2|itg13|oilrig|ta452,apt34;cobalt gypsy;crambus;europium;hazel sandstorm;helix kitten;oilrig
+IR,mitre_only_high,False,IR,,G0122,Silent Librarian,,,nation-state,high,,cobalt dickens|silent librarian|ta407,
+IR,mitre_high,False,IR,IR,G1055,VOID MANTICORE,Red Sandstorm,Sandstorm,nation-state,high,destructive,banished kitten|cobalt mystique|handala hack|homeland justice|karma|karmabelow80|red sandstorm|storm-0842|void manticore,banished kitten;red sandstorm;void manticore
+KP,mstic_only,False,,KP,,,Coral Sleet,Sleet,nation-state,,,coral sleet|storm-1877,
+KP,mstic_only,False,,KP,,,Jade Sleet,Sleet,nation-state,,,jade sleet|labyrinth chollima|storm-0954,
+KP,mstic_only,False,,KP,,,Jasper Sleet,Sleet,nation-state,,,jasper sleet|storm-0287,
+KP,mstic_only,False,,KP,,,Opal Sleet,Sleet,nation-state,,,apt43|konni|opal sleet|osmium|planedown|velvet chollima,
+KP,mstic_only,False,,KP,,,Pearl Sleet,Sleet,nation-state,,,lawrencium|pearl sleet,
+KP,mstic_only,False,,KP,,,Ruby Sleet,Sleet,nation-state,,,cerium|ruby sleet|velvet chollima,
+KP,mitre_only_moderate,False,KP,,G0067,APT37,,,nation-state,moderate,espionage,apt37|group123|inkysquid|reaper|ricochet chollima|scarcruft|temp reaper,
+KP,mitre_high,False,KP,KP,G0082,APT38,Sapphire Sleet,Sleet,nation-state,high,financial|destructive,alluring pisces|apt38|beagleboyz|bluenoroff|cageychameleon|copernicium|cryptocore|nickel gladstone|sapphire sleet|stardust chollima|unc1069,bluenoroff;copernicium;sapphire sleet;stardust chollima
+KP,mitre_high,False,KP,KP,G0138,Andariel,Onyx Sleet,Sleet,nation-state,high,financial|destructive,andariel|apt45|black chollima|darkseoul|onyx sleet|plutonium|silent chollima|stonefly|tdrop2 campaign,andariel;onyx sleet;plutonium;silent chollima
+KP,mstic,False,KP,KP,G1049,AppleJeus,Citrine Sleet,Sleet,nation-state,moderate,financial,applejeus|citrine sleet|gleaming pisces|labyrinth chollima|storm-0139|storm-1222|unc1720|unc4736,citrine sleet
+KP,mitre_high,False,KP,KP,G0094,Kimsuky,Emerald Sleet,Sleet,nation-state,high,espionage,apt43|black banshee|earth kumiho|emerald sleet|greendinosa|kimsuky|patheticslug|rgb-d5|springtail|ta427|thallium|velvet chollima,black banshee;emerald sleet;kimsuky;thallium;velvet chollima
+KP,mitre_high,False,KP,KP,G0032,Lazarus Group,Diamond Sleet,Sleet,nation-state,high,espionage|financial|destructive,black artemis|diamond sleet|guardians of peace|hidden cobra|labyrinth chollima|lazarus|lazarus group|nickel academy|zinc,diamond sleet;labyrinth chollima;zinc
+KP,mitre_high,False,KP,KP,G1036,Moonstone Sleet,Moonstone Sleet,Sleet,nation-state,high,espionage|financial,labyrinth chollima|moonstone sleet|storm-1789,moonstone sleet;storm-1789
+KR,mstic,False,KR,KR,G0012,Darkhotel,Zigzag Hail,Hail,nation-state,suspected,espionage,apt-c-60|dark hotel|darkhotel|dubnium|egobot|fallout team|nemim|paladin|purple pygmy|shadow crane|tapaoux|templar|tieonjoe|zigzag hail,dubnium;zigzag hail
+LB,mitre_high,False,LB,LB,G1005,POLONIUM,Plaid Rain,Rain,nation-state,high,,incendiary jackal|plaid rain|polonium,plaid rain;polonium
+LB,mitre_high,False,LB,LB,G0123,Volatile Cedar,Amethyst Rain,Rain,nation-state,high,,amethyst rain|lebanese cedar|volatile cedar|volcanictimber,volatile cedar
+NG,mitre_only_high,False,NG,,G0083,SilverTerrier,,,nation-state,high,,silverterrier,
+PK,mitre_only_suspected,False,PK,,G0078,Gorgon Group,,,nation-state,suspected,,gorgon group,
+PK,mitre_suspected,False,PK,ZZ,G1008,SideCopy,Storm-0156,Storm,nation-state,suspected,,apt36|mythic leopard|sidecopy|storm-0156|transparent tribe,sidecopy
+PK,mitre_suspected,False,PK,ZZ,G0134,Transparent Tribe,Storm-0156,Storm,nation-state,suspected,,apt36|copper fieldstone|mythic leopard|projectm|sidecopy|storm-0156|transparent tribe,apt36;mythic leopard;transparent tribe
+RU,mstic_only,False,,RU,,,Neva Flood,Flood,nation-state,,,copycop|neva flood|storm-1516,
+RU,mstic_only,False,,RU,,,Oka Flood,Flood,nation-state,,,oka flood|storm-1679,
+RU,mstic_only,False,,RU,,,Ruza Flood,Flood,nation-state,,,ruza flood,
+RU,mstic_only,False,,RU,,,Storm-0593,Storm,nation-state,,,invisimole|storm-0593,
+RU,mstic_only,False,,RU,,,Storm-0978,Storm,nation-state,,,romcom|storm-0978|underground team,
+RU,mstic_only,False,,RU,,,Storm-1516,Storm,nation-state,,,storm-1516,
+RU,mstic_only,False,,RU,,,Sunglow Blizzard,Blizzard,nation-state,,,dev-0665|sunglow blizzard,
+RU,mstic_only,False,,RU,,,Void Blizzard,Blizzard,nation-state,,,laundry bear|void blizzard,
+RU,mstic_only,False,,RU,,,Volga Flood,Flood,nation-state,,,rybar|storm-1841|volga flood,
+RU,mstic,False,RU,RU,G0007,APT28,Forest Blizzard,Blizzard,nation-state,moderate,,apt28|atg2|blue athena|crisisfour|fancy bear|forest blizzard|frozenlake|group 74|gruesomelarch|hellfire|iron twilight|operation pawn storm|pawn storm|sednit|snakemackerel|sofacy|strontium|swallowtail|tg-4127|threat group-4127|tsar team|z-lom team,apt28;fancy bear;forest blizzard;sednit;sofacy;strontium;tsar team
+RU,mitre_high,False,RU,RU,G0016,APT29,Midnight Blizzard,Blizzard,nation-state,high,,apt29|blue kitsune|cozy bear|cozyduke|dark halo|iron hemlock|iron ritual|midnight blizzard|nobelium|noblebaron|solarstorm|the dukes|unc2452|unc3524|yttrium,apt29;cozy bear;midnight blizzard;nobelium;unc2452
+RU,mitre_high,False,RU,RU,G0035,Dragonfly,Ghost Blizzard,Blizzard,nation-state,high,espionage,berserk bear|blue kraken|bromine|crouching yeti|dragonfly|dymalloy|energetic bear|ghost blizzard|iron liberty|koala team|temp isotope|tg-4192,berserk bear;bromine;crouching yeti;dragonfly;ghost blizzard;tg-4192
+RU,mstic,False,RU,RU,G1003,Ember Bear,Cadet Blizzard,Blizzard,nation-state,moderate,espionage|destructive,bleeding bear|cadet blizzard|dev-0586|ember bear|frozenvista|uac-0056|unc2589,cadet blizzard;dev-0586;ember bear
+RU,mstic,False,RU,RU,G0047,Gamaredon Group,Aqua Blizzard,Blizzard,nation-state,suspected,espionage,actinium|aqua blizzard|armageddon|dev-0157|gamaredon|gamaredon group|iron tilden|nastyshrew|primitive bear|sectorc08|shuckworm|unc530,actinium;aqua blizzard;armageddon;primitive bear;shuckworm
+RU,mitre_high,False,RU,RU,G0119,Indrik Spider,Manatee Tempest,Tempest,nation-state,high,financial,dev-0243|evil corp|indrik spider|manatee tempest|unc2165,dev-0243;indrik spider;manatee tempest
+RU,mitre_only_high,False,RU,,G1031,Saint Bear,,,nation-state,high,,lorec53|saint bear|storm-0587|ta471|uac-0056,
+RU,mstic,False,RU,RU,G0034,Sandworm Team,Seashell Blizzard,Blizzard,nation-state,moderate,destructive,apt44|be2|blackenergy group|blackenergy lite|blue echidna|electrum|frozenbarents|iridium|iron viking|phantom|quedagh|sandworm|sandworm team|seashell blizzard|telebots|uac-0113|voodoo bear,apt44;iridium;seashell blizzard;voodoo bear
+RU,mitre_high,False,RU,RU,G1033,Star Blizzard,Star Blizzard,Blizzard,nation-state,high,espionage,bluecharlie|callisto group|coldriver|seaborgium|star blizzard|ta446,callisto group;coldriver;seaborgium;star blizzard;ta446
+RU,mitre_only_high,False,RU,,G0088,TEMP.Veles,,,nation-state,high,,temp veles|xenotime,
+RU,mitre_high,False,RU,RU,G0010,Turla,Secret Blizzard,Blizzard,nation-state,high,espionage,atg26|belugasturgeon|blue python|group 88|iron hunter|krypton|secret blizzard|snake|turla|uroburos|venomous bear|waterbug|whitebear|wraith,krypton;secret blizzard;snake;turla;venomous bear
+RU,mitre_high,False,RU,RU,G0102,Wizard Spider,Periwinkle Tempest,Tempest,nation-state,high,financial,dev-0193|dev-0237|fin12|gold blackburn|grim spider|itg23|periwinkle tempest|pistachio tempest|temp mixmaster|unc1878|wizard spider,dev-0193;periwinkle tempest;wizard spider
+TR,mstic,False,ZZ,TR,G0056,PROMETHIUM,Magenta Dust,Dust,nation-state,unattributed,espionage,magenta dust|promethium|smallpity|strongpity,promethium;strongpity
+TR,mstic,False,ZZ,TR,G1041,Sea Turtle,Marbled Dust,Dust,nation-state,unattributed,espionage,cosmic wolf|marbled dust|sea turtle|silicon|teal kurma|unc1326,cosmic wolf;marbled dust;sea turtle;silicon
+US,mstic_only,False,,US,,,Storm-2657,Storm,nation-state,,,payroll pirates|storm-2657,
+US,mitre_only_suspected,False,US,,G0099,APT-C-36,,,nation-state,suspected,espionage|financial,aguilaciega|apt-c-36|apt-q-98|blind eagle|tag-144,
+VN,mstic,False,VN,VN,G0050,APT32,Canvas Cyclone,Cyclone,nation-state,suspected,,apt-c-00|apt32|bismuth|canvas cyclone|ocean buffalo|oceanlotus|sealotus,apt32;bismuth;canvas cyclone;oceanlotus
+ZZ,mstic_only,False,,ZZ,,,Blue Tsunami,Tsunami,other,,,blue tsunami,
+ZZ,mstic_only,False,,ZZ,,,Caramel Tsunami,Tsunami,other,,,caramel tsunami|dev-0236,
+ZZ,mstic_only,False,,ZZ,,,Carmine Tsunami,Tsunami,private_sector,,,carmine tsunami,
+ZZ,mstic_only,False,,ZZ,,,CovertNetwork-1658,CovertNetwork-1658,other,,,covertnetwork-1658|orb07,
+ZZ,mstic_only,False,,ZZ,,,Denim Tsunami,Tsunami,other,,,denim tsunami|dev-0291,
+ZZ,mstic_only,False,,ZZ,,,Lace Tempest,Tempest,financial,,,dev-0950|lace tempest,
+ZZ,mstic_only,False,,ZZ,,,Luna Tempest,Tempest,financial,,,luna tempest,
+ZZ,mstic_only,False,,ZZ,,,Night Tsunami,Tsunami,other,,,dev-0336|night tsunami,
+ZZ,mstic_only,False,,ZZ,,,Patched Lightning,Lightning,other,,,patched lightning|storm-0113,
+ZZ,mstic_only,False,,ZZ,,,Phlox Tempest,Tempest,other,,,dev-0796|phlox tempest,
+ZZ,mstic_only,False,,ZZ,,,Pistachio Tempest,Tempest,financial,,,dev-0237|pistachio tempest,
+ZZ,mstic_only,False,,ZZ,,,Storm-0216,Storm,financial,,,storm-0216|tunnel spider|unc2198,
+ZZ,mstic_only,False,,ZZ,,,Storm-0230,Storm,other,,,conti team 1|storm-0230|wizard spider,
+ZZ,mstic_only,False,,ZZ,,,Storm-0249,Storm,other,,,storm-0249,
+ZZ,mstic_only,False,,ZZ,,,Storm-0252,Storm,other,,,chatty spider|storm-0252,
+ZZ,mstic_only,False,,ZZ,,,Storm-0259,Storm,other,,,storm-0259,
+ZZ,mstic_only,False,,ZZ,,,Storm-0302,Storm,other,,,narwhal spider|storm-0302|ta544,
+ZZ,mstic_only,False,,ZZ,,,Storm-0408,Storm,other,,,storm-0408,
+ZZ,mstic_only,False,,ZZ,,,Storm-0485,Storm,other,,,storm-0485,
+ZZ,mstic_only,False,,ZZ,,,Storm-0539,Storm,financial,,,storm-0539,
+ZZ,mstic_only,False,,ZZ,,,Storm-0569,Storm,financial,,,storm-0569,
+ZZ,mstic_only,False,,ZZ,,,Storm-0671,Storm,other,,,storm-0671|tropicalscorpius|unc2596,
+ZZ,mstic_only,False,,ZZ,,,Storm-1101,Storm,other,,,storm-1101,
+ZZ,mstic_only,False,,ZZ,,,Storm-1113,Storm,financial,,,apothecary spider|storm-1113,
+ZZ,mstic_only,False,,ZZ,,,Storm-1152,Storm,financial,,,storm-1152,
+ZZ,mstic_only,False,,ZZ,,,Storm-1194,Storm,other,,,monti|storm-1194,
+ZZ,mstic_only,False,,ZZ,,,Storm-1249,Storm,other,,,storm-1249,
+ZZ,mstic_only,False,,ZZ,,,Storm-1575,Storm,other,,,storm-1575,
+ZZ,mstic_only,False,,ZZ,,,Storm-1607,Storm,other,,,storm-1607,
+ZZ,mstic_only,False,,ZZ,,,Storm-1674,Storm,financial,,,storm-1674,
+ZZ,mstic_only,False,,ZZ,,,Storm-1747,Storm,other,,,storm-1747,
+ZZ,mstic_only,False,,ZZ,,,Storm-1865,Storm,other,,,storm-1865,
+ZZ,mstic_only,False,,ZZ,,,Storm-2227,Storm,other,,,storm-2227,
+ZZ,mstic_only,False,,ZZ,,,Storm-2372,Storm,other,,,storm-2372,
+ZZ,mstic_only,False,,ZZ,,,Storm-2460,Storm,other,,,lumma stealer|storm-2460,
+ZZ,mstic_only,False,,ZZ,,,Storm-2477,Storm,other,,,storm-2477,
+ZZ,mstic_only,False,,ZZ,,,Storm-2561,Storm,other,,,storm-2561,
+ZZ,mstic_only,False,,ZZ,,,Storm-2755,Storm,financial,,,storm-2755,
+ZZ,mstic_only,False,,ZZ,,,Storm-2981,Storm,other,,,coinbase cartel|storm-2981,
+ZZ,mstic_only,False,,ZZ,,,Vanilla Tempest,Tempest,financial,,,dev-0832|vanilla tempest|vice society|vice spider,
+ZZ,mstic_only,False,,ZZ,,,Velvet Tempest,Tempest,financial,,,alpha spider|dev-0504|velvet tempest,
+ZZ,mstic_only,False,,ZZ,,,Wheat Tempest,Tempest,financial,,,gatak|gold|wheat tempest,
+ZZ,mstic_only,False,,ZZ,,,Wisteria Tsunami,Tsunami,other,,,dev-0605|mintedsoil|wisteria tsunami,
+ZZ,unattributed,False,ZZ,ZZ,G1028,APT-C-23,Pinstripe Lightning,Lightning,other,unattributed,,apt-c-23|arid viper|big bang apt|desert falcon|desert falcons|grey karkadann|mantis|niobium|pinstripe lightning|renegade jackal|scimitar|tag-63|two-tailed scorpion,arid viper
+ZZ,unattributed,False,ZZ,ZZ,G1024,Akira,Storm-1567,Storm,financial,unattributed,financial,akira|gold sahara|howling scorpius|punk spider|storm-1567,punk spider
+ZZ,mitre_only_unattributed,False,ZZ,,G1002,BITTER,,,other,unattributed,espionage,bitter|t-apt-17,
+ZZ,mitre_only_unattributed,False,ZZ,,G0135,BackdoorDiplomacy,,,other,unattributed,espionage,backdoordiplomacy,
+ZZ,mitre_only_unattributed,False,ZZ,,G1043,BlackByte,,,other,unattributed,financial,blackbyte|hecamede,
+ZZ,mitre_only_unattributed,False,ZZ,,G0063,BlackOasis,,,other,unattributed,,blackoasis,
+ZZ,mitre_only_unattributed,False,ZZ,,G0108,Blue Mockingbird,,,other,unattributed,,blue mockingbird,
+ZZ,mitre_only_unattributed,False,ZZ,,G0008,Carbanak,,,other,unattributed,financial,anunak|carbanak,
+ZZ,mitre_only_unattributed,False,ZZ,,G0080,Cobalt Group,,,other,unattributed,financial,cobalt gang|cobalt group|cobalt spider|gold kingswood,
+ZZ,mitre_only_unattributed,False,ZZ,,G0142,Confucius,,,other,unattributed,espionage,confucius|confucius apt,
+ZZ,mitre_only_unattributed,False,ZZ,,G1052,Contagious Interview,,,other,unattributed,financial,contagious interview|deceptivedevelopment|dev popper|gwisin gang|purplebravo|tag-121|tenacious pungsan,
+ZZ,mitre_only_unattributed,False,ZZ,,G0132,CostaRicto,,,other,unattributed,espionage|financial,costaricto,
+ZZ,mitre_only_unattributed,False,ZZ,,G0070,Dark Caracal,,,other,unattributed,,dark caracal,
+ZZ,mitre_only_unattributed,False,ZZ,,G0079,DarkHydrus,,,other,unattributed,,darkhydrus,
+ZZ,mitre_only_unattributed,False,ZZ,,G0105,DarkVishnya,,,other,unattributed,financial,darkvishnya,
+ZZ,mitre_only_unattributed,False,ZZ,,G0017,DragonOK,,,other,unattributed,,dragonok,
+ZZ,mitre_only_unattributed,False,ZZ,,G0031,Dust Storm,,,other,unattributed,,dust storm,
+ZZ,mitre_only_unattributed,False,ZZ,,G1011,EXOTIC LILY,,,other,unattributed,financial,exotic lily,
+ZZ,mitre_only_unattributed,False,ZZ,,G0020,Equation,,,other,unattributed,,equation,
+ZZ,mitre_only_unattributed,False,ZZ,,G0120,Evilnum,,,other,unattributed,financial,evilnum,
+ZZ,mitre_only_unattributed,False,ZZ,,G0051,FIN10,,,other,unattributed,financial,fin10,
+ZZ,mitre_only_unattributed,False,ZZ,,G1016,FIN13,,,other,unattributed,financial,elephant beetle|fin13,
+ZZ,mitre_only_unattributed,False,ZZ,,G0085,FIN4,,,other,unattributed,financial,fin4,
+ZZ,mitre_only_unattributed,False,ZZ,,G0053,FIN5,,,other,unattributed,financial,fin5,
+ZZ,unattributed,False,ZZ,ZZ,G0037,FIN6,Storm-0538,Storm,other,unattributed,,camouflage tempest|fin6|itg08|magecart group 6|skeleton spider|storm-0538|taal,fin6;skeleton spider
+ZZ,unattributed,False,ZZ,ZZ,G0046,FIN7,Sangria Tempest,Tempest,other,unattributed,financial,carbon spider|elbrus|fin7|gold niagara|itg14|sangria tempest,carbon spider;elbrus;sangria tempest
+ZZ,unattributed,False,ZZ,ZZ,G0061,FIN8,Storm-0288,Storm,other,unattributed,financial,fin8|storm-0288|syssphinx,fin8
+ZZ,mitre_only_unattributed,False,ZZ,,G0137,Ferocious Kitten,,,other,unattributed,,ferocious kitten,
+ZZ,mitre_only_unattributed,False,ZZ,,G0101,Frankenstein,,,other,unattributed,,frankenstein,
+ZZ,mitre_only_unattributed,False,ZZ,,G0036,GCMAN,,,other,unattributed,,gcman,
+ZZ,mitre_only_unattributed,False,ZZ,,G0115,GOLD SOUTHFIELD,,,other,unattributed,financial,gold southfield|pinchy spider,
+ZZ,mitre_only_unattributed,False,ZZ,,G0084,Gallmaker,,,other,unattributed,,gallmaker,
+ZZ,mitre_only_unattributed,False,ZZ,,G0141,Gelsemium,,,other,unattributed,,gelsemium,
+ZZ,mitre_only_unattributed,False,ZZ,,G0043,Group5,,,other,unattributed,,group5,
+ZZ,mitre_only_unattributed,False,ZZ,,G0126,Higaisa,,,other,unattributed,,higaisa,
+ZZ,mitre_only_unattributed,False,ZZ,,G0072,Honeybee,,,other,unattributed,,honeybee,
+ZZ,mitre_only_unattributed,False,ZZ,,G1032,INC Ransom,,,other,unattributed,financial,gold ionic|inc ransom,
+ZZ,mitre_only_unattributed,False,ZZ,,G0100,Inception,,,other,unattributed,espionage,cloud atlas|inception|inception framework,
+ZZ,unattributed,False,ZZ,ZZ,G1004,LAPSUS$,Strawberry Tempest,Tempest,financial,unattributed,financial|destructive,dev-0537|lapsus|slippy spider|strawberry tempest,dev-0537;lapsus;strawberry tempest
+ZZ,mitre_only_unattributed,False,ZZ,,G0140,LazyScripter,,,other,unattributed,,lazyscripter,
+ZZ,mitre_only_unattributed,False,ZZ,,G0095,Machete,,,other,unattributed,espionage,apt-c-43|el machete|machete,
+ZZ,mitre_only_unattributed,False,ZZ,,G1051,Medusa Group,,,other,unattributed,financial,medusa group,
+ZZ,mitre_only_unattributed,False,ZZ,,G1013,Metador,,,other,unattributed,espionage,metador,
+ZZ,mitre_only_unattributed,False,ZZ,,G1054,MirrorFace,,,other,unattributed,financial,earth kasha|mirrorface,
+ZZ,mitre_only_unattributed,False,ZZ,,G0002,Moafee,,,other,unattributed,,moafee,
+ZZ,mitre_only_unattributed,False,ZZ,,G0021,Molerats,,,other,unattributed,,gaza cybergang|molerats|operation molerats,
+ZZ,unattributed,False,ZZ,ZZ,G1019,MoustachedBouncer,Storm-1125,Storm,other,unattributed,,moustachedbouncer|storm-1125,moustachedbouncer
+ZZ,unattributed,False,ZZ,ZZ,G1020,Mustard Tempest,Mustard Tempest,Tempest,financial,unattributed,financial,dev-0206|gold prelude|indrik spider|mustard tempest|ta569|unc1543,dev-0206;mustard tempest
+ZZ,mitre_only_unattributed,False,ZZ,,G0055,NEODYMIUM,,,other,unattributed,,neodymium,
+ZZ,mitre_only_unattributed,False,ZZ,,G0019,Naikon,,,other,unattributed,espionage,naikon,
+ZZ,mitre_only_unattributed,False,ZZ,,G0014,Night Dragon,,,other,unattributed,,night dragon,
+ZZ,mitre_only_unattributed,False,ZZ,,G0133,Nomadic Octopus,,,other,unattributed,espionage,dustsquad|nomadic octopus,
+ZZ,mitre_only_unattributed,False,ZZ,,G0071,Orangeworm,,,other,unattributed,espionage,orangeworm,
+ZZ,unattributed,False,ZZ,ZZ,G0068,PLATINUM,Fallow Squall,Squall,other,unattributed,,fallow squall|gingersnap|parasite|platinum|rubyvine,platinum
+ZZ,mitre_only_unattributed,False,ZZ,,G0040,Patchwork,,,other,unattributed,espionage,chinastrats|dropping elephant|hangover group|monsoon|operation hangover|patchwork,
+ZZ,mitre_only_unattributed,False,ZZ,,G0011,PittyTiger,,,other,unattributed,,pittytiger,
+ZZ,mitre_only_unattributed,False,ZZ,,G1040,Play,,,other,unattributed,financial,play,
+ZZ,mitre_only_unattributed,False,ZZ,,G0033,Poseidon Group,,,other,unattributed,,poseidon group,
+ZZ,mitre_only_unattributed,False,ZZ,,G0048,RTM,,,other,unattributed,financial,rtm,
+ZZ,mitre_only_unattributed,False,ZZ,,G0075,Rancor,,,other,unattributed,,rancor,
+ZZ,mitre_only_unattributed,False,ZZ,,G1039,RedCurl,,,other,unattributed,espionage,redcurl,
+ZZ,mitre_only_unattributed,False,ZZ,,G1042,RedEcho,,,other,unattributed,,redecho,
+ZZ,mitre_only_unattributed,False,ZZ,,G0106,Rocke,,,other,unattributed,,rocke,
+ZZ,unattributed,False,ZZ,ZZ,G1015,Scattered Spider,Octo Tempest,Tempest,financial,unattributed,financial,0ktapus|octo tempest|roasted 0ktapus|scattered spider|storm-0875|unc3944,octo tempest;scattered spider
+ZZ,mitre_only_unattributed,False,ZZ,,G0104,Sharpshooter,,,other,unattributed,espionage|financial,sharpshooter,
+ZZ,mitre_only_unattributed,False,ZZ,,G0091,Silence,,,other,unattributed,financial,silence|whisper spider,
+ZZ,mitre_only_unattributed,False,ZZ,,G0054,Sowbug,,,other,unattributed,,sowbug,
+ZZ,unattributed,False,ZZ,ZZ,G0038,Stealth Falcon,Daffodil Gust,Gust,other,unattributed,,daffodil gust|fruity armor|project raven|stealth falcon,stealth falcon
+ZZ,unattributed,False,ZZ,ZZ,G1053,Storm-0501,Storm-0501,Storm,financial,unattributed,financial,storm-0501,storm-0501
+ZZ,unattributed,False,ZZ,ZZ,G1046,Storm-1811,Storm-1811,Storm,financial,unattributed,financial,curly spider|storm-1811,storm-1811
+ZZ,mitre_only_unattributed,False,ZZ,,G0041,Strider,,,other,unattributed,,projectsauron|strider,
+ZZ,mitre_only_unattributed,False,ZZ,,G1018,TA2541,,,other,unattributed,financial,ta2541,
+ZZ,mitre_only_unattributed,False,ZZ,,G0062,TA459,,,other,unattributed,,ta459,
+ZZ,unattributed,False,ZZ,ZZ,G0092,TA505,Spandex Tempest,Tempest,financial,unattributed,financial,chimborazo|hive0065|monty spider|spandex tempest|ta505,spandex tempest;ta505
+ZZ,mitre_only_unattributed,False,ZZ,,G0127,TA551,,,other,unattributed,,gold cabin|shathak|ta551,
+ZZ,mitre_only_unattributed,False,ZZ,,G1037,TA577,,,other,unattributed,,ta577,
+ZZ,mitre_only_unattributed,False,ZZ,,G1038,TA578,,,other,unattributed,,ta578,
+ZZ,mitre_only_unattributed,False,ZZ,,G0015,Taidoor,,,other,unattributed,,taidoor,
+ZZ,mitre_only_unattributed,False,ZZ,,G0139,TeamTNT,,,other,unattributed,,teamtnt,
+ZZ,mitre_only_unattributed,False,ZZ,,G0089,The White Company,,,other,unattributed,espionage,the white company,
+ZZ,mitre_only_unattributed,False,ZZ,,G0028,Threat Group-1314,,,other,unattributed,,tg-1314|threat group-1314,
+ZZ,mitre_only_unattributed,False,ZZ,,G0076,Thrip,,,other,unattributed,espionage,thrip,
+ZZ,mitre_only_unattributed,False,ZZ,,G0081,Tropic Trooper,,,other,unattributed,,keyboy|pirate panda|tropic trooper,
+ZZ,mitre_only_unattributed,False,ZZ,,G1047,Velvet Ant,,,other,unattributed,,velvet ant,
+ZZ,mitre_only_unattributed,False,ZZ,,G0090,WIRTE,,,other,unattributed,financial|destructive,ashen lepus|wirte,
+ZZ,mitre_only_unattributed,False,ZZ,,G1050,Water Galura,,,other,unattributed,financial,gold feather|water galura,
+ZZ,mitre_only_unattributed,False,ZZ,,G0107,Whitefly,,,other,unattributed,espionage,whitefly,
+ZZ,mitre_only_unattributed,False,ZZ,,G0124,Windigo,,,other,unattributed,,windigo,
+ZZ,mitre_only_unattributed,False,ZZ,,G0112,Windshift,,,other,unattributed,,bahamut|windshift,
+ZZ,mitre_only_unattributed,False,ZZ,,G1035,Winter Vivern,,,other,unattributed,,ta473|uac-0114|winter vivern,

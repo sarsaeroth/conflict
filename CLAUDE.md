@@ -58,20 +58,97 @@ This protocol applies when ending a Beads implementation workflow. It is subordi
 <!-- END BEADS INTEGRATION -->
 
 
+## What this is
+
+Quantitative political-science analysis of interstate conflict, in three parts:
+
+| Part | Where | State |
+|---|---|---|
+| **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `scripts/`, `notebooks/p1_cyber_conflict.ipynb`, `artifacts/` | Analysis and notebook complete |
+| **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `extension/` (see `extension/README.md`) | Built; open limitations tracked in beads |
+| **P2** — war economy analysis: does material capability win interstate wars? (COW wars + NMC + Maddison GDP) | `p2/` | First pass complete; research question is a reconstruction, awaiting confirmation |
+
+P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
+Iowa State, Fall 2019, Mark Nieman) whose original code was lost. `materials/` (git-ignored)
+holds the syllabus and the instructor's papers, fetched from marknieman.net for reference
+and ideas. The poster rubric is: research question, literature, theory and hypotheses,
+research design and evidence, conclusion and policy implications.
+
 ## Build & Test
 
-_Add your build and test commands here_
-
 ```bash
-# Example:
-# npm install
-# npm test
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+# P1 pipeline (run in order; each reads earlier steps' output; about six minutes)
+for s in scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
+
+# P2 pipeline
+for s in p2/scripts/0*.py; do .venv/bin/python "$s"; done
+
+# Extension pipeline (needs data/processed/dcid_v2_normalized.csv from P1 step 01)
+for s in extension/scripts/0*.py; do .venv/bin/python "$s"; done
 ```
+
+There is no test suite. The check is reproducibility: re-running a pipeline must
+leave `artifacts/`, `data/processed/`, `extension/catalog/` and `extension/artifacts/`
+unchanged apart from float noise (~1e-16) and the timestamp in `mnlogit_summary.txt`.
+Snapshot outputs into `.work/` before a run and diff afterwards.
+
+`extension/data/attack_enterprise.json` (53 MB MITRE ATT&CK enterprise STIX bundle) is
+git-ignored. Re-download from
+`https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json`;
+a newer bundle will change campaign counts.
 
 ## Architecture Overview
 
-_Add a brief overview of your project architecture_
+- `data/raw/` — DCID 1.5 and 2.0 source files and codebooks. Never edited.
+  Also `mid/` (COW MID 5.0 incident files) and `eurepoc/` (EuRepoC v1.3.2, CC BY-NC 4.0:
+  credit the source and keep the repo non-commercial).
+- `scripts/01..06` — P1: load/normalize → consecutive within-dyad pairs → descriptives →
+  permutation null, chi-square, multinomial logit → espionage/coercive split →
+  visibility-adjusted share trends. Outputs to `data/processed/` and `artifacts/`.
+- `scripts/07..09` — P1 hypothesis tests added Dec 2026: reciprocity (reply vs continuation
+  pairs), cross-domain cyber/military pairs using COW MID incident data in `data/raw/mid/`
+  (`08` takes about ten minutes), and covert-signaling tests. `10` splits the cross-domain
+  test by coercive/espionage and adds dispute-overlap and within-year nulls (three minutes).
+  `11` re-runs the P1 tests on EuRepoC; `12` is timing between incidents; `13` is targeting
+  (defense industry, military, civilian government).
+- `scripts/14..16` — `14` collapses DCID's duplicate same-day records into campaigns and
+  reports date precision; `15` is the robustness suite (collapsed campaigns, within-dyad,
+  leave-one-dyad-out, by-incident, multiple-test correction); `16` draws the figures.
+- `notebooks/p1_cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
+  design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
+- `notebooks/p1_working_log.ipynb` — the chronological record, including the original
+  tit-for-tat headline that later sections overturn. Not re-executed; do not treat its
+  header or section 7 as current.
+- `extension/scripts/01..07` — ingest MITRE and MSTIC actor catalogs → alias-match into
+  `catalog/actor_catalog_unified.csv` → campaigns → `catalog/incidents_unified.csv`
+  (496 incidents, the primary output) → target coding → visibility/flip analysis.
+- `extension/catalog/actor_supplement_fvey_western.csv` — hand-curated, with citations.
+  A source file, not a generated one.
+- `p2/` — mirrors the P1 layout. `scripts/01..03`: load/normalize COW + Maddison →
+  war-side table and participant event-time panel → tests and figures. `notebooks/p2.ipynb`
+  runs the scripts and holds the findings and caveats.
+- COW lists the eventual winner as side 1 in nearly every war, so never model `side 1 wins`
+  with an intercept or treat the side label as neutral.
 
 ## Conventions & Patterns
 
-_Add your project-specific conventions here_
+- Scripts locate files relative to `__file__`; no absolute paths. Run them from anywhere.
+- Scripts are numbered and run in order; a new step gets the next number.
+- Outputs must be deterministic: seed every RNG (`np.random.default_rng(2026)`,
+  `N_PERM = 10_000`) and never let a result depend on `set` iteration order.
+- Country codes: ISO-2 in the extension (`ZZ` = unattributed, `TARGET_UNKNOWN` = target
+  unparseable); COW numeric codes in DCID-derived P1 tables.
+- Figures: `artifacts/fig_*.png`, dpi 150, `bbox_inches='tight'`, one plot per file,
+  absolute axis scales (shares on 0–1).
+- Known data traps: DCID records one operation several times on the same start date (use
+  `dcid_campaigns.csv` for any sequence test); 46% of EuRepoC start dates are 1 January
+  (year only; use `date_year_only` to exclude them from sequence tests); EuRepoC rows are
+  incident-by-target-country, so count by `incident_id` for attribute tests.
+- Permutation nulls for severity shuffle within dyad x side x era. A whole-period shuffle
+  overstates matching because a dyad's severity level drifts.
+- Findings are stated with their test and p-value; every analysis ends with a caveats list
+  covering coverage, coding rule, and unobservables.
+- Scratch and snapshots go in `.work/` (git-ignored), not `/tmp`.
+- Claude Code's own memory directory stays in use alongside `bd remember`.

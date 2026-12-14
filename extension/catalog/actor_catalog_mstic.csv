@@ -1,0 +1,161 @@
+mstic_name,family,country_cc,category,origin_raw,aliases
+Amethyst Rain,Rain,LB,nation-state,Lebanon,"VolcanicTimber, Volatile Cedar"
+Antique Typhoon,Typhoon,CN,nation-state,China,Storm-0558
+Aqua Blizzard,Blizzard,RU,nation-state,Russia,"ACTINIUM, PRIMITIVE BEAR, Gamaredon, Armageddon, UNC530, shuckworm, SectorC08"
+Berry Sandstorm,Sandstorm,IR,nation-state,Iran,Storm-0852
+Blue Tsunami,Tsunami,ZZ,other,"Israel, Private sector offensive actor",
+Brass Typhoon,Typhoon,CN,nation-state,China,"BARIUM, WICKED PANDA, APT41"
+Brocade Typhoon,Typhoon,CN,nation-state,China,"BORON, GOTHIC PANDA, UPS, APT3, OLDCARP, TG-0110, Red Sylvan, CYBRAN"
+Burgundy Sandstorm,Sandstorm,IR,nation-state,Iran,"REMIX KITTEN, Cadelle, Chafer"
+Cadet Blizzard,Blizzard,RU,nation-state,Russia,"DEV-0586, EMBER BEAR"
+Canary Typhoon,Typhoon,CN,nation-state,China,"CIRCUIT PANDA, APT24, Palmerworm, BlackTech"
+Canvas Cyclone,Cyclone,VN,nation-state,Vietnam,"BISMUTH, OCEAN BUFFALO, OceanLotus, APT32"
+Caramel Tsunami,Tsunami,ZZ,other,"Israel, Private sector offensive actor",DEV-0236
+Carmine Tsunami,Tsunami,ZZ,private_sector,Private sector offensive actor,
+Charcoal Typhoon,Typhoon,CN,nation-state,China,"CHROMIUM, AQUATIC PANDA, ControlX, RedHotel, BRONZE UNIVERSITY"
+Checkered Typhoon,Typhoon,CN,nation-state,China,"CHLORINE, DEEP PANDA, ATG50, APT19, TG-3551, Red Gargoyle"
+Cinnamon Tempest,Tempest,CN,nation-state,"China, Financially motivated","DEV-0401, HighGround"
+Circle Typhoon,Typhoon,CN,nation-state,China,"DEV-0322, EMISSARY PANDA, APT6, APT27"
+Citrine Sleet,Sleet,KP,nation-state,North Korea,"Storm-0139, Storm-1222, LABYRINTH CHOLLIMA"
+Clay Typhoon,Typhoon,CN,nation-state,China,Storm-2416
+Copper Typhoon,Typhoon,CN,nation-state,China,"Tonto Team, Earth Akhlut, Sharp-R"
+Coral Sleet,Sleet,KP,nation-state,North Korea,Storm-1877
+Cotton Sandstorm,Sandstorm,IR,nation-state,Iran,"NEPTUNIUM, HAYWIRE KITTEN, Vice Leaker"
+CovertNetwork-1658,CovertNetwork-1658,ZZ,other,Covert network,ORB07
+Crescent Typhoon,Typhoon,CN,nation-state,China,CESIUM
+Crimson Sandstorm,Sandstorm,IR,nation-state,Iran,"CURIUM, IMPERIAL KITTEN, Tortoise Shell, HOUSEBLEND, TA456"
+Cuboid Sandstorm,Sandstorm,IR,nation-state,Iran,"DEV-0228, IMPERIAL KITTEN"
+Daffodil Gust,Gust,ZZ,other,United Arab Emirates,"Stealth Falcon, Fruity Armor, Project Raven"
+Denim Tsunami,Tsunami,ZZ,other,"Austria, Private sector offensive actor",DEV-0291
+Diamond Sleet,Sleet,KP,nation-state,North Korea,"ZINC, LABYRINTH CHOLLIMA, Black Artemis, Lazarus"
+Emerald Sleet,Sleet,KP,nation-state,North Korea,"THALLIUM, VELVET CHOLLIMA, RGB-D5, Black Banshee, Kimsuky, Greendinosa"
+Fallow Squall,Squall,ZZ,other,Singapore,"PLATINUM, PARASITE, RUBYVINE, GINGERSNAP"
+Flax Typhoon,Typhoon,CN,nation-state,China,"Storm-0919, ETHEREAL PANDA"
+Forest Blizzard,Blizzard,RU,nation-state,Russia,"STRONTIUM, FANCY BEAR, Sednit, ATG2, Sofacy, Blue Athena, Z-Lom Team, Operation Pawn Storm, Tsar Team, CrisisFour, HELLFIRE, APT28"
+Ghost Blizzard,Blizzard,RU,nation-state,Russia,"BROMINE, BERSERK BEAR, TG-4192, Koala Team, Blue Kraken, Crouching Yeti, Dragonfly"
+Gingham Typhoon,Typhoon,CN,nation-state,China,"GADOLINIUM, KRYPTONITE PANDA, TEMP.Periscope, Leviathan, JJDoor, APT40, Feverdream"
+Granite Typhoon,Typhoon,CN,nation-state,China,"GALLIUM, PHANTOM PANDA"
+Gray Sandstorm,Sandstorm,IR,nation-state,Iran,DEV-0343
+Hazel Sandstorm,Sandstorm,IR,nation-state,Iran,"EUROPIUM, HELIX KITTEN, COBALT GYPSY, Crambus, OilRig, APT34"
+Heart Typhoon,Typhoon,CN,nation-state,China,"HELIUM, AURORA PANDA, APT17, Hidden Lynx, ATG3, Red Typhoon, KAOS, TG-8153, SportsFans, DeputyDog, Tailgater"
+Hexagon Typhoon,Typhoon,CN,nation-state,China,"HYDROGEN, NUMBERED PANDA, Calc Team, Red Anubis, APT12, DNS-Calc, HORDE"
+Houndstooth Typhoon,Typhoon,CN,nation-state,China,"HASSIUM, DRAGNET PANDA, isoon, deepclif"
+Jade Sleet,Sleet,KP,nation-state,North Korea,"Storm-0954, LABYRINTH CHOLLIMA"
+Jasper Sleet,Sleet,KP,nation-state,North Korea,Storm-0287
+Lace Tempest,Tempest,ZZ,financial,Financially motivated,DEV-0950
+Lemon Sandstorm,Sandstorm,IR,nation-state,Iran,"RUBIDIUM, PIONEER KITTEN"
+Leopard Typhoon,Typhoon,CN,nation-state,China,"LEAD, WICKED PANDA, TG-2633, TG-3279, Mana, KAOS, Red Diablo, Winnti Group"
+Lilac Typhoon,Typhoon,CN,nation-state,China,DEV-0234
+Linen Typhoon,Typhoon,CN,nation-state,China,"IODINE, EMISSARY PANDA, Red Phoenix, Hippo, Lucky Mouse, BOWSER, APT27, Wekby2, UNC215, TG-3390"
+Luna Tempest,Tempest,ZZ,financial,Financially motivated,
+Magenta Dust,Dust,TR,nation-state,Türkiye,"PROMETHIUM, StrongPity, SmallPity"
+Manatee Tempest,Tempest,RU,nation-state,Russia,"DEV-0243, INDRIK SPIDER"
+Mango Sandstorm,Sandstorm,IR,nation-state,Iran,"MERCURY, STATIC KITTEN, SeedWorm, TEMP.Zagros, MuddyWater"
+Marbled Dust,Dust,TR,nation-state,Türkiye,"SILICON, COSMIC WOLF, Sea Turtle, UNC1326"
+Marigold Sandstorm,Sandstorm,IR,nation-state,Iran,"DEV-500, VENGEFUL KITTEN"
+Midnight Blizzard,Blizzard,RU,nation-state,Russia,"NOBELIUM, COZY BEAR, UNC2452, APT29"
+Mint Sandstorm,Sandstorm,IR,nation-state,Iran,"PHOSPHORUS, CHARMING KITTEN, Parastoo, Newscaster, APT35"
+Moonstone Sleet,Sleet,KP,nation-state,North Korea,"Storm-1789, LABYRINTH CHOLLIMA"
+Mulberry Typhoon,Typhoon,CN,nation-state,China,"MANGANESE, KEYHOLE PANDA, Backdoor-DPD, COVENANT, CYSERVICE, Bottle, Red Horus, Red Naga, Auriga, APT5, ATG48, TG-2754, tabcteng"
+Mustard Tempest,Tempest,ZZ,financial,Financially motivated,"DEV-0206, INDRIK SPIDER"
+Neva Flood,Flood,RU,nation-state,"Russia, Influence operations","Storm-1516, CopyCop"
+Night Tsunami,Tsunami,ZZ,other,Israel,DEV-0336
+Nylon Typhoon,Typhoon,CN,nation-state,China,"NICKEL, VIXEN PANDA, Playful Dragon, RedRiver, ke3chang, APT15, Mirage"
+Octo Tempest,Tempest,ZZ,financial,Financially motivated,"SCATTERED SPIDER, 0ktapus"
+Oka Flood,Flood,RU,nation-state,"Russia, Influence operations",Storm-1679
+Onyx Sleet,Sleet,KP,nation-state,North Korea,"PLUTONIUM, SILENT CHOLLIMA, StoneFly, Tdrop2 campaign, DarkSeoul, Black Chollima, Andariel, APT45"
+Opal Sleet,Sleet,KP,nation-state,North Korea,"OSMIUM, VELVET CHOLLIMA, Planedown, Konni, APT43"
+Patched Lightning,Lightning,ZZ,other,,Storm-0113
+Peach Sandstorm,Sandstorm,IR,nation-state,Iran,"HOLMIUM, REFINED KITTEN, APT33, Elfin"
+Pearl Sleet,Sleet,KP,nation-state,North Korea,LAWRENCIUM
+Pepper Typhoon,Typhoon,CN,nation-state,China,"LIMINAL PANDA, CL-STA-0969"
+Periwinkle Tempest,Tempest,RU,nation-state,Russia,"DEV-0193, WIZARD SPIDER"
+Phlox Tempest,Tempest,ZZ,other,"Israel, Financially motivated",DEV-0796
+Pink Sandstorm,Sandstorm,IR,nation-state,Iran,"AMERICIUM, SPECTRAL KITTEN, Agrius, Deadwood, BlackShadow, SharpBoys, FireAnt, Justice Blade"
+Pinstripe Lightning,Lightning,ZZ,other,,"NIOBIUM, RENEGADE JACKAL, Desert Falcons, Scimitar, Arid Viper"
+Pistachio Tempest,Tempest,ZZ,financial,Financially motivated,DEV-0237
+Plaid Rain,Rain,LB,nation-state,Lebanon,"POLONIUM, INCENDIARY JACKAL"
+Pumpkin Sandstorm,Sandstorm,IR,nation-state,Iran,DEV-0146
+Purple Typhoon,Typhoon,CN,nation-state,China,"POTASSIUM, STONE PANDA, GOLEM, Evilgrab, AEON, LIVESAFE, ChChes, APT10, Haymaker, Webmonder, Foxtrot, Foxmail, MenuPass, Red Apollo"
+Raspberry Typhoon,Typhoon,CN,nation-state,China,"RADIUM, LOTUS PANDA, LotusBlossom, APT30"
+Red Sandstorm,Sandstorm,IR,nation-state,Iran,"Storm-0842, BANISHED KITTEN, Void Manticore"
+Ruby Sleet,Sleet,KP,nation-state,North Korea,"CERIUM, VELVET CHOLLIMA"
+Ruza Flood,Flood,RU,nation-state,"Russia, Influence operations",
+Salmon Typhoon,Typhoon,CN,nation-state,China,"SODIUM, MAVERICK PANDA, APT4"
+Salt Typhoon,Typhoon,CN,nation-state,China,"OPERATOR PANDA, GhostEmperor, FamousSparrow"
+Sangria Tempest,Tempest,ZZ,other,"Ukraine, Financially motivated","ELBRUS, CARBON SPIDER"
+Sapphire Sleet,Sleet,KP,nation-state,North Korea,"COPERNICIUM, UNC1069, STARDUST CHOLLIMA, Alluring Pisces, BlueNoroff, CageyChameleon, CryptoCore"
+Satin Typhoon,Typhoon,CN,nation-state,China,"SCANDIUM, DYNAMITE PANDA, COMBINE, TG-0416, SILVERVIPER, Red Wraith, APT18, Elderwood Group, Wekby"
+Seashell Blizzard,Blizzard,RU,nation-state,Russia,"IRIDIUM, VOODOO BEAR, BE2, UAC-0113, Blue Echidna, Sandworm, PHANTOM, BlackEnergy Lite, APT44"
+Secret Blizzard,Blizzard,RU,nation-state,Russia,"KRYPTON, VENOMOUS BEAR, Uroburos, Snake, Blue Python, Turla, WRAITH, ATG26"
+Sefid Flood,Flood,IR,nation-state,"Iran, Influence operations",
+Shadow Typhoon,Typhoon,CN,nation-state,China,"Storm-0062, DarkShadow, Oro0lxy"
+Silk Typhoon,Typhoon,CN,nation-state,China,"HAFNIUM, MURKY PANDA, timmy"
+Smoke Sandstorm,Sandstorm,IR,nation-state,Iran,"IMPERIAL KITTEN, UNC1549"
+Spandex Tempest,Tempest,ZZ,financial,Financially motivated,"MONTY SPIDER, TA505"
+Star Blizzard,Blizzard,RU,nation-state,Russia,"SEABORGIUM, COLDRIVER, Callisto Group, BlueCharlie, TA446"
+Storm-0133,Storm,IR,nation-state,Iran,"HEXANE, Lyceum, Siamesekitten, Spirlin"
+Storm-0156,Storm,ZZ,other,Pakistan,"MYTHIC LEOPARD, SideCopy, APT36, Transparent Tribe"
+Storm-0216,Storm,ZZ,financial,Financially motivated,"TUNNEL SPIDER, UNC2198"
+Storm-0230,Storm,ZZ,other,Group in development,"WIZARD SPIDER, Conti Team 1"
+Storm-0247,Storm,CN,nation-state,China,"ToddyCat, Websiic"
+Storm-0249,Storm,ZZ,other,Group in development,
+Storm-0252,Storm,ZZ,other,Group in development,CHATTY SPIDER
+Storm-0259,Storm,ZZ,other,Group in development,
+Storm-0288,Storm,ZZ,other,Group in development,FIN8
+Storm-0302,Storm,ZZ,other,Group in development,"NARWHAL SPIDER, TA544"
+Storm-0408,Storm,ZZ,other,Group in development,
+Storm-0485,Storm,ZZ,other,Group in development,
+Storm-0501,Storm,ZZ,financial,Financially motivated,
+Storm-0538,Storm,ZZ,other,Group in development,"SKELETON SPIDER, FIN6"
+Storm-0539,Storm,ZZ,financial,Financially motivated,
+Storm-0569,Storm,ZZ,financial,Financially motivated,
+Storm-0593,Storm,RU,nation-state,Russia,InvisiMole
+Storm-0671,Storm,ZZ,other,Group in development,"UNC2596, Tropicalscorpius"
+Storm-0940,Storm,CN,nation-state,China,
+Storm-0978,Storm,RU,nation-state,Russia,"RomCom, Underground Team"
+Storm-1101,Storm,ZZ,other,Group in development,
+Storm-1113,Storm,ZZ,financial,Financially motivated,APOTHECARY SPIDER
+Storm-1125,Storm,ZZ,other,Belarus,MoustachedBouncer
+Storm-1152,Storm,ZZ,financial,Financially motivated,
+Storm-1175,Storm,CN,nation-state,"China, Financially motivated",
+Storm-1194,Storm,ZZ,other,Group in development,MONTI
+Storm-1249,Storm,ZZ,other,Group in development,
+Storm-1516,Storm,RU,nation-state,"Russia, Influence operations",
+Storm-1567,Storm,ZZ,financial,Financially motivated,PUNK SPIDER
+Storm-1575,Storm,ZZ,other,Group in development,
+Storm-1607,Storm,ZZ,other,Group in development,
+Storm-1674,Storm,ZZ,financial,Financially motivated,
+Storm-1747,Storm,ZZ,other,Group in development,
+Storm-1811,Storm,ZZ,financial,Financially motivated,CURLY SPIDER
+Storm-1865,Storm,ZZ,other,Group in development,
+Storm-1982,Storm,CN,nation-state,China,"SneakyCheff, UNK_SweetSpecter"
+Storm-2035,Storm,IR,nation-state,"Iran, Influence operations",
+Storm-2077,Storm,CN,nation-state,China,TAG-100
+Storm-2227,Storm,ZZ,other,Group in development,
+Storm-2372,Storm,ZZ,other,Group in development,
+Storm-2460,Storm,ZZ,other,Group in development,Lumma Stealer
+Storm-2470,Storm,CN,nation-state,China,
+Storm-2477,Storm,ZZ,other,Group in development,
+Storm-2561,Storm,ZZ,other,Group in development,
+Storm-2603,Storm,CN,nation-state,China,
+Storm-2657,Storm,US,nation-state,"United States, Financially motivated",Payroll Pirates
+Storm-2755,Storm,ZZ,financial,Financially motivated,
+Storm-2981,Storm,ZZ,other,Group in development,Coinbase Cartel
+Strawberry Tempest,Tempest,ZZ,financial,Financially motivated,"DEV-0537, SLIPPY SPIDER, LAPSUS$"
+Sunglow Blizzard,Blizzard,RU,nation-state,,DEV-0665
+Swirl Typhoon,Typhoon,CN,nation-state,China,"TELLURIUM, STALKER PANDA, Tick, Bronze Butler, REDBALDKNIGHT"
+Taffeta Typhoon,Typhoon,CN,nation-state,China,"TECHNETIUM, TURBINE PANDA, TG-0055, Red Kobold, JerseyMikes, APT26, BEARCLAW"
+Taizi Flood,Flood,CN,nation-state,"China, Influence operations","Dragonbridge, Spamouflage"
+Tumbleweed Typhoon,Typhoon,CN,nation-state,China,"THORIUM, Karst"
+Twill Typhoon,Typhoon,CN,nation-state,China,"TANTALUM, MUSTANG PANDA, BRONZE PRESIDENT, LuminousMoth"
+Vanilla Tempest,Tempest,ZZ,financial,Financially motivated,"DEV-0832, VICE SPIDER, Vice Society"
+Velvet Tempest,Tempest,ZZ,financial,Financially motivated,"DEV-0504, ALPHA SPIDER"
+Violet Typhoon,Typhoon,CN,nation-state,China,"ZIRCONIUM, JUDGMENT PANDA, Chameleon, APT31, WebFans"
+Void Blizzard,Blizzard,RU,nation-state,Russia,Laundry Bear
+Volga Flood,Flood,RU,nation-state,"Russia, Influence operations","Storm-1841, Rybar"
+Volt Typhoon,Typhoon,CN,nation-state,China,"VANGUARD PANDA, BRONZE SILHOUETTE"
+Wheat Tempest,Tempest,ZZ,financial,Financially motivated,"GOLD, Gatak"
+Wisteria Tsunami,Tsunami,ZZ,other,"India, Private sector offensive actor","DEV-0605, MintedSoil"
+Yulong Flood,Flood,CN,nation-state,"China, Influence operations",Storm-1852
+Zigzag Hail,Hail,KR,nation-state,Korea,"DUBNIUM, SHADOW CRANE, Nemim, TEMPLAR, TieOnJoe, Fallout Team, Purple Pygmy, Dark Hotel, Egobot, Tapaoux, PALADIN, APT-C-60"

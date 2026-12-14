@@ -1,0 +1,434 @@
+incident_id,dyad,state_a,state_b,name,start,end,method,target_type,initiator_cow,cyber_objective,severity,objective_achieved,concession,info_op,third_party,ransomware,supply_chain,crit_inf,initiator_side
+1,2365,US,Russia,Regin malware campaign,2008-02-01,2011-03-01,3.0,2,2,3,4,1,0,0,1,0,1,13,A
+2,2365,US,Russia,QWERTY keystroke log,2008-02-01,2011-03-11,4.4,2,2,2,4,1,0,0,1,0,1,3,A
+3,2365,US,Russia,Duke Series_A,2008-04-08,2015-09-17,4.2,2,365,3,4,1,0,0,0,0,1,11,B
+4,2365,US,Russia,US govt employee in Georgia hacked,2008-08-06,2008-08-12,4.2,2,365,1,3,1,0,1,0,0,0,13,B
+5,2365,US,Russia,Agent.bz/CENTCOM,2008-10-01,2008-10-15,3.0,3,365,3,4,1,0,0,0,0,0,6,B
+6,2365,US,Russia,Buckshot Yankee,2008-11-26,2008-11-28,4.2,2,2,4,4,1,1,0,0,0,0,11,A
+7,2365,US,Russia,Sandworm_A,2009-01-01,2014-10-14,3.0,2,365,3,4,1,0,0,0,0,0,1,B
+8,2365,US,Russia,"Power grid hacked, traced to Russia",2009-08-24,2009-08-24,4.2,1,365,4,1,0,0,0,1,0,1,8,B
+9,2365,US,Russia,Russian Info Swipe_A,2011-01-01,2014-07-01,3.0,1,365,2,3,1,0,0,0,0,1,8,B
+10,2365,US,Russia,Yahoo breach 2,2013-08-01,2016-12-15,3.0,1,365,3,3,1,0,0,0,0,0,13,B
+11,2365,US,Russia,Operation Pawn Storm/World Doping Agency,2013-09-30,2014-10-22,3.0,2,365,2,4,1,0,1,0,0,0,11,B
+12,2365,US,Russia,CyberBerkut NATO Websites_A,2014-03-15,2014-03-26,2.0,3,365,1,2,1,0,1,0,0,0,11,B
+13,2365,US,Russia,Operation Pawn Storm: military networks (fake OWA),2014-06-02,2015-02-01,3.0,3,365,2,4,1,0,1,0,0,1,6,B
+14,2365,US,Russia,"Operation Pawn Storm: Nuclear power plants, newspapers",2014-06-03,2014-12-01,3.0,1,365,2,4,1,0,1,0,0,0,3,B
+15,2365,US,Russia,US Banks hacked,2014-06-04,2014-07-08,3.0,1,365,1,3,0,0,0,0,0,0,9,B
+16,2365,US,Russia,White House hack,2014-10-26,2014-10-28,3.0,2,365,2,3,1,0,0,0,0,0,11,B
+17,2365,US,Russia,State Dept hack,2014-11-15,2014-11-17,3.0,2,365,2,3,0,0,0,0,0,0,11,B
+18,2365,US,Russia,Yahoo breach 1,2014-11-22,2016-09-22,3.0,1,365,3,3,1,0,0,0,0,1,13,B
+19,2365,US,Russia,DoD breach,2015-03-01,2015-03-15,3.0,3,365,3,3,0,0,0,0,0,1,11,B
+20,2365,US,Russia,2016 Presidential Election/Russia_1,2015-06-15,2016-11-08,3.0,1,365,2,4,1,0,1,0,0,1,11,B
+21,2365,US,Russia,JCS network breach,2015-06-26,2015-06-28,3.0,3,365,3,3,1,0,0,0,0,0,11,B
+22,2365,US,Russia,ProjectSauron_A,2015-09-02,2016-08-09,3.0,1,2,3,3,1,0,0,0,0,0,3,A
+23,2365,US,Russia,ProjectSauron_B,2015-09-02,2016-08-09,3.0,3,2,3,3,1,0,0,0,0,0,11,A
+24,2365,US,Russia,2016 Presidential Election/Russia_2,2016-04-03,2016-11-08,3.0,1,365,2,4,1,0,1,0,0,0,11,B
+25,2365,US,Russia,World Doping Agency Hacks,2016-09-16,2018-05-01,3.0,1,365,2,3,1,0,1,0,0,0,11,B
+26,2365,US,Russia,PowerDuke/APT29,2016-11-08,2016-11-10,3.0,1,365,2,2,0,0,0,0,0,0,17,B
+27,2365,US,Russia,Think Tank Hack,2016-11-08,2016-11-10,3.0,1,365,2,2,0,0,0,0,0,0,17,B
+28,2365,US,Russia,Attack on DoD Officals,2017-03-01,2017-03-15,3.0,1,365,2,2,0,0,0,0,0,0,11,B
+29,2365,US,Russia,Wolf Creek Phishing,2017-05-01,2017-07-01,3.0,1,365,4,5,1,0,0,0,0,1,8,B
+30,2365,US,Russia,NotPetya_B,2017-06-01,2018-07-01,4.3,2,365,4,4,1,0,0,0,0,1,15,B
+31,2365,US,Russia,US Senator Hacking Attempt,2017-08-01,2018-07-01,3.0,2,365,2,1,0,0,0,0,0,0,11,B
+32,2365,US,Russia,Neptun (PHI),2018-01-01,2019-06-20,4.4,2,365,3,1,1,0,0,0,0,0,11,B
+33,2365,US,Russia,ShellRunner (PHIII),2018-01-01,2019-06-20,4.2,2,365,3,4,1,0,0,0,0,0,11,B
+34,2365,US,Russia,Meterpreter (PHII),2018-01-01,2019-06-20,3.0,2,365,3,4,1,0,0,0,0,0,11,B
+35,2365,US,Russia,Senate Domain Attack,2018-08-15,2018-08-22,3.0,2,365,2,2,0,0,0,0,0,0,11,B
+36,2365,US,Russia,Senate Domain Attack-Think Tanks,2018-08-15,2018-08-22,3.0,1,365,2,2,0,0,0,0,0,0,17,B
+37,2365,US,Russia,Grid warning,2018-09-01,2019-06-01,3.0,2,2,1,5,1,0,1,0,0,0,8,A
+38,2365,US,Russia,IRA wiper,2018-11-01,2018-12-01,4.1,2,2,4,4,1,0,1,0,0,1,11,A
+39,2365,US,Russia,DoS Impersonation Hack,2018-11-01,2018-11-16,3.0,2,365,2,4,1,0,0,0,0,0,17,B
+40,2365,US,Russia,2018 DNC Attack,2018-11-14,2018-12-01,3.0,1,365,2,2,0,0,0,0,0,0,11,B
+41,2365,US,Russia,CSIS Domain Clone,2019-01-31,2019-02-28,3.0,1,365,2,1,0,0,0,0,0,0,17,B
+42,2365,US,Russia,Exim Transfer Agent Exploit,2019-08-01,2020-06-01,4.3,1,365,3,3,1,0,1,0,0,1,13,B
+43,2365,US,Russia,SUNBURST,2019-09-04,2020-12-17,4.3,1,365,3,4,1,1,0,0,0,1,13,B
+44,2365,US,Russia,ZeroLogon Aviation Attacks,2020-02-01,2020-10-01,3.0,1,365,3,4,1,0,0,0,0,0,15,B
+45,2365,US,Russia,ZeroLogon SLTT Attacks,2020-02-01,2020-10-01,3.0,2,365,3,4,1,0,0,0,0,0,13,B
+46,2365,US,Russia,WellMess COVID Attacks,2020-04-01,2020-07-16,3.0,1,365,3,4,0,0,0,0,0,0,12,B
+47,2365,US,Russia,COVID disruption_Russia,2020-05-01,2020-11-01,3.0,1,365,1,2,1,0,0,0,0,0,12,B
+48,2630,US,Iran,Stuxnet .5_A,2007-11-01,2010-06-01,4.3,3,2,3,3,1,0,0,1,0,1,14,A
+49,2630,US,Iran,Snowglobe,2008-04-02,2011-12-01,3.0,2,2,3,4,0,0,0,1,0,1,17,A
+50,2630,US,Iran,Stuxnet_A,2009-06-01,2010-10-01,4.3,3,2,4,6,1,1,0,1,0,1,14,A
+51,2630,US,Iran,Flame_A,2009-06-01,2012-12-02,4.2,3,2,3,3,1,0,0,1,0,1,11,A
+52,2630,US,Iran,Twitter Hack,2009-12-18,2009-12-18,1.0,1,630,1,2,0,0,1,0,0,0,17,B
+53,2630,US,Iran,Iran network infiltration,2010-03-14,2010-03-14,3.0,2,2,3,3,1,0,0,0,0,0,11,A
+54,2630,US,Iran,Comodo Hack,2011-03-25,2011-03-27,3.0,1,630,2,1,0,0,1,0,0,1,13,B
+55,2630,US,Iran,Operation Newscaster,2011-04-15,2013-05-26,3.0,1,630,2,2,1,1,0,0,0,0,2,B
+56,2630,US,Iran,Duqu_A,2011-09-11,2011-12-01,3.0,3,2,3,3,1,0,0,1,0,0,14,A
+57,2630,US,Iran,Operation Ababil,2012-12-28,2013-01-02,2.0,1,630,1,2,0,0,1,0,0,0,9,B
+58,2630,US,Iran,Iranian Attacks against Universities US Pre17,2013-01-01,2017-12-01,3.0,1,630,3,4,1,0,0,0,0,0,17,B
+59,2630,US,Iran,Bowman Ave Dam,2013-08-28,2013-09-18,3.0,1,630,1,3,1,0,0,0,0,1,5,B
+60,2630,US,Iran,NMCI hack,2013-09-23,2013-09-25,3.0,3,630,2,1,1,0,0,0,0,0,11,B
+61,2630,US,Iran,Saffron Rose,2013-10-23,2014-03-15,3.0,1,630,2,1,0,0,0,0,0,1,6,B
+62,2630,US,Iran,Univeristy hacks,2013-12-20,2018-03-25,3.0,1,630,3,3,1,0,0,0,0,0,17,B
+63,2630,US,Iran,Las Vegas Sands Hack,2014-02-10,2014-02-12,4.1,1,630,1,2,1,0,0,0,0,0,2,B
+64,2630,US,Iran,Prince of Persia_A,2015-05-04,2016-04-30,3.0,2,630,3,3,1,0,0,0,0,1,13,B
+65,2630,US,Iran,ProjectSauron_C,2015-09-02,2016-08-09,3.0,3,2,3,3,1,0,0,0,0,0,11,A
+66,2630,US,Iran,State Dept phishing,2015-11-05,2015-11-24,3.0,2,630,2,2,1,0,0,0,0,0,11,B
+67,2630,US,Iran,OilRig A,2015-12-01,2017-02-15,3.0,1,630,3,3,1,0,0,0,0,1,13,B
+68,2630,US,Iran,OilRig B,2015-12-01,2017-02-15,3.0,2,630,3,3,1,0,0,0,0,1,11,B
+69,2630,US,Iran,Aviation Industry Hack,2016-06-01,2017-09-20,3.0,1,630,3,3,1,0,0,0,0,0,6,B
+70,2630,US,Iran,Iran ChunkyTuna Attacks,2017-01-01,2020-07-15,3.0,2,630,3,4,1,0,0,0,0,0,11,B
+71,2630,US,Iran,Iranian Attacks against Universities US 2018,2018-08-01,2018-08-24,4.4,1,630,2,3,1,0,0,0,0,0,17,B
+72,2630,US,Iran,Iran Sanctions Retribution,2018-10-01,2018-12-01,3.0,2,630,2,3,1,0,0,0,0,0,14,B
+73,2630,US,Iran,Iran Shipping Traffic Database,2019-06-20,2019-06-28,4.3,3,2,4,5,1,1,0,0,0,1,15,A
+74,2630,US,Iran,Drone Response,2019-06-23,2019-06-23,4.3,3,2,4,5,1,1,0,0,0,1,13,A
+75,2630,US,Iran,Iranian Attacks against Universities US 2019,2019-07-01,2019-08-31,4.4,1,630,3,3,1,0,0,0,0,0,17,B
+76,2630,US,Iran,Voter Data Attack,2020-02-01,2020-11-03,3.0,2,630,4,4,1,0,1,0,0,0,11,B
+77,2630,US,Iran,Christmas SMS Attack,2020-12-01,2020-12-31,3.0,1,630,2,3,1,0,0,0,0,0,13,B
+78,2652,US,Syria,Hama visit,2011-07-09,2011-07-09,1.0,2,652,1,2,1,0,1,0,0,0,11,B
+79,2710,US,China,Hainan Island Incident,2001-04-29,2001-05-01,1.0,2,710,1,2,1,0,1,0,0,0,11,B
+80,2710,US,China,Titan Rain,2003-09-01,2006-04-01,3.0,3,710,2,4,1,0,0,0,0,1,6,B
+81,2710,US,China,Cisco Raider,2006-02-28,2010-05-06,4.4,2,2,4,5,1,1,0,0,0,1,13,A
+82,2710,US,China,State Dept theft,2006-05-28,2006-07-07,3.0,2,710,2,2,1,0,0,0,0,0,11,B
+83,2710,US,China,Shady RAT_A,2006-08-01,2010-01-01,3.0,2,710,2,4,1,0,0,0,0,0,11,B
+84,2710,US,China,Fred Wolf espionage,2006-08-01,2006-08-01,3.0,3,710,2,2,1,0,0,0,0,0,11,B
+85,2710,US,China,Commerce disable,2006-10-01,2006-10-07,4.1,2,710,1,2,1,0,0,0,0,0,11,B
+86,2710,US,China,Naval War College disable,2006-12-01,2006-12-07,4.1,3,710,1,2,1,0,0,0,0,0,17,B
+87,2710,US,China,"750,000 American zombies",2007-03-01,2010-09-23,2.0,2,710,1,2,1,0,0,0,0,1,2,B
+88,2710,US,China,GhostNet_A,2007-05-27,2009-08-01,3.0,2,710,2,4,1,0,0,0,0,0,11,B
+89,2710,US,China,Commerce Sec hack,2007-12-01,2007-12-05,4.2,2,710,2,3,0,0,0,0,0,0,11,B
+90,2710,US,China,2008 Campaign hack,2008-08-01,2008-08-04,3.0,2,710,2,1,1,0,0,0,0,0,11,B
+91,2710,US,China,Hikit_A,2008-09-01,2014-10-27,3.0,2,710,2,4,1,0,0,0,0,1,13,B
+92,2710,US,China,Byzantine series,2008-10-30,2011-06-30,3.0,1,710,3,4,1,0,0,0,0,1,8,B
+93,2710,US,China,FAA hack,2009-02-04,2009-02-10,3.0,2,710,2,3,1,0,0,0,0,1,15,B
+94,2710,US,China,Seantor Nelson theft,2009-03-01,2009-03-01,3.0,2,710,2,2,0,0,0,0,0,0,11,B
+95,2710,US,China,Lockheed F-35 plans stolen,2009-03-29,2009-04-01,3.0,1,710,3,3,1,0,0,0,0,1,6,B
+96,2710,US,China,Aurora,2009-06-01,2010-01-01,3.0,1,710,3,3,1,0,0,0,0,0,13,B
+97,2710,US,China,Night Dragon,2009-11-01,2011-02-11,4.2,1,710,3,4,1,0,0,0,0,1,8,B
+98,2710,US,China,Commerce theft,2009-11-01,2009-11-05,4.4,2,710,2,3,1,0,0,0,0,0,11,B
+99,2710,US,China,Htran_A,2010-01-01,2010-02-01,4.4,2,710,2,3,1,0,0,1,0,0,0,B
+100,2710,US,China,Shotgiant,2010-03-10,2013-06-13,3.0,1,2,4,4,1,1,0,0,0,1,13,A
+101,2710,US,China,Dancing Panda,2010-04-01,2015-08-10,3.0,3,710,2,4,1,0,0,0,0,0,11,B
+102,2710,US,China,FDIC Hack,2010-10-01,2012-02-02,3.0,2,710,2,2,1,0,0,0,0,1,9,B
+103,2710,US,China,Intellectual Property Hack,2010-11-03,2015-06-15,3.0,1,710,3,3,1,0,0,0,0,0,4,B
+104,2710,US,China,Energy Dept hack,2011-02-01,2014-01-01,3.0,2,710,1,3,1,0,0,0,0,0,8,B
+105,2710,US,China,Penatgon Raid,2011-03-01,2011-03-10,4.4,3,710,3,3,1,0,0,0,0,0,11,B
+106,2710,US,China,Operation Beebus/APT 10,2011-04-12,2013-02-07,3.0,1,710,3,4,1,0,0,0,0,1,6,B
+107,2710,US,China,White House theft,2011-11-07,2011-11-08,4.4,2,710,1,3,1,0,0,0,0,0,11,B
+108,2710,US,China,Mofang,2012-02-04,2016-06-16,3.0,1,710,3,3,1,0,0,0,0,0,8,B
+109,2710,US,China,Penn State Engineering breach,2012-09-01,2015-05-15,3.0,2,710,2,3,1,0,0,0,0,0,17,B
+110,2710,US,China,Wen Jiabao Retaliation,2012-10-26,2012-12-31,3.0,1,710,1,2,1,0,1,0,0,0,17,B
+111,2710,US,China,Iron Tiger/APT 31,2013-01-15,2015-09-16,3.0,3,710,2,4,1,0,0,0,0,1,6,B
+112,2710,US,China,Black Coffee/APT 17,2013-04-01,2015-05-12,3.0,1,710,2,1,1,0,0,0,0,1,13,B
+113,2710,US,China,UConn Engineering Hack,2013-09-24,2015-03-09,3.0,2,710,2,3,1,0,0,0,0,0,17,B
+114,2710,US,China,CloudHopper,2014-01-01,2018-09-01,3.0,1,710,3,4,1,0,0,0,0,1,13,B
+115,2710,US,China,Operation SnowMan,2014-02-01,2014-02-12,3.0,3,710,2,1,1,0,0,0,0,0,11,B
+116,2710,US,China,Register.com breach,2014-03-01,2015-03-18,3.0,1,710,2,3,1,0,0,0,0,1,13,B
+117,2710,US,China,OPM Hack,2014-03-15,2015-03-17,3.0,2,710,3,4,1,1,0,0,0,0,11,B
+118,2710,US,China,Premera Blue Cross Breach,2014-05-05,2015-01-29,3.0,1,710,2,3,1,0,0,0,0,0,12,B
+119,2710,US,China,UCLA Health system breach,2014-09-01,2015-07-25,3.0,1,710,2,3,1,0,0,0,0,0,12,B
+120,2710,US,China,DHS employee hack,2014-11-06,2014-11-07,3.0,2,710,3,3,1,0,0,0,0,0,11,B
+121,2710,US,China,USPS breach,2014-11-08,2014-11-10,3.0,2,710,2,3,1,0,0,0,0,0,15,B
+122,2710,US,China,Anthem Breach,2014-12-10,2015-01-27,3.0,1,710,2,3,1,0,0,0,0,0,12,B
+123,2710,US,China,GitHub Hack,2015-03-26,2015-03-31,2.0,1,710,1,4,1,0,0,0,0,1,13,B
+124,2710,US,China,United Airlines breach,2015-05-25,2015-06-05,3.0,1,710,3,3,1,0,0,0,0,1,15,B
+125,2710,US,China,EvilNugget,2017-01-01,2019-04-30,3.0,1,710,3,3,1,0,0,0,0,0,12,B
+126,2710,US,China,Dispute Portal Exploit,2017-03-01,2017-10-30,3.0,1,710,3,4,1,0,0,0,0,0,9,B
+127,2710,US,China,Submarine University Hacks,2017-04-01,2019-04-05,3.0,1,710,3,3,1,0,0,0,0,1,17,B
+128,2710,US,China,Satelite and Telecom Company Hack,2017-06-19,2018-06-19,3.0,1,710,1,3,1,0,1,0,0,1,3,B
+129,2710,US,China,Navy Personnel Data Hack,2017-11-01,2018-09-01,3.0,3,710,3,4,1,0,0,0,0,1,11,B
+130,2710,US,China,Sea Dragon,2018-01-01,2018-03-01,3.0,3,710,3,4,1,0,0,0,0,1,11,B
+131,2710,US,China,China 2FA Bypass,2018-01-01,2019-12-19,3.0,1,710,3,4,1,0,0,0,0,1,3,B
+132,2710,US,China,Failed Exams- Lookback,2019-07-19,2019-07-25,3.0,1,710,1,3,1,0,0,0,0,1,8,B
+133,2710,US,China,Wicked Spider Telecom Hack,2019-09-15,2020-09-11,3.0,1,710,3,3,1,0,0,0,0,0,3,B
+134,2710,US,China,Chinese Moonlighting,2019-09-15,2020-09-11,3.0,1,710,1,3,1,0,0,0,1,1,3,B
+135,2710,US,China,Chinese Multiple Exploit,2020-01-20,2020-03-11,3.0,1,710,3,4,0,0,0,0,0,1,13,B
+136,2710,US,China,BioTech Firm Attacks,2020-01-27,2020-05-10,3.0,1,710,2,3,1,0,0,0,0,0,12,B
+137,2710,US,China,Cybersecurity Spoof,2020-03-01,2020-09-30,3.1,2,710,3,3,0,0,0,0,0,0,11,B
+138,2710,US,China,Posing Security,2020-03-01,2020-09-30,3.1,1,710,3,3,0,0,0,0,0,1,13,B
+139,2710,US,China,Exchange Hack Webshell,2021-01-05,2021-03-02,4.4,1,710,3,4,1,0,0,0,0,1,13,B
+140,2710,US,China,Arrow Eclipse,2007-05-27,2013-06-13,4.4,3,2,4,4,1,1,0,0,0,0,11,A
+141,2710,US,China,Boxing Rumble_A,2008-01-01,2010-07-19,2.0,3,2,4,4,1,1,0,0,0,0,11,A
+142,2710,US,China,NSA Fourth Party collection,2009-07-01,2013-06-13,3.0,3,2,4,4,1,1,0,0,0,0,11,A
+143,2731,US,N Korea,Fourth of July_A,2009-07-04,2009-07-07,2.0,2,731,1,2,1,0,0,0,0,0,2,B
+144,2731,US,N Korea,NK Stuxnet,2010-03-01,2010-04-30,4.3,3,2,4,5,0,0,0,0,0,1,14,A
+145,2731,US,N Korea,March DDoS 1,2011-03-01,2011-03-04,2.0,2,731,1,2,1,0,1,0,0,0,11,B
+146,2731,US,N Korea,December defacement,2011-12-07,2011-12-07,1.0,2,731,1,2,1,0,1,1,0,0,14,B
+147,2731,US,N Korea,Sony Hack,2014-11-24,2014-11-25,3.0,2,731,4,4,1,0,1,0,0,0,2,B
+148,2731,US,N Korea,US Left of Launch,2015-11-10,2017-04-24,4.3,3,2,4,6,1,0,0,0,0,1,13,A
+149,2731,US,N Korea,US power company hacks,2016-09-05,2016-12-06,3.0,1,731,1,4,1,0,0,0,0,1,8,B
+150,2731,US,N Korea,Fake Fundraiser,2017-04-01,2017-04-30,3.0,3,731,3,3,0,0,0,0,0,0,6,B
+151,2731,US,N Korea,WannaCry- US Critical Infrastructure,2017-05-12,2017-06-01,4.2,1,731,4,4,1,0,0,1,1,1,13,B
+152,2731,US,N Korea,KONNI,2017-07-04,2017-07-06,3.0,1,731,1,2,1,0,0,0,0,1,17,B
+153,2731,US,N Korea,Operation Sharpshooter .mil,2017-09-01,2018-12-01,3.0,3,731,3,4,1,0,0,0,0,1,11,B
+154,2731,US,N Korea,Operation Sharpshooter .gov,2017-09-01,2018-12-01,3.0,2,731,3,4,1,0,0,0,0,0,11,B
+155,2731,US,N Korea,Operation Sharpshooter .com,2017-09-01,2018-12-01,3.0,1,731,3,4,1,0,0,0,0,0,4,B
+156,2731,US,N Korea,Power Company Phishing,2017-09-22,2017-10-11,3.0,1,731,2,1,0,0,0,0,0,1,11,B
+157,2731,US,N Korea,DPRK Crypto-laundering,2017-12-01,2019-04-01,4.2,1,731,1,4,1,0,0,0,0,0,9,B
+158,2731,US,N Korea,Stolen Pencil,2018-05-01,2018-12-06,3.0,1,731,3,3,1,0,0,0,0,0,17,B
+159,2731,US,N Korea,Babyshark - US,2019-02-01,2019-09-01,3.0,1,731,3,3,0,0,0,0,0,0,17,B
+160,2731,US,N Korea,COVID disruption_DPRK,2020-05-01,2020-11-01,3.0,1,731,1,2,1,0,0,0,0,0,12,B
+161,2731,US,N Korea,COVID Phishing Campaign,2020-06-01,2020-06-22,3.0,1,731,2,3,0,0,0,0,0,0,12,B
+162,2731,US,N Korea,Boxing Rumble_B,2008-01-01,2010-07-19,2.0,2,2,4,2,1,1,0,0,0,0,3,A
+163,20365,Canada,Russia,Russian Info Swipe_B,2011-01-01,2014-07-01,3.0,1,365,2,3,1,0,0,0,0,0,8,B
+164,20365,Canada,Russia,CyberBerkut NATO Websites_B,2014-03-15,2014-03-27,2.0,3,365,1,2,1,0,1,0,0,0,11,B
+165,20365,Canada,Russia,WellMess/COVID vaccine data breaches_A,2020-04-01,2020-07-16,3.0,1,365,3,4,0,0,0,0,0,0,12,B
+166,200365,UK,Russia,Russian Info Swipe_C,2011-01-01,2014-07-01,3.0,1,365,2,4,1,0,0,0,0,0,6,B
+167,200365,UK,Russia,CyberBerkut NATO Websites_C,2014-03-15,2014-03-25,2.0,3,365,1,2,1,0,1,0,0,0,11,B
+168,200365,UK,Russia,White Bear Toolset,2016-02-01,2017-06-30,3.0,2,365,2,3,1,0,0,0,0,0,11,B
+169,200365,UK,Russia,Brexit election meddling,2016-04-23,2016-06-24,3.0,1,365,2,4,1,0,1,0,0,0,11,B
+170,200365,UK,Russia,BlogURL Attack,2017-07-01,2017-11-02,3.0,1,365,1,2,0,0,1,0,0,0,17,B
+171,200365,UK,Russia,Neptun,2018-01-01,2019-06-20,4.4,2,365,3,1,1,0,0,0,0,1,11,B
+172,200365,UK,Russia,ShellRunner,2018-01-01,2019-06-20,4.2,2,365,3,4,1,0,0,0,0,1,11,B
+173,200365,UK,Russia,Meterpreter,2018-01-01,2019-06-20,3.0,2,365,3,4,1,0,0,0,0,1,11,B
+174,200365,UK,Russia,Trade Minister Email Hack,2019-07-12,2019-10-21,3.0,2,365,1,4,1,0,1,0,0,0,11,B
+175,200365,UK,Russia,WellMess/COVID vaccine data breaches_B,2020-04-01,2020-07-16,3.0,1,365,3,4,0,0,0,0,0,0,12,B
+176,200710,UK,China,Discount Air Data,2020-01-01,2020-05-19,3.0,1,710,2,3,1,0,0,0,0,0,15,B
+177,200731,UK,N Korea,WannaCry- IK NHS,2017-05-12,2017-06-01,4.2,1,731,4,4,1,0,0,1,1,1,12,B
+178,200731,UK,N Korea,Babyshark-UK,2019-02-01,2019-09-01,3.0,1,731,3,3,0,0,0,0,0,0,17,B
+179,220365,France,Russia,TV5Monde recon,2015-01-23,2015-04-09,3.0,1,365,2,3,1,0,1,0,0,1,2,B
+180,220365,France,Russia,TV5Monde degrade,2015-04-07,2015-04-09,4.2,1,365,4,5,1,0,1,0,0,1,2,B
+181,220365,France,Russia,Macron campaign hack,2016-12-12,2017-05-07,3.0,1,365,2,3,1,0,1,0,0,0,17,B
+182,220731,France,N Korea,Babyshark-French Insitutions,2019-02-01,2019-09-01,3.0,1,731,3,3,0,0,0,0,0,1,17,B
+183,255365,Germany,Russia,German steel mill degrade_A,2014-02-03,2014-12-22,3.0,1,365,2,3,1,0,0,0,0,1,4,B
+184,255365,Germany,Russia,German steel mill degrade_B,2014-12-22,2014-12-24,4.2,1,365,4,5,1,0,0,0,0,1,4,B
+185,255365,Germany,Russia,Bundestag breach/Fancy Bear,2015-05-28,2015-06-18,3.0,2,365,2,3,1,0,0,0,0,0,11,B
+186,255365,Germany,Russia,Informationsverbund Infiltration,2017-12-01,2018-03-01,3.0,2,365,3,4,1,0,0,0,0,0,11,B
+187,255365,Germany,Russia,Deutsch Energy Defense,2018-06-01,2020-05-26,3.0,1,365,3,3,0,0,0,0,0,1,8,B
+188,290365,Poland,Russia,Sandworm_B,2009-01-01,2014-10-14,3.0,2,365,3,4,1,0,0,0,0,1,2,B
+189,290365,Poland,Russia,Operation Pawn Storm_A,2014-06-01,2014-06-30,3.0,2,365,2,3,1,0,0,0,0,0,11,B
+190,290365,Poland,Russia,CyberBerkut Polish Stock Exchange,2014-10-23,2014-10-24,1.0,1,365,1,2,1,0,1,0,0,0,11,B
+191,365366,Russia,Estonia,Defacement of govt websites,2007-04-27,2007-05-10,1.0,2,365,1,2,1,0,1,0,0,0,11,A
+192,365366,Russia,Estonia,Defacement of private websites,2007-04-27,2007-05-10,1.0,1,365,1,2,1,0,1,0,0,0,11,A
+193,365366,Russia,Estonia,DDoS of govt websites,2007-04-27,2007-05-10,2.0,2,365,4,2,1,0,0,0,0,0,11,A
+194,365366,Russia,Estonia,DDoS of private websites,2007-04-27,2007-05-10,2.0,1,365,4,2,1,0,0,0,0,0,11,A
+195,365368,Russia,Lithuania,Snake/Turla_A,2005-01-01,2014-05-08,3.0,2,365,2,4,1,0,0,0,0,0,11,A
+196,365368,Russia,Lithuania,Lithuanian Parliament_A,2008-06-28,2008-07-02,1.0,1,365,1,2,1,0,1,0,0,0,11,A
+197,365368,Russia,Lithuania,Lithuanian Parliament_B,2008-06-28,2008-07-02,1.0,2,365,1,2,1,0,1,0,0,0,11,A
+198,365368,Russia,Lithuania,Lithuanian Bank,2012-01-27,2012-01-28,2.0,1,365,1,2,1,0,0,0,0,0,9,A
+199,365368,Russia,Lithuania,Lithuania MOD Disinformation,2018-09-17,2019-04-10,3.0,3,365,1,3,1,0,1,0,0,0,11,A
+200,365368,Russia,Lithuania,Lithuania Health Center Emotet hack,2020-10-01,2020-12-30,3.0,2,365,2,3,1,0,1,0,0,0,12,A
+201,365369,Russia,Ukraine,Snake/Turla_B,2005-01-01,2014-05-08,3.0,2,365,2,4,1,0,0,0,0,0,11,A
+202,365369,Russia,Ukraine,Sandworm_C,2009-01-01,2014-10-14,3.0,2,365,3,2,1,0,0,0,0,1,8,A
+203,365369,Russia,Ukraine,Duke Series_B,2013-02-01,2015-09-17,3.0,2,365,3,2,1,0,0,0,0,0,11,A
+204,365369,Russia,Ukraine,CyberBerkut UKR Gov Site Hack,2014-01-01,2014-12-31,2.0,2,365,1,2,1,0,0,0,0,0,11,A
+205,365369,Russia,Ukraine,CyberBerkut Telecom disruption,2014-03-01,2014-03-15,2.0,1,365,4,2,1,0,0,0,0,1,3,A
+206,365369,Russia,Ukraine,CyberBerkut Ukraine Election Intrusion,2014-05-22,2014-05-26,2.0,2,365,1,2,1,0,1,0,0,0,11,A
+207,365369,Russia,Ukraine,Operation Pawn Storm_B,2014-06-01,2015-02-01,3.0,2,365,2,3,1,0,1,0,0,0,11,A
+208,365369,Russia,Ukraine,CyberBerkut UKR MOD DDoS,2014-10-01,2014-10-30,2.0,3,365,1,2,1,0,1,0,0,0,11,A
+209,365369,Russia,Ukraine,Fancy Bear (also APT 28 linked),2014-10-06,2016-07-15,3.0,3,365,4,4,1,0,0,0,0,0,11,A
+210,365369,Russia,Ukraine,CyberBerkut Billboard Hack,2014-11-20,2014-11-21,1.0,1,365,1,2,1,0,1,0,0,0,11,A
+211,365369,Russia,Ukraine,SSUCounteraction,2015-03-13,2015-03-15,2.0,3,369,1,2,1,0,0,0,0,0,11,B
+212,365369,Russia,Ukraine,Sandworm/BlackEnery DDoS,2015-12-24,2016-12-25,2.0,1,365,4,5,1,0,0,0,0,1,3,A
+213,365369,Russia,Ukraine,Sandworm/BlackEnery Sabotage,2015-12-24,2016-12-25,4.2,1,365,4,5,1,0,0,0,0,1,3,A
+214,365369,Russia,Ukraine,Petya_A,2016-03-01,2017-06-01,3.0,1,365,2,4,1,0,0,0,1,1,13,A
+215,365369,Russia,Ukraine,Petya_B,2016-03-01,2017-06-01,4.1,1,365,3,4,1,0,0,0,1,1,13,A
+216,365369,Russia,Ukraine,Operation BugDrop,2016-06-01,2017-02-15,3.0,1,365,3,4,1,0,0,0,0,0,17,A
+217,365369,Russia,Ukraine,TeleBots Bank Heist,2016-09-01,2016-12-15,3.0,1,365,2,3,1,0,0,0,1,1,9,A
+218,365369,Russia,Ukraine,Russian banking sector,2016-11-28,2016-12-02,2.0,1,369,4,2,0,0,0,0,0,1,9,B
+219,365369,Russia,Ukraine,Kiev Power outage_A,2016-12-17,2016-12-20,4.2,1,365,4,5,1,0,0,0,0,1,8,A
+220,365369,Russia,Ukraine,Kiev Power outage_B,2016-12-17,2016-12-20,4.2,1,365,4,5,1,0,0,0,0,1,8,A
+221,365369,Russia,Ukraine,NotPetya_A,2017-06-27,2018-07-01,4.3,1,365,4,5,1,0,0,0,1,1,9,A
+222,365369,Russia,Ukraine,Bad Rabbit (Bunny),2017-10-01,2017-10-24,4.0,1,365,4,5,1,0,0,0,0,1,15,A
+223,365369,Russia,Ukraine,Orthodox Clergy Attack,2017-10-16,2018-08-27,3.0,1,365,2,2,0,0,1,0,0,0,17,A
+224,365369,Russia,Ukraine,Ukranian biochemical research attack,2018-03-01,2018-06-19,3.0,1,365,3,3,1,0,0,0,0,1,1,A
+225,365369,Russia,Ukraine,VPNfilter,2018-07-13,2018-07-13,3.0,1,365,1,3,0,0,0,0,0,1,1,A
+226,365369,Russia,Ukraine,Maritime Pre-attacks,2018-10-25,2018-12-07,3.0,3,365,2,3,1,0,0,0,0,1,15,A
+227,365369,Russia,Ukraine,Ukrainian Judicial Authority,2018-12-03,2018-12-04,3.0,2,365,1,0,0,0,1,0,0,1,11,A
+228,365369,Russia,Ukraine,Mil and Gov VBA Attacks,2019-10-15,2019-12-07,3.0,2,365,2,3,1,0,0,0,0,0,11,A
+229,365369,Russia,Ukraine,Gas Holdings Hack,2019-11-01,2020-01-13,3.0,1,365,2,3,1,0,1,0,0,0,8,A
+230,365369,Russia,Ukraine,Ukraine pre-independence day attack,2020-08-19,2020-08-19,3.0,2,365,1,2,1,0,1,0,0,0,17,A
+231,365372,Russia,Georgia,Georgia GeoPol Attack,2007-01-01,2016-07-15,3.0,2,365,3,4,1,0,0,0,0,0,11,A
+232,365372,Russia,Georgia,Duke Series_C,2008-04-08,2015-09-17,3.0,2,365,3,3,1,0,0,0,0,0,11,A
+233,365372,Russia,Georgia,Before the gunfire,2008-08-04,2008-08-06,2.0,2,365,1,2,1,0,0,0,0,0,11,A
+234,365372,Russia,Georgia,Osinform,2008-08-04,2008-08-04,2.0,2,372,1,2,0,0,0,0,0,0,11,B
+235,365372,Russia,Georgia,VoiP/Telecom DDoS,2008-08-04,2008-08-08,2.0,1,365,4,2,1,0,0,0,0,1,3,A
+236,365372,Russia,Georgia,Russo-Georgia Cyber Actions,2008-08-05,2016-08-05,1.0,2,365,1,2,1,0,1,0,0,0,11,A
+237,365372,Russia,Georgia,Georbot,2011-03-01,2012-03-23,2.0,2,365,2,3,1,0,1,0,0,0,11,A
+238,365372,Russia,Georgia,Georgia MOD Attack,2014-09-01,2014-10-24,3.0,3,365,2,3,1,0,1,0,0,0,11,A
+239,365372,Russia,Georgia,October Disruptions,2019-10-28,2019-10-28,2.0,3,365,1,4,1,0,1,0,0,1,11,A
+240,365640,Russia,Turkey,Russian DDoS Banks,2015-11-25,2015-01-15,2.0,1,365,1,2,1,0,0,0,0,1,9,A
+241,365640,Russia,Turkey,Russian DDoS TUR Govt,2015-11-25,2015-01-15,2.0,2,365,1,2,1,0,0,0,0,0,11,A
+242,365640,Russia,Turkey,Turkish retaliation FSB,2016-01-01,2016-01-15,3.0,3,640,2,3,1,0,1,0,0,0,11,B
+243,365640,Russia,Turkey,Turkish retaliation banks,2016-01-01,2016-01-15,2.0,1,640,1,2,1,0,0,0,0,1,9,B
+244,365732,Russia,S Korea,Olympic Destroyer,2017-12-01,2018-02-10,2.0,1,365,1,2,1,0,1,0,0,0,11,A
+245,630640,Iran,Turkey,Rocket Kitten_A,2014-05-05,2015-09-06,3.0,1,630,3,3,1,0,0,0,0,0,17,A
+246,630640,Iran,Turkey,OilRig C,2015-12-01,2017-02-15,3.0,2,630,3,3,1,0,0,0,0,0,11,A
+247,630640,Iran,Turkey,Iran-Turkey Shipping and Telcom,2017-01-01,2017-12-31,3.0,1,630,2,4,1,0,0,0,0,1,3,A
+248,630640,Iran,Turkey,Iranian Attacks against Universities 2018 Turkey,2018-08-01,2018-08-24,4.4,1,630,2,3,1,0,0,0,0,0,17,A
+249,630640,Iran,Turkey,Iran-Turkey Shipping and Telcom II,2018-11-01,2018-11-30,3.0,2,630,2,4,1,0,0,0,0,0,13,A
+250,630640,Iran,Turkey,Loggerhead DNS Attack-Greece,2018-12-01,2019-01-30,4.0,3,630,3,4,1,0,0,0,0,1,11,A
+251,630640,Iran,Turkey,MuddyWater POWERSTATS,2019-04-01,2019-04-30,3.0,3,630,2,2,1,0,0,0,0,0,17,A
+252,630666,Iran,Israel,Electronic jihad,2000-09-01,2000-09-01,2.0,2,630,1,2,1,0,1,1,0,0,13,A
+253,630666,Iran,Israel,Cyber jihad,2001-08-01,2001-08-01,2.0,2,630,1,2,1,0,1,1,0,0,13,A
+254,630666,Iran,Israel,Anti-semitic response,2006-02-07,2006-02-07,1.0,2,666,1,2,1,0,1,0,0,0,17,B
+255,630666,Iran,Israel,Lebanese action propaganda,2006-10-27,2006-10-27,2.0,2,630,1,2,0,0,1,1,0,0,6,A
+256,630666,Iran,Israel,Stuxnet .5_B,2007-11-01,2010-06-01,4.3,3,666,3,4,1,0,0,1,0,1,14,B
+257,630666,Iran,Israel,Cast Lead Retaliation,2008-12-27,2008-12-27,2.0,2,630,1,2,0,0,0,1,0,0,13,A
+258,630666,Iran,Israel,Stuxnet_B,2009-06-01,2010-10-01,4.3,3,666,4,6,1,1,0,1,0,1,14,B
+259,630666,Iran,Israel,Flame_B,2009-06-01,2012-12-02,4.2,3,666,3,3,1,0,0,1,0,0,14,B
+260,630666,Iran,Israel,Nuclear Facilities Virus,2009-07-07,2010-01-01,4.2,3,666,3,2,1,0,0,0,0,1,14,B
+261,630666,Iran,Israel,Duqu_B,2011-09-11,2011-12-01,3.0,3,666,3,3,1,0,0,1,0,1,14,B
+262,630666,Iran,Israel,Israel Infrastructure Hack,2013-03-02,2013-06-08,4.2,2,630,4,5,0,0,0,0,0,0,15,A
+263,630666,Iran,Israel,Rocket Kitten_B,2014-05-05,2015-09-06,3.0,1,630,3,3,1,0,0,0,0,0,17,A
+264,630666,Iran,Israel,Duqu 2.0,2014-06-01,2015-06-30,3.0,2,666,3,3,1,0,0,0,0,1,14,B
+265,630666,Iran,Israel,Iranian multiple espionage,2014-07-01,2015-06-14,3.0,2,630,2,1,0,0,0,0,0,0,13,A
+266,630666,Iran,Israel,Prince of Persia_B,2015-05-04,2016-04-30,3.0,1,630,3,3,1,0,0,0,0,0,8,A
+267,630666,Iran,Israel,Iran/Hezbollah/Hamas,2015-05-05,2015-06-15,3.0,3,630,2,3,1,0,0,1,0,0,6,A
+268,630666,Iran,Israel,OilRig D,2015-12-01,2017-02-15,3.0,1,630,3,3,1,0,0,0,0,0,13,A
+269,630666,Iran,Israel,OilRig E,2015-12-01,2017-02-15,3.0,2,630,3,3,1,0,0,0,0,0,13,A
+270,630666,Iran,Israel,Electric Powder,2016-04-01,2017-02-01,3.0,1,630,4,2,1,0,1,0,0,0,8,A
+271,630666,Iran,Israel,Iran-Israel Shipping and Telcom,2017-01-01,2017-12-31,3.0,1,630,2,4,1,0,0,0,0,0,15,A
+272,630666,Iran,Israel,Failed Missle system hack,2017-02-01,2017-02-24,3.0,3,630,4,0,0,0,0,0,0,0,6,A
+273,630666,Iran,Israel,Operation Wilted Tulip-Israel,2017-03-01,2017-07-01,3.0,2,630,2,3,1,0,0,0,0,0,11,A
+274,630666,Iran,Israel,Iraian Word Processing Attack,2017-04-19,2017-04-24,3.0,1,630,3,3,0,0,0,0,0,0,6,A
+275,630666,Iran,Israel,PuppyRat,2017-07-27,2017-07-27,3.0,1,630,3,3,0,0,0,0,0,0,8,A
+276,630666,Iran,Israel,Iranian Attacks against Universities 2018 Israel,2018-08-01,2018-08-24,4.4,1,630,2,3,1,0,0,0,0,0,17,A
+277,630666,Iran,Israel,Holy Water Attack,2020-04-24,2020-07-01,4.2,1,630,1,4,0,0,0,0,0,1,16,A
+278,630666,Iran,Israel,Shahid Rajaee port hack,2020-05-09,2020-05-10,4.0,2,666,1,4,1,0,0,0,0,1,16,B
+279,630666,Iran,Israel,Charming Christmas,2020-07-01,2020-12-25,3.0,2,630,2,3,0,0,0,0,0,0,11,A
+280,630670,Iran,Saudi Arabia,Shamoon,2012-08-15,2012-08-16,4.1,2,630,4,6,1,0,0,0,0,1,8,A
+281,630670,Iran,Saudi Arabia,RasGas Attack,2012-08-20,2012-08-21,4.1,2,630,4,6,1,0,0,0,0,1,8,A
+282,630670,Iran,Saudi Arabia,Rocket Kitten_C,2014-05-05,2015-09-06,3.0,2,630,3,3,1,0,0,0,0,0,13,A
+283,630670,Iran,Saudi Arabia,Iranian multiple espionage,2014-07-01,2015-06-14,3.0,2,630,2,3,0,0,0,0,0,0,13,A
+284,630670,Iran,Saudi Arabia,Saffron Rose SA,2015-04-01,2015-06-24,3.0,2,630,2,4,1,0,1,0,0,0,13,A
+285,630670,Iran,Saudi Arabia,OilRig F,2015-12-01,2017-02-15,3.0,1,630,3,3,1,0,0,0,0,1,13,A
+286,630670,Iran,Saudi Arabia,Shamoon 2.0,2016-11-27,2017-01-17,4.1,2,630,4,5,1,0,0,0,0,1,8,A
+287,630670,Iran,Saudi Arabia,Tasnee Attack,2017-01-01,2018-03-01,4.2,1,630,4,4,0,0,0,0,0,1,1,A
+288,630670,Iran,Saudi Arabia,Iran-SA Shipping and Telecom,2018-01-01,2019-12-31,3.0,2,630,1,3,0,0,0,0,0,1,3,A
+289,630670,Iran,Saudi Arabia,Shamoon 3.0-Saipem,2018-11-01,2018-12-13,4.1,2,630,4,5,1,0,0,0,0,1,8,A
+290,630670,Iran,Saudi Arabia,Cybercon Deadwood attack,2019-06-01,2019-10-31,3.0,1,630,1,1,0,0,0,0,0,1,8,A
+291,630670,Iran,Saudi Arabia,Dustman Wipr Attack,2019-12-29,2020-01-06,4.1,2,630,4,5,1,0,0,0,0,1,8,A
+292,630692,Iran,Bahrain,Bahrian Electricity and Water Authority,2019-07-25,2019-07-25,3.0,1,630,1,4,1,0,0,0,0,1,16,A
+293,630692,Iran,Bahrain,Bahrian Ministry of Interior/National Security Agency,2019-08-05,2019-08-05,3.0,3,630,2,4,1,0,0,0,0,0,11,A
+294,630692,Iran,Bahrain,Bapco wiper,2019-12-29,2020-01-06,4.1,1,630,1,4,1,0,0,1,0,1,8,A
+295,640645,Turkey,Iraq,Turkish DNS Attack-Iraq,2018-12-01,2019-01-30,4.0,3,640,3,4,1,0,0,0,0,0,11,A
+296,640652,Turkey,Syria,Loggerhead DNS Attack-Syria,2018-12-01,2019-01-30,4.0,3,640,3,4,1,0,0,0,0,0,11,A
+297,652666,Syria,Israel,Operation Orchard 9/6/20079/7/2007,2007-09-06,2007-09-07,3.0,3,666,3,4,1,1,0,0,0,0,13,B
+298,660666,Lebanon,Israel,Gauss,2011-09-01,2012-08-08,4.2,1,666,3,3,1,0,0,1,0,0,13,B
+299,700770,Afghanistan,Pakistan,Stealth Mango,2018-04-01,2018-05-15,3.0,2,770,3,3,1,0,0,0,0,0,13,B
+300,710713,China,Taiwan,DPP hack,2001-03-01,2001-03-03,3.0,2,710,1,2,1,0,1,0,0,0,17,A
+301,710713,China,Taiwan,Prosecutor hack,2001-11-17,2001-11-18,3.0,2,710,1,2,1,0,1,0,0,0,11,A
+302,710713,China,Taiwan,GhostNet_B,2007-05-27,2009-08-01,3.0,2,710,2,4,1,0,0,0,0,0,11,A
+303,710713,China,Taiwan,Shady RAT_B,2007-09-01,2010-01-01,3.0,2,710,2,4,1,0,0,0,0,1,11,A
+304,710713,China,Taiwan,Hikit_B,2008-09-01,2014-10-27,3.0,2,710,2,4,1,0,0,0,0,1,11,A
+305,710713,China,Taiwan,TooHash,2013-09-01,2014-11-03,3.0,2,713,2,3,1,0,0,0,0,1,3,B
+306,710713,China,Taiwan,Election hack,2015-08-04,2016-02-01,3.0,2,710,1,2,1,0,0,0,0,0,17,A
+307,710713,China,Taiwan,Lotus Blossom_A,2015-10-01,2017-07-01,3.0,1,710,2,2,1,0,1,0,0,0,11,A
+308,710713,China,Taiwan,Sensitive Info Scrape A,2015-11-26,2016-12-10,3.0,2,710,3,3,1,0,0,0,0,0,11,A
+309,710713,China,Taiwan,EPS Awakens-Taiwan,2015-11-26,2016-12-10,3.0,2,710,2,3,1,0,1,0,0,0,11,A
+310,710713,China,Taiwan,Operation Soft Cell,2016-09-01,2018-01-01,3.0,1,710,2,3,1,0,0,0,1,1,13,A
+311,710713,China,Taiwan,Q4 Work Plan-Taiwan,2018-05-01,2020-05-01,3.0,3,710,3,4,1,0,0,0,0,0,11,A
+312,710713,China,Taiwan,Petrochemical Malware Atack,2020-05-04,2020-05-06,4.4,2,710,1,2,1,0,0,0,1,1,8,A
+313,710732,China,S Korea,BlockBuster Sequel China-South Korea,2017-04-01,2017-04-30,3.0,3,731,3,3,1,0,0,0,0,0,6,unknown
+314,710740,China,Japan,Htran_B,2001-01-01,2001-02-01,4.4,3,710,2,3,1,0,0,1,0,1,17,A
+315,710740,China,Japan,WWII Memorial,2005-01-06,2005-05-15,2.0,2,710,4,2,0,0,1,0,0,1,11,A
+316,710740,China,Japan,Hikit_C,2008-09-01,2014-10-27,3.0,2,710,2,4,1,0,0,0,0,1,11,A
+317,710740,China,Japan,Icefog hack,2011-09-01,2013-09-23,3.0,2,710,2,3,0,0,0,0,0,1,6,A
+318,710740,China,Japan,Parliament Hack,2011-10-25,2011-11-02,3.0,2,710,2,3,1,0,0,0,0,0,11,A
+319,710740,China,Japan,Senkaku Island Dispute,2012-09-14,2012-09-17,2.0,2,710,4,2,0,0,1,0,0,0,11,A
+320,710740,China,Japan,Blue Termite,2014-08-11,2015-08-06,3.0,2,710,1,3,1,0,0,0,0,1,9,A
+321,710740,China,Japan,Sensitive Info Scrape B,2015-11-26,2016-12-10,3.0,1,710,3,3,1,0,0,0,0,1,9,A
+322,710740,China,Japan,EPS Awakens-Japan,2015-11-26,2016-12-10,3.0,1,710,3,3,1,0,0,0,0,1,9,A
+323,710740,China,Japan,Operation Chessmaster,2017-01-01,2017-12-31,3.0,1,710,3,4,1,0,0,0,0,1,17,A
+324,710740,China,Japan,Japan-NK Intelligence hack,2017-09-01,2018-05-01,3.0,3,710,2,3,1,0,0,1,0,1,6,A
+325,710740,China,Japan,Cicada-private,2019-10-01,2020-10-01,4.2,1,710,3,4,1,0,0,0,0,1,17,A
+326,710740,China,Japan,Cicada-govt,2019-10-01,2020-10-01,4.2,2,710,3,4,1,1,0,0,0,1,11,A
+327,710750,China,India,GhostNet_C,2007-05-27,2009-08-01,3.0,2,710,2,3,1,0,0,0,0,1,11,A
+328,710750,China,India,Shady RAT_C,2007-07-01,2010-01-01,3.0,2,710,2,3,1,0,0,0,0,1,11,A
+329,710750,China,India,Territory attack_A,2009-02-17,2015-05-30,3.0,2,710,3,3,1,0,0,0,0,0,11,A
+330,710750,China,India,Prime Minister's office hacked and info stolen,2009-12-15,2009-12-15,3.0,2,710,2,3,1,0,0,0,0,0,11,A
+331,710750,China,India,Indian MoD hack,2010-04-02,2010-04-07,4.2,3,710,2,3,1,0,0,0,0,0,11,A
+332,710750,China,India,Mofang,2012-02-04,2016-06-16,3.0,1,710,3,3,1,0,0,0,0,1,8,A
+333,710750,China,India,Nidiran,2014-04-01,2016-06-01,3.0,3,710,3,3,1,0,0,0,0,1,13,A
+334,710750,China,India,Suckfly,2016-02-02,2016-06-13,3.0,3,710,3,3,0,0,0,0,0,1,13,A
+335,710750,China,India,Operation Sidecopy_A,2019-01-01,2020-09-30,3.0,1,770,2,4,0,0,0,1,0,1,11,unknown
+336,710750,China,India,India Banking System Attack Attempt,2020-06-16,2020-06-17,2.0,1,710,1,2,1,0,0,0,0,0,9,A
+337,710750,China,India,Q4 Work Plan-India,2020-07-02,2020-08-01,3.0,3,710,3,4,1,0,0,0,0,0,11,A
+338,710816,China,Vietnam,Shady RAT_D,2007-03-01,2010-01-01,3.0,2,710,2,3,1,0,0,1,0,1,11,A
+339,710816,China,Vietnam,Territory attack_B,2009-02-17,2015-05-30,3.0,2,710,3,3,1,0,0,0,0,0,11,A
+340,710816,China,Vietnam,Spratly Island dispute,2011-06-03,2011-06-06,4.2,2,710,1,3,1,0,1,1,0,0,11,A
+341,710816,China,Vietnam,Ocean Lotus/APT 32,2012-04-01,2014-05-01,4.3,2,816,4,4,1,0,0,0,0,1,11,B
+342,710816,China,Vietnam,South China Sea #1,2013-09-01,2014-12-01,3.0,2,710,2,3,1,0,0,0,0,1,11,A
+343,710816,China,Vietnam,Lotus Blossom_B,2015-10-01,2017-07-01,3.0,1,710,2,2,1,0,1,0,0,0,11,A
+344,710816,China,Vietnam,South China Sea #2,2018-08-01,2018-09-04,3.0,2,710,2,3,1,0,0,0,0,1,11,A
+345,710816,China,Vietnam,Vietnam target Chinese Gov't Covid Response,2020-01-06,2020-04-22,3.0,2,816,2,3,1,0,0,0,0,0,12,B
+346,710816,China,Vietnam,Q4 Work Plan-Vietnam,2020-03-01,2020-05-01,3.0,3,710,3,4,1,0,0,0,0,0,11,A
+347,710816,China,Vietnam,Paracel Islands attack (Pirate Panda Vietnamese Phishing Attack) (keyboy),2020-04-20,2020-04-30,3.0,2,710,2,4,1,0,0,0,0,0,11,A
+348,710830,China,Singapore,Mindef hack,2017-02-01,2017-02-28,4.2,3,710,3,3,1,0,0,0,0,0,6,A
+349,710840,China,Philippines,Territory attack_C,2009-02-17,2015-05-30,3.0,2,710,3,3,1,0,0,0,0,0,11,A
+350,710840,China,Philippines,Hellsing disrutions,2009-02-17,2015-05-30,3.0,2,710,1,4,1,0,0,0,0,0,17,A
+351,710840,China,Philippines,Philippines hack,2009-03-28,2009-03-30,3.0,2,710,2,3,1,0,0,0,0,0,11,A
+352,710840,China,Philippines,Lotus Blossom_C,2015-10-01,2017-07-01,3.0,1,710,2,2,1,0,1,0,0,0,11,A
+353,710840,China,Philippines,Philippines DOJ attacks,2015-10-22,2016-03-31,3.0,2,710,1,3,1,0,0,0,0,0,11,A
+354,710840,China,Philippines,SCS DDoS Spratly #1,2016-07-01,2016-07-21,2.0,3,710,1,2,1,0,0,0,0,0,11,A
+355,710840,China,Philippines,SCS DDoS #2,2018-03-01,2018-03-08,2.0,3,710,1,2,1,0,0,0,0,0,11,A
+356,710840,China,Philippines,Q4 Work Plan-Philippines,2018-05-01,2020-05-01,3.0,3,710,3,4,1,0,0,0,0,0,11,A
+357,710900,China,Australia,2018 ANU Network Breach,2018-03-01,2018-07-06,3.0,2,710,3,3,1,0,0,0,0,0,17,A
+358,710900,China,Australia,AUS Government,2019-02-07,2020-06-01,3.0,2,710,2,3,1,0,0,0,0,0,11,A
+359,710900,China,Australia,2019 ANU Network Breach,2019-06-04,2019-06-04,3.0,2,710,3,3,1,0,0,0,0,0,17,A
+360,731732,N Korea,S Korea,Third Army Command breach,2007-03-05,2008-09-02,4.2,3,731,3,1,1,0,0,0,0,1,1,A
+361,731732,N Korea,S Korea,Dark Hotel_A,2008-01-01,2014-11-09,4.2,2,732,2,4,1,0,0,0,0,1,11,B
+362,731732,N Korea,S Korea,Fourth of July_B,2009-07-04,2009-07-07,2.0,2,731,1,2,1,0,1,0,0,0,9,A
+363,731732,N Korea,S Korea,Government shut down,2009-07-06,2009-07-09,4.2,2,731,4,2,1,0,0,0,0,0,11,A
+364,731732,N Korea,S Korea,Blue House attack,2010-07-07,2010-07-08,2.0,1,731,1,2,1,0,1,0,0,0,11,A
+365,731732,N Korea,S Korea,Anti-Kim,2011-01-04,2011-01-10,1.0,2,732,1,2,1,0,1,0,0,0,11,B
+366,731732,N Korea,S Korea,NK retaliation,2011-01-04,2011-01-10,1.0,2,731,1,2,1,0,1,0,0,0,11,A
+367,731732,N Korea,S Korea,March DDoS 2,2011-03-07,2011-03-08,2.0,1,731,1,2,1,0,0,0,0,0,11,A
+368,731732,N Korea,S Korea,Bank shut down,2011-04-03,2011-04-03,4.2,1,731,4,2,1,0,0,0,0,1,9,A
+369,731732,N Korea,S Korea,June DDoS,2011-06-07,2011-06-07,2.0,1,731,1,2,1,0,0,0,0,1,9,A
+370,731732,N Korea,S Korea,December defacement,2011-12-07,2011-12-07,1.0,2,731,1,2,1,0,1,1,0,0,2,A
+371,731732,N Korea,S Korea,Telecom shut down,2011-12-20,2011-12-20,3.0,1,731,1,2,1,0,0,0,0,0,2,A
+372,731732,N Korea,S Korea,Dark Seoul,2013-01-26,2013-03-20,3.0,1,731,2,3,1,0,0,0,0,1,9,A
+373,731732,N Korea,S Korea,Operation Troy,2013-03-20,2013-03-20,4.1,1,731,4,4,1,0,0,0,0,0,9,A
+374,731732,N Korea,S Korea,OpTroy Defense Contractor breach,2013-04-04,2016-02-15,4.2,3,731,3,4,1,0,0,0,0,0,9,A
+375,731732,N Korea,S Korea,OnionDog,2013-10-20,2016-03-09,3.0,1,731,3,3,1,0,0,0,0,0,8,A
+376,731732,N Korea,S Korea,OD disrupt,2013-10-20,2016-03-09,2.0,1,731,1,4,1,0,1,0,0,0,15,A
+377,731732,N Korea,S Korea,Seoul subway hack,2014-07-07,2015-10-05,3.0,1,731,3,3,1,0,0,0,0,0,15,A
+378,731732,N Korea,S Korea,South Korea nuclear facility hack,2014-12-09,2014-12-12,3.0,1,731,3,2,1,0,0,0,0,0,14,A
+379,731732,N Korea,S Korea,SK govt network breach,2015-10-03,2015-10-20,3.0,2,731,2,3,1,0,0,0,0,0,11,A
+380,731732,N Korea,S Korea,SK diplomat hack,2016-05-01,2016-08-01,3.0,2,731,2,3,1,0,0,0,0,0,11,A
+381,731732,N Korea,S Korea,South Korea diplomat hack,2016-05-01,2016-08-01,3.0,2,731,2,3,1,0,0,0,0,0,11,A
+382,731732,N Korea,S Korea,Anderial,2016-09-01,2016-09-30,3.0,3,731,3,3,1,0,0,0,0,0,11,A
+383,731732,N Korea,S Korea,SK MoD data theft,2016-09-05,2016-12-06,3.0,3,731,3,4,1,0,0,0,0,0,11,A
+384,731732,N Korea,S Korea,South Korea MoD data theft,2016-09-05,2016-12-06,3.0,3,731,3,4,1,0,0,0,0,0,11,A
+385,731732,N Korea,S Korea,Bithumb_A,2017-02-01,2017-02-28,4.2,1,731,1,4,1,0,0,0,0,0,9,A
+386,731732,N Korea,S Korea,BitHumb Crypto Heist #1,2017-02-01,2017-02-01,3.0,1,731,1,4,1,0,0,0,1,0,9,A
+387,731732,N Korea,S Korea,BlockBuster Sequel DPRK- S Korea,2017-04-01,2017-04-30,3.0,3,731,3,3,1,0,0,0,0,0,6,A
+388,731732,N Korea,S Korea,BitHumb Crypto Heist #2,2017-06-29,2017-06-29,3.0,1,731,1,4,1,0,0,0,0,0,9,A
+389,731732,N Korea,S Korea,Bithumb_B,2017-07-01,2017-07-31,4.2,1,731,1,4,1,0,0,0,0,0,9,A
+390,731732,N Korea,S Korea,Sejong Institute Hack,2018-05-01,2018-05-30,3.0,1,731,2,2,1,0,0,0,0,0,17,A
+391,731732,N Korea,S Korea,Bithumb_C,2018-06-01,2018-06-30,4.2,1,731,1,4,1,0,0,0,0,0,9,A
+392,731732,N Korea,S Korea,BitHumb Crypto Heist #3,2018-06-19,2018-06-19,3.0,1,731,1,4,1,0,0,0,0,0,9,A
+393,731732,N Korea,S Korea,Trump-Un Summit phishing,2019-02-20,2019-02-26,3.0,2,731,2,2,1,0,0,0,0,0,11,A
+394,731732,N Korea,S Korea,Bithumb_D,2019-03-01,2019-03-31,4.2,1,731,1,4,1,0,0,0,0,0,9,A
+395,731732,N Korea,S Korea,BitHumb Crypto Heist #4,2019-03-29,2019-08-30,3.0,1,731,1,4,1,0,0,0,0,0,9,A
+396,731732,N Korea,S Korea,South Korean Supply Chains,2019-11-28,2020-11-18,3.0,1,731,3,3,1,0,0,0,0,1,9,A
+397,731732,N Korea,S Korea,Lazarus Group COVID-19 Phising Campaign  - Skorea,2020-06-01,2020-06-22,3.0,1,731,2,3,0,0,0,0,0,0,12,A
+398,731740,N Korea,Japan,Fourth of July_C,2009-07-04,2009-07-07,2.0,2,731,1,2,1,0,0,0,0,0,11,A
+399,731740,N Korea,Japan,Lazarus Group COVID-19 Phising Campaign  - Japan,2020-06-01,2020-06-22,3.0,1,731,2,3,0,0,0,0,0,0,12,A
+400,732740,S Korea,Japan,Textbook hack,2001-04-01,2001-04-01,2.0,2,732,1,2,1,0,1,0,0,0,11,A
+401,732740,S Korea,Japan,South Korea Patriotic,2004-01-07,2004-01-14,2.0,1,732,1,2,1,0,1,0,0,0,11,A
+402,732740,S Korea,Japan,Japan Patriotic,2004-01-07,2004-01-14,2.0,2,740,1,2,1,0,1,0,0,0,2,B
+403,732740,S Korea,Japan,Island Dispute,2005-03-20,2005-03-20,2.0,2,740,1,2,1,0,1,0,0,0,11,B
+404,732740,S Korea,Japan,Dark Hotel_B,2008-01-01,2014-11-09,3.0,2,732,2,4,1,0,0,0,0,1,12,A
+405,732740,S Korea,Japan,SK hack,2010-03-01,2010-03-01,2.0,2,732,1,2,1,0,1,0,0,0,11,A
+406,732740,S Korea,Japan,Japan retaliation,2010-03-01,2010-03-01,2.0,2,740,1,2,1,0,1,0,0,0,11,B
+407,732740,S Korea,Japan,Earthquake hack,2011-03-11,2011-03-14,3.0,2,732,2,3,1,0,0,1,0,0,11,A
+408,750770,India,Pakistan,October 2001 defacements,2001-10-22,2001-10-24,1.0,2,770,1,2,1,0,1,0,0,0,11,B
+409,750770,India,Pakistan,Worm infiltates Pakistan govt,2003-03-01,2003-03-13,4.3,2,750,1,2,1,0,1,0,0,0,11,A
+410,750770,India,Pakistan,July 2003 defacements,2003-07-12,2003-07-13,1.0,2,750,1,2,1,0,1,0,0,1,15,A
+411,750770,India,Pakistan,November 2008 defacements_A,2008-11-15,2008-11-27,1.0,2,750,1,2,1,0,1,0,0,0,11,A
+412,750770,India,Pakistan,November 2008 defacements_B,2008-11-15,2008-11-27,1.0,2,770,1,2,1,0,1,0,0,0,11,B
+413,750770,India,Pakistan,Transportation defacements,2008-12-24,2008-12-25,1.0,2,770,1,2,1,0,1,0,0,0,11,B
+414,750770,India,Pakistan,September 2010 defacements 1,2010-09-02,2010-09-12,1.0,2,770,1,2,1,0,1,0,0,0,11,B
+415,750770,India,Pakistan,September 2010 defacements 2,2010-09-02,2010-09-12,1.0,2,750,1,2,1,0,1,0,0,0,11,A
+416,750770,India,Pakistan,PCA defacements,2010-12-01,2010-12-03,1.0,2,770,1,2,1,0,1,0,0,0,11,B
+417,750770,India,Pakistan,PCA retaliation,2010-12-01,2010-12-03,1.0,2,750,1,2,1,0,1,0,0,0,11,A
+418,750770,India,Pakistan,ICID defacement,2011-10-01,2011-10-01,1.0,2,770,1,2,1,0,1,0,0,0,11,B
+419,750770,India,Pakistan,2016 Crimson RAT,2012-06-01,2016-02-11,3.0,3,770,3,3,1,0,0,0,0,0,11,B
+420,750770,India,Pakistan,Tranchulas incident,2013-02-01,2013-07-02,4.2,3,770,2,3,1,0,0,0,0,1,11,B
+421,750770,India,Pakistan,Telenor Pakistan incident,2013-03-17,2013-03-17,4.2,1,750,2,3,1,0,0,0,0,0,3,A
+422,750770,India,Pakistan,Seedoor phishing,2013-12-15,2016-03-17,3.0,3,770,3,3,1,0,0,0,0,0,11,B
+423,750770,India,Pakistan,Press Club of India hack,2014-10-08,2014-10-10,1.0,1,770,1,2,1,0,1,0,0,0,2,B
+424,750770,India,Pakistan,Pakistan People's Party hack,2014-10-09,2014-10-10,1.0,1,750,1,2,1,0,1,0,0,0,11,A
+425,750770,India,Pakistan,Financial Center DDoS,2015-07-05,2015-07-07,2.0,1,770,1,2,1,0,1,0,1,0,9,B
+426,750770,India,Pakistan,Indian Revenue Service hack,2016-03-05,2016-03-08,3.0,2,770,1,2,1,0,1,0,0,0,11,B
+427,750770,India,Pakistan,Indian Army phishing campaign,2016-10-06,2016-10-18,3.0,3,770,1,3,1,0,1,0,0,0,11,B
+428,750770,India,Pakistan,NSG defacement_A,2016-12-31,2017-01-02,1.0,3,770,1,2,1,0,1,0,0,0,11,B
+429,750770,India,Pakistan,NSG defacement_B,2016-12-31,2017-01-02,1.0,3,770,1,2,1,0,1,0,0,0,11,B
+430,750770,India,Pakistan,Operation Sidecopy_B,2019-01-01,2020-09-30,3.0,2,770,2,4,0,0,0,1,0,1,11,B
+431,750770,India,Pakistan,Pulwama reaction,2019-02-14,2019-02-14,3.0,3,770,1,4,1,0,0,1,0,0,11,B
+432,750770,India,Pakistan,COVID Crimson RAT,2020-03-16,2020-04-09,3.0,1,770,2,3,1,0,0,0,0,1,3,B
+433,750770,India,Pakistan,SUNBIRD,2020-08-09,2020-08-10,3.0,3,750,2,3,0,0,0,0,0,0,11,A

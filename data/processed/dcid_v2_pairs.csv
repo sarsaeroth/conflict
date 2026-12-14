@@ -1,0 +1,394 @@
+dyad,state_a,state_b,id_t,id_t1,name_t,name_t1,start_t,start_t1,days_between,method_t,method_t1,severity_t,severity_t1,initiator_side_t,initiator_side_t1,target_type_t,target_type_t1,objective_t,objective_t1,severity_delta,initiator_changed,initiator_change_known,dynamic_strict,dynamic_band1
+2365,US,Russia,1,2.0,Regin malware campaign,QWERTY keystroke log,2008-02-01,2008-02-01,0.0,3.0,4.4,4,4.0,A,A,2,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,2,3.0,QWERTY keystroke log,Duke Series_A,2008-02-01,2008-04-08,67.0,4.4,4.2,4,4.0,A,B,2,2.0,2,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+2365,US,Russia,3,4.0,Duke Series_A,US govt employee in Georgia hacked,2008-04-08,2008-08-06,120.0,4.2,4.2,4,3.0,B,B,2,2.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,4,5.0,US govt employee in Georgia hacked,Agent.bz/CENTCOM,2008-08-06,2008-10-01,56.0,4.2,3.0,3,4.0,B,B,2,3.0,1,3.0,1.0,False,True,escalation,tit_for_tat
+2365,US,Russia,5,6.0,Agent.bz/CENTCOM,Buckshot Yankee,2008-10-01,2008-11-26,56.0,3.0,4.2,4,4.0,B,A,3,2.0,3,4.0,0.0,True,True,tit_for_tat,tit_for_tat
+2365,US,Russia,6,7.0,Buckshot Yankee,Sandworm_A,2008-11-26,2009-01-01,36.0,4.2,3.0,4,4.0,A,B,2,2.0,4,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+2365,US,Russia,7,8.0,Sandworm_A,"Power grid hacked, traced to Russia",2009-01-01,2009-08-24,235.0,3.0,4.2,4,1.0,B,B,2,1.0,3,4.0,-3.0,False,True,de_escalation,de_escalation
+2365,US,Russia,8,9.0,"Power grid hacked, traced to Russia",Russian Info Swipe_A,2009-08-24,2011-01-01,495.0,4.2,3.0,1,3.0,B,B,1,1.0,4,2.0,2.0,False,True,escalation,escalation
+2365,US,Russia,9,10.0,Russian Info Swipe_A,Yahoo breach 2,2011-01-01,2013-08-01,943.0,3.0,3.0,3,3.0,B,B,1,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,10,11.0,Yahoo breach 2,Operation Pawn Storm/World Doping Agency,2013-08-01,2013-09-30,60.0,3.0,3.0,3,4.0,B,B,1,2.0,3,2.0,1.0,False,True,escalation,tit_for_tat
+2365,US,Russia,11,12.0,Operation Pawn Storm/World Doping Agency,CyberBerkut NATO Websites_A,2013-09-30,2014-03-15,166.0,3.0,2.0,4,2.0,B,B,2,3.0,2,1.0,-2.0,False,True,de_escalation,de_escalation
+2365,US,Russia,12,13.0,CyberBerkut NATO Websites_A,Operation Pawn Storm: military networks (fake OWA),2014-03-15,2014-06-02,79.0,2.0,3.0,2,4.0,B,B,3,3.0,1,2.0,2.0,False,True,escalation,escalation
+2365,US,Russia,13,14.0,Operation Pawn Storm: military networks (fake OWA),"Operation Pawn Storm: Nuclear power plants, newspapers",2014-06-02,2014-06-03,1.0,3.0,3.0,4,4.0,B,B,3,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,14,15.0,"Operation Pawn Storm: Nuclear power plants, newspapers",US Banks hacked,2014-06-03,2014-06-04,1.0,3.0,3.0,4,3.0,B,B,1,1.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,15,16.0,US Banks hacked,White House hack,2014-06-04,2014-10-26,144.0,3.0,3.0,3,3.0,B,B,1,2.0,1,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,16,17.0,White House hack,State Dept hack,2014-10-26,2014-11-15,20.0,3.0,3.0,3,3.0,B,B,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,17,18.0,State Dept hack,Yahoo breach 1,2014-11-15,2014-11-22,7.0,3.0,3.0,3,3.0,B,B,2,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,18,19.0,Yahoo breach 1,DoD breach,2014-11-22,2015-03-01,99.0,3.0,3.0,3,3.0,B,B,1,3.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,19,20.0,DoD breach,2016 Presidential Election/Russia_1,2015-03-01,2015-06-15,106.0,3.0,3.0,3,4.0,B,B,3,1.0,3,2.0,1.0,False,True,escalation,tit_for_tat
+2365,US,Russia,20,21.0,2016 Presidential Election/Russia_1,JCS network breach,2015-06-15,2015-06-26,11.0,3.0,3.0,4,3.0,B,B,1,3.0,2,3.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,21,22.0,JCS network breach,ProjectSauron_A,2015-06-26,2015-09-02,68.0,3.0,3.0,3,3.0,B,A,3,1.0,3,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+2365,US,Russia,22,23.0,ProjectSauron_A,ProjectSauron_B,2015-09-02,2015-09-02,0.0,3.0,3.0,3,3.0,A,A,1,3.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,23,24.0,ProjectSauron_B,2016 Presidential Election/Russia_2,2015-09-02,2016-04-03,214.0,3.0,3.0,3,4.0,A,B,3,1.0,3,2.0,1.0,True,True,escalation,tit_for_tat
+2365,US,Russia,24,25.0,2016 Presidential Election/Russia_2,World Doping Agency Hacks,2016-04-03,2016-09-16,166.0,3.0,3.0,4,3.0,B,B,1,1.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,25,26.0,World Doping Agency Hacks,PowerDuke/APT29,2016-09-16,2016-11-08,53.0,3.0,3.0,3,2.0,B,B,1,1.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,26,27.0,PowerDuke/APT29,Think Tank Hack,2016-11-08,2016-11-08,0.0,3.0,3.0,2,2.0,B,B,1,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,27,28.0,Think Tank Hack,Attack on DoD Officals,2016-11-08,2017-03-01,113.0,3.0,3.0,2,2.0,B,B,1,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,28,29.0,Attack on DoD Officals,Wolf Creek Phishing,2017-03-01,2017-05-01,61.0,3.0,3.0,2,5.0,B,B,1,1.0,2,4.0,3.0,False,True,escalation,escalation
+2365,US,Russia,29,30.0,Wolf Creek Phishing,NotPetya_B,2017-05-01,2017-06-01,31.0,3.0,4.3,5,4.0,B,B,1,2.0,4,4.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,30,31.0,NotPetya_B,US Senator Hacking Attempt,2017-06-01,2017-08-01,61.0,4.3,3.0,4,1.0,B,B,2,2.0,4,2.0,-3.0,False,True,de_escalation,de_escalation
+2365,US,Russia,31,32.0,US Senator Hacking Attempt,Neptun (PHI),2017-08-01,2018-01-01,153.0,3.0,4.4,1,1.0,B,B,2,2.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,32,33.0,Neptun (PHI),ShellRunner (PHIII),2018-01-01,2018-01-01,0.0,4.4,4.2,1,4.0,B,B,2,2.0,3,3.0,3.0,False,True,escalation,escalation
+2365,US,Russia,33,34.0,ShellRunner (PHIII),Meterpreter (PHII),2018-01-01,2018-01-01,0.0,4.2,3.0,4,4.0,B,B,2,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,34,35.0,Meterpreter (PHII),Senate Domain Attack,2018-01-01,2018-08-15,226.0,3.0,3.0,4,2.0,B,B,2,2.0,3,2.0,-2.0,False,True,de_escalation,de_escalation
+2365,US,Russia,35,36.0,Senate Domain Attack,Senate Domain Attack-Think Tanks,2018-08-15,2018-08-15,0.0,3.0,3.0,2,2.0,B,B,2,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,36,37.0,Senate Domain Attack-Think Tanks,Grid warning,2018-08-15,2018-09-01,17.0,3.0,3.0,2,5.0,B,A,1,2.0,2,1.0,3.0,True,True,escalation,escalation
+2365,US,Russia,37,38.0,Grid warning,IRA wiper,2018-09-01,2018-11-01,61.0,3.0,4.1,5,4.0,A,A,2,2.0,1,4.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,38,39.0,IRA wiper,DoS Impersonation Hack,2018-11-01,2018-11-01,0.0,4.1,3.0,4,4.0,A,B,2,2.0,4,2.0,0.0,True,True,tit_for_tat,tit_for_tat
+2365,US,Russia,39,40.0,DoS Impersonation Hack,2018 DNC Attack,2018-11-01,2018-11-14,13.0,3.0,3.0,4,2.0,B,B,2,1.0,2,2.0,-2.0,False,True,de_escalation,de_escalation
+2365,US,Russia,40,41.0,2018 DNC Attack,CSIS Domain Clone,2018-11-14,2019-01-31,78.0,3.0,3.0,2,1.0,B,B,1,1.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2365,US,Russia,41,42.0,CSIS Domain Clone,Exim Transfer Agent Exploit,2019-01-31,2019-08-01,182.0,3.0,4.3,1,3.0,B,B,1,1.0,2,3.0,2.0,False,True,escalation,escalation
+2365,US,Russia,42,43.0,Exim Transfer Agent Exploit,SUNBURST,2019-08-01,2019-09-04,34.0,4.3,4.3,3,4.0,B,B,1,1.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+2365,US,Russia,43,44.0,SUNBURST,ZeroLogon Aviation Attacks,2019-09-04,2020-02-01,150.0,4.3,3.0,4,4.0,B,B,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,44,45.0,ZeroLogon Aviation Attacks,ZeroLogon SLTT Attacks,2020-02-01,2020-02-01,0.0,3.0,3.0,4,4.0,B,B,1,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,45,46.0,ZeroLogon SLTT Attacks,WellMess COVID Attacks,2020-02-01,2020-04-01,60.0,3.0,3.0,4,4.0,B,B,2,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2365,US,Russia,46,47.0,WellMess COVID Attacks,COVID disruption_Russia,2020-04-01,2020-05-01,30.0,3.0,3.0,4,2.0,B,B,1,1.0,3,1.0,-2.0,False,True,de_escalation,de_escalation
+2630,US,Iran,48,49.0,Stuxnet .5_A,Snowglobe,2007-11-01,2008-04-02,153.0,4.3,3.0,3,4.0,A,A,3,2.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+2630,US,Iran,49,50.0,Snowglobe,Stuxnet_A,2008-04-02,2009-06-01,425.0,3.0,4.3,4,6.0,A,A,2,3.0,3,4.0,2.0,False,True,escalation,escalation
+2630,US,Iran,50,51.0,Stuxnet_A,Flame_A,2009-06-01,2009-06-01,0.0,4.3,4.2,6,3.0,A,A,3,3.0,4,3.0,-3.0,False,True,de_escalation,de_escalation
+2630,US,Iran,51,52.0,Flame_A,Twitter Hack,2009-06-01,2009-12-18,200.0,4.2,1.0,3,2.0,A,B,3,1.0,3,1.0,-1.0,True,True,de_escalation,tit_for_tat
+2630,US,Iran,52,53.0,Twitter Hack,Iran network infiltration,2009-12-18,2010-03-14,86.0,1.0,3.0,2,3.0,B,A,1,2.0,1,3.0,1.0,True,True,escalation,tit_for_tat
+2630,US,Iran,53,54.0,Iran network infiltration,Comodo Hack,2010-03-14,2011-03-25,376.0,3.0,3.0,3,1.0,A,B,2,1.0,3,2.0,-2.0,True,True,de_escalation,de_escalation
+2630,US,Iran,54,55.0,Comodo Hack,Operation Newscaster,2011-03-25,2011-04-15,21.0,3.0,3.0,1,2.0,B,B,1,1.0,2,2.0,1.0,False,True,escalation,tit_for_tat
+2630,US,Iran,55,56.0,Operation Newscaster,Duqu_A,2011-04-15,2011-09-11,149.0,3.0,3.0,2,3.0,B,A,1,3.0,2,3.0,1.0,True,True,escalation,tit_for_tat
+2630,US,Iran,56,57.0,Duqu_A,Operation Ababil,2011-09-11,2012-12-28,474.0,3.0,2.0,3,2.0,A,B,3,1.0,3,1.0,-1.0,True,True,de_escalation,tit_for_tat
+2630,US,Iran,57,58.0,Operation Ababil,Iranian Attacks against Universities US Pre17,2012-12-28,2013-01-01,4.0,2.0,3.0,2,4.0,B,B,1,1.0,1,3.0,2.0,False,True,escalation,escalation
+2630,US,Iran,58,59.0,Iranian Attacks against Universities US Pre17,Bowman Ave Dam,2013-01-01,2013-08-28,239.0,3.0,3.0,4,3.0,B,B,1,1.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2630,US,Iran,59,60.0,Bowman Ave Dam,NMCI hack,2013-08-28,2013-09-23,26.0,3.0,3.0,3,1.0,B,B,1,3.0,1,2.0,-2.0,False,True,de_escalation,de_escalation
+2630,US,Iran,60,61.0,NMCI hack,Saffron Rose,2013-09-23,2013-10-23,30.0,3.0,3.0,1,1.0,B,B,3,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2630,US,Iran,61,62.0,Saffron Rose,Univeristy hacks,2013-10-23,2013-12-20,58.0,3.0,3.0,1,3.0,B,B,1,1.0,2,3.0,2.0,False,True,escalation,escalation
+2630,US,Iran,62,63.0,Univeristy hacks,Las Vegas Sands Hack,2013-12-20,2014-02-10,52.0,3.0,4.1,3,2.0,B,B,1,1.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2630,US,Iran,63,64.0,Las Vegas Sands Hack,Prince of Persia_A,2014-02-10,2015-05-04,448.0,4.1,3.0,2,3.0,B,B,1,2.0,1,3.0,1.0,False,True,escalation,tit_for_tat
+2630,US,Iran,64,65.0,Prince of Persia_A,ProjectSauron_C,2015-05-04,2015-09-02,121.0,3.0,3.0,3,3.0,B,A,2,3.0,3,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+2630,US,Iran,65,66.0,ProjectSauron_C,State Dept phishing,2015-09-02,2015-11-05,64.0,3.0,3.0,3,2.0,A,B,3,2.0,3,2.0,-1.0,True,True,de_escalation,tit_for_tat
+2630,US,Iran,66,67.0,State Dept phishing,OilRig A,2015-11-05,2015-12-01,26.0,3.0,3.0,2,3.0,B,B,2,1.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+2630,US,Iran,67,68.0,OilRig A,OilRig B,2015-12-01,2015-12-01,0.0,3.0,3.0,3,3.0,B,B,1,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2630,US,Iran,68,69.0,OilRig B,Aviation Industry Hack,2015-12-01,2016-06-01,183.0,3.0,3.0,3,3.0,B,B,2,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2630,US,Iran,69,70.0,Aviation Industry Hack,Iran ChunkyTuna Attacks,2016-06-01,2017-01-01,214.0,3.0,3.0,3,4.0,B,B,1,2.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+2630,US,Iran,70,71.0,Iran ChunkyTuna Attacks,Iranian Attacks against Universities US 2018,2017-01-01,2018-08-01,577.0,3.0,4.4,4,3.0,B,B,2,1.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2630,US,Iran,71,72.0,Iranian Attacks against Universities US 2018,Iran Sanctions Retribution,2018-08-01,2018-10-01,61.0,4.4,3.0,3,3.0,B,B,1,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2630,US,Iran,72,73.0,Iran Sanctions Retribution,Iran Shipping Traffic Database,2018-10-01,2019-06-20,262.0,3.0,4.3,3,5.0,B,A,2,3.0,2,4.0,2.0,True,True,escalation,escalation
+2630,US,Iran,73,74.0,Iran Shipping Traffic Database,Drone Response,2019-06-20,2019-06-23,3.0,4.3,4.3,5,5.0,A,A,3,3.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+2630,US,Iran,74,75.0,Drone Response,Iranian Attacks against Universities US 2019,2019-06-23,2019-07-01,8.0,4.3,4.4,5,3.0,A,B,3,1.0,4,3.0,-2.0,True,True,de_escalation,de_escalation
+2630,US,Iran,75,76.0,Iranian Attacks against Universities US 2019,Voter Data Attack,2019-07-01,2020-02-01,215.0,4.4,3.0,3,4.0,B,B,1,2.0,3,4.0,1.0,False,True,escalation,tit_for_tat
+2630,US,Iran,76,77.0,Voter Data Attack,Christmas SMS Attack,2020-02-01,2020-12-01,304.0,3.0,3.0,4,3.0,B,B,2,1.0,4,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,79,80.0,Hainan Island Incident,Titan Rain,2001-04-29,2003-09-01,855.0,1.0,3.0,2,4.0,B,B,2,3.0,1,2.0,2.0,False,True,escalation,escalation
+2710,US,China,80,81.0,Titan Rain,Cisco Raider,2003-09-01,2006-02-28,911.0,3.0,4.4,4,5.0,B,A,3,2.0,2,4.0,1.0,True,True,escalation,tit_for_tat
+2710,US,China,81,82.0,Cisco Raider,State Dept theft,2006-02-28,2006-05-28,89.0,4.4,3.0,5,2.0,A,B,2,2.0,4,2.0,-3.0,True,True,de_escalation,de_escalation
+2710,US,China,82,83.0,State Dept theft,Shady RAT_A,2006-05-28,2006-08-01,65.0,3.0,3.0,2,4.0,B,B,2,2.0,2,2.0,2.0,False,True,escalation,escalation
+2710,US,China,83,84.0,Shady RAT_A,Fred Wolf espionage,2006-08-01,2006-08-01,0.0,3.0,3.0,4,2.0,B,B,2,3.0,2,2.0,-2.0,False,True,de_escalation,de_escalation
+2710,US,China,84,85.0,Fred Wolf espionage,Commerce disable,2006-08-01,2006-10-01,61.0,3.0,4.1,2,2.0,B,B,3,2.0,2,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,85,86.0,Commerce disable,Naval War College disable,2006-10-01,2006-12-01,61.0,4.1,4.1,2,2.0,B,B,2,3.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,86,87.0,Naval War College disable,"750,000 American zombies",2006-12-01,2007-03-01,90.0,4.1,2.0,2,2.0,B,B,3,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,87,88.0,"750,000 American zombies",GhostNet_A,2007-03-01,2007-05-27,87.0,2.0,3.0,2,4.0,B,B,2,2.0,1,2.0,2.0,False,True,escalation,escalation
+2710,US,China,88,140.0,GhostNet_A,Arrow Eclipse,2007-05-27,2007-05-27,0.0,3.0,4.4,4,4.0,B,A,2,3.0,2,4.0,0.0,True,True,tit_for_tat,tit_for_tat
+2710,US,China,140,89.0,Arrow Eclipse,Commerce Sec hack,2007-05-27,2007-12-01,188.0,4.4,4.2,4,3.0,A,B,3,2.0,4,2.0,-1.0,True,True,de_escalation,tit_for_tat
+2710,US,China,89,141.0,Commerce Sec hack,Boxing Rumble_A,2007-12-01,2008-01-01,31.0,4.2,2.0,3,4.0,B,A,2,3.0,2,4.0,1.0,True,True,escalation,tit_for_tat
+2710,US,China,141,90.0,Boxing Rumble_A,2008 Campaign hack,2008-01-01,2008-08-01,213.0,2.0,3.0,4,1.0,A,B,3,2.0,4,2.0,-3.0,True,True,de_escalation,de_escalation
+2710,US,China,90,91.0,2008 Campaign hack,Hikit_A,2008-08-01,2008-09-01,31.0,3.0,3.0,1,4.0,B,B,2,2.0,2,2.0,3.0,False,True,escalation,escalation
+2710,US,China,91,92.0,Hikit_A,Byzantine series,2008-09-01,2008-10-30,59.0,3.0,3.0,4,4.0,B,B,2,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,92,93.0,Byzantine series,FAA hack,2008-10-30,2009-02-04,97.0,3.0,3.0,4,3.0,B,B,1,2.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,93,94.0,FAA hack,Seantor Nelson theft,2009-02-04,2009-03-01,25.0,3.0,3.0,3,2.0,B,B,2,2.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,94,95.0,Seantor Nelson theft,Lockheed F-35 plans stolen,2009-03-01,2009-03-29,28.0,3.0,3.0,2,3.0,B,B,2,1.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,95,96.0,Lockheed F-35 plans stolen,Aurora,2009-03-29,2009-06-01,64.0,3.0,3.0,3,3.0,B,B,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,96,142.0,Aurora,NSA Fourth Party collection,2009-06-01,2009-07-01,30.0,3.0,3.0,3,4.0,B,A,1,3.0,3,4.0,1.0,True,True,escalation,tit_for_tat
+2710,US,China,142,97.0,NSA Fourth Party collection,Night Dragon,2009-07-01,2009-11-01,123.0,3.0,4.2,4,4.0,A,B,3,1.0,4,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+2710,US,China,97,98.0,Night Dragon,Commerce theft,2009-11-01,2009-11-01,0.0,4.2,4.4,4,3.0,B,B,1,2.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,98,99.0,Commerce theft,Htran_A,2009-11-01,2010-01-01,61.0,4.4,4.4,3,3.0,B,B,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,99,100.0,Htran_A,Shotgiant,2010-01-01,2010-03-10,68.0,4.4,3.0,3,4.0,B,A,2,1.0,2,4.0,1.0,True,True,escalation,tit_for_tat
+2710,US,China,100,101.0,Shotgiant,Dancing Panda,2010-03-10,2010-04-01,22.0,3.0,3.0,4,4.0,A,B,1,3.0,4,2.0,0.0,True,True,tit_for_tat,tit_for_tat
+2710,US,China,101,102.0,Dancing Panda,FDIC Hack,2010-04-01,2010-10-01,183.0,3.0,3.0,4,2.0,B,B,3,2.0,2,2.0,-2.0,False,True,de_escalation,de_escalation
+2710,US,China,102,103.0,FDIC Hack,Intellectual Property Hack,2010-10-01,2010-11-03,33.0,3.0,3.0,2,3.0,B,B,2,1.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,103,104.0,Intellectual Property Hack,Energy Dept hack,2010-11-03,2011-02-01,90.0,3.0,3.0,3,3.0,B,B,1,2.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,104,105.0,Energy Dept hack,Penatgon Raid,2011-02-01,2011-03-01,28.0,3.0,4.4,3,3.0,B,B,2,3.0,1,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,105,106.0,Penatgon Raid,Operation Beebus/APT 10,2011-03-01,2011-04-12,42.0,4.4,3.0,3,4.0,B,B,3,1.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,106,107.0,Operation Beebus/APT 10,White House theft,2011-04-12,2011-11-07,209.0,3.0,4.4,4,3.0,B,B,1,2.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,107,108.0,White House theft,Mofang,2011-11-07,2012-02-04,89.0,4.4,3.0,3,3.0,B,B,2,1.0,1,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,108,109.0,Mofang,Penn State Engineering breach,2012-02-04,2012-09-01,210.0,3.0,3.0,3,3.0,B,B,1,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,109,110.0,Penn State Engineering breach,Wen Jiabao Retaliation,2012-09-01,2012-10-26,55.0,3.0,3.0,3,2.0,B,B,2,1.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,110,111.0,Wen Jiabao Retaliation,Iron Tiger/APT 31,2012-10-26,2013-01-15,81.0,3.0,3.0,2,4.0,B,B,1,3.0,1,2.0,2.0,False,True,escalation,escalation
+2710,US,China,111,112.0,Iron Tiger/APT 31,Black Coffee/APT 17,2013-01-15,2013-04-01,76.0,3.0,3.0,4,1.0,B,B,3,1.0,2,2.0,-3.0,False,True,de_escalation,de_escalation
+2710,US,China,112,113.0,Black Coffee/APT 17,UConn Engineering Hack,2013-04-01,2013-09-24,176.0,3.0,3.0,1,3.0,B,B,1,2.0,2,2.0,2.0,False,True,escalation,escalation
+2710,US,China,113,114.0,UConn Engineering Hack,CloudHopper,2013-09-24,2014-01-01,99.0,3.0,3.0,3,4.0,B,B,2,1.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,114,115.0,CloudHopper,Operation SnowMan,2014-01-01,2014-02-01,31.0,3.0,3.0,4,1.0,B,B,1,3.0,3,2.0,-3.0,False,True,de_escalation,de_escalation
+2710,US,China,115,116.0,Operation SnowMan,Register.com breach,2014-02-01,2014-03-01,28.0,3.0,3.0,1,3.0,B,B,3,1.0,2,2.0,2.0,False,True,escalation,escalation
+2710,US,China,116,117.0,Register.com breach,OPM Hack,2014-03-01,2014-03-15,14.0,3.0,3.0,3,4.0,B,B,1,2.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,117,118.0,OPM Hack,Premera Blue Cross Breach,2014-03-15,2014-05-05,51.0,3.0,3.0,4,3.0,B,B,2,1.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,118,119.0,Premera Blue Cross Breach,UCLA Health system breach,2014-05-05,2014-09-01,119.0,3.0,3.0,3,3.0,B,B,1,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,119,120.0,UCLA Health system breach,DHS employee hack,2014-09-01,2014-11-06,66.0,3.0,3.0,3,3.0,B,B,1,2.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,120,121.0,DHS employee hack,USPS breach,2014-11-06,2014-11-08,2.0,3.0,3.0,3,3.0,B,B,2,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,121,122.0,USPS breach,Anthem Breach,2014-11-08,2014-12-10,32.0,3.0,3.0,3,3.0,B,B,2,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,122,123.0,Anthem Breach,GitHub Hack,2014-12-10,2015-03-26,106.0,3.0,2.0,3,4.0,B,B,1,1.0,2,1.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,123,124.0,GitHub Hack,United Airlines breach,2015-03-26,2015-05-25,60.0,2.0,3.0,4,3.0,B,B,1,1.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,124,125.0,United Airlines breach,EvilNugget,2015-05-25,2017-01-01,587.0,3.0,3.0,3,3.0,B,B,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,125,126.0,EvilNugget,Dispute Portal Exploit,2017-01-01,2017-03-01,59.0,3.0,3.0,3,4.0,B,B,1,1.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,126,127.0,Dispute Portal Exploit,Submarine University Hacks,2017-03-01,2017-04-01,31.0,3.0,3.0,4,3.0,B,B,1,1.0,3,3.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,127,128.0,Submarine University Hacks,Satelite and Telecom Company Hack,2017-04-01,2017-06-19,79.0,3.0,3.0,3,3.0,B,B,1,1.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,128,129.0,Satelite and Telecom Company Hack,Navy Personnel Data Hack,2017-06-19,2017-11-01,135.0,3.0,3.0,3,4.0,B,B,1,3.0,1,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,129,130.0,Navy Personnel Data Hack,Sea Dragon,2017-11-01,2018-01-01,61.0,3.0,3.0,4,4.0,B,B,3,3.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,130,131.0,Sea Dragon,China 2FA Bypass,2018-01-01,2018-01-01,0.0,3.0,3.0,4,4.0,B,B,3,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,131,132.0,China 2FA Bypass,Failed Exams- Lookback,2018-01-01,2019-07-19,564.0,3.0,3.0,4,3.0,B,B,1,1.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,132,133.0,Failed Exams- Lookback,Wicked Spider Telecom Hack,2019-07-19,2019-09-15,58.0,3.0,3.0,3,3.0,B,B,1,1.0,1,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,133,134.0,Wicked Spider Telecom Hack,Chinese Moonlighting,2019-09-15,2019-09-15,0.0,3.0,3.0,3,3.0,B,B,1,1.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,134,135.0,Chinese Moonlighting,Chinese Multiple Exploit,2019-09-15,2020-01-20,127.0,3.0,3.0,3,4.0,B,B,1,1.0,1,3.0,1.0,False,True,escalation,tit_for_tat
+2710,US,China,135,136.0,Chinese Multiple Exploit,BioTech Firm Attacks,2020-01-20,2020-01-27,7.0,3.0,3.0,4,3.0,B,B,1,1.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+2710,US,China,136,137.0,BioTech Firm Attacks,Cybersecurity Spoof,2020-01-27,2020-03-01,34.0,3.0,3.1,3,3.0,B,B,1,2.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,137,138.0,Cybersecurity Spoof,Posing Security,2020-03-01,2020-03-01,0.0,3.1,3.1,3,3.0,B,B,2,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2710,US,China,138,139.0,Posing Security,Exchange Hack Webshell,2020-03-01,2021-01-05,310.0,3.1,4.4,3,4.0,B,B,1,1.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+2731,US,N Korea,162,143.0,Boxing Rumble_B,Fourth of July_A,2008-01-01,2009-07-04,550.0,2.0,2.0,2,2.0,A,B,2,2.0,4,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+2731,US,N Korea,143,144.0,Fourth of July_A,NK Stuxnet,2009-07-04,2010-03-01,240.0,2.0,4.3,2,5.0,B,A,2,3.0,1,4.0,3.0,True,True,escalation,escalation
+2731,US,N Korea,144,145.0,NK Stuxnet,March DDoS 1,2010-03-01,2011-03-01,365.0,4.3,2.0,5,2.0,A,B,3,2.0,4,1.0,-3.0,True,True,de_escalation,de_escalation
+2731,US,N Korea,145,146.0,March DDoS 1,December defacement,2011-03-01,2011-12-07,281.0,2.0,1.0,2,2.0,B,B,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+2731,US,N Korea,146,147.0,December defacement,Sony Hack,2011-12-07,2014-11-24,1083.0,1.0,3.0,2,4.0,B,B,2,2.0,1,4.0,2.0,False,True,escalation,escalation
+2731,US,N Korea,147,148.0,Sony Hack,US Left of Launch,2014-11-24,2015-11-10,351.0,3.0,4.3,4,6.0,B,A,2,3.0,4,4.0,2.0,True,True,escalation,escalation
+2731,US,N Korea,148,149.0,US Left of Launch,US power company hacks,2015-11-10,2016-09-05,300.0,4.3,3.0,6,4.0,A,B,3,1.0,4,1.0,-2.0,True,True,de_escalation,de_escalation
+2731,US,N Korea,149,150.0,US power company hacks,Fake Fundraiser,2016-09-05,2017-04-01,208.0,3.0,3.0,4,3.0,B,B,1,3.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+2731,US,N Korea,150,151.0,Fake Fundraiser,WannaCry- US Critical Infrastructure,2017-04-01,2017-05-12,41.0,3.0,4.2,3,4.0,B,B,3,1.0,3,4.0,1.0,False,True,escalation,tit_for_tat
+2731,US,N Korea,151,152.0,WannaCry- US Critical Infrastructure,KONNI,2017-05-12,2017-07-04,53.0,4.2,3.0,4,2.0,B,B,1,1.0,4,1.0,-2.0,False,True,de_escalation,de_escalation
+2731,US,N Korea,152,153.0,KONNI,Operation Sharpshooter .mil,2017-07-04,2017-09-01,59.0,3.0,3.0,2,4.0,B,B,1,3.0,1,3.0,2.0,False,True,escalation,escalation
+2731,US,N Korea,153,154.0,Operation Sharpshooter .mil,Operation Sharpshooter .gov,2017-09-01,2017-09-01,0.0,3.0,3.0,4,4.0,B,B,3,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2731,US,N Korea,154,155.0,Operation Sharpshooter .gov,Operation Sharpshooter .com,2017-09-01,2017-09-01,0.0,3.0,3.0,4,4.0,B,B,2,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2731,US,N Korea,155,156.0,Operation Sharpshooter .com,Power Company Phishing,2017-09-01,2017-09-22,21.0,3.0,3.0,4,1.0,B,B,1,1.0,3,2.0,-3.0,False,True,de_escalation,de_escalation
+2731,US,N Korea,156,157.0,Power Company Phishing,DPRK Crypto-laundering,2017-09-22,2017-12-01,70.0,3.0,4.2,1,4.0,B,B,1,1.0,2,1.0,3.0,False,True,escalation,escalation
+2731,US,N Korea,157,158.0,DPRK Crypto-laundering,Stolen Pencil,2017-12-01,2018-05-01,151.0,4.2,3.0,4,3.0,B,B,1,1.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+2731,US,N Korea,158,159.0,Stolen Pencil,Babyshark - US,2018-05-01,2019-02-01,276.0,3.0,3.0,3,3.0,B,B,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+2731,US,N Korea,159,160.0,Babyshark - US,COVID disruption_DPRK,2019-02-01,2020-05-01,455.0,3.0,3.0,3,2.0,B,B,1,1.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+2731,US,N Korea,160,161.0,COVID disruption_DPRK,COVID Phishing Campaign,2020-05-01,2020-06-01,31.0,3.0,3.0,2,3.0,B,B,1,1.0,1,2.0,1.0,False,True,escalation,tit_for_tat
+20365,Canada,Russia,163,164.0,Russian Info Swipe_B,CyberBerkut NATO Websites_B,2011-01-01,2014-03-15,1169.0,3.0,2.0,3,2.0,B,B,1,3.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+20365,Canada,Russia,164,165.0,CyberBerkut NATO Websites_B,WellMess/COVID vaccine data breaches_A,2014-03-15,2020-04-01,2209.0,2.0,3.0,2,4.0,B,B,3,1.0,1,3.0,2.0,False,True,escalation,escalation
+200365,UK,Russia,166,167.0,Russian Info Swipe_C,CyberBerkut NATO Websites_C,2011-01-01,2014-03-15,1169.0,3.0,2.0,4,2.0,B,B,1,3.0,2,1.0,-2.0,False,True,de_escalation,de_escalation
+200365,UK,Russia,167,168.0,CyberBerkut NATO Websites_C,White Bear Toolset,2014-03-15,2016-02-01,688.0,2.0,3.0,2,3.0,B,B,3,2.0,1,2.0,1.0,False,True,escalation,tit_for_tat
+200365,UK,Russia,168,169.0,White Bear Toolset,Brexit election meddling,2016-02-01,2016-04-23,82.0,3.0,3.0,3,4.0,B,B,2,1.0,2,2.0,1.0,False,True,escalation,tit_for_tat
+200365,UK,Russia,169,170.0,Brexit election meddling,BlogURL Attack,2016-04-23,2017-07-01,434.0,3.0,3.0,4,2.0,B,B,1,1.0,2,1.0,-2.0,False,True,de_escalation,de_escalation
+200365,UK,Russia,170,171.0,BlogURL Attack,Neptun,2017-07-01,2018-01-01,184.0,3.0,4.4,2,1.0,B,B,1,2.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+200365,UK,Russia,171,172.0,Neptun,ShellRunner,2018-01-01,2018-01-01,0.0,4.4,4.2,1,4.0,B,B,2,2.0,3,3.0,3.0,False,True,escalation,escalation
+200365,UK,Russia,172,173.0,ShellRunner,Meterpreter,2018-01-01,2018-01-01,0.0,4.2,3.0,4,4.0,B,B,2,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+200365,UK,Russia,173,174.0,Meterpreter,Trade Minister Email Hack,2018-01-01,2019-07-12,557.0,3.0,3.0,4,4.0,B,B,2,2.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+200365,UK,Russia,174,175.0,Trade Minister Email Hack,WellMess/COVID vaccine data breaches_B,2019-07-12,2020-04-01,264.0,3.0,3.0,4,4.0,B,B,2,1.0,1,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+200731,UK,N Korea,177,178.0,WannaCry- IK NHS,Babyshark-UK,2017-05-12,2019-02-01,630.0,4.2,3.0,4,3.0,B,B,1,1.0,4,3.0,-1.0,False,True,de_escalation,tit_for_tat
+220365,France,Russia,179,180.0,TV5Monde recon,TV5Monde degrade,2015-01-23,2015-04-07,74.0,3.0,4.2,3,5.0,B,B,1,1.0,2,4.0,2.0,False,True,escalation,escalation
+220365,France,Russia,180,181.0,TV5Monde degrade,Macron campaign hack,2015-04-07,2016-12-12,615.0,4.2,3.0,5,3.0,B,B,1,1.0,4,2.0,-2.0,False,True,de_escalation,de_escalation
+255365,Germany,Russia,183,184.0,German steel mill degrade_A,German steel mill degrade_B,2014-02-03,2014-12-22,322.0,3.0,4.2,3,5.0,B,B,1,1.0,2,4.0,2.0,False,True,escalation,escalation
+255365,Germany,Russia,184,185.0,German steel mill degrade_B,Bundestag breach/Fancy Bear,2014-12-22,2015-05-28,157.0,4.2,3.0,5,3.0,B,B,1,2.0,4,2.0,-2.0,False,True,de_escalation,de_escalation
+255365,Germany,Russia,185,186.0,Bundestag breach/Fancy Bear,Informationsverbund Infiltration,2015-05-28,2017-12-01,918.0,3.0,3.0,3,4.0,B,B,2,2.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+255365,Germany,Russia,186,187.0,Informationsverbund Infiltration,Deutsch Energy Defense,2017-12-01,2018-06-01,182.0,3.0,3.0,4,3.0,B,B,2,1.0,3,3.0,-1.0,False,True,de_escalation,tit_for_tat
+290365,Poland,Russia,188,189.0,Sandworm_B,Operation Pawn Storm_A,2009-01-01,2014-06-01,1977.0,3.0,3.0,4,3.0,B,B,2,2.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+290365,Poland,Russia,189,190.0,Operation Pawn Storm_A,CyberBerkut Polish Stock Exchange,2014-06-01,2014-10-23,144.0,3.0,1.0,3,2.0,B,B,2,1.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+365366,Russia,Estonia,191,192.0,Defacement of govt websites,Defacement of private websites,2007-04-27,2007-04-27,0.0,1.0,1.0,2,2.0,A,A,2,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365366,Russia,Estonia,192,193.0,Defacement of private websites,DDoS of govt websites,2007-04-27,2007-04-27,0.0,1.0,2.0,2,2.0,A,A,1,2.0,1,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365366,Russia,Estonia,193,194.0,DDoS of govt websites,DDoS of private websites,2007-04-27,2007-04-27,0.0,2.0,2.0,2,2.0,A,A,2,1.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365368,Russia,Lithuania,195,196.0,Snake/Turla_A,Lithuanian Parliament_A,2005-01-01,2008-06-28,1274.0,3.0,1.0,4,2.0,A,A,2,1.0,2,1.0,-2.0,False,True,de_escalation,de_escalation
+365368,Russia,Lithuania,196,197.0,Lithuanian Parliament_A,Lithuanian Parliament_B,2008-06-28,2008-06-28,0.0,1.0,1.0,2,2.0,A,A,1,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365368,Russia,Lithuania,197,198.0,Lithuanian Parliament_B,Lithuanian Bank,2008-06-28,2012-01-27,1308.0,1.0,2.0,2,2.0,A,A,2,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365368,Russia,Lithuania,198,199.0,Lithuanian Bank,Lithuania MOD Disinformation,2012-01-27,2018-09-17,2425.0,2.0,3.0,2,3.0,A,A,1,3.0,1,1.0,1.0,False,True,escalation,tit_for_tat
+365368,Russia,Lithuania,199,200.0,Lithuania MOD Disinformation,Lithuania Health Center Emotet hack,2018-09-17,2020-10-01,745.0,3.0,3.0,3,3.0,A,A,3,2.0,1,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,201,202.0,Snake/Turla_B,Sandworm_C,2005-01-01,2009-01-01,1461.0,3.0,3.0,4,2.0,A,A,2,2.0,2,3.0,-2.0,False,True,de_escalation,de_escalation
+365369,Russia,Ukraine,202,203.0,Sandworm_C,Duke Series_B,2009-01-01,2013-02-01,1492.0,3.0,3.0,2,2.0,A,A,2,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,203,204.0,Duke Series_B,CyberBerkut UKR Gov Site Hack,2013-02-01,2014-01-01,334.0,3.0,2.0,2,2.0,A,A,2,2.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,204,205.0,CyberBerkut UKR Gov Site Hack,CyberBerkut Telecom disruption,2014-01-01,2014-03-01,59.0,2.0,2.0,2,2.0,A,A,2,1.0,1,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,205,206.0,CyberBerkut Telecom disruption,CyberBerkut Ukraine Election Intrusion,2014-03-01,2014-05-22,82.0,2.0,2.0,2,2.0,A,A,1,2.0,4,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,206,207.0,CyberBerkut Ukraine Election Intrusion,Operation Pawn Storm_B,2014-05-22,2014-06-01,10.0,2.0,3.0,2,3.0,A,A,2,2.0,1,2.0,1.0,False,True,escalation,tit_for_tat
+365369,Russia,Ukraine,207,208.0,Operation Pawn Storm_B,CyberBerkut UKR MOD DDoS,2014-06-01,2014-10-01,122.0,3.0,2.0,3,2.0,A,A,2,3.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+365369,Russia,Ukraine,208,209.0,CyberBerkut UKR MOD DDoS,Fancy Bear (also APT 28 linked),2014-10-01,2014-10-06,5.0,2.0,3.0,2,4.0,A,A,3,3.0,1,4.0,2.0,False,True,escalation,escalation
+365369,Russia,Ukraine,209,210.0,Fancy Bear (also APT 28 linked),CyberBerkut Billboard Hack,2014-10-06,2014-11-20,45.0,3.0,1.0,4,2.0,A,A,3,1.0,4,1.0,-2.0,False,True,de_escalation,de_escalation
+365369,Russia,Ukraine,210,211.0,CyberBerkut Billboard Hack,SSUCounteraction,2014-11-20,2015-03-13,113.0,1.0,2.0,2,2.0,A,B,1,3.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,211,212.0,SSUCounteraction,Sandworm/BlackEnery DDoS,2015-03-13,2015-12-24,286.0,2.0,2.0,2,5.0,B,A,3,1.0,1,4.0,3.0,True,True,escalation,escalation
+365369,Russia,Ukraine,212,213.0,Sandworm/BlackEnery DDoS,Sandworm/BlackEnery Sabotage,2015-12-24,2015-12-24,0.0,2.0,4.2,5,5.0,A,A,1,1.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,213,214.0,Sandworm/BlackEnery Sabotage,Petya_A,2015-12-24,2016-03-01,68.0,4.2,3.0,5,4.0,A,A,1,1.0,4,2.0,-1.0,False,True,de_escalation,tit_for_tat
+365369,Russia,Ukraine,214,215.0,Petya_A,Petya_B,2016-03-01,2016-03-01,0.0,3.0,4.1,4,4.0,A,A,1,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,215,216.0,Petya_B,Operation BugDrop,2016-03-01,2016-06-01,92.0,4.1,3.0,4,4.0,A,A,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,216,217.0,Operation BugDrop,TeleBots Bank Heist,2016-06-01,2016-09-01,92.0,3.0,3.0,4,3.0,A,A,1,1.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+365369,Russia,Ukraine,217,218.0,TeleBots Bank Heist,Russian banking sector,2016-09-01,2016-11-28,88.0,3.0,2.0,3,2.0,A,B,1,1.0,2,4.0,-1.0,True,True,de_escalation,tit_for_tat
+365369,Russia,Ukraine,218,219.0,Russian banking sector,Kiev Power outage_A,2016-11-28,2016-12-17,19.0,2.0,4.2,2,5.0,B,A,1,1.0,4,4.0,3.0,True,True,escalation,escalation
+365369,Russia,Ukraine,219,220.0,Kiev Power outage_A,Kiev Power outage_B,2016-12-17,2016-12-17,0.0,4.2,4.2,5,5.0,A,A,1,1.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,220,221.0,Kiev Power outage_B,NotPetya_A,2016-12-17,2017-06-27,192.0,4.2,4.3,5,5.0,A,A,1,1.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,221,222.0,NotPetya_A,Bad Rabbit (Bunny),2017-06-27,2017-10-01,96.0,4.3,4.0,5,5.0,A,A,1,1.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,222,223.0,Bad Rabbit (Bunny),Orthodox Clergy Attack,2017-10-01,2017-10-16,15.0,4.0,3.0,5,2.0,A,A,1,1.0,4,2.0,-3.0,False,True,de_escalation,de_escalation
+365369,Russia,Ukraine,223,224.0,Orthodox Clergy Attack,Ukranian biochemical research attack,2017-10-16,2018-03-01,136.0,3.0,3.0,2,3.0,A,A,1,1.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+365369,Russia,Ukraine,224,225.0,Ukranian biochemical research attack,VPNfilter,2018-03-01,2018-07-13,134.0,3.0,3.0,3,3.0,A,A,1,1.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,225,226.0,VPNfilter,Maritime Pre-attacks,2018-07-13,2018-10-25,104.0,3.0,3.0,3,3.0,A,A,1,3.0,1,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,226,227.0,Maritime Pre-attacks,Ukrainian Judicial Authority,2018-10-25,2018-12-03,39.0,3.0,3.0,3,0.0,A,A,3,2.0,2,1.0,-3.0,False,True,de_escalation,de_escalation
+365369,Russia,Ukraine,227,228.0,Ukrainian Judicial Authority,Mil and Gov VBA Attacks,2018-12-03,2019-10-15,316.0,3.0,3.0,0,3.0,A,A,2,2.0,1,2.0,3.0,False,True,escalation,escalation
+365369,Russia,Ukraine,228,229.0,Mil and Gov VBA Attacks,Gas Holdings Hack,2019-10-15,2019-11-01,17.0,3.0,3.0,3,3.0,A,A,2,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+365369,Russia,Ukraine,229,230.0,Gas Holdings Hack,Ukraine pre-independence day attack,2019-11-01,2020-08-19,292.0,3.0,3.0,3,2.0,A,A,1,2.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+365372,Russia,Georgia,231,232.0,Georgia GeoPol Attack,Duke Series_C,2007-01-01,2008-04-08,463.0,3.0,3.0,4,3.0,A,A,2,2.0,3,3.0,-1.0,False,True,de_escalation,tit_for_tat
+365372,Russia,Georgia,232,233.0,Duke Series_C,Before the gunfire,2008-04-08,2008-08-04,118.0,3.0,2.0,3,2.0,A,A,2,2.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+365372,Russia,Georgia,233,234.0,Before the gunfire,Osinform,2008-08-04,2008-08-04,0.0,2.0,2.0,2,2.0,A,B,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+365372,Russia,Georgia,234,235.0,Osinform,VoiP/Telecom DDoS,2008-08-04,2008-08-04,0.0,2.0,2.0,2,2.0,B,A,2,1.0,1,4.0,0.0,True,True,tit_for_tat,tit_for_tat
+365372,Russia,Georgia,235,236.0,VoiP/Telecom DDoS,Russo-Georgia Cyber Actions,2008-08-04,2008-08-05,1.0,2.0,1.0,2,2.0,A,A,1,2.0,4,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365372,Russia,Georgia,236,237.0,Russo-Georgia Cyber Actions,Georbot,2008-08-05,2011-03-01,938.0,1.0,2.0,2,3.0,A,A,2,2.0,1,2.0,1.0,False,True,escalation,tit_for_tat
+365372,Russia,Georgia,237,238.0,Georbot,Georgia MOD Attack,2011-03-01,2014-09-01,1280.0,2.0,3.0,3,3.0,A,A,2,3.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+365372,Russia,Georgia,238,239.0,Georgia MOD Attack,October Disruptions,2014-09-01,2019-10-28,1883.0,3.0,2.0,3,4.0,A,A,3,3.0,2,1.0,1.0,False,True,escalation,tit_for_tat
+365640,Russia,Turkey,240,241.0,Russian DDoS Banks,Russian DDoS TUR Govt,2015-11-25,2015-11-25,0.0,2.0,2.0,2,2.0,A,A,1,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+365640,Russia,Turkey,241,242.0,Russian DDoS TUR Govt,Turkish retaliation FSB,2015-11-25,2016-01-01,37.0,2.0,3.0,2,3.0,A,B,2,3.0,1,2.0,1.0,True,True,escalation,tit_for_tat
+365640,Russia,Turkey,242,243.0,Turkish retaliation FSB,Turkish retaliation banks,2016-01-01,2016-01-01,0.0,3.0,2.0,3,2.0,B,B,3,1.0,2,1.0,-1.0,False,True,de_escalation,tit_for_tat
+630640,Iran,Turkey,245,246.0,Rocket Kitten_A,OilRig C,2014-05-05,2015-12-01,575.0,3.0,3.0,3,3.0,A,A,1,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+630640,Iran,Turkey,246,247.0,OilRig C,Iran-Turkey Shipping and Telcom,2015-12-01,2017-01-01,397.0,3.0,3.0,3,4.0,A,A,2,1.0,3,2.0,1.0,False,True,escalation,tit_for_tat
+630640,Iran,Turkey,247,248.0,Iran-Turkey Shipping and Telcom,Iranian Attacks against Universities 2018 Turkey,2017-01-01,2018-08-01,577.0,3.0,4.4,4,3.0,A,A,1,1.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+630640,Iran,Turkey,248,249.0,Iranian Attacks against Universities 2018 Turkey,Iran-Turkey Shipping and Telcom II,2018-08-01,2018-11-01,92.0,4.4,3.0,3,4.0,A,A,1,2.0,2,2.0,1.0,False,True,escalation,tit_for_tat
+630640,Iran,Turkey,249,250.0,Iran-Turkey Shipping and Telcom II,Loggerhead DNS Attack-Greece,2018-11-01,2018-12-01,30.0,3.0,4.0,4,4.0,A,A,2,3.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+630640,Iran,Turkey,250,251.0,Loggerhead DNS Attack-Greece,MuddyWater POWERSTATS,2018-12-01,2019-04-01,121.0,4.0,3.0,4,2.0,A,A,3,3.0,3,2.0,-2.0,False,True,de_escalation,de_escalation
+630666,Iran,Israel,252,253.0,Electronic jihad,Cyber jihad,2000-09-01,2001-08-01,334.0,2.0,2.0,2,2.0,A,A,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,253,254.0,Cyber jihad,Anti-semitic response,2001-08-01,2006-02-07,1651.0,2.0,1.0,2,2.0,A,B,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,254,255.0,Anti-semitic response,Lebanese action propaganda,2006-02-07,2006-10-27,262.0,1.0,2.0,2,2.0,B,A,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,255,256.0,Lebanese action propaganda,Stuxnet .5_B,2006-10-27,2007-11-01,370.0,2.0,4.3,2,4.0,A,B,2,3.0,1,3.0,2.0,True,True,escalation,escalation
+630666,Iran,Israel,256,257.0,Stuxnet .5_B,Cast Lead Retaliation,2007-11-01,2008-12-27,422.0,4.3,2.0,4,2.0,B,A,3,2.0,3,1.0,-2.0,True,True,de_escalation,de_escalation
+630666,Iran,Israel,257,258.0,Cast Lead Retaliation,Stuxnet_B,2008-12-27,2009-06-01,156.0,2.0,4.3,2,6.0,A,B,2,3.0,1,4.0,4.0,True,True,escalation,escalation
+630666,Iran,Israel,258,259.0,Stuxnet_B,Flame_B,2009-06-01,2009-06-01,0.0,4.3,4.2,6,3.0,B,B,3,3.0,4,3.0,-3.0,False,True,de_escalation,de_escalation
+630666,Iran,Israel,259,260.0,Flame_B,Nuclear Facilities Virus,2009-06-01,2009-07-07,36.0,4.2,4.2,3,2.0,B,B,3,3.0,3,3.0,-1.0,False,True,de_escalation,tit_for_tat
+630666,Iran,Israel,260,261.0,Nuclear Facilities Virus,Duqu_B,2009-07-07,2011-09-11,796.0,4.2,3.0,2,3.0,B,B,3,3.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+630666,Iran,Israel,261,262.0,Duqu_B,Israel Infrastructure Hack,2011-09-11,2013-03-02,538.0,3.0,4.2,3,5.0,B,A,3,2.0,3,4.0,2.0,True,True,escalation,escalation
+630666,Iran,Israel,262,263.0,Israel Infrastructure Hack,Rocket Kitten_B,2013-03-02,2014-05-05,429.0,4.2,3.0,5,3.0,A,A,2,1.0,4,3.0,-2.0,False,True,de_escalation,de_escalation
+630666,Iran,Israel,263,264.0,Rocket Kitten_B,Duqu 2.0,2014-05-05,2014-06-01,27.0,3.0,3.0,3,3.0,A,B,1,2.0,3,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,264,265.0,Duqu 2.0,Iranian multiple espionage,2014-06-01,2014-07-01,30.0,3.0,3.0,3,1.0,B,A,2,2.0,3,2.0,-2.0,True,True,de_escalation,de_escalation
+630666,Iran,Israel,265,266.0,Iranian multiple espionage,Prince of Persia_B,2014-07-01,2015-05-04,307.0,3.0,3.0,1,3.0,A,A,2,1.0,2,3.0,2.0,False,True,escalation,escalation
+630666,Iran,Israel,266,267.0,Prince of Persia_B,Iran/Hezbollah/Hamas,2015-05-04,2015-05-05,1.0,3.0,3.0,3,3.0,A,A,1,3.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,267,268.0,Iran/Hezbollah/Hamas,OilRig D,2015-05-05,2015-12-01,210.0,3.0,3.0,3,3.0,A,A,3,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,268,269.0,OilRig D,OilRig E,2015-12-01,2015-12-01,0.0,3.0,3.0,3,3.0,A,A,1,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,269,270.0,OilRig E,Electric Powder,2015-12-01,2016-04-01,122.0,3.0,3.0,3,2.0,A,A,2,1.0,3,4.0,-1.0,False,True,de_escalation,tit_for_tat
+630666,Iran,Israel,270,271.0,Electric Powder,Iran-Israel Shipping and Telcom,2016-04-01,2017-01-01,275.0,3.0,3.0,2,4.0,A,A,1,1.0,4,2.0,2.0,False,True,escalation,escalation
+630666,Iran,Israel,271,272.0,Iran-Israel Shipping and Telcom,Failed Missle system hack,2017-01-01,2017-02-01,31.0,3.0,3.0,4,0.0,A,A,1,3.0,2,4.0,-4.0,False,True,de_escalation,de_escalation
+630666,Iran,Israel,272,273.0,Failed Missle system hack,Operation Wilted Tulip-Israel,2017-02-01,2017-03-01,28.0,3.0,3.0,0,3.0,A,A,3,2.0,4,2.0,3.0,False,True,escalation,escalation
+630666,Iran,Israel,273,274.0,Operation Wilted Tulip-Israel,Iraian Word Processing Attack,2017-03-01,2017-04-19,49.0,3.0,3.0,3,3.0,A,A,2,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,274,275.0,Iraian Word Processing Attack,PuppyRat,2017-04-19,2017-07-27,99.0,3.0,3.0,3,3.0,A,A,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,275,276.0,PuppyRat,Iranian Attacks against Universities 2018 Israel,2017-07-27,2018-08-01,370.0,3.0,4.4,3,3.0,A,A,1,1.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,276,277.0,Iranian Attacks against Universities 2018 Israel,Holy Water Attack,2018-08-01,2020-04-24,632.0,4.4,4.2,3,4.0,A,A,1,1.0,2,1.0,1.0,False,True,escalation,tit_for_tat
+630666,Iran,Israel,277,278.0,Holy Water Attack,Shahid Rajaee port hack,2020-04-24,2020-05-09,15.0,4.2,4.0,4,4.0,A,B,1,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+630666,Iran,Israel,278,279.0,Shahid Rajaee port hack,Charming Christmas,2020-05-09,2020-07-01,53.0,4.0,3.0,4,3.0,B,A,2,2.0,1,2.0,-1.0,True,True,de_escalation,tit_for_tat
+630670,Iran,Saudi Arabia,280,281.0,Shamoon,RasGas Attack,2012-08-15,2012-08-20,5.0,4.1,4.1,6,6.0,A,A,2,2.0,4,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+630670,Iran,Saudi Arabia,281,282.0,RasGas Attack,Rocket Kitten_C,2012-08-20,2014-05-05,623.0,4.1,3.0,6,3.0,A,A,2,2.0,4,3.0,-3.0,False,True,de_escalation,de_escalation
+630670,Iran,Saudi Arabia,282,283.0,Rocket Kitten_C,Iranian multiple espionage,2014-05-05,2014-07-01,57.0,3.0,3.0,3,3.0,A,A,2,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+630670,Iran,Saudi Arabia,283,284.0,Iranian multiple espionage,Saffron Rose SA,2014-07-01,2015-04-01,274.0,3.0,3.0,3,4.0,A,A,2,2.0,2,2.0,1.0,False,True,escalation,tit_for_tat
+630670,Iran,Saudi Arabia,284,285.0,Saffron Rose SA,OilRig F,2015-04-01,2015-12-01,244.0,3.0,3.0,4,3.0,A,A,2,1.0,2,3.0,-1.0,False,True,de_escalation,tit_for_tat
+630670,Iran,Saudi Arabia,285,286.0,OilRig F,Shamoon 2.0,2015-12-01,2016-11-27,362.0,3.0,4.1,3,5.0,A,A,1,2.0,3,4.0,2.0,False,True,escalation,escalation
+630670,Iran,Saudi Arabia,286,287.0,Shamoon 2.0,Tasnee Attack,2016-11-27,2017-01-01,35.0,4.1,4.2,5,4.0,A,A,2,1.0,4,4.0,-1.0,False,True,de_escalation,tit_for_tat
+630670,Iran,Saudi Arabia,287,288.0,Tasnee Attack,Iran-SA Shipping and Telecom,2017-01-01,2018-01-01,365.0,4.2,3.0,4,3.0,A,A,1,2.0,4,1.0,-1.0,False,True,de_escalation,tit_for_tat
+630670,Iran,Saudi Arabia,288,289.0,Iran-SA Shipping and Telecom,Shamoon 3.0-Saipem,2018-01-01,2018-11-01,304.0,3.0,4.1,3,5.0,A,A,2,2.0,1,4.0,2.0,False,True,escalation,escalation
+630670,Iran,Saudi Arabia,289,290.0,Shamoon 3.0-Saipem,Cybercon Deadwood attack,2018-11-01,2019-06-01,212.0,4.1,3.0,5,1.0,A,A,2,1.0,4,1.0,-4.0,False,True,de_escalation,de_escalation
+630670,Iran,Saudi Arabia,290,291.0,Cybercon Deadwood attack,Dustman Wipr Attack,2019-06-01,2019-12-29,211.0,3.0,4.1,1,5.0,A,A,1,2.0,1,4.0,4.0,False,True,escalation,escalation
+630692,Iran,Bahrain,292,293.0,Bahrian Electricity and Water Authority,Bahrian Ministry of Interior/National Security Agency,2019-07-25,2019-08-05,11.0,3.0,3.0,4,4.0,A,A,1,3.0,1,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+630692,Iran,Bahrain,293,294.0,Bahrian Ministry of Interior/National Security Agency,Bapco wiper,2019-08-05,2019-12-29,146.0,3.0,4.1,4,4.0,A,A,3,1.0,2,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,300,301.0,DPP hack,Prosecutor hack,2001-03-01,2001-11-17,261.0,3.0,3.0,2,2.0,A,A,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,301,302.0,Prosecutor hack,GhostNet_B,2001-11-17,2007-05-27,2017.0,3.0,3.0,2,4.0,A,A,2,2.0,1,2.0,2.0,False,True,escalation,escalation
+710713,China,Taiwan,302,303.0,GhostNet_B,Shady RAT_B,2007-05-27,2007-09-01,97.0,3.0,3.0,4,4.0,A,A,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,303,304.0,Shady RAT_B,Hikit_B,2007-09-01,2008-09-01,366.0,3.0,3.0,4,4.0,A,A,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,304,305.0,Hikit_B,TooHash,2008-09-01,2013-09-01,1826.0,3.0,3.0,4,3.0,A,B,2,2.0,2,2.0,-1.0,True,True,de_escalation,tit_for_tat
+710713,China,Taiwan,305,306.0,TooHash,Election hack,2013-09-01,2015-08-04,702.0,3.0,3.0,3,2.0,B,A,2,2.0,2,1.0,-1.0,True,True,de_escalation,tit_for_tat
+710713,China,Taiwan,306,307.0,Election hack,Lotus Blossom_A,2015-08-04,2015-10-01,58.0,3.0,3.0,2,2.0,A,A,2,1.0,1,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,307,308.0,Lotus Blossom_A,Sensitive Info Scrape A,2015-10-01,2015-11-26,56.0,3.0,3.0,2,3.0,A,A,1,2.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+710713,China,Taiwan,308,309.0,Sensitive Info Scrape A,EPS Awakens-Taiwan,2015-11-26,2015-11-26,0.0,3.0,3.0,3,3.0,A,A,2,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,309,310.0,EPS Awakens-Taiwan,Operation Soft Cell,2015-11-26,2016-09-01,280.0,3.0,3.0,3,3.0,A,A,2,1.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710713,China,Taiwan,310,311.0,Operation Soft Cell,Q4 Work Plan-Taiwan,2016-09-01,2018-05-01,607.0,3.0,3.0,3,4.0,A,A,1,3.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+710713,China,Taiwan,311,312.0,Q4 Work Plan-Taiwan,Petrochemical Malware Atack,2018-05-01,2020-05-04,734.0,3.0,4.4,4,2.0,A,A,3,2.0,3,1.0,-2.0,False,True,de_escalation,de_escalation
+710740,China,Japan,314,315.0,Htran_B,WWII Memorial,2001-01-01,2005-01-06,1466.0,4.4,2.0,3,2.0,A,A,3,2.0,2,4.0,-1.0,False,True,de_escalation,tit_for_tat
+710740,China,Japan,315,316.0,WWII Memorial,Hikit_C,2005-01-06,2008-09-01,1334.0,2.0,3.0,2,4.0,A,A,2,2.0,4,2.0,2.0,False,True,escalation,escalation
+710740,China,Japan,316,317.0,Hikit_C,Icefog hack,2008-09-01,2011-09-01,1095.0,3.0,3.0,4,3.0,A,A,2,2.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+710740,China,Japan,317,318.0,Icefog hack,Parliament Hack,2011-09-01,2011-10-25,54.0,3.0,3.0,3,3.0,A,A,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710740,China,Japan,318,319.0,Parliament Hack,Senkaku Island Dispute,2011-10-25,2012-09-14,325.0,3.0,2.0,3,2.0,A,A,2,2.0,2,4.0,-1.0,False,True,de_escalation,tit_for_tat
+710740,China,Japan,319,320.0,Senkaku Island Dispute,Blue Termite,2012-09-14,2014-08-11,696.0,2.0,3.0,2,3.0,A,A,2,2.0,4,1.0,1.0,False,True,escalation,tit_for_tat
+710740,China,Japan,320,321.0,Blue Termite,Sensitive Info Scrape B,2014-08-11,2015-11-26,472.0,3.0,3.0,3,3.0,A,A,2,1.0,1,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710740,China,Japan,321,322.0,Sensitive Info Scrape B,EPS Awakens-Japan,2015-11-26,2015-11-26,0.0,3.0,3.0,3,3.0,A,A,1,1.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710740,China,Japan,322,323.0,EPS Awakens-Japan,Operation Chessmaster,2015-11-26,2017-01-01,402.0,3.0,3.0,3,4.0,A,A,1,1.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+710740,China,Japan,323,324.0,Operation Chessmaster,Japan-NK Intelligence hack,2017-01-01,2017-09-01,243.0,3.0,3.0,4,3.0,A,A,1,3.0,3,2.0,-1.0,False,True,de_escalation,tit_for_tat
+710740,China,Japan,324,325.0,Japan-NK Intelligence hack,Cicada-private,2017-09-01,2019-10-01,760.0,3.0,4.2,3,4.0,A,A,3,1.0,2,3.0,1.0,False,True,escalation,tit_for_tat
+710740,China,Japan,325,326.0,Cicada-private,Cicada-govt,2019-10-01,2019-10-01,0.0,4.2,4.2,4,4.0,A,A,1,2.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,327,328.0,GhostNet_C,Shady RAT_C,2007-05-27,2007-07-01,35.0,3.0,3.0,3,3.0,A,A,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,328,329.0,Shady RAT_C,Territory attack_A,2007-07-01,2009-02-17,597.0,3.0,3.0,3,3.0,A,A,2,2.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,329,330.0,Territory attack_A,Prime Minister's office hacked and info stolen,2009-02-17,2009-12-15,301.0,3.0,3.0,3,3.0,A,A,2,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,330,331.0,Prime Minister's office hacked and info stolen,Indian MoD hack,2009-12-15,2010-04-02,108.0,3.0,4.2,3,3.0,A,A,2,3.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,331,332.0,Indian MoD hack,Mofang,2010-04-02,2012-02-04,673.0,4.2,3.0,3,3.0,A,A,3,1.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,332,333.0,Mofang,Nidiran,2012-02-04,2014-04-01,787.0,3.0,3.0,3,3.0,A,A,1,3.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,333,334.0,Nidiran,Suckfly,2014-04-01,2016-02-02,672.0,3.0,3.0,3,3.0,A,A,3,3.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710750,China,India,334,335.0,Suckfly,Operation Sidecopy_A,2016-02-02,2019-01-01,1064.0,3.0,3.0,3,4.0,A,unknown,3,1.0,3,2.0,1.0,False,False,escalation,tit_for_tat
+710750,China,India,335,336.0,Operation Sidecopy_A,India Banking System Attack Attempt,2019-01-01,2020-06-16,532.0,3.0,2.0,4,2.0,unknown,A,1,1.0,2,1.0,-2.0,False,False,de_escalation,de_escalation
+710750,China,India,336,337.0,India Banking System Attack Attempt,Q4 Work Plan-India,2020-06-16,2020-07-02,16.0,2.0,3.0,2,4.0,A,A,1,3.0,1,3.0,2.0,False,True,escalation,escalation
+710816,China,Vietnam,338,339.0,Shady RAT_D,Territory attack_B,2007-03-01,2009-02-17,719.0,3.0,3.0,3,3.0,A,A,2,2.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+710816,China,Vietnam,339,340.0,Territory attack_B,Spratly Island dispute,2009-02-17,2011-06-03,836.0,3.0,4.2,3,3.0,A,A,2,2.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+710816,China,Vietnam,340,341.0,Spratly Island dispute,Ocean Lotus/APT 32,2011-06-03,2012-04-01,303.0,4.2,4.3,3,4.0,A,B,2,2.0,1,4.0,1.0,True,True,escalation,tit_for_tat
+710816,China,Vietnam,341,342.0,Ocean Lotus/APT 32,South China Sea #1,2012-04-01,2013-09-01,518.0,4.3,3.0,4,3.0,B,A,2,2.0,4,2.0,-1.0,True,True,de_escalation,tit_for_tat
+710816,China,Vietnam,342,343.0,South China Sea #1,Lotus Blossom_B,2013-09-01,2015-10-01,760.0,3.0,3.0,3,2.0,A,A,2,1.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+710816,China,Vietnam,343,344.0,Lotus Blossom_B,South China Sea #2,2015-10-01,2018-08-01,1035.0,3.0,3.0,2,3.0,A,A,1,2.0,2,2.0,1.0,False,True,escalation,tit_for_tat
+710816,China,Vietnam,344,345.0,South China Sea #2,Vietnam target Chinese Gov't Covid Response,2018-08-01,2020-01-06,523.0,3.0,3.0,3,3.0,A,B,2,2.0,2,2.0,0.0,True,True,tit_for_tat,tit_for_tat
+710816,China,Vietnam,345,346.0,Vietnam target Chinese Gov't Covid Response,Q4 Work Plan-Vietnam,2020-01-06,2020-03-01,55.0,3.0,3.0,3,4.0,B,A,2,3.0,2,3.0,1.0,True,True,escalation,tit_for_tat
+710816,China,Vietnam,346,347.0,Q4 Work Plan-Vietnam,Paracel Islands attack (Pirate Panda Vietnamese Phishing Attack) (keyboy),2020-03-01,2020-04-20,50.0,3.0,3.0,4,4.0,A,A,3,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710840,China,Philippines,349,350.0,Territory attack_C,Hellsing disrutions,2009-02-17,2009-02-17,0.0,3.0,3.0,3,4.0,A,A,2,2.0,3,1.0,1.0,False,True,escalation,tit_for_tat
+710840,China,Philippines,350,351.0,Hellsing disrutions,Philippines hack,2009-02-17,2009-03-28,39.0,3.0,3.0,4,3.0,A,A,2,2.0,1,2.0,-1.0,False,True,de_escalation,tit_for_tat
+710840,China,Philippines,351,352.0,Philippines hack,Lotus Blossom_C,2009-03-28,2015-10-01,2378.0,3.0,3.0,3,2.0,A,A,2,1.0,2,2.0,-1.0,False,True,de_escalation,tit_for_tat
+710840,China,Philippines,352,353.0,Lotus Blossom_C,Philippines DOJ attacks,2015-10-01,2015-10-22,21.0,3.0,3.0,2,3.0,A,A,1,2.0,2,1.0,1.0,False,True,escalation,tit_for_tat
+710840,China,Philippines,353,354.0,Philippines DOJ attacks,SCS DDoS Spratly #1,2015-10-22,2016-07-01,253.0,3.0,2.0,3,2.0,A,A,2,3.0,1,1.0,-1.0,False,True,de_escalation,tit_for_tat
+710840,China,Philippines,354,355.0,SCS DDoS Spratly #1,SCS DDoS #2,2016-07-01,2018-03-01,608.0,2.0,2.0,2,2.0,A,A,3,3.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+710840,China,Philippines,355,356.0,SCS DDoS #2,Q4 Work Plan-Philippines,2018-03-01,2018-05-01,61.0,2.0,3.0,2,4.0,A,A,3,3.0,1,3.0,2.0,False,True,escalation,escalation
+710900,China,Australia,357,358.0,2018 ANU Network Breach,AUS Government,2018-03-01,2019-02-07,343.0,3.0,3.0,3,3.0,A,A,2,2.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+710900,China,Australia,358,359.0,AUS Government,2019 ANU Network Breach,2019-02-07,2019-06-04,117.0,3.0,3.0,3,3.0,A,A,2,2.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,360,361.0,Third Army Command breach,Dark Hotel_A,2007-03-05,2008-01-01,302.0,4.2,4.2,1,4.0,A,B,3,2.0,3,2.0,3.0,True,True,escalation,escalation
+731732,N Korea,S Korea,361,362.0,Dark Hotel_A,Fourth of July_B,2008-01-01,2009-07-04,550.0,4.2,2.0,4,2.0,B,A,2,2.0,2,1.0,-2.0,True,True,de_escalation,de_escalation
+731732,N Korea,S Korea,362,363.0,Fourth of July_B,Government shut down,2009-07-04,2009-07-06,2.0,2.0,4.2,2,2.0,A,A,2,2.0,1,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,363,364.0,Government shut down,Blue House attack,2009-07-06,2010-07-07,366.0,4.2,2.0,2,2.0,A,A,2,1.0,4,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,364,365.0,Blue House attack,Anti-Kim,2010-07-07,2011-01-04,181.0,2.0,1.0,2,2.0,A,B,1,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,365,366.0,Anti-Kim,NK retaliation,2011-01-04,2011-01-04,0.0,1.0,1.0,2,2.0,B,A,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,366,367.0,NK retaliation,March DDoS 2,2011-01-04,2011-03-07,62.0,1.0,2.0,2,2.0,A,A,2,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,367,368.0,March DDoS 2,Bank shut down,2011-03-07,2011-04-03,27.0,2.0,4.2,2,2.0,A,A,1,1.0,1,4.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,368,369.0,Bank shut down,June DDoS,2011-04-03,2011-06-07,65.0,4.2,2.0,2,2.0,A,A,1,1.0,4,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,369,370.0,June DDoS,December defacement,2011-06-07,2011-12-07,183.0,2.0,1.0,2,2.0,A,A,1,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,370,371.0,December defacement,Telecom shut down,2011-12-07,2011-12-20,13.0,1.0,3.0,2,2.0,A,A,2,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,371,372.0,Telecom shut down,Dark Seoul,2011-12-20,2013-01-26,403.0,3.0,3.0,2,3.0,A,A,1,1.0,1,2.0,1.0,False,True,escalation,tit_for_tat
+731732,N Korea,S Korea,372,373.0,Dark Seoul,Operation Troy,2013-01-26,2013-03-20,53.0,3.0,4.1,3,4.0,A,A,1,1.0,2,4.0,1.0,False,True,escalation,tit_for_tat
+731732,N Korea,S Korea,373,374.0,Operation Troy,OpTroy Defense Contractor breach,2013-03-20,2013-04-04,15.0,4.1,4.2,4,4.0,A,A,1,3.0,4,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,374,375.0,OpTroy Defense Contractor breach,OnionDog,2013-04-04,2013-10-20,199.0,4.2,3.0,4,3.0,A,A,3,1.0,3,3.0,-1.0,False,True,de_escalation,tit_for_tat
+731732,N Korea,S Korea,375,376.0,OnionDog,OD disrupt,2013-10-20,2013-10-20,0.0,3.0,2.0,3,4.0,A,A,1,1.0,3,1.0,1.0,False,True,escalation,tit_for_tat
+731732,N Korea,S Korea,376,377.0,OD disrupt,Seoul subway hack,2013-10-20,2014-07-07,260.0,2.0,3.0,4,3.0,A,A,1,1.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+731732,N Korea,S Korea,377,378.0,Seoul subway hack,South Korea nuclear facility hack,2014-07-07,2014-12-09,155.0,3.0,3.0,3,2.0,A,A,1,1.0,3,3.0,-1.0,False,True,de_escalation,tit_for_tat
+731732,N Korea,S Korea,378,379.0,South Korea nuclear facility hack,SK govt network breach,2014-12-09,2015-10-03,298.0,3.0,3.0,2,3.0,A,A,1,2.0,3,2.0,1.0,False,True,escalation,tit_for_tat
+731732,N Korea,S Korea,379,380.0,SK govt network breach,SK diplomat hack,2015-10-03,2016-05-01,211.0,3.0,3.0,3,3.0,A,A,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,380,381.0,SK diplomat hack,South Korea diplomat hack,2016-05-01,2016-05-01,0.0,3.0,3.0,3,3.0,A,A,2,2.0,2,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,381,382.0,South Korea diplomat hack,Anderial,2016-05-01,2016-09-01,123.0,3.0,3.0,3,3.0,A,A,2,3.0,2,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,382,383.0,Anderial,SK MoD data theft,2016-09-01,2016-09-05,4.0,3.0,3.0,3,4.0,A,A,3,3.0,3,3.0,1.0,False,True,escalation,tit_for_tat
+731732,N Korea,S Korea,383,384.0,SK MoD data theft,South Korea MoD data theft,2016-09-05,2016-09-05,0.0,3.0,3.0,4,4.0,A,A,3,3.0,3,3.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,384,385.0,South Korea MoD data theft,Bithumb_A,2016-09-05,2017-02-01,149.0,3.0,4.2,4,4.0,A,A,3,1.0,3,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,385,386.0,Bithumb_A,BitHumb Crypto Heist #1,2017-02-01,2017-02-01,0.0,4.2,3.0,4,4.0,A,A,1,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,386,387.0,BitHumb Crypto Heist #1,BlockBuster Sequel DPRK- S Korea,2017-02-01,2017-04-01,59.0,3.0,3.0,4,3.0,A,A,1,3.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+731732,N Korea,S Korea,387,388.0,BlockBuster Sequel DPRK- S Korea,BitHumb Crypto Heist #2,2017-04-01,2017-06-29,89.0,3.0,3.0,3,4.0,A,A,3,1.0,3,1.0,1.0,False,True,escalation,tit_for_tat
+731732,N Korea,S Korea,388,389.0,BitHumb Crypto Heist #2,Bithumb_B,2017-06-29,2017-07-01,2.0,3.0,4.2,4,4.0,A,A,1,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,389,390.0,Bithumb_B,Sejong Institute Hack,2017-07-01,2018-05-01,304.0,4.2,3.0,4,2.0,A,A,1,1.0,1,2.0,-2.0,False,True,de_escalation,de_escalation
+731732,N Korea,S Korea,390,391.0,Sejong Institute Hack,Bithumb_C,2018-05-01,2018-06-01,31.0,3.0,4.2,2,4.0,A,A,1,1.0,2,1.0,2.0,False,True,escalation,escalation
+731732,N Korea,S Korea,391,392.0,Bithumb_C,BitHumb Crypto Heist #3,2018-06-01,2018-06-19,18.0,4.2,3.0,4,4.0,A,A,1,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,392,393.0,BitHumb Crypto Heist #3,Trump-Un Summit phishing,2018-06-19,2019-02-20,246.0,3.0,3.0,4,2.0,A,A,1,2.0,1,2.0,-2.0,False,True,de_escalation,de_escalation
+731732,N Korea,S Korea,393,394.0,Trump-Un Summit phishing,Bithumb_D,2019-02-20,2019-03-01,9.0,3.0,4.2,2,4.0,A,A,2,1.0,2,1.0,2.0,False,True,escalation,escalation
+731732,N Korea,S Korea,394,395.0,Bithumb_D,BitHumb Crypto Heist #4,2019-03-01,2019-03-29,28.0,4.2,3.0,4,4.0,A,A,1,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+731732,N Korea,S Korea,395,396.0,BitHumb Crypto Heist #4,South Korean Supply Chains,2019-03-29,2019-11-28,244.0,3.0,3.0,4,3.0,A,A,1,1.0,1,3.0,-1.0,False,True,de_escalation,tit_for_tat
+731732,N Korea,S Korea,396,397.0,South Korean Supply Chains,Lazarus Group COVID-19 Phising Campaign  - Skorea,2019-11-28,2020-06-01,186.0,3.0,3.0,3,3.0,A,A,1,1.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+731740,N Korea,Japan,398,399.0,Fourth of July_C,Lazarus Group COVID-19 Phising Campaign  - Japan,2009-07-04,2020-06-01,3985.0,2.0,3.0,2,3.0,A,A,2,1.0,1,2.0,1.0,False,True,escalation,tit_for_tat
+732740,S Korea,Japan,400,401.0,Textbook hack,South Korea Patriotic,2001-04-01,2004-01-07,1011.0,2.0,2.0,2,2.0,A,A,2,1.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+732740,S Korea,Japan,401,402.0,South Korea Patriotic,Japan Patriotic,2004-01-07,2004-01-07,0.0,2.0,2.0,2,2.0,A,B,1,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+732740,S Korea,Japan,402,403.0,Japan Patriotic,Island Dispute,2004-01-07,2005-03-20,438.0,2.0,2.0,2,2.0,B,B,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+732740,S Korea,Japan,403,404.0,Island Dispute,Dark Hotel_B,2005-03-20,2008-01-01,1017.0,2.0,3.0,2,4.0,B,A,2,2.0,1,2.0,2.0,True,True,escalation,escalation
+732740,S Korea,Japan,404,405.0,Dark Hotel_B,SK hack,2008-01-01,2010-03-01,790.0,3.0,2.0,4,2.0,A,A,2,2.0,2,1.0,-2.0,False,True,de_escalation,de_escalation
+732740,S Korea,Japan,405,406.0,SK hack,Japan retaliation,2010-03-01,2010-03-01,0.0,2.0,2.0,2,2.0,A,B,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+732740,S Korea,Japan,406,407.0,Japan retaliation,Earthquake hack,2010-03-01,2011-03-11,375.0,2.0,3.0,2,3.0,B,A,2,2.0,1,2.0,1.0,True,True,escalation,tit_for_tat
+750770,India,Pakistan,408,409.0,October 2001 defacements,Worm infiltates Pakistan govt,2001-10-22,2003-03-01,495.0,1.0,4.3,2,2.0,B,A,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,409,410.0,Worm infiltates Pakistan govt,July 2003 defacements,2003-03-01,2003-07-12,133.0,4.3,1.0,2,2.0,A,A,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,410,411.0,July 2003 defacements,November 2008 defacements_A,2003-07-12,2008-11-15,1953.0,1.0,1.0,2,2.0,A,A,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,411,412.0,November 2008 defacements_A,November 2008 defacements_B,2008-11-15,2008-11-15,0.0,1.0,1.0,2,2.0,A,B,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,412,413.0,November 2008 defacements_B,Transportation defacements,2008-11-15,2008-12-24,39.0,1.0,1.0,2,2.0,B,B,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,413,414.0,Transportation defacements,September 2010 defacements 1,2008-12-24,2010-09-02,617.0,1.0,1.0,2,2.0,B,B,2,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,414,415.0,September 2010 defacements 1,September 2010 defacements 2,2010-09-02,2010-09-02,0.0,1.0,1.0,2,2.0,B,A,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,415,416.0,September 2010 defacements 2,PCA defacements,2010-09-02,2010-12-01,90.0,1.0,1.0,2,2.0,A,B,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,416,417.0,PCA defacements,PCA retaliation,2010-12-01,2010-12-01,0.0,1.0,1.0,2,2.0,B,A,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,417,418.0,PCA retaliation,ICID defacement,2010-12-01,2011-10-01,304.0,1.0,1.0,2,2.0,A,B,2,2.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,418,419.0,ICID defacement,2016 Crimson RAT,2011-10-01,2012-06-01,244.0,1.0,3.0,2,3.0,B,B,2,3.0,1,3.0,1.0,False,True,escalation,tit_for_tat
+750770,India,Pakistan,419,420.0,2016 Crimson RAT,Tranchulas incident,2012-06-01,2013-02-01,245.0,3.0,4.2,3,3.0,B,B,3,3.0,3,2.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,420,421.0,Tranchulas incident,Telenor Pakistan incident,2013-02-01,2013-03-17,44.0,4.2,4.2,3,3.0,B,A,3,1.0,2,2.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,421,422.0,Telenor Pakistan incident,Seedoor phishing,2013-03-17,2013-12-15,273.0,4.2,3.0,3,3.0,A,B,1,3.0,2,3.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,422,423.0,Seedoor phishing,Press Club of India hack,2013-12-15,2014-10-08,297.0,3.0,1.0,3,2.0,B,B,3,1.0,3,1.0,-1.0,False,True,de_escalation,tit_for_tat
+750770,India,Pakistan,423,424.0,Press Club of India hack,Pakistan People's Party hack,2014-10-08,2014-10-09,1.0,1.0,1.0,2,2.0,B,A,1,1.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,424,425.0,Pakistan People's Party hack,Financial Center DDoS,2014-10-09,2015-07-05,269.0,1.0,2.0,2,2.0,A,B,1,1.0,1,1.0,0.0,True,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,425,426.0,Financial Center DDoS,Indian Revenue Service hack,2015-07-05,2016-03-05,244.0,2.0,3.0,2,2.0,B,B,1,2.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,426,427.0,Indian Revenue Service hack,Indian Army phishing campaign,2016-03-05,2016-10-06,215.0,3.0,3.0,2,3.0,B,B,2,3.0,1,1.0,1.0,False,True,escalation,tit_for_tat
+750770,India,Pakistan,427,428.0,Indian Army phishing campaign,NSG defacement_A,2016-10-06,2016-12-31,86.0,3.0,1.0,3,2.0,B,B,3,3.0,1,1.0,-1.0,False,True,de_escalation,tit_for_tat
+750770,India,Pakistan,428,429.0,NSG defacement_A,NSG defacement_B,2016-12-31,2016-12-31,0.0,1.0,1.0,2,2.0,B,B,3,3.0,1,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,429,430.0,NSG defacement_B,Operation Sidecopy_B,2016-12-31,2019-01-01,731.0,1.0,3.0,2,4.0,B,B,3,2.0,1,2.0,2.0,False,True,escalation,escalation
+750770,India,Pakistan,430,431.0,Operation Sidecopy_B,Pulwama reaction,2019-01-01,2019-02-14,44.0,3.0,3.0,4,4.0,B,B,2,3.0,2,1.0,0.0,False,True,tit_for_tat,tit_for_tat
+750770,India,Pakistan,431,432.0,Pulwama reaction,COVID Crimson RAT,2019-02-14,2020-03-16,396.0,3.0,3.0,4,3.0,B,B,3,1.0,1,2.0,-1.0,False,True,de_escalation,tit_for_tat
+750770,India,Pakistan,432,433.0,COVID Crimson RAT,SUNBIRD,2020-03-16,2020-08-09,146.0,3.0,3.0,3,3.0,B,A,1,3.0,2,2.0,0.0,True,True,tit_for_tat,tit_for_tat

@@ -1,0 +1,9 @@
+test,group_1,n_1,rate_1,group_2,n_2,rate_2,fisher_p
+H5 next incident is a reply by the target,coercive,150,0.17333333333333334,espionage,673,0.10104011887072809,0.015561962402180576
+H6 next incident is a reply by the target,intensity 3+,478,0.10251046025104603,intensity 0-2,345,0.13043478260869565,0.22326900573883243
+victim made a political response,coercive,217,0.2119815668202765,espionage,935,0.040641711229946524,1.3234909227728971e-14
+disclosure: next incident is a reply by the target,attacker,48,0.4166666666666667,security company,451,0.07538802660753881,2.811518985860136e-09
+disclosure: victim made a political response,attacker,69,0.15942028985507245,security company,641,0.0093603744149766,2.619106374990856e-08
+disclosure: victim made a political response,victim or its government,242,0.2066115702479339,security company,641,0.0093603744149766,9.61637391731377e-24
+cross-domain: tied to an offline conflict,coercive,217,0.5576036866359447,espionage,935,0.34652406417112297,1.903631752806645e-08
+"cross-domain: tied to an offline conflict, excluding Russia-Ukraine",coercive,173,0.45664739884393063,espionage,909,0.33003300330033003,0.0017138885732233436

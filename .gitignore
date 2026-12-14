@@ -11,3 +11,5 @@ extension/data/attack_enterprise.json
 .beads-credential-key
 .beads/proxieddb/
 *.gate.lock*
+materials/
+p2/data/raw/NMC_Documentation-6.0.zip

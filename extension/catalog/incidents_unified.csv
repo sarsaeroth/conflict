@@ -1,0 +1,497 @@
+source,incident_id,name,year_first,year_last,attacker_cc,target_cc,dyad_directed,severity,category,attribution_confidence,description_excerpt,target_cc_all
+DCID,dcid_252,Electronic jihad,2000,2000.0,IR,IL,IR->IL,2.0,coercive,high,,IL
+DCID,dcid_253,Cyber jihad,2001,2001.0,IR,IL,IR->IL,2.0,coercive,high,,IL
+DCID,dcid_300,DPP hack,2001,2001.0,CN,TW,CN->TW,2.0,coercive,high,,TW
+FVEY_supp,fvey_equation_group,Equation Group,2001,,US,IR,US->IR,,unknown,high,NSA Tailored Access Operations; attribution via tool reuse with NSA-disclosed implants and Stuxnet/Flame code sharing,IR|RU|CN|PK|AF|GLOBAL
+DCID,dcid_79,Hainan Island Incident,2001,2001.0,CN,US,CN->US,2.0,coercive,high,,US
+DCID,dcid_314,Htran_B,2001,2001.0,CN,JP,CN->JP,3.0,espionage,high,,JP
+DCID,dcid_408,October 2001 defacements,2001,2001.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_301,Prosecutor hack,2001,2001.0,CN,TW,CN->TW,2.0,coercive,high,,TW
+DCID,dcid_400,Textbook hack,2001,2001.0,KR,JP,KR->JP,2.0,coercive,high,,JP
+DCID,dcid_410,July 2003 defacements,2003,2003.0,IN,PK,IN->PK,2.0,coercive,high,,PK
+DCID,dcid_80,Titan Rain,2003,2006.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_409,Worm infiltates Pakistan govt,2003,2003.0,IN,PK,IN->PK,2.0,coercive,high,,PK
+DCID,dcid_402,Japan Patriotic,2004,2004.0,JP,KR,JP->KR,2.0,coercive,high,,KR
+MITRE_ext,mitre_C0060,Operation AkaiRyū,2004,,ZZ,EU,ZZ->EU,,unknown,high,[Operation AkaiRyū](https://attack.mitre.org/campaigns/C0060) (Japanese for RedDragon) was a cyberespionage spearphishing campaign conducted by [MirrorFace](https://attack.mitre.org/groups/G1054) between June and September 2024 against entities in Japan and Central Europe. [Operation AkaiRyū](https:,EU|JP
+MITRE_ext,mitre_C0059,Salesforce Data Exfiltration,2004,,ZZ,ZZ,ZZ->ZZ,,unknown,high,The [Salesforce Data Exfiltration](https://attack.mitre.org/campaigns/C0059) campaign began in October 2024 with financially-motivated threat actor UNC6040 using [Spearphishing Voice](https://attack.mitre.org/techniques/T1598/004) (vishing) to compromise corporate Salesforce instances for large-scal,
+DCID,dcid_401,South Korea Patriotic,2004,2004.0,KR,JP,KR->JP,2.0,coercive,high,,JP
+DCID,dcid_403,Island Dispute,2005,2005.0,JP,KR,JP->KR,2.0,coercive,high,,KR
+DCID,dcid_195,Snake/Turla_A,2005,2014.0,RU,LT,RU->LT,4.0,espionage,high,,LT
+DCID,dcid_201,Snake/Turla_B,2005,2014.0,RU,UA,RU->UA,4.0,espionage,high,,UA
+DCID,dcid_315,WWII Memorial,2005,2005.0,CN,JP,CN->JP,2.0,coercive,high,,JP
+DCID,dcid_254,Anti-semitic response,2006,2006.0,IL,IR,IL->IR,2.0,coercive,high,,IR
+DCID,dcid_81,Cisco Raider,2006,2010.0,US,CN,US->CN,5.0,coercive,high,,CN
+DCID,dcid_85,Commerce disable,2006,2006.0,CN,US,CN->US,2.0,coercive,high,,US
+DCID,dcid_84,Fred Wolf espionage,2006,2006.0,CN,US,CN->US,2.0,espionage,high,,US
+DCID,dcid_255,Lebanese action propaganda,2006,2006.0,IR,IL,IR->IL,2.0,coercive,high,,IL
+DCID,dcid_86,Naval War College disable,2006,2006.0,CN,US,CN->US,2.0,coercive,high,,US
+DCID,dcid_83,Shady RAT_A,2006,2010.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_82,State Dept theft,2006,2006.0,CN,US,CN->US,2.0,espionage,high,,US
+DCID,dcid_87,"750,000 American zombies",2007,2010.0,CN,US,CN->US,2.0,coercive,high,,US
+DCID,dcid_140,Arrow Eclipse,2007,2013.0,US,CN,US->CN,4.0,coercive,high,,CN
+FVEY_supp,fvey_careto,Careto,2007,,ES,ES,ES->ES,,unknown,moderate,Spanish-language artifacts; targeting included Spain-aligned interests,ES|MA|GLOBAL
+DCID,dcid_89,Commerce Sec hack,2007,2007.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_193,DDoS of govt websites,2007,2007.0,RU,EE,RU->EE,2.0,coercive,high,,EE
+DCID,dcid_194,DDoS of private websites,2007,2007.0,RU,EE,RU->EE,2.0,coercive,high,,EE
+DCID,dcid_191,Defacement of govt websites,2007,2007.0,RU,EE,RU->EE,2.0,coercive,high,,EE
+DCID,dcid_192,Defacement of private websites,2007,2007.0,RU,EE,RU->EE,2.0,coercive,high,,EE
+DCID,dcid_231,Georgia GeoPol Attack,2007,2016.0,RU,GE,RU->GE,4.0,espionage,high,,GE
+DCID,dcid_88,GhostNet_A,2007,2009.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_302,GhostNet_B,2007,2009.0,CN,TW,CN->TW,4.0,espionage,high,,TW
+DCID,dcid_327,GhostNet_C,2007,2009.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+FVEY_supp,fvey_gossipgirl,GossipGirl,2007,,US,MENA,US->MENA,,unknown,high,Five Eyes 'supra-threat actor' cluster spanning Stuxnet/Flame/Duqu/Equation/Animal Farm tooling,IR|GLOBAL
+DCID,dcid_297,Operation Orchard 9/6/20079/7/2007,2007,2007.0,IL,SY,IL->SY,4.0,espionage,high,,SY
+DCID,dcid_303,Shady RAT_B,2007,2010.0,CN,TW,CN->TW,4.0,espionage,high,,TW
+DCID,dcid_328,Shady RAT_C,2007,2010.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_338,Shady RAT_D,2007,2010.0,CN,VN,CN->VN,3.0,espionage,high,,VN
+DCID,dcid_48,Stuxnet .5_A,2007,2010.0,US,IR,US->IR,3.0,espionage,high,,IR
+DCID,dcid_256,Stuxnet .5_B,2007,2010.0,IL,IR,IL->IR,4.0,espionage,high,,IR
+FVEY_supp,fvey_stuxnet_operators,Stuxnet operators,2007,,US,IR,US->IR,,unknown,high,US-Israel joint operation per public reporting; not formally cataloged as a standalone actor in MITRE/MSTIC,IR
+DCID,dcid_360,Third Army Command breach,2007,2008.0,KP,KR,KP->KR,1.0,espionage,high,,KR
+DCID,dcid_90,2008 Campaign hack,2008,2008.0,CN,US,CN->US,1.0,espionage,high,,US
+DCID,dcid_5,Agent.bz/CENTCOM,2008,2008.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_233,Before the gunfire,2008,2008.0,RU,GE,RU->GE,2.0,coercive,high,,GE
+DCID,dcid_141,Boxing Rumble_A,2008,2010.0,US,CN,US->CN,4.0,coercive,high,,CN
+DCID,dcid_162,Boxing Rumble_B,2008,2010.0,US,KP,US->KP,2.0,coercive,high,,KP
+DCID,dcid_6,Buckshot Yankee,2008,2008.0,US,RU,US->RU,4.0,coercive,high,,RU
+DCID,dcid_92,Byzantine series,2008,2011.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_257,Cast Lead Retaliation,2008,2008.0,IR,IL,IR->IL,2.0,coercive,high,,IL
+DCID,dcid_361,Dark Hotel_A,2008,2014.0,KR,KP,KR->KP,4.0,espionage,high,,KP
+DCID,dcid_404,Dark Hotel_B,2008,2014.0,KR,JP,KR->JP,4.0,espionage,high,,JP
+DCID,dcid_3,Duke Series_A,2008,2015.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_232,Duke Series_C,2008,2015.0,RU,GE,RU->GE,3.0,espionage,high,,GE
+DCID,dcid_91,Hikit_A,2008,2014.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_304,Hikit_B,2008,2014.0,CN,TW,CN->TW,4.0,espionage,high,,TW
+DCID,dcid_316,Hikit_C,2008,2014.0,CN,JP,CN->JP,4.0,espionage,high,,JP
+DCID,dcid_196,Lithuanian Parliament_A,2008,2008.0,RU,LT,RU->LT,2.0,coercive,high,,LT
+DCID,dcid_197,Lithuanian Parliament_B,2008,2008.0,RU,LT,RU->LT,2.0,coercive,high,,LT
+DCID,dcid_411,November 2008 defacements_A,2008,2008.0,IN,PK,IN->PK,2.0,coercive,high,,PK
+DCID,dcid_412,November 2008 defacements_B,2008,2008.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_234,Osinform,2008,2008.0,GE,RU,GE->RU,2.0,coercive,high,,RU
+DCID,dcid_2,QWERTY keystroke log,2008,2011.0,US,RU,US->RU,4.0,espionage,high,,RU
+FVEY_supp,fvey_regin,Regin,2008,,GB,BE,GB->BE,,unknown,high,NSA/GCHQ joint operation per Snowden docs; targeted Belgacom (UK GCHQ) and EU institutions,BE|EU|RU|IR
+DCID,dcid_1,Regin malware campaign,2008,2011.0,US,RU,US->RU,4.0,espionage,high,,RU
+DCID,dcid_236,Russo-Georgia Cyber Actions,2008,2016.0,RU,GE,RU->GE,2.0,coercive,high,,GE
+DCID,dcid_49,Snowglobe,2008,2011.0,US,IR,US->IR,4.0,espionage,high,,IR
+DCID,dcid_413,Transportation defacements,2008,2008.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_4,US govt employee in Georgia hacked,2008,2008.0,RU,US,RU->US,3.0,coercive,high,,US
+DCID,dcid_235,VoiP/Telecom DDoS,2008,2008.0,RU,GE,RU->GE,2.0,coercive,high,,GE
+FVEY_supp,fvey_animal_farm,Animal Farm,2009,,FR,DZ,FR->DZ,,unknown,high,French DGSE attribution via Snowden-disclosed CSE slide deck,DZ|TN|EG|LY|SY|IR
+DCID,dcid_96,Aurora,2009,2010.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_98,Commerce theft,2009,2009.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_93,FAA hack,2009,2009.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_51,Flame_A,2009,2012.0,US,IR,US->IR,3.0,espionage,high,,IR
+DCID,dcid_259,Flame_B,2009,2012.0,IL,IR,IL->IR,3.0,espionage,high,,IR
+DCID,dcid_143,Fourth of July_A,2009,2009.0,KP,US,KP->US,2.0,coercive,high,,US
+DCID,dcid_362,Fourth of July_B,2009,2009.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_398,Fourth of July_C,2009,2009.0,KP,JP,KP->JP,2.0,coercive,high,,JP
+DCID,dcid_363,Government shut down,2009,2009.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_350,Hellsing disrutions,2009,2015.0,CN,PH,CN->PH,4.0,coercive,high,,PH
+DCID,dcid_95,Lockheed F-35 plans stolen,2009,2009.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_142,NSA Fourth Party collection,2009,2013.0,US,CN,US->CN,4.0,coercive,high,,CN
+DCID,dcid_97,Night Dragon,2009,2011.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_260,Nuclear Facilities Virus,2009,2010.0,IL,IR,IL->IR,2.0,espionage,high,,IR
+DCID,dcid_351,Philippines hack,2009,2009.0,CN,PH,CN->PH,3.0,espionage,high,,PH
+DCID,dcid_8,"Power grid hacked, traced to Russia",2009,2009.0,RU,US,RU->US,1.0,coercive,high,,US
+DCID,dcid_330,Prime Minister's office hacked and info stolen,2009,2009.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_7,Sandworm_A,2009,2014.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_188,Sandworm_B,2009,2014.0,RU,PL,RU->PL,4.0,espionage,high,,PL
+DCID,dcid_202,Sandworm_C,2009,2014.0,RU,UA,RU->UA,2.0,espionage,high,,UA
+DCID,dcid_94,Seantor Nelson theft,2009,2009.0,CN,US,CN->US,2.0,espionage,high,,US
+DCID,dcid_50,Stuxnet_A,2009,2010.0,US,IR,US->IR,6.0,coercive,high,,IR
+DCID,dcid_258,Stuxnet_B,2009,2010.0,IL,IR,IL->IR,6.0,coercive,high,,IR
+DCID,dcid_329,Territory attack_A,2009,2015.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_339,Territory attack_B,2009,2015.0,CN,VN,CN->VN,3.0,espionage,high,,VN
+DCID,dcid_349,Territory attack_C,2009,2015.0,CN,PH,CN->PH,3.0,espionage,high,,PH
+DCID,dcid_52,Twitter Hack,2009,2009.0,IR,US,IR->US,2.0,coercive,high,,US
+DCID,dcid_364,Blue House attack,2010,2010.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_101,Dancing Panda,2010,2015.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_102,FDIC Hack,2010,2012.0,CN,US,CN->US,2.0,espionage,high,,US
+DCID,dcid_99,Htran_A,2010,2010.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_331,Indian MoD hack,2010,2010.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_103,Intellectual Property Hack,2010,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_53,Iran network infiltration,2010,2010.0,US,IR,US->IR,3.0,espionage,high,,IR
+DCID,dcid_406,Japan retaliation,2010,2010.0,JP,KR,JP->KR,2.0,coercive,high,,KR
+DCID,dcid_144,NK Stuxnet,2010,2010.0,US,KP,US->KP,5.0,coercive,high,,KP
+MITRE_ext,mitre_C0016,Operation Dust Storm,2010,,ZZ,EU,ZZ->EU,,unknown,high,"[Operation Dust Storm](https://attack.mitre.org/campaigns/C0016) was a long-standing persistent cyber espionage campaign that targeted multiple industries in Japan, South Korea, the United States, Europe, and several Southeast Asian countries. By 2015, the [Operation Dust Storm](https://attack.mitre",EU|JP|KR|US
+DCID,dcid_416,PCA defacements,2010,2010.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_417,PCA retaliation,2010,2010.0,IN,PK,IN->PK,2.0,coercive,high,,PK
+DCID,dcid_405,SK hack,2010,2010.0,KR,JP,KR->JP,2.0,coercive,high,,JP
+DCID,dcid_414,September 2010 defacements 1,2010,2010.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_415,September 2010 defacements 2,2010,2010.0,IN,PK,IN->PK,2.0,coercive,high,,PK
+DCID,dcid_100,Shotgiant,2010,2013.0,US,CN,US->CN,4.0,coercive,high,,CN
+DCID,dcid_365,Anti-Kim,2011,2011.0,KR,KP,KR->KP,2.0,coercive,high,,KP
+DCID,dcid_368,Bank shut down,2011,2011.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_54,Comodo Hack,2011,2011.0,IR,US,IR->US,1.0,espionage,high,,US
+DCID,dcid_146,December defacement,2011,2011.0,KP,US,KP->US,2.0,coercive,high,,US
+DCID,dcid_370,December defacement,2011,2011.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_56,Duqu_A,2011,2011.0,US,IR,US->IR,3.0,espionage,high,,IR
+DCID,dcid_261,Duqu_B,2011,2011.0,IL,IR,IL->IR,3.0,espionage,high,,IR
+DCID,dcid_407,Earthquake hack,2011,2011.0,KR,JP,KR->JP,3.0,espionage,high,,JP
+DCID,dcid_104,Energy Dept hack,2011,2014.0,CN,US,CN->US,3.0,coercive,high,,US
+DCID,dcid_298,Gauss,2011,2012.0,IL,LB,IL->LB,3.0,espionage,high,,LB
+DCID,dcid_237,Georbot,2011,2012.0,RU,GE,RU->GE,3.0,espionage,high,,GE
+DCID,dcid_78,Hama visit,2011,2011.0,SY,US,SY->US,2.0,coercive,high,,US
+DCID,dcid_418,ICID defacement,2011,2011.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_317,Icefog hack,2011,2013.0,CN,JP,CN->JP,3.0,espionage,high,,JP
+DCID,dcid_369,June DDoS,2011,2011.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+FVEY_supp,fvey_longhorn,Longhorn,2011,,US,GLOBAL,US->GLOBAL,,unknown,high,CIA Center for Cyber Intelligence; Symantec linked Longhorn tooling to Vault 7 WikiLeaks documents,GLOBAL
+DCID,dcid_145,March DDoS 1,2011,2011.0,KP,US,KP->US,2.0,coercive,high,,US
+DCID,dcid_367,March DDoS 2,2011,2011.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_366,NK retaliation,2011,2011.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_106,Operation Beebus/APT 10,2011,2013.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_55,Operation Newscaster,2011,2013.0,IR,US,IR->US,2.0,espionage,high,,US
+DCID,dcid_318,Parliament Hack,2011,2011.0,CN,JP,CN->JP,3.0,espionage,high,,JP
+DCID,dcid_105,Penatgon Raid,2011,2011.0,CN,US,CN->US,3.0,espionage,high,,US
+FVEY_supp,fvey_project_sauron,Project Sauron,2011,,US,GLOBAL,US->GLOBAL,,unknown,suspected,No definitive attribution; analytical consensus points to FVEY origin per Kaspersky+Symantec joint reporting,RU|CN|IR|BE|SE|RW
+DCID,dcid_9,Russian Info Swipe_A,2011,2014.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_163,Russian Info Swipe_B,2011,2014.0,RU,CA,RU->CA,3.0,espionage,high,,CA
+DCID,dcid_166,Russian Info Swipe_C,2011,2014.0,RU,GB,RU->GB,4.0,espionage,high,,GB
+DCID,dcid_340,Spratly Island dispute,2011,2011.0,CN,VN,CN->VN,3.0,coercive,high,,VN
+DCID,dcid_371,Telecom shut down,2011,2011.0,KP,KR,KP->KR,2.0,coercive,high,,KR
+DCID,dcid_107,White House theft,2011,2011.0,CN,US,CN->US,3.0,coercive,high,,US
+DCID,dcid_419,2016 Crimson RAT,2012,2016.0,PK,IN,PK->IN,3.0,espionage,high,,IN
+DCID,dcid_198,Lithuanian Bank,2012,2012.0,RU,LT,RU->LT,2.0,coercive,high,,LT
+DCID,dcid_108,Mofang,2012,2016.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_332,Mofang,2012,2016.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_341,Ocean Lotus/APT 32,2012,2014.0,VN,CN,VN->CN,4.0,coercive,high,,CN
+DCID,dcid_57,Operation Ababil,2012,2013.0,IR,US,IR->US,2.0,coercive,high,,US
+DCID,dcid_109,Penn State Engineering breach,2012,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_281,RasGas Attack,2012,2012.0,IR,SA,IR->SA,6.0,coercive,high,,SA
+DCID,dcid_319,Senkaku Island Dispute,2012,2012.0,CN,JP,CN->JP,2.0,coercive,high,,JP
+DCID,dcid_280,Shamoon,2012,2012.0,IR,SA,IR->SA,6.0,coercive,high,,SA
+FVEY_supp,fvey_slingshot,Slingshot,2012,,US,MENA,US->MENA,,unknown,moderate,Later refined by reporting to be JSOC/SOCOM not NSA; targeted ISIS/AQ jihadist networks via Mikrotik routers,YE|LY|SY|AF|IQ
+DCID,dcid_110,Wen Jiabao Retaliation,2012,2012.0,CN,US,CN->US,2.0,coercive,high,,US
+DCID,dcid_112,Black Coffee/APT 17,2013,2015.0,CN,US,CN->US,1.0,espionage,high,,US
+DCID,dcid_59,Bowman Ave Dam,2013,2013.0,IR,US,IR->US,3.0,coercive,high,,US
+DCID,dcid_372,Dark Seoul,2013,2013.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_203,Duke Series_B,2013,2015.0,RU,UA,RU->UA,2.0,espionage,high,,UA
+DCID,dcid_58,Iranian Attacks against Universities US Pre17,2013,2017.0,IR,US,IR->US,4.0,espionage,high,,US
+DCID,dcid_111,Iron Tiger/APT 31,2013,2015.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_262,Israel Infrastructure Hack,2013,2013.0,IR,IL,IR->IL,5.0,coercive,high,,IL
+DCID,dcid_60,NMCI hack,2013,2013.0,IR,US,IR->US,1.0,espionage,high,,US
+DCID,dcid_376,OD disrupt,2013,2016.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_375,OnionDog,2013,2016.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_374,OpTroy Defense Contractor breach,2013,2016.0,KP,KR,KP->KR,4.0,espionage,high,,KR
+MITRE_ext,mitre_C0023,Operation Ghost,2013,,RU,EU,RU->EU,,unknown,high,"[Operation Ghost](https://attack.mitre.org/campaigns/C0023) was an [APT29](https://attack.mitre.org/groups/G0016) campaign starting in 2013 that included operations against ministries of foreign affairs in Europe and the Washington, D.C. embassy of a European Union country. During [Operation Ghost](",EU
+DCID,dcid_11,Operation Pawn Storm/World Doping Agency,2013,2014.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_373,Operation Troy,2013,2013.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_61,Saffron Rose,2013,2014.0,IR,US,IR->US,1.0,espionage,high,,US
+DCID,dcid_422,Seedoor phishing,2013,2016.0,PK,IN,PK->IN,3.0,espionage,high,,IN
+DCID,dcid_342,South China Sea #1,2013,2014.0,CN,VN,CN->VN,3.0,espionage,high,,VN
+DCID,dcid_421,Telenor Pakistan incident,2013,2013.0,IN,PK,IN->PK,3.0,espionage,high,,PK
+DCID,dcid_305,TooHash,2013,2014.0,TW,CN,TW->CN,3.0,espionage,high,,CN
+DCID,dcid_420,Tranchulas incident,2013,2013.0,PK,IN,PK->IN,3.0,espionage,high,,IN
+DCID,dcid_113,UConn Engineering Hack,2013,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_62,Univeristy hacks,2013,2018.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_10,Yahoo breach 2,2013,2016.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_122,Anthem Breach,2014,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_320,Blue Termite,2014,2015.0,CN,JP,CN->JP,3.0,coercive,high,,JP
+MITRE_ext,mitre_C0032,C0032,2014,,RU,ZZ,RU->ZZ,,unknown,high,[C0032](https://attack.mitre.org/campaigns/C0032) was an extended campaign suspected to involve the [Triton](https://attack.mitre.org/software/S1009) adversaries with related capabilities and techniques focused on gaining a foothold within IT environments. This campaign occurred in 2019 and was dist,
+DCID,dcid_114,CloudHopper,2014,2018.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_210,CyberBerkut Billboard Hack,2014,2014.0,RU,UA,RU->UA,2.0,coercive,high,,UA
+DCID,dcid_12,CyberBerkut NATO Websites_A,2014,2014.0,RU,US,RU->US,2.0,coercive,high,,US
+DCID,dcid_164,CyberBerkut NATO Websites_B,2014,2014.0,RU,CA,RU->CA,2.0,coercive,high,,CA
+DCID,dcid_167,CyberBerkut NATO Websites_C,2014,2014.0,RU,GB,RU->GB,2.0,coercive,high,,GB
+DCID,dcid_190,CyberBerkut Polish Stock Exchange,2014,2014.0,RU,PL,RU->PL,2.0,coercive,high,,PL
+DCID,dcid_205,CyberBerkut Telecom disruption,2014,2014.0,RU,UA,RU->UA,2.0,coercive,high,,UA
+DCID,dcid_204,CyberBerkut UKR Gov Site Hack,2014,2014.0,RU,UA,RU->UA,2.0,coercive,high,,UA
+DCID,dcid_208,CyberBerkut UKR MOD DDoS,2014,2014.0,RU,UA,RU->UA,2.0,coercive,high,,UA
+DCID,dcid_206,CyberBerkut Ukraine Election Intrusion,2014,2014.0,RU,UA,RU->UA,2.0,coercive,high,,UA
+DCID,dcid_120,DHS employee hack,2014,2014.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_264,Duqu 2.0,2014,2015.0,IL,IR,IL->IR,3.0,espionage,high,,IR
+DCID,dcid_209,Fancy Bear (also APT 28 linked),2014,2016.0,RU,UA,RU->UA,4.0,coercive,high,,UA
+DCID,dcid_238,Georgia MOD Attack,2014,2014.0,RU,GE,RU->GE,3.0,espionage,high,,GE
+DCID,dcid_183,German steel mill degrade_A,2014,2014.0,RU,DE,RU->DE,3.0,espionage,high,,DE
+DCID,dcid_184,German steel mill degrade_B,2014,2014.0,RU,DE,RU->DE,5.0,coercive,high,,DE
+DCID,dcid_265,Iranian multiple espionage,2014,2015.0,IR,IL,IR->IL,1.0,espionage,high,,IL
+DCID,dcid_283,Iranian multiple espionage,2014,2015.0,IR,SA,IR->SA,3.0,espionage,high,,SA
+DCID,dcid_63,Las Vegas Sands Hack,2014,2014.0,IR,US,IR->US,2.0,coercive,high,,US
+DCID,dcid_333,Nidiran,2014,2016.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_117,OPM Hack,2014,2015.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_14,"Operation Pawn Storm: Nuclear power plants, newspapers",2014,2014.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_13,Operation Pawn Storm: military networks (fake OWA),2014,2015.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_189,Operation Pawn Storm_A,2014,2014.0,RU,PL,RU->PL,3.0,espionage,high,,PL
+DCID,dcid_207,Operation Pawn Storm_B,2014,2015.0,RU,UA,RU->UA,3.0,espionage,high,,UA
+DCID,dcid_115,Operation SnowMan,2014,2014.0,CN,US,CN->US,1.0,espionage,high,,US
+DCID,dcid_424,Pakistan People's Party hack,2014,2014.0,IN,PK,IN->PK,2.0,coercive,high,,PK
+DCID,dcid_118,Premera Blue Cross Breach,2014,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_423,Press Club of India hack,2014,2014.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_116,Register.com breach,2014,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_245,Rocket Kitten_A,2014,2015.0,IR,TR,IR->TR,3.0,espionage,high,,TR
+DCID,dcid_263,Rocket Kitten_B,2014,2015.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_282,Rocket Kitten_C,2014,2015.0,IR,SA,IR->SA,3.0,espionage,high,,SA
+DCID,dcid_377,Seoul subway hack,2014,2015.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_147,Sony Hack,2014,2014.0,KP,US,KP->US,4.0,coercive,high,,US
+DCID,dcid_378,South Korea nuclear facility hack,2014,2014.0,KP,KR,KP->KR,2.0,espionage,high,,KR
+DCID,dcid_17,State Dept hack,2014,2014.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_119,UCLA Health system breach,2014,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_15,US Banks hacked,2014,2014.0,RU,US,RU->US,3.0,coercive,high,,US
+DCID,dcid_121,USPS breach,2014,2014.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_16,White House hack,2014,2014.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_18,Yahoo breach 1,2014,2016.0,RU,US,RU->US,3.0,espionage,high,,US
+MITRE_ext,mitre_C0028,2015 Ukraine Electric Power Attack,2015,,RU,UA,RU->UA,,unknown,high,[2015 Ukraine Electric Power Attack](https://attack.mitre.org/campaigns/C0028) was a [Sandworm Team](https://attack.mitre.org/groups/G0034) campaign during which they used [BlackEnergy](https://attack.mitre.org/software/S0089) (specifically BlackEnergy3) and [KillDisk](https://attack.mitre.org/softw,UA
+DCID,dcid_20,2016 Presidential Election/Russia_1,2015,2016.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_185,Bundestag breach/Fancy Bear,2015,2015.0,RU,DE,RU->DE,3.0,espionage,high,,DE
+DCID,dcid_19,DoD breach,2015,2015.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_322,EPS Awakens-Japan,2015,2016.0,CN,JP,CN->JP,3.0,espionage,high,,JP
+DCID,dcid_309,EPS Awakens-Taiwan,2015,2016.0,CN,TW,CN->TW,3.0,espionage,high,,TW
+DCID,dcid_306,Election hack,2015,2016.0,CN,TW,CN->TW,2.0,coercive,high,,TW
+DCID,dcid_425,Financial Center DDoS,2015,2015.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_123,GitHub Hack,2015,2015.0,CN,US,CN->US,4.0,coercive,high,,US
+DCID,dcid_267,Iran/Hezbollah/Hamas,2015,2015.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_21,JCS network breach,2015,2015.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_307,Lotus Blossom_A,2015,2017.0,CN,TW,CN->TW,2.0,espionage,high,,TW
+DCID,dcid_343,Lotus Blossom_B,2015,2017.0,CN,VN,CN->VN,2.0,espionage,high,,VN
+DCID,dcid_352,Lotus Blossom_C,2015,2017.0,CN,PH,CN->PH,2.0,espionage,high,,PH
+DCID,dcid_67,OilRig A,2015,2017.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_68,OilRig B,2015,2017.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_246,OilRig C,2015,2017.0,IR,TR,IR->TR,3.0,espionage,high,,TR
+DCID,dcid_268,OilRig D,2015,2017.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_269,OilRig E,2015,2017.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_285,OilRig F,2015,2017.0,IR,SA,IR->SA,3.0,espionage,high,,SA
+DCID,dcid_353,Philippines DOJ attacks,2015,2016.0,CN,PH,CN->PH,3.0,coercive,high,,PH
+DCID,dcid_64,Prince of Persia_A,2015,2016.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_266,Prince of Persia_B,2015,2016.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_22,ProjectSauron_A,2015,2016.0,US,RU,US->RU,3.0,espionage,high,,RU
+DCID,dcid_23,ProjectSauron_B,2015,2016.0,US,RU,US->RU,3.0,espionage,high,,RU
+DCID,dcid_65,ProjectSauron_C,2015,2016.0,US,IR,US->IR,3.0,espionage,high,,IR
+DCID,dcid_240,Russian DDoS Banks,2015,2015.0,RU,TR,RU->TR,2.0,coercive,high,,TR
+DCID,dcid_241,Russian DDoS TUR Govt,2015,2015.0,RU,TR,RU->TR,2.0,coercive,high,,TR
+DCID,dcid_379,SK govt network breach,2015,2015.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_211,SSUCounteraction,2015,2015.0,UA,RU,UA->RU,2.0,coercive,high,,RU
+DCID,dcid_284,Saffron Rose SA,2015,2015.0,IR,SA,IR->SA,4.0,espionage,high,,SA
+DCID,dcid_212,Sandworm/BlackEnery DDoS,2015,2016.0,RU,UA,RU->UA,5.0,coercive,high,,UA
+DCID,dcid_213,Sandworm/BlackEnery Sabotage,2015,2016.0,RU,UA,RU->UA,5.0,coercive,high,,UA
+DCID,dcid_308,Sensitive Info Scrape A,2015,2016.0,CN,TW,CN->TW,3.0,espionage,high,,TW
+DCID,dcid_321,Sensitive Info Scrape B,2015,2016.0,CN,JP,CN->JP,3.0,espionage,high,,JP
+DCID,dcid_66,State Dept phishing,2015,2015.0,IR,US,IR->US,2.0,espionage,high,,US
+DCID,dcid_180,TV5Monde degrade,2015,2015.0,RU,FR,RU->FR,5.0,coercive,high,,FR
+DCID,dcid_179,TV5Monde recon,2015,2015.0,RU,FR,RU->FR,3.0,espionage,high,,FR
+DCID,dcid_148,US Left of Launch,2015,2017.0,US,KP,US->KP,6.0,coercive,high,,KP
+DCID,dcid_124,United Airlines breach,2015,2015.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_24,2016 Presidential Election/Russia_2,2016,2016.0,RU,US,RU->US,4.0,espionage,high,,US
+MITRE_ext,mitre_C0025,2016 Ukraine Electric Power Attack,2016,,RU,UA,RU->UA,,unknown,high,[2016 Ukraine Electric Power Attack](https://attack.mitre.org/campaigns/C0025) was a [Sandworm Team](https://attack.mitre.org/groups/G0034) campaign during which they used [Industroyer](https://attack.mitre.org/software/S0604) malware to target and disrupt distribution substations within the Ukraini,UA
+DCID,dcid_382,Anderial,2016,2016.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_69,Aviation Industry Hack,2016,2017.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_169,Brexit election meddling,2016,2016.0,RU,GB,RU->GB,4.0,espionage,high,,GB
+MITRE_ext,mitre_C0033,C0033,2016,,TR,ZZ,TR->ZZ,,unknown,high,[C0033](https://attack.mitre.org/campaigns/C0033) was a [PROMETHIUM](https://attack.mitre.org/groups/G0056) campaign during which they used [StrongPity](https://attack.mitre.org/software/S0491) to target Android users. [C0033](https://attack.mitre.org/campaigns/C0033) was the first publicly document,
+DCID,dcid_270,Electric Powder,2016,2017.0,IR,IL,IR->IL,2.0,coercive,high,,IL
+DCID,dcid_427,Indian Army phishing campaign,2016,2016.0,PK,IN,PK->IN,3.0,coercive,high,,IN
+DCID,dcid_426,Indian Revenue Service hack,2016,2016.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_219,Kiev Power outage_A,2016,2016.0,RU,UA,RU->UA,5.0,coercive,high,,UA
+DCID,dcid_220,Kiev Power outage_B,2016,2016.0,RU,UA,RU->UA,5.0,coercive,high,,UA
+DCID,dcid_181,Macron campaign hack,2016,2017.0,RU,FR,RU->FR,3.0,espionage,high,,FR
+DCID,dcid_428,NSG defacement_A,2016,2017.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_429,NSG defacement_B,2016,2017.0,PK,IN,PK->IN,2.0,coercive,high,,IN
+DCID,dcid_216,Operation BugDrop,2016,2017.0,RU,UA,RU->UA,4.0,espionage,high,,UA
+DCID,dcid_310,Operation Soft Cell,2016,2018.0,CN,TW,CN->TW,3.0,espionage,high,,TW
+DCID,dcid_214,Petya_A,2016,2017.0,RU,UA,RU->UA,4.0,espionage,high,,UA
+DCID,dcid_215,Petya_B,2016,2017.0,RU,UA,RU->UA,4.0,espionage,high,,UA
+DCID,dcid_26,PowerDuke/APT29,2016,2016.0,RU,US,RU->US,2.0,espionage,high,,US
+DCID,dcid_218,Russian banking sector,2016,2016.0,UA,RU,UA->RU,2.0,coercive,high,,RU
+DCID,dcid_354,SCS DDoS Spratly #1,2016,2016.0,CN,PH,CN->PH,2.0,coercive,high,,PH
+DCID,dcid_383,SK MoD data theft,2016,2016.0,KP,KR,KP->KR,4.0,espionage,high,,KR
+DCID,dcid_380,SK diplomat hack,2016,2016.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_286,Shamoon 2.0,2016,2017.0,IR,SA,IR->SA,5.0,coercive,high,,SA
+DCID,dcid_384,South Korea MoD data theft,2016,2016.0,KP,KR,KP->KR,4.0,espionage,high,,KR
+DCID,dcid_381,South Korea diplomat hack,2016,2016.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_334,Suckfly,2016,2016.0,CN,IN,CN->IN,3.0,espionage,high,,IN
+DCID,dcid_217,TeleBots Bank Heist,2016,2016.0,RU,UA,RU->UA,3.0,espionage,high,,UA
+DCID,dcid_27,Think Tank Hack,2016,2016.0,RU,US,RU->US,2.0,espionage,high,,US
+DCID,dcid_242,Turkish retaliation FSB,2016,2016.0,TR,RU,TR->RU,3.0,espionage,high,,RU
+DCID,dcid_243,Turkish retaliation banks,2016,2016.0,TR,RU,TR->RU,2.0,coercive,high,,RU
+DCID,dcid_149,US power company hacks,2016,2016.0,KP,US,KP->US,4.0,coercive,high,,US
+DCID,dcid_168,White Bear Toolset,2016,2017.0,RU,GB,RU->GB,3.0,espionage,high,,GB
+DCID,dcid_25,World Doping Agency Hacks,2016,2018.0,RU,US,RU->US,3.0,espionage,high,,US
+DCID,dcid_28,Attack on DoD Officals,2017,2017.0,RU,US,RU->US,2.0,espionage,high,,US
+DCID,dcid_222,Bad Rabbit (Bunny),2017,2017.0,RU,UA,RU->UA,5.0,coercive,high,,UA
+DCID,dcid_386,BitHumb Crypto Heist #1,2017,2017.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_388,BitHumb Crypto Heist #2,2017,2017.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_385,Bithumb_A,2017,2017.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_389,Bithumb_B,2017,2017.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_313,BlockBuster Sequel China-South Korea,2017,2017.0,ZZ,ZZ,ZZ->ZZ,3.0,espionage,high,,ZZ
+DCID,dcid_387,BlockBuster Sequel DPRK- S Korea,2017,2017.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_170,BlogURL Attack,2017,2017.0,RU,GB,RU->GB,2.0,coercive,high,,GB
+DCID,dcid_157,DPRK Crypto-laundering,2017,2019.0,KP,US,KP->US,4.0,coercive,high,,US
+DCID,dcid_126,Dispute Portal Exploit,2017,2017.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_125,EvilNugget,2017,2019.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_272,Failed Missle system hack,2017,2017.0,IR,IL,IR->IL,0.0,coercive,high,,IL
+DCID,dcid_150,Fake Fundraiser,2017,2017.0,KP,US,KP->US,3.0,espionage,high,,US
+DCID,dcid_186,Informationsverbund Infiltration,2017,2018.0,RU,DE,RU->DE,4.0,espionage,high,,DE
+DCID,dcid_274,Iraian Word Processing Attack,2017,2017.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_70,Iran ChunkyTuna Attacks,2017,2020.0,IR,US,IR->US,4.0,espionage,high,,US
+DCID,dcid_271,Iran-Israel Shipping and Telcom,2017,2017.0,IR,IL,IR->IL,4.0,espionage,high,,IL
+DCID,dcid_247,Iran-Turkey Shipping and Telcom,2017,2017.0,IR,TR,IR->TR,4.0,espionage,high,,TR
+DCID,dcid_324,Japan-NK Intelligence hack,2017,2018.0,CN,JP,CN->JP,3.0,espionage,high,,JP
+DCID,dcid_152,KONNI,2017,2017.0,KP,US,KP->US,2.0,coercive,high,,US
+DCID,dcid_348,Mindef hack,2017,2017.0,CN,ZZ,CN->ZZ,3.0,espionage,high,,ZZ
+DCID,dcid_129,Navy Personnel Data Hack,2017,2018.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_221,NotPetya_A,2017,2018.0,RU,UA,RU->UA,5.0,coercive,high,,UA
+DCID,dcid_30,NotPetya_B,2017,2018.0,RU,US,RU->US,4.0,coercive,high,,US
+DCID,dcid_244,Olympic Destroyer,2017,2018.0,RU,KR,RU->KR,2.0,coercive,high,,KR
+DCID,dcid_323,Operation Chessmaster,2017,2017.0,CN,JP,CN->JP,4.0,espionage,high,,JP
+MITRE_ext,mitre_C0006,Operation Honeybee,2017,,ZZ,KR,ZZ->KR,,unknown,high,"[Operation Honeybee](https://attack.mitre.org/campaigns/C0006) was a campaign that targeted humanitarian aid and inter-Korean affairs organizations from at least late 2017 through early 2018. [Operation Honeybee](https://attack.mitre.org/campaigns/C0006) initially targeted South Korea, but expanded ",KR|AR|ID|JP|SG|VN
+DCID,dcid_155,Operation Sharpshooter .com,2017,2018.0,KP,US,KP->US,4.0,espionage,high,,US
+DCID,dcid_154,Operation Sharpshooter .gov,2017,2018.0,KP,US,KP->US,4.0,espionage,high,,US
+DCID,dcid_153,Operation Sharpshooter .mil,2017,2018.0,KP,US,KP->US,4.0,espionage,high,,US
+DCID,dcid_273,Operation Wilted Tulip-Israel,2017,2017.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+MITRE_ext,mitre_C0014,Operation Wocao,2017,,ZZ,BR,ZZ->BR,,unknown,high,"[Operation Wocao](https://attack.mitre.org/campaigns/C0014) was a cyber espionage campaign that targeted organizations around the world, including in Brazil, China, France, Germany, Italy, Mexico, Portugal, Spain, the United Kingdom, and the United States. The suspected China-based actors compromise",BR|CN|DE|FR|IT
+DCID,dcid_223,Orthodox Clergy Attack,2017,2018.0,RU,UA,RU->UA,2.0,espionage,high,,UA
+DCID,dcid_156,Power Company Phishing,2017,2017.0,KP,US,KP->US,1.0,espionage,high,,US
+DCID,dcid_275,PuppyRat,2017,2017.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_128,Satelite and Telecom Company Hack,2017,2018.0,CN,US,CN->US,3.0,coercive,high,,US
+DCID,dcid_127,Submarine University Hacks,2017,2019.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_287,Tasnee Attack,2017,2018.0,IR,SA,IR->SA,4.0,coercive,high,,SA
+MITRE_ext,mitre_C0030,Triton Safety Instrumented System Attack,2017,,RU,ZZ,RU->ZZ,,unknown,high,[Triton Safety Instrumented System Attack](https://attack.mitre.org/campaigns/C0030) was a campaign employed by [TEMP.Veles](https://attack.mitre.org/groups/G0088) which leveraged the [Triton](https://attack.mitre.org/software/S1009) malware framework against a petrochemical organization.(Citation: ,
+DCID,dcid_31,US Senator Hacking Attempt,2017,2018.0,RU,US,RU->US,1.0,espionage,high,,US
+DCID,dcid_177,WannaCry- IK NHS,2017,2017.0,KP,GB,KP->GB,4.0,coercive,high,,GB
+DCID,dcid_151,WannaCry- US Critical Infrastructure,2017,2017.0,KP,US,KP->US,4.0,coercive,high,,US
+DCID,dcid_29,Wolf Creek Phishing,2017,2017.0,RU,US,RU->US,5.0,coercive,high,,US
+DCID,dcid_357,2018 ANU Network Breach,2018,2018.0,CN,AU,CN->AU,3.0,espionage,high,,AU
+DCID,dcid_40,2018 DNC Attack,2018,2018.0,RU,US,RU->US,2.0,espionage,high,,US
+DCID,dcid_392,BitHumb Crypto Heist #3,2018,2018.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_391,Bithumb_C,2018,2018.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+MITRE_ext,mitre_C0021,C0021,2018,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[C0021](https://attack.mitre.org/campaigns/C0021) was a spearphishing campaign conducted in November 2018 that targeted public sector institutions, non-governmental organizations (NGOs), educational institutions, and private-sector corporations in the oil and gas, chemical, and hospitality industrie",
+DCID,dcid_131,China 2FA Bypass,2018,2019.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_187,Deutsch Energy Defense,2018,2020.0,RU,DE,RU->DE,3.0,espionage,high,,DE
+DCID,dcid_39,DoS Impersonation Hack,2018,2018.0,RU,US,RU->US,4.0,espionage,high,,US
+MITRE_ext,mitre_C0007,FunnyDream,2018,,ZZ,MY,ZZ->MY,,unknown,high,"[FunnyDream](https://attack.mitre.org/campaigns/C0007) was a suspected Chinese cyber espionage campaign that targeted government and foreign organizations in Malaysia, the Philippines, Taiwan, Vietnam, and other parts of Southeast Asia. Security researchers linked the [FunnyDream](https://attack.mit",MY|PH|TW|VN|SEASIA
+DCID,dcid_37,Grid warning,2018,2019.0,US,RU,US->RU,5.0,coercive,high,,RU
+DCID,dcid_38,IRA wiper,2018,2018.0,US,RU,US->RU,4.0,coercive,high,,RU
+DCID,dcid_72,Iran Sanctions Retribution,2018,2018.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_288,Iran-SA Shipping and Telecom,2018,2019.0,IR,SA,IR->SA,3.0,coercive,high,,SA
+DCID,dcid_249,Iran-Turkey Shipping and Telcom II,2018,2018.0,IR,TR,IR->TR,4.0,espionage,high,,TR
+DCID,dcid_276,Iranian Attacks against Universities 2018 Israel,2018,2018.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_248,Iranian Attacks against Universities 2018 Turkey,2018,2018.0,IR,TR,IR->TR,3.0,espionage,high,,TR
+DCID,dcid_71,Iranian Attacks against Universities US 2018,2018,2018.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_199,Lithuania MOD Disinformation,2018,2019.0,RU,LT,RU->LT,3.0,coercive,high,,LT
+DCID,dcid_250,Loggerhead DNS Attack-Greece,2018,2019.0,IR,TR,IR->TR,4.0,espionage,high,,TR
+DCID,dcid_296,Loggerhead DNS Attack-Syria,2018,2019.0,TR,SY,TR->SY,4.0,espionage,high,,SY
+DCID,dcid_226,Maritime Pre-attacks,2018,2018.0,RU,UA,RU->UA,3.0,espionage,high,,UA
+DCID,dcid_173,Meterpreter,2018,2019.0,RU,GB,RU->GB,4.0,espionage,high,,GB
+DCID,dcid_34,Meterpreter (PHII),2018,2019.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_171,Neptun,2018,2019.0,RU,GB,RU->GB,1.0,espionage,high,,GB
+DCID,dcid_32,Neptun (PHI),2018,2019.0,RU,US,RU->US,1.0,espionage,high,,US
+DCID,dcid_356,Q4 Work Plan-Philippines,2018,2020.0,CN,PH,CN->PH,4.0,espionage,high,,PH
+DCID,dcid_311,Q4 Work Plan-Taiwan,2018,2020.0,CN,TW,CN->TW,4.0,espionage,high,,TW
+DCID,dcid_355,SCS DDoS #2,2018,2018.0,CN,PH,CN->PH,2.0,coercive,high,,PH
+DCID,dcid_130,Sea Dragon,2018,2018.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_390,Sejong Institute Hack,2018,2018.0,KP,KR,KP->KR,2.0,espionage,high,,KR
+DCID,dcid_35,Senate Domain Attack,2018,2018.0,RU,US,RU->US,2.0,espionage,high,,US
+DCID,dcid_36,Senate Domain Attack-Think Tanks,2018,2018.0,RU,US,RU->US,2.0,espionage,high,,US
+DCID,dcid_289,Shamoon 3.0-Saipem,2018,2018.0,IR,SA,IR->SA,5.0,coercive,high,,SA
+DCID,dcid_172,ShellRunner,2018,2019.0,RU,GB,RU->GB,4.0,espionage,high,,GB
+DCID,dcid_33,ShellRunner (PHIII),2018,2019.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_344,South China Sea #2,2018,2018.0,CN,VN,CN->VN,3.0,espionage,high,,VN
+DCID,dcid_299,Stealth Mango,2018,2018.0,PK,ZZ,PK->ZZ,3.0,espionage,high,,ZZ
+DCID,dcid_158,Stolen Pencil,2018,2018.0,KP,US,KP->US,3.0,espionage,high,,US
+DCID,dcid_295,Turkish DNS Attack-Iraq,2018,2019.0,TR,IQ,TR->IQ,4.0,espionage,high,,IQ
+DCID,dcid_227,Ukrainian Judicial Authority,2018,2018.0,RU,UA,RU->UA,0.0,coercive,high,,UA
+DCID,dcid_224,Ukranian biochemical research attack,2018,2018.0,RU,UA,RU->UA,3.0,espionage,high,,UA
+DCID,dcid_225,VPNfilter,2018,2018.0,RU,UA,RU->UA,3.0,coercive,high,,UA
+DCID,dcid_359,2019 ANU Network Breach,2019,2019.0,CN,AU,CN->AU,3.0,espionage,high,,AU
+DCID,dcid_358,AUS Government,2019,2020.0,CN,AU,CN->AU,3.0,espionage,high,,AU
+DCID,dcid_159,Babyshark - US,2019,2019.0,KP,US,KP->US,3.0,espionage,high,,US
+DCID,dcid_182,Babyshark-French Insitutions,2019,2019.0,KP,FR,KP->FR,3.0,espionage,high,,FR
+DCID,dcid_178,Babyshark-UK,2019,2019.0,KP,GB,KP->GB,3.0,espionage,high,,GB
+DCID,dcid_292,Bahrian Electricity and Water Authority,2019,2019.0,IR,BH,IR->BH,4.0,coercive,high,,BH
+DCID,dcid_293,Bahrian Ministry of Interior/National Security Agency,2019,2019.0,IR,BH,IR->BH,4.0,espionage,high,,BH
+DCID,dcid_294,Bapco wiper,2019,2020.0,IR,BH,IR->BH,4.0,coercive,high,,BH
+DCID,dcid_395,BitHumb Crypto Heist #4,2019,2019.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_394,Bithumb_D,2019,2019.0,KP,KR,KP->KR,4.0,coercive,high,,KR
+DCID,dcid_41,CSIS Domain Clone,2019,2019.0,RU,US,RU->US,1.0,espionage,high,,US
+DCID,dcid_134,Chinese Moonlighting,2019,2020.0,CN,US,CN->US,3.0,coercive,high,,US
+DCID,dcid_326,Cicada-govt,2019,2020.0,CN,JP,CN->JP,4.0,espionage,high,,JP
+DCID,dcid_325,Cicada-private,2019,2020.0,CN,JP,CN->JP,4.0,espionage,high,,JP
+MITRE_ext,mitre_C0004,CostaRicto,2019,,ZZ,AFRICA,ZZ->AFRICA,,unknown,high,"[CostaRicto](https://attack.mitre.org/campaigns/C0004) was a suspected hacker-for-hire cyber espionage campaign that targeted multiple industries worldwide, with a large number being financial institutions. [CostaRicto](https://attack.mitre.org/campaigns/C0004) actors targeted organizations in Europ",AFRICA|AU|EU
+DCID,dcid_290,Cybercon Deadwood attack,2019,2019.0,IR,SA,IR->SA,1.0,coercive,high,,SA
+DCID,dcid_74,Drone Response,2019,2019.0,US,IR,US->IR,5.0,coercive,high,,IR
+DCID,dcid_291,Dustman Wipr Attack,2019,2020.0,IR,SA,IR->SA,5.0,coercive,high,,SA
+DCID,dcid_42,Exim Transfer Agent Exploit,2019,2020.0,RU,US,RU->US,3.0,espionage,high,,US
+MITRE_ext,mitre_C0053,FLORAHOX Activity,2019,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[FLORAHOX Activity](https://attack.mitre.org/campaigns/C0053) is conducted using a hybrid operational relay box (ORB) network, which combines two types of infrastructure: compromised devices and leased Virtual Private Servers (VPS). The compromised devices include end-of-life routers and IoT devices",
+DCID,dcid_132,Failed Exams- Lookback,2019,2019.0,CN,US,CN->US,3.0,coercive,high,,US
+MITRE_ext,mitre_C0001,Frankenstein,2019,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[Frankenstein](https://attack.mitre.org/campaigns/C0001) was described by security researchers as a highly-targeted campaign conducted by moderately sophisticated and highly resourceful threat actors in early 2019. The unidentified actors primarily relied on open source tools, including [Empire](htt",
+DCID,dcid_229,Gas Holdings Hack,2019,2020.0,RU,UA,RU->UA,3.0,espionage,high,,UA
+DCID,dcid_73,Iran Shipping Traffic Database,2019,2019.0,US,IR,US->IR,5.0,coercive,high,,IR
+DCID,dcid_75,Iranian Attacks against Universities US 2019,2019,2019.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_228,Mil and Gov VBA Attacks,2019,2019.0,RU,UA,RU->UA,3.0,espionage,high,,UA
+DCID,dcid_251,MuddyWater POWERSTATS,2019,2019.0,IR,TR,IR->TR,2.0,espionage,high,,TR
+DCID,dcid_239,October Disruptions,2019,2019.0,RU,GE,RU->GE,4.0,coercive,high,,GE
+MITRE_ext,mitre_C0012,Operation CuckooBees,2019,,ZZ,EU,ZZ->EU,,unknown,high,"[Operation CuckooBees](https://attack.mitre.org/campaigns/C0012) was a cyber espionage campaign targeting technology and manufacturing companies in East Asia, Western Europe, and North America since at least 2019. Security researchers noted the goal of [Operation CuckooBees](https://attack.mitre.org",EU|WEST
+MITRE_ext,mitre_C0022,Operation Dream Job,2019,,KP,IL,KP->IL,,unknown,high,"[Operation Dream Job](https://attack.mitre.org/campaigns/C0022) was a cyber espionage operation likely conducted by [Lazarus Group](https://attack.mitre.org/groups/G0032) that targeted the defense, aerospace, government, and other sectors in the United States, Israel, Australia, Russia, and India. I",IL|US
+DCID,dcid_335,Operation Sidecopy_A,2019,2020.0,ZZ,ZZ,ZZ->ZZ,4.0,espionage,high,,ZZ
+DCID,dcid_430,Operation Sidecopy_B,2019,2020.0,PK,IN,PK->IN,4.0,espionage,high,,IN
+MITRE_ext,mitre_C0005,Operation Spalax,2019,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[Operation Spalax](https://attack.mitre.org/campaigns/C0005) was a campaign that primarily targeted Colombian government organizations and private companies, particularly those associated with the energy and metallurgical industries. The [Operation Spalax](https://attack.mitre.org/campaigns/C0005) t",
+DCID,dcid_431,Pulwama reaction,2019,2019.0,PK,IN,PK->IN,4.0,coercive,high,,IN
+MITRE_ext,mitre_C0052,SPACEHOP Activity,2019,,CN,EU,CN->EU,,unknown,high,"[SPACEHOP Activity](https://attack.mitre.org/campaigns/C0052) is conducted through commercially leased Virtual Private Servers (VPS), otherwise known as provisioned Operational Relay Box (ORB) networks. The network leveraged for SPACEHOP Activity enabled China-nexus cyber threat actors – such as [AP",EU|MENA
+DCID,dcid_43,SUNBURST,2019,2020.0,RU,US,RU->US,4.0,espionage,high,,US
+MITRE_ext,mitre_C0024,SolarWinds Compromise,2019,,RU,EU,RU->EU,,unknown,high,The [SolarWinds Compromise](https://attack.mitre.org/campaigns/C0024) was a sophisticated supply chain cyber operation conducted by [APT29](https://attack.mitre.org/groups/G0016) that was discovered in mid-December 2020. [APT29](https://attack.mitre.org/groups/G0016) used customized malware to injec,EU|MENA|US
+DCID,dcid_396,South Korean Supply Chains,2019,2020.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_174,Trade Minister Email Hack,2019,2019.0,RU,GB,RU->GB,4.0,coercive,high,,GB
+DCID,dcid_393,Trump-Un Summit phishing,2019,2019.0,KP,KR,KP->KR,2.0,espionage,high,,KR
+DCID,dcid_133,Wicked Spider Telecom Hack,2019,2020.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_136,BioTech Firm Attacks,2020,2020.0,CN,US,CN->US,3.0,espionage,high,,US
+MITRE_ext,mitre_C0010,C0010,2020,,ZZ,IL,ZZ->IL,,unknown,high,"[C0010](https://attack.mitre.org/campaigns/C0010) was a cyber espionage campaign conducted by UNC3890 that targeted Israeli shipping, government, aviation, energy, and healthcare organizations. Security researcher assess UNC3890 conducts operations in support of Iranian interests, and noted several ",IL|IR
+DCID,dcid_432,COVID Crimson RAT,2020,2020.0,PK,IN,PK->IN,3.0,espionage,high,,IN
+DCID,dcid_161,COVID Phishing Campaign,2020,2020.0,KP,US,KP->US,3.0,espionage,high,,US
+DCID,dcid_160,COVID disruption_DPRK,2020,2020.0,KP,US,KP->US,2.0,coercive,high,,US
+DCID,dcid_47,COVID disruption_Russia,2020,2020.0,RU,US,RU->US,2.0,coercive,high,,US
+DCID,dcid_279,Charming Christmas,2020,2020.0,IR,IL,IR->IL,3.0,espionage,high,,IL
+DCID,dcid_135,Chinese Multiple Exploit,2020,2020.0,CN,US,CN->US,4.0,espionage,high,,US
+DCID,dcid_77,Christmas SMS Attack,2020,2020.0,IR,US,IR->US,3.0,espionage,high,,US
+DCID,dcid_137,Cybersecurity Spoof,2020,2020.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_176,Discount Air Data,2020,2020.0,CN,GB,CN->GB,3.0,espionage,high,,GB
+DCID,dcid_277,Holy Water Attack,2020,2020.0,IR,IL,IR->IL,4.0,coercive,high,,IL
+DCID,dcid_336,India Banking System Attack Attempt,2020,2020.0,CN,IN,CN->IN,2.0,coercive,high,,IN
+DCID,dcid_399,Lazarus Group COVID-19 Phising Campaign  - Japan,2020,2020.0,KP,JP,KP->JP,3.0,espionage,high,,JP
+DCID,dcid_397,Lazarus Group COVID-19 Phising Campaign  - Skorea,2020,2020.0,KP,KR,KP->KR,3.0,espionage,high,,KR
+DCID,dcid_200,Lithuania Health Center Emotet hack,2020,2020.0,RU,LT,RU->LT,3.0,espionage,high,,LT
+DCID,dcid_347,Paracel Islands attack (Pirate Panda Vietnamese Phishing Attack) (keyboy),2020,2020.0,CN,VN,CN->VN,4.0,espionage,high,,VN
+DCID,dcid_312,Petrochemical Malware Atack,2020,2020.0,CN,TW,CN->TW,2.0,coercive,high,,TW
+DCID,dcid_138,Posing Security,2020,2020.0,CN,US,CN->US,3.0,espionage,high,,US
+DCID,dcid_337,Q4 Work Plan-India,2020,2020.0,CN,IN,CN->IN,4.0,espionage,high,,IN
+DCID,dcid_346,Q4 Work Plan-Vietnam,2020,2020.0,CN,VN,CN->VN,4.0,espionage,high,,VN
+DCID,dcid_433,SUNBIRD,2020,2020.0,IN,PK,IN->PK,3.0,espionage,high,,PK
+DCID,dcid_278,Shahid Rajaee port hack,2020,2020.0,IL,IR,IL->IR,4.0,coercive,high,,IR
+DCID,dcid_230,Ukraine pre-independence day attack,2020,2020.0,RU,UA,RU->UA,2.0,coercive,high,,UA
+DCID,dcid_345,Vietnam target Chinese Gov't Covid Response,2020,2020.0,VN,CN,VN->CN,3.0,espionage,high,,CN
+DCID,dcid_76,Voter Data Attack,2020,2020.0,IR,US,IR->US,4.0,coercive,high,,US
+DCID,dcid_46,WellMess COVID Attacks,2020,2020.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_165,WellMess/COVID vaccine data breaches_A,2020,2020.0,RU,CA,RU->CA,4.0,espionage,high,,CA
+DCID,dcid_175,WellMess/COVID vaccine data breaches_B,2020,2020.0,RU,GB,RU->GB,4.0,espionage,high,,GB
+DCID,dcid_44,ZeroLogon Aviation Attacks,2020,2020.0,RU,US,RU->US,4.0,espionage,high,,US
+DCID,dcid_45,ZeroLogon SLTT Attacks,2020,2020.0,RU,US,RU->US,4.0,espionage,high,,US
+MITRE_ext,mitre_C0011,C0011,2021,,PK,IN,PK->IN,,unknown,high,[C0011](https://attack.mitre.org/campaigns/C0011) was a suspected cyber espionage campaign conducted by [Transparent Tribe](https://attack.mitre.org/groups/G0134) that targeted students at universities and colleges in India. Security researchers noted this campaign against students was a significant,IN
+MITRE_ext,mitre_C0015,C0015,2021,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[C0015](https://attack.mitre.org/campaigns/C0015) was a ransomware intrusion during which the unidentified attackers used [Bazar](https://attack.mitre.org/software/S0534), [Cobalt Strike](https://attack.mitre.org/software/S0154), and [Conti](https://attack.mitre.org/software/S0575), along with other",
+MITRE_ext,mitre_C0017,C0017,2021,,CN,ZZ,CN->ZZ,,unknown,high,[C0017](https://attack.mitre.org/campaigns/C0017) was an [APT41](https://attack.mitre.org/groups/G0096) campaign conducted between May 2021 and February 2022 that successfully compromised at least six U.S. state government networks through the exploitation of vulnerable Internet facing web applicati,
+DCID,dcid_139,Exchange Hack Webshell,2021,2021.0,CN,US,CN->US,4.0,espionage,high,,US
+MITRE_ext,mitre_C0038,HomeLand Justice,2021,,IR,IR,IR->IR,,unknown,high,"[HomeLand Justice](https://attack.mitre.org/campaigns/C0038) was a disruptive cyber campaign conducted by Iranian state-affiliated actors against Albanian government networks in July and September 2022. The activity combined ransomware, wiper malware, and data leak operations. Initial access for [Ho",IR
+MITRE_ext,mitre_C0043,Indian Critical Infrastructure Intrusions,2021,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[Indian Critical Infrastructure Intrusions](https://attack.mitre.org/campaigns/C0043) is a sequence of intrusions from 2021 through early 2022 linked to People’s Republic of China (PRC) threat actors, particularly [RedEcho](https://attack.mitre.org/groups/G1042) and Threat Activity Group 38 (TAG38).",
+MITRE_ext,mitre_C0042,Outer Space,2021,,IR,ZZ,IR->ZZ,,unknown,high,[Outer Space](https://attack.mitre.org/campaigns/C0042) was a campaign conducted by [OilRig](https://attack.mitre.org/groups/G0049) throughout 2021 that used the [SampleCheck5000](https://attack.mitre.org/software/S1168) downloader and [Solar](https://attack.mitre.org/software/S1166) backdoor to tar,
+MITRE_ext,mitre_C0034,2022 Ukraine Electric Power Attack,2022,,RU,UA,RU->UA,,unknown,high,"The [2022 Ukraine Electric Power Attack](https://attack.mitre.org/campaigns/C0034) was a [Sandworm Team](https://attack.mitre.org/groups/G0034) campaign that used a combination of GOGETTER, Neo-REGEORG, [CaddyWiper](https://attack.mitre.org/software/S0693), and living of the land (LotL) techniques t",UA
+MITRE_ext,mitre_C0057,3CX Supply Chain Attack,2022,,KP,ZZ,KP->ZZ,,unknown,high,"The [3CX Supply Chain Attack](https://attack.mitre.org/campaigns/C0057) was the first publicly reported case of one supply chain compromise triggering another, leading to a cascading, two-stage intrusion. The initial supply chain attack began when a 3CX employee downloaded and executed a trojanized,",
+MITRE_ext,mitre_C0051,APT28 Nearest Neighbor Campaign,2022,,RU,UA,RU->UA,,unknown,high,[APT28 Nearest Neighbor Campaign](https://attack.mitre.org/campaigns/C0051) was conducted by [APT28](https://attack.mitre.org/groups/G0007) from early February 2022 to November 2024 against organizations and individuals with expertise on Ukraine. APT28 primarily leveraged living-off-the-land techniq,UA
+MITRE_ext,mitre_C0018,C0018,2022,,ZZ,ZZ,ZZ->ZZ,,unknown,high, [C0018](https://attack.mitre.org/campaigns/C0018) was a month-long ransomware intrusion that successfully deployed [AvosLocker](https://attack.mitre.org/software/S1053) onto a compromised network. The unidentified actors gained initial access to the victim network through an exposed server and used,
+MITRE_ext,mitre_C0026,C0026,2022,,ZZ,UA,ZZ->UA,,unknown,high,[C0026](https://attack.mitre.org/campaigns/C0026) was a campaign identified in September 2022 that included the selective distribution of [KOPILUWAK](https://attack.mitre.org/software/S1075) and [QUIETCANARY](https://attack.mitre.org/software/S1076) malware to previous [ANDROMEDA](https://attack.mit,UA
+MITRE_ext,mitre_C0027,C0027,2022,,ZZ,ZZ,ZZ->ZZ,,unknown,high,[C0027](https://attack.mitre.org/campaigns/C0027) was a financially-motivated campaign linked to [Scattered Spider](https://attack.mitre.org/groups/G1015) that targeted telecommunications and business process outsourcing (BPO) companies from at least June through December of 2022. During [C0027](htt,
+MITRE_ext,mitre_C0044,Juicy Mix,2022,,IR,IL,IR->IL,,unknown,high,[Juicy Mix](https://attack.mitre.org/campaigns/C0044) was a campaign conducted by [OilRig](https://attack.mitre.org/groups/G0049) throughout 2022 that targeted Israeli organizations with the [Mango](https://attack.mitre.org/software/S1169) backdoor.(Citation: ESET OilRig Campaigns Sep 2023),IL
+MITRE_ext,mitre_C0035,KV Botnet Activity,2022,,CN,US,CN->US,,unknown,high,"[KV Botnet Activity](https://attack.mitre.org/campaigns/C0035) consisted of exploitation of primarily “end-of-life” small office-home office (SOHO) equipment from manufacturers such as Cisco, NETGEAR, and DrayTek. [KV Botnet Activity](https://attack.mitre.org/campaigns/C0035) was used by [Volt Typho",US
+MITRE_ext,mitre_C0049,Leviathan Australian Intrusions,2022,,CN,AU,CN->AU,,unknown,high,"[Leviathan Australian Intrusions](https://attack.mitre.org/campaigns/C0049) consisted of at least two long-term intrusions against victims in Australia by [Leviathan](https://attack.mitre.org/groups/G0065), relying on similar tradecraft such as external service exploitation followed by extensive cre",AU
+MITRE_ext,mitre_C0040,APT41 DUST,2023,,CN,EU,CN->EU,,unknown,high,"[APT41 DUST](https://attack.mitre.org/campaigns/C0040) was conducted by [APT41](https://attack.mitre.org/groups/G0096) from 2023 to July 2024 against entities in Europe, Asia, and the Middle East. [APT41 DUST](https://attack.mitre.org/campaigns/C0040) targeted sectors such as shipping, logistics, an",EU|MENA
+MITRE_ext,mitre_C0046,ArcaneDoor,2023,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[ArcaneDoor](https://attack.mitre.org/campaigns/C0046) is a campaign targeting networking devices from Cisco and other vendors between July 2023 and April 2024, primarily focused on government and critical infrastructure networks. [ArcaneDoor](https://attack.mitre.org/campaigns/C0046) is associated ",
+MITRE_ext,mitre_C0029,Cutting Edge,2023,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[Cutting Edge](https://attack.mitre.org/campaigns/C0029) was a campaign conducted by suspected China-nexus espionage actors, variously identified as UNC5221/UTA0178 and UNC5325, that began as early as December 2023 with the exploitation of zero-day vulnerabilities in Ivanti Connect Secure (previousl",
+MITRE_ext,mitre_C0050,J-magic Campaign,2023,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"The [J-magic Campaign](https://attack.mitre.org/campaigns/C0050) was active from mid-2023 to at least mid-2024 and featured the use of the [J-magic](https://attack.mitre.org/software/S1203) backdoor, a custom cd00r variant tailored for use against Juniper routers. The [J-magic Campaign](https://atta",
+MITRE_ext,mitre_C0055,Quad7 Activity,2023,,ZZ,EU,ZZ->EU,,unknown,high," Quad7 Activity, also known as CovertNetwork-1658 or the 7777 Botnet, is a network of compromised small office/home office (SOHO) routers. (Citation: Bitsight 7777 Botnet) (Citation: Microsoft Storm-0940) The botnet was initially composed primarily of TP-Link routers and was named Quad7 due to compr",EU
+MITRE_ext,mitre_C0047,RedDelta Modified PlugX Infection Chain Operations,2023,,CN,SEASIA,CN->SEASIA,,unknown,high,[RedDelta Modified PlugX Infection Chain Operations](https://attack.mitre.org/campaigns/C0047) was executed by [Mustang Panda](https://attack.mitre.org/groups/G0129) from mid-2023 through the end of 2024 against multiple entities in East and Southeast Asia. [RedDelta Modified PlugX Infection Chain O,SEASIA
+MITRE_ext,mitre_C0045,ShadowRay,2023,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[ShadowRay](https://attack.mitre.org/campaigns/C0045) was a campaign that began in late 2023 targeting the education, cryptocurrency, biopharma, and other sectors through a vulnerability (CVE-2023-48022) in the Ray AI framework named ShadowRay. According to security researchers [ShadowRay](https://a",
+MITRE_ext,mitre_C0037,Water Curupira Pikabot Distribution,2023,,ZZ,ZZ,ZZ->ZZ,,unknown,high,[Pikabot](https://attack.mitre.org/software/S1145) was distributed in [Water Curupira Pikabot Distribution](https://attack.mitre.org/campaigns/C0037) throughout 2023 by an entity linked to BlackBasta ransomware deployment via email attachments. This activity followed the take-down of [QakBot](https:,
+MITRE_ext,mitre_C0041,FrostyGoop Incident,2024,,ZZ,UA,ZZ->UA,,unknown,high,"[FrostyGoop Incident](https://attack.mitre.org/campaigns/C0041) took place in January 2024 against a municipal district heating company in Ukraine. Following initial access via likely exploitation of external facing services, [FrostyGoop](https://attack.mitre.org/software/S1165) was used to manipula",UA
+MITRE_ext,mitre_C0061,Operation Digital Eye,2024,,ZZ,EU,ZZ->EU,,unknown,high,[Operation Digital Eye](https://attack.mitre.org/campaigns/C0061) was conducted in June and July of 2024 by suspected People's Republic of China (PRC)-nexus threat actors targeting business-to-business IT service providers in Southern Europe. [Operation Digital Eye](https://attack.mitre.org/campaign,EU
+MITRE_ext,mitre_C0048,Operation MidnightEclipse,2024,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[Operation MidnightEclipse](https://attack.mitre.org/campaigns/C0048) was a campaign conducted in March and April 2024 that involved initial exploit of zero-day vulnerability CVE-2024-3400, a critical command injection vulnerability in the GlobalProtect feature of Palo Alto Networks PAN-OS.(Citation",
+MITRE_ext,mitre_C0036,Pikabot Distribution February 2024,2024,,ZZ,ZZ,ZZ->ZZ,,unknown,high,[Pikabot](https://attack.mitre.org/software/S1145) was distributed in [Pikabot Distribution February 2024](https://attack.mitre.org/campaigns/C0036) using malicious emails with embedded links leading to malicious ZIP archives requiring user interaction for follow-on infection. The version of [Pikabo,
+MITRE_ext,mitre_C0056,RedPenguin,2024,,CN,ZZ,CN->ZZ,,unknown,high,The [RedPenguin](https://attack.mitre.org/campaigns/C0056) project was launched by Juniper in July 2024 to investigate reported malware infections of Juniper MX Series routers. [RedPenguin](https://attack.mitre.org/campaigns/C0056) activity was separately attributed to [UNC3886](https://attack.mitre,
+MITRE_ext,mitre_C0039,Versa Director Zero Day Exploitation,2024,,CN,ZZ,CN->ZZ,,unknown,high,[Versa Director Zero Day Exploitation](https://attack.mitre.org/campaigns/C0039) was conducted by [Volt Typhoon](https://attack.mitre.org/groups/G1017) from early June through August 2024 as zero-day exploitation of Versa Director servers controlling software-defined wide area network (SD-WAN) appli,
+MITRE_ext,mitre_C0063,2025 Poland Wiper Attacks,2025,,ZZ,ZZ,ZZ->ZZ,,unknown,high,"[2025 Poland Wiper Attacks](https://attack.mitre.org/campaigns/C0063) is a Russian state-sponsored campaign that conducted destructive cyberattacks against Polish energy infrastructure in December 2025. Targets included more than 30 wind and photovoltaic farms, a combined heat and power (CHP) plant,",
+MITRE_ext,mitre_C0062,Anthropic AI-orchestrated Campaign,2025,,ZZ,ZZ,ZZ->ZZ,,unknown,high,The [Anthropic AI-orchestrated Campaign](https://attack.mitre.org/campaigns/C0062) was conducted in September 2025 by a likely China nexus espionage actor identified as GTG-1002. The [Anthropic AI-orchestrated Campaign](https://attack.mitre.org/campaigns/C0062) was a highly coordinated operation tha,
+MITRE_ext,mitre_C0058,SharePoint ToolShell Exploitation,2025,,ZZ,ZZ,ZZ->ZZ,,unknown,high,The [SharePoint ToolShell Exploitation](https://attack.mitre.org/campaigns/C0058) campaign was conducted in July 2025 and encompassed the first waves of exploitation against incompletely patched spoofing (CVE-2025-49706) and remote code execution (CVE-2025-49704) vulnerabilities affecting on-premise,

@@ -82,7 +82,8 @@ Eight further projects have a folder and a statement of their question, and no a
 prediction markets know who will win), `climate/` (climate shocks, food scarcity and
 political change), `drafting/` (who bears Russia's war deaths), `chokepoints/` (closed
 straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),
-`training/` (military training as influence) and `trade/` (did joining the WTO raise trade).
+`training/` (military training as influence) and `trade/` (great-power influence over
+regional markets: the WTO, the Belt and Road, Huawei).
 
 ## Running it
 

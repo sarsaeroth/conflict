@@ -11,7 +11,8 @@ into data/raw/kiel/.
 The tracker's main sheet has one row per item within an announcement. This collapses it to
 one row per announcement (activity), keeping the day it was announced.
 
-Writes data/processed/aid_announcements.csv and aid_by_donor_month.csv.
+Writes data/processed/aid_announcements.csv, aid_by_donor_month.csv and aid_country_summary.csv
+(the tracker's own totals by donor with 2021 GDP).
 """
 from __future__ import annotations
 
@@ -47,6 +48,16 @@ def main() -> None:
     bm = m.groupby(["donor", "month"]).agg(announcements=("activity_id", "size"), military_announcements=("military", "sum"),
                                            value_eur=("value_eur", "sum")).reset_index()
     bm.to_csv(PROC / "aid_by_donor_month.csv", index=False)
+    with warnings.catch_warnings():
+        warnings.simplefilter("ignore")
+        cs = pd.read_excel(RAW, sheet_name="Country Summary (€)", header=None).iloc[9:, [1, 2, 3, 6, 7, 13]]
+    cs.columns = ["donor", "eu_member", "in_europe", "military_alloc_eur_bn", "total_alloc_eur_bn", "gdp_2021_eur_bn"]
+    cs = cs[cs["donor"].isin(set(a["donor"])) & pd.to_numeric(cs["gdp_2021_eur_bn"], errors="coerce").notna()].copy()
+    for c in cs.columns[1:]:
+        cs[c] = pd.to_numeric(cs[c], errors="coerce")
+    cs["military_alloc_pct_gdp"] = 100 * cs["military_alloc_eur_bn"] / cs["gdp_2021_eur_bn"]
+    cs["total_alloc_pct_gdp"] = 100 * cs["total_alloc_eur_bn"] / cs["gdp_2021_eur_bn"]
+    cs.sort_values("donor").to_csv(PROC / "aid_country_summary.csv", index=False)
 
     print(f"{len(a)} announcements by {a['donor'].nunique()} donors, {a['date'].min()} to {a['date'].max()}; {undated} item rows had no date")
     print(f"military: {int(a['military'].sum())}; with a value in euros: {int(a['value_eur'].notna().sum())}")

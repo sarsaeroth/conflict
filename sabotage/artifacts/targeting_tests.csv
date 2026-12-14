@@ -1,0 +1,23 @@
+outcome,test,n,estimate,p,ci_low,ci_high
+events,rank correlation with size of economy,31,0.5812256013998809,0.0006060787588765821,,
+events,"rank correlation with military aid, % of GDP",31,0.464270434533846,0.008512156553206572,,
+events,"rank correlation with all aid, % of GDP",31,0.476194620650584,0.006769423378038042,,
+events,"events per unit of GDP, border states against others (Mann-Whitney)",31,5.677466672148737,0.002772126321745746,,
+events,count model: rate ratio per doubling of GDP,31,1.6159474029216443,2.33391429786925e-08,1.3654824460861337,1.9123541401018413
+events,count model: rate ratio per point of GDP given in military aid,31,1.162401190415764,0.3387449971487344,0.8539957110539924,1.5821818657758566
+events,count model: rate ratio for a border state,31,3.3057328450808643,0.00044594001365268573,1.6959693905919675,6.443435656130633
+kinetic_events,rank correlation with size of economy,31,0.327797144085844,0.07182817670620498,,
+kinetic_events,"rank correlation with military aid, % of GDP",31,0.5347116193150809,0.0019418360651424968,,
+kinetic_events,"rank correlation with all aid, % of GDP",31,0.5286914709757534,0.0022309901950741382,,
+kinetic_events,"events per unit of GDP, border states against others (Mann-Whitney)",31,13.931629757041899,0.0009726056283285807,,
+kinetic_events,count model: rate ratio per doubling of GDP,31,1.317358858263821,0.00634056546390351,1.0808180512536754,1.6056674473868864
+kinetic_events,count model: rate ratio per point of GDP given in military aid,31,1.1601095703961244,0.6109535878120397,0.6546328478548186,2.055891664671183
+kinetic_events,count model: rate ratio for a border state,31,5.679231910190063,0.0018714790282983473,1.9006909204420115,16.96944765865477
+events_naming_it_alone,rank correlation with size of economy,31,0.5275729099110175,0.0022886416339132896,,
+events_naming_it_alone,"rank correlation with military aid, % of GDP",31,0.6418006520641557,9.962094069579796e-05,,
+events_naming_it_alone,"rank correlation with all aid, % of GDP",31,0.6500011007835039,7.569767995913372e-05,,
+events_naming_it_alone,"events per unit of GDP, border states against others (Mann-Whitney)",31,6.828099917704214,0.0008657465652760121,,
+events_naming_it_alone,count model: rate ratio per doubling of GDP,31,1.7319054032544419,4.407427949107752e-07,1.399453975489095,2.1433333131042325
+events_naming_it_alone,count model: rate ratio per point of GDP given in military aid,31,1.5093196066280532,0.01485983763517557,1.0837366006215092,2.102028918876995
+events_naming_it_alone,count model: rate ratio for a border state,31,3.6366893274888823,0.001356066505460123,1.650790064650973,8.011623978042183
+events,"rank correlation with ICCT's count, the six states ICCT reports",6,0.6911764705882353,0.1283314039283533,,

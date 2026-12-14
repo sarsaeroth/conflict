@@ -1,0 +1,20 @@
+downloaded 2026-12-14 from https://gamma-api.polymarket.com/events (closed=true)
+tags: geopolitics, ukraine, russia, israel, iran, middle-east, war, military, gaza, china, taiwan, north-korea, venezuela, ceasefire, syria, india-pakistan, world
+3975 distinct events, 25797 markets
+  geopolitics: 2371
+  ukraine: 361
+  russia: 347
+  israel: 825
+  iran: 849
+  middle-east: 981
+  war: 57
+  military: 97
+  gaza: 225
+  china: 222
+  taiwan: 42
+  north-korea: 45
+  venezuela: 128
+  ceasefire: 23
+  syria: 64
+  india-pakistan: 37
+  world: 2007

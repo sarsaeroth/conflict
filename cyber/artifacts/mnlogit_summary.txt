@@ -3,8 +3,8 @@
 Dep. Variable:                      y   No. Observations:                  391
 Model:                        MNLogit   Df Residuals:                      371
 Method:                           MLE   Df Model:                           18
-Date:                Sun, 13 Dec 2026   Pseudo R-squ.:                  0.2765
-Time:                        23:39:30   Log-Likelihood:                -304.82
+Date:                Mon, 14 Dec 2026   Pseudo R-squ.:                  0.2765
+Time:                        00:03:34   Log-Likelihood:                -304.82
 converged:                       True   LL-Null:                       -421.30
 Covariance Type:            nonrobust   LLR p-value:                 2.350e-39
 ====================================================================================

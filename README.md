@@ -48,7 +48,7 @@ Maddison Project Database 2023.
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done   # about seven minutes
+for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done   # about nine minutes
 for s in economy/scripts/0*.py; do .venv/bin/python "$s"; done
 ```
 

@@ -79,7 +79,7 @@ research design and evidence, conclusion and policy implications.
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-# P1 pipeline (run in order; each reads earlier steps' output; about seven minutes)
+# P1 pipeline (run in order; each reads earlier steps' output; about nine minutes)
 for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 
 # P2 pipeline
@@ -127,6 +127,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   operations are answered more; `19` measures DCID/EuRepoC overlap, repeats the EuRepoC
   tests on 2021-on incidents, and adds a fixed-window reply measure; `20` tests the
   Internet-access argument with `data/raw/worldbank/internet_users_pct.csv`.
+- `scripts/21` — reactions outside the dyad (redirected reply, pile-on, attacker moves on);
+  null under the within-year shift.
 - `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
 - `notebooks/working_log.ipynb` — the chronological record, including the original

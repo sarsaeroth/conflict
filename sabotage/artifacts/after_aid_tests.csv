@@ -1,0 +1,5 @@
+outcome,exposure,state_months,events,rate_ratio_per_announcement,ci_low,ci_high,p_model,raw_ratio_any_aid_vs_none,p_rotation
+all single-month events,military aid announced in the three months before,1457,105,0.8621460763195363,0.7132164887564891,1.0421742467131216,0.1252695197055847,1.024454005773106,0.9419058094190581
+all single-month events,military aid announced in the three months after (check on direction),1457,105,1.0324837321623295,0.7385543961342945,1.443390849420946,0.851650017185435,0.7666912306558585,0.9977002299770023
+destructive events only,military aid announced in the three months before,1457,52,0.9292943227400129,0.7338646306361544,1.176767352213464,0.5426977976970486,1.315060908084164,0.6899310068993101
+destructive events only,military aid announced in the three months after (check on direction),1457,52,1.0352956724128297,0.7468667689344677,1.4351115538931947,0.8350811107643029,0.7137530266343826,0.9898010198980102

@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 PROC = Path(__file__).resolve().parents[1] / "data" / "processed"
-INDICATORS = ["cinc", "milex", "milper", "irst", "pec", "tpop", "gdp"]
+INDICATORS = ["cinc", "milex", "milex5", "milper", "irst", "pec", "tpop", "gdp"]
 WINDOW = range(-5, 11)
 COVERAGE = 0.9
 
@@ -32,6 +32,11 @@ def main() -> None:
     wars = pd.read_csv(PROC / "wars.csv", parse_dates=["start_date", "end_date"])
     sy = nmc.merge(gdp[["ccode", "year", "gdp", "gdppc", "gdp_interpolated"]], on=["ccode", "year"], how="left")
     sy = sy.set_index(["ccode", "year"]).sort_index()
+    # milex5: military spending averaged over the five years up to and including each year,
+    # so that the pre-war value (taken at t-1) covers t-5..t-1 and is less affected by a
+    # build-up for the war itself. Needs at least three of the five years. Nominal values are
+    # averaged; within one side-to-side ratio the currency unit is the same.
+    sy["milex5"] = (sy.groupby(level="ccode")["milex"].rolling(5, min_periods=3).mean().droplevel(0))
 
     war_start = wars.groupby("war_num")["start_year"].min().rename("war_start")
     wars = wars.join(war_start, on="war_num")
@@ -89,6 +94,8 @@ def main() -> None:
     sign = sides["initiator_side"].map({1: 1.0, 2: -1.0})
     for ind in INDICATORS:
         sides[f"{ind}_init_logratio"] = sides[f"{ind}_logratio"] * sign
+    # spending per soldier: a rough measure of quality that is not just size
+    sides["milex_per_soldier_init_logratio"] = sides["milex_init_logratio"] - sides["milper_init_logratio"]
     for name, own in (("initiator", sides["initiator_side"]), ("target", 3 - sides["initiator_side"])):
         for col in ("deaths", "milper", "tpop", "gdp"):
             sides[f"{col}_{name}"] = np.where(own == 1, sides[f"{col}_side1"], sides[f"{col}_side2"])

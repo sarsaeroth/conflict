@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 PROC, ART = ROOT / "data" / "processed", ROOT / "artifacts"
 NAMES = {"gdp": "GDP", "milex": "military spending", "milper": "military personnel", "pec": "energy consumption",
          "irst": "iron and steel", "tpop": "population", "cinc": "CINC composite"}
+VARIANTS = {"milex5": "military spending, five-year pre-war average", "milex_per_soldier": "military spending per soldier"}
 ERAS = [(1816, 1913, "1816-1913"), (1914, 1945, "1914-1945"), (1946, 2003, "1946-2003")]
 WORLD_WARS = ("World War I", "World War II")
 
@@ -119,6 +120,13 @@ def main() -> None:
         for _, _, era in ERAS:
             rows += logit(d[d["era"] == era], [i], label, era)
         rows.append(leave_one_out(d, i))
+    # other ways of measuring military spending
+    NAMES.update(VARIANTS)
+    for i in VARIANTS:
+        st_row = stronger(d, i, "all decided wars with data")
+        rows += [r | {"stronger_side_won": st_row["share"]} for r in logit(d, [i], f"{NAMES[i]} alone", "all decided wars with data")]
+        rows += logit(d[d["days"] < 365], [i], f"{NAMES[i]} alone", "wars under a year")
+        rows += logit(d[d["days"] >= 365], [i], f"{NAMES[i]} alone", "wars of a year or more")
     r = pd.DataFrame(rows)
     r.to_csv(ART / "core_robustness.csv", index=False)
     print(r.round(3).to_string(index=False))

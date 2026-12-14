@@ -1,10 +1,10 @@
 # Chokepoints and third-party pressure
 
-**Status:** not started. Tracked as `conflict-zdj.7` (`bd show conflict-zdj.7`).
+**Status:** not started; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.7` (`bd show conflict-zdj.7`).
 
 **Question.** When a war closes a strait or canal, the cost falls on states that are not fighting. Does the size of that outside cost predict how fast a ceasefire is proposed, and by whom? Closures have been studied one at a time; the aim is a list of all of them.
 
-**Data to find or build.** A hand-built list of wartime closures and disruptions (Suez 1956 and 1967-75, the tanker war, the Black Sea 2022, Bab al-Mandab 2023-, Hormuz 2026, earlier blockades), with trade exposure of non-belligerents and dates of ceasefire proposals.
+**Data to find or build.** A hand-built list of wartime closures and disruptions from 1816 on, starting from the 28 chokepoints in IMF PortWatch (daily transits since 2019, public); outside states' exposure; dated mediation and ceasefire proposals.
 
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),

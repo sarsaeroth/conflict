@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="only light" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="preconnect" href="https://tiles.openfreemap.org" crossorigin />
+  <title>Median Monitor — Mapping China's incursions into Taiwan's ADIZ</title>
+  <meta name="description" content="Median Monitor maps the daily diagrams of People's Liberation Army (PLA) air activity published by Taiwan's Ministry of National Defense (MND), alongside MND's reported air and naval figures for each day." />
+  <link rel="canonical" href="https://medianmonitor.com/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Median Monitor" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Median Monitor — Mapping China's incursions into Taiwan's ADIZ" />
+  <meta property="og:description" content="Median Monitor maps the daily diagrams of People's Liberation Army (PLA) air activity published by Taiwan's Ministry of National Defense (MND), alongside MND's reported air and naval figures for each day." />
+  <meta property="og:image" content="https://medianmonitor.com/og.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Median Monitor — Taiwan ADIZ incursions, as MND drew them" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image:alt" content="Median Monitor — Taiwan ADIZ incursions, as MND drew them" />
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48" />
+  <link rel="icon" href="icon-192.png" type="image/png" sizes="192x192" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="preload" as="fetch" crossorigin href="adiz.geojson" />
+  <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="bulletins.json" />
+  <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="overlays.json" />
+  <link rel="preload" as="fetch" crossorigin fetchpriority="low" href="days.json" />
+  <link rel="stylesheet" href="vendor/maplibre-gl.css" />
+  <script defer src="vendor/maplibre-gl.js"></script>
+  <link rel="stylesheet" href="fonts.css" />
+  <link rel="stylesheet" href="style.css?v=c74501e8462c" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://medianmonitor.com/#publisher",
+        "name": "Median Monitor",
+        "url": "https://medianmonitor.com/"
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://medianmonitor.com/#website",
+        "url": "https://medianmonitor.com/",
+        "name": "Median Monitor",
+        "description": "Median Monitor maps the daily diagrams of People's Liberation Army (PLA) air activity published by Taiwan's Ministry of National Defense (MND), alongside MND's reported air and naval figures for each day.",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "publisher": { "@id": "https://medianmonitor.com/#publisher" },
+        "mainEntity": { "@id": "https://medianmonitor.com/#dataset" }
+      },
+      {
+        "@type": "Dataset",
+        "@id": "https://medianmonitor.com/#dataset",
+        "name": "Taiwan ADIZ incursion geometry from MND daily PLA air activity diagrams",
+        "url": "https://medianmonitor.com/",
+        "description": "Georeferenced vector geometry extracted from the Republic of China (Taiwan) Ministry of National Defense daily schematic diagrams of PLA activity in the waters and airspace around Taiwan. Each red annotation becomes an oriented polygon, or a two-point balloon track, fitted to spherical Mercator (EPSG:3857) and carrying area, centroid, ADIZ sector, aircraft sorties, PLAN vessel count, the sorties MND recorded as crossing the median line or entering the ADIZ, and MND's standard 06:00–06:00 report window (MND states two exceptions: its 2024-10-13 report ran to 08:00 the next day, and its 2024-10-14 report counted from 05:00). The diagrams are schematic indications, not measured flight tracks.",
+        "inLanguage": "en",
+        "isAccessibleForFree": true,
+        "creator": { "@id": "https://medianmonitor.com/#publisher" },
+        "publisher": { "@id": "https://medianmonitor.com/#publisher" },
+        "license": {
+          "@type": "CreativeWork",
+          "name": "Open Government Data License, version 1.0",
+          "alternateName": "政府資料開放授權條款－第1版",
+          "url": "https://data.gov.tw/license"
+        },
+        "isBasedOn": "https://air.mnd.gov.tw/EN/News/News_List.aspx?CID=214",
+        "creditText": "Ministry of National Defense, R.O.C. (中華民國國防部), Air Force Command Headquarters, 2024 onward — PLA activities in the waters and airspace around Taiwan (中共解放軍臺海周邊海、空域動態), daily reports and schematic diagrams (示意圖), air.mnd.gov.tw. The Open Data is made available to the public under the Open Government Data License, User can make use of it when complying to the condition and obligation of its terms. Open Government Data License: https://data.gov.tw/license",
+        "temporalCoverage": "2024-08-31/..",
+        "keywords": [
+          "Taiwan", "ADIZ", "air defense identification zone", "median line",
+          "Taiwan Strait", "People's Liberation Army", "military aviation",
+          "OSINT", "GeoJSON"
+        ],
+        "spatialCoverage": {
+          "@type": "Place",
+          "geo": { "@type": "GeoShape", "box": "19.5 116.5 29.0 124.5" }
+        },
+        "measurementTechnique": "Automated georeferencing of published schematic diagrams: graticule detection against MND's fixed 117–123°E / 21–29°N frame, spherical Mercator (EPSG:3857) fit, and contour extraction of the red annotation ink.",
+        "distribution": [
+          {
+            "@type": "DataDownload",
+            "name": "Incursion geometry (GeoJSON)",
+            "encodingFormat": "application/geo+json",
+            "contentUrl": "https://medianmonitor.com/adiz.geojson"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "MND bulletin text, verbatim (JSON)",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://medianmonitor.com/bulletins.json"
+          },
+          {
+            "@type": "DataDownload",
+            "name": "Day figures, one record per activity day (JSON)",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://medianmonitor.com/days.json"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#mapWrap">Skip to map</a>
+  <div id="app">
+    <header>
+      <div class="nav-group nav-group-left">
+        <button type="button" id="navLeft" class="nav-toggle"
+                aria-label="Controls" aria-controls="sidebar" aria-expanded="true" title="Controls">
+          <svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true">
+            <path d="M3 5.5h14M3 10h14M3 14.5h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="brand-block">
+        <a class="brand" href="/" aria-label="Median Monitor — home">
+          <svg class="logo" viewBox="0 0 28 28" aria-hidden="true">
+            <rect x="4" y="4" width="20" height="20" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
+            <g stroke="currentColor" stroke-width="1.6">
+              <line class="dash" x1="7"     y1="21"    x2="9.83"  y2="18.17"/>
+              <line class="dash" x1="10.89" y1="17.11" x2="13.72" y2="14.28"/>
+              <line class="dash" x1="14.78" y1="13.22" x2="17.61" y2="10.39"/>
+              <line class="dash" x1="18.67" y1="9.33"  x2="21"    y2="7"/>
+            </g>
+          </svg>
+          <h1>Median<br>Monitor</h1>
+        </a>
+        <p class="subhead">Mapping China's incursions into Taiwan's air defense identification zone</p>
+      </div>
+      <div class="nav-group nav-group-right">
+        <button type="button" id="navHelp" class="nav-toggle nav-help"
+                aria-label="About this map" aria-haspopup="dialog" title="About">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor"
+               stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"/>
+            <path d="M9.2 9.3a2.8 2.8 0 0 1 5.44 1c0 1.9-2.84 2.85-2.84 2.85"/>
+            <path d="M12 17.1h.01"/>
+          </svg>
+        </button>
+        <button type="button" id="navRight" class="nav-toggle"
+                aria-label="Bulletin" aria-controls="bulletin" aria-expanded="true" title="Bulletin">
+          <svg viewBox="0 0 20 20" width="20" height="20" fill="none" stroke="currentColor"
+               stroke-width="1.6" stroke-linecap="round" aria-hidden="true">
+            <rect x="4" y="3" width="12" height="14" rx="1.5"/>
+            <path d="M7 7h6M7 10h6M7 13h4"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <aside id="sidebar" aria-label="Map controls">
+      <div class="side-body">
+        <div class="group">
+          <h2 id="dateHeading">Date</h2>
+          <div class="date-input-row" id="singleDateRow">
+            <button type="button" id="dayPrev" class="day-step" aria-label="Previous day">&lsaquo;</button>
+            <input type="date" id="singleDate" aria-label="Date shown" />
+            <button type="button" id="dayNext" class="day-step" aria-label="Next day">&rsaquo;</button>
+          </div>
+          <div class="date-input-row" id="rangeDateRow" hidden>
+            <input type="date" id="startDate" aria-label="Start date" />
+            <span class="date-sep">to</span>
+            <input type="date" id="endDate" aria-label="End date" />
+          </div>
+          <div class="calendar-wrap">
+            <div class="calendar" id="calendar"></div>
+          </div>
+          <div class="segmented" id="viewMode" role="group" aria-label="View mode">
+            <button type="button" data-mode="single" class="active" aria-pressed="true">Single day</button>
+            <button type="button" data-mode="range" aria-pressed="false">Range</button>
+            <button type="button" data-mode="density" aria-pressed="false">Density</button>
+          </div>
+          <p class="rowlabel note-line mode-hint" id="modeHint" role="status"></p>
+        </div>
+        <div class="group">
+          <div class="slider-row" id="polyOpacityRow">
+            <div class="rowlabel">
+              <label for="polyOpacity">Opacity</label>
+              <span><span id="polyOpacityVal">40%</span><button type="button" class="link-btn" id="polyOpacityAuto" hidden>auto</button></span>
+            </div>
+            <input type="range" id="polyOpacity" min="1" max="100" step="1" value="40" aria-label="Opacity" />
+          </div>
+          <p class="rowlabel note-line" id="overlayHint" role="status"></p>
+        </div>
+      </div>
+    </aside>
+    <main id="mapWrap" tabindex="-1">
+      <noscript>
+        <div class="noscript-note">
+          <b>This map needs JavaScript.</b><br />
+          Median Monitor georeferences Taiwan MND ADIZ incursion diagrams and draws them
+          client-side with MapLibre GL JS, so with scripting off this page has nothing to
+          show. The underlying daily reports are published by MND's Air Force Command HQ at
+          <a href="https://air.mnd.gov.tw/EN/News/News_List.aspx?CID=214" target="_blank" rel="noopener noreferrer">air.mnd.gov.tw</a>.
+        </div>
+      </noscript>
+      <div id="map">
+        <div id="loadError" role="alert" aria-live="assertive" hidden>
+          <svg viewBox="0 0 28 28" width="30" height="30" aria-hidden="true">
+            <rect x="4" y="4" width="20" height="20" rx="1.5" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="7" y1="21" x2="21" y2="7" stroke="currentColor" stroke-width="1.6" stroke-dasharray="4 1.5"/>
+          </svg>
+          <p class="le-title">Map data not available</p>
+          <p class="le-msg">The map data couldn't be loaded. Check your connection and try again.</p>
+          <button type="button" id="loadErrorRetry">Retry</button>
+        </div>
+      </div>
+      <div id="mapCredit"></div>
+    </main>
+    <aside id="bulletin" aria-label="MND daily bulletin">
+      <div class="bulletin-body">
+        <div id="bulletinBody"></div>
+        <p class="bul-disclaimer" role="note">Median Monitor's counts of sorties, violating sorties and median-line crossings are read automatically from the daily reports and diagrams of Taiwan's Ministry of National Defense (MND). Please double-check figures before sharing.</p>
+      </div>
+    </aside>
+    <div id="scrim" aria-hidden="true"></div>
+  </div>
+  <dialog id="helpModal" aria-labelledby="helpModalTitle">
+    <div class="help-modal">
+      <div class="help-head">
+        <h2 id="helpModalTitle">About Median Monitor</h2>
+        <button type="button" id="helpClose" class="help-x" aria-label="Close">&times;</button>
+      </div>
+      <p class="help-lead">Median Monitor maps the daily diagrams of People's Liberation
+        Army (PLA) air activity published by Taiwan's Ministry of National Defense (MND),
+        alongside MND's reported air and naval figures for each day.</p>
+      <h3 class="help-h">The ADIZ and the median line</h3>
+      <p>The median line is the informal center line of the Taiwan Strait. MND's daily
+        report records PLA aircraft sorties, naval vessel counts and ADIZ activity, and draws
+        the air activity on a schematic diagram.</p>
+      <h3 class="help-h">Using the map</h3>
+      <ul class="help-list">
+        <li>Pick a day on the calendar, or step through days with the arrows beside the date.</li>
+        <li>Single day shows one report; Range shows a span of days; Density shows a heatmap over the span.</li>
+        <li>The controls button (top left) and bulletin button (top right) show or hide the side panels.</li>
+        <li>Opacity tunes how strongly the areas are drawn. Click any shape for its details.</li>
+        <li>Export downloads the current selection as GeoJSON, a map image, or a time-lapse.</li>
+      </ul>
+      <h3 class="help-h">The data</h3>
+      <p>The diagrams are schematic indications, not measured flight paths, and the
+        extracted geometry is approximate. The panel on the right carries MND's own
+        bulletin text for the day, where MND published it as text.</p>
+      <div class="help-foot">
+        <h3 class="help-h">Source &amp; license</h3>
+        <p>Ministry of National Defense, R.O.C. (中華民國國防部), Air Force Command
+          Headquarters, 2024 onward — PLA activities in the waters and airspace around Taiwan
+          (中共解放軍臺海周邊海、空域動態), daily reports and schematic diagrams (示意圖),
+          <a href="https://air.mnd.gov.tw/EN/News/News_List.aspx?CID=214" target="_blank" rel="noopener noreferrer"
+             aria-label="air.mnd.gov.tw (opens in a new tab)">air.mnd.gov.tw</a>.
+          The Open Data is made available to the public under the Open Government Data
+          License, User can make use of it when complying to the condition and obligation of
+          its terms. Open Government Data License:
+          <a href="https://data.gov.tw/license" target="_blank" rel="noopener noreferrer">data.gov.tw/license<span class="ext" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+        <p>The mapped areas are extracted from MND's schematic diagrams (示意圖): they are
+          indications, not flight tracks, and can sit about 60 km from the activity they mark.
+          Median Monitor's geometry is a modified derivative work, not MND's original data;
+          MND does not endorse it, and MND's names, emblems and trademarks are not covered by
+          the license. Software notices:
+          <a href="THIRD-PARTY-NOTICES.txt" target="_blank" rel="noopener noreferrer">THIRD-PARTY-NOTICES<span class="ext" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span></a></p>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="exportModal" aria-labelledby="exportModalTitle">
+    <div class="export-modal">
+      <div class="export-head">
+        <h2 id="exportModalTitle">Export</h2>
+        <button type="button" id="exportClose" class="export-x" aria-label="Close">&times;</button>
+      </div>
+      <p class="note-line export-scope-note" id="exportScopeHint"></p>
+      <h3 class="export-grouplabel">Download</h3>
+      <div class="export-choice-row">
+        <button type="button" class="btn-line export-choice" id="exportGeojson">
+          <span class="ec-title">GeoJSON</span>
+          <span class="ec-desc muted">Geometry + key fields per feature</span>
+        </button>
+      </div>
+      <div class="export-choice-row">
+        <button type="button" class="btn-line export-choice" id="exportPng">
+          <span class="ec-title">Map image</span>
+          <span class="ec-desc muted">The map as drawn — JPEG, with legend + credit</span>
+        </button>
+      </div>
+      <div class="export-choice-row" id="tlRow">
+        <button type="button" class="btn-line export-choice" id="tlExport">
+          <span class="ec-title">Time-lapse</span>
+          <span class="ec-desc muted">Animates the selected range, day by day</span>
+        </button>
+        <div class="export-subopt tl-opts">
+          <div class="seg-mini" id="tlMode" role="group" aria-label="Time-lapse accumulation">
+            <button type="button" data-tlmode="daily" class="active" aria-pressed="true">Daily</button>
+            <button type="button" data-tlmode="cumulative" aria-pressed="false">Cumulative</button>
+          </div>
+          <div class="seg-mini" id="tlFormat" role="group" aria-label="Time-lapse format">
+            <button type="button" data-tl="video" class="active" aria-pressed="true">Video</button>
+            <button type="button" data-tl="gif" aria-pressed="false">GIF</button>
+          </div>
+        </div>
+        <p class="note-line" id="tlNote" role="status"></p>
+      </div>
+      <p class="note-line export-error" id="exportError" role="alert" hidden></p>
+      <p class="export-caveat"><span id="exportCaveatEcho"></span></p>
+    </div>
+  </dialog>
+  <div id="tlProgress" class="tl-progress" role="status" aria-live="polite">
+    <div class="tl-progress-card">
+      <div class="tl-progress-label" id="tlProgressLabel">Rendering time-lapse…</div>
+      <div class="tl-progress-track"><div class="tl-progress-bar" id="tlProgressBar"></div></div>
+      <div class="tl-progress-sub" id="tlProgressSub"></div>
+      <button type="button" class="tl-progress-cancel" id="tlCancel">Cancel</button>
+    </div>
+  </div>
+  <script defer src="app.js?v=0dd3871d8421"></script>
+  <script defer src="analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+downloaded 2026-12-14 from https://api.manifold.markets/v0/search-markets (filter=resolved, contractType=BINARY)
+8501 distinct questions from 49 search terms; 1152 with 50 or more bettors
+by year opened: {2021: 12, 2022: 1162, 2023: 3324, 2024: 2035, 2025: 956, 2026: 1012}
+  ceasefire: 325
+  truce: 24
+  peace deal: 42
+  peace agreement: 51
+  war end: 311
+  invade: 217
+  invasion: 279
+  ground offensive: 15
+  troops: 265
+  strike: 719
+  airstrike: 118
+  attack: 1072
+  bomb: 192
+  missile: 247
+  nuclear test: 104
+  nuclear weapon: 261
+  capture: 330
+  control of: 1346
+  annex: 84
+  declare war: 94
+  at war: 1624
+  military action: 213
+  coup: 166
+  regime: 96
+  blockade: 59
+  Strait of Hormuz: 96
+  Ukraine: 1237
+  Russia: 1501
+  Israel: 1283
+  Gaza: 445
+  Hamas: 423
+  Hezbollah: 106
+  Iran: 861
+  Taiwan: 406
+  North Korea: 162
+  Venezuela: 141
+  Syria: 93
+  Yemen: 45
+  Houthi: 53
+  Lebanon: 103
+  Pakistan: 103
+  Armenia: 52
+  Azerbaijan: 76
+  Sudan: 67
+  Ethiopia: 16
+  Kosovo: 16
+  Crimea: 80
+  Kursk: 22
+  Bakhmut: 57

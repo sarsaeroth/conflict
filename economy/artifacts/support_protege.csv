@@ -1,0 +1,8 @@
+question,group,n_wars,median_target_support,median_initiator_support,p,median_where_initiator_lost,median_decided
+target's support score by how the war ended,initiator wins,13,0.83155066,1.0778798,,,
+target's support score by how the war ended,no decision,13,0.77456355,1.0025439,,,
+target's support score by how the war ended,target wins,8,1.006067475,1.1618172,,,
+target's support score by how the war ended,difference between the three (Kruskal-Wallis),34,,,0.09867875686854528,,
+decided wars: target's support where the initiator won against where it lost,Mann-Whitney,21,0.83155066,,0.05348665782102315,1.006067475,
+target's support in wars with no decision against decided wars,Mann-Whitney,34,0.77456355,,0.3386483316864711,,0.90931267
+"decided wars: initiator's support minus target's, where initiator won against lost",Mann-Whitney,17,0.14647642000000005,,0.4234471410941999,0.07988676500000003,

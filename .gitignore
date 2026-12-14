@@ -1,0 +1,13 @@
+.venv/
+.work/
+__pycache__/
+.ipynb_checkpoints/
+# 53 MB MITRE ATT&CK STIX bundle; re-download (see CLAUDE.md)
+extension/data/attack_enterprise.json
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*

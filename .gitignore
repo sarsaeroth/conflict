@@ -32,3 +32,5 @@ markets/data/raw/street_yemeni_rial/*
 # Cross-sender comparison downloads: ignored until each source and licence has been reviewed
 sabotage/data/raw/comparison/*/*
 !sabotage/data/raw/comparison/*/SOURCE.txt
+# Daily figures from the data files behind CSIS charts, which credit a view-only database: held out until the user decides
+sabotage/data/raw/published_aggregates/taiwan_pla_csis_charts/daily.csv

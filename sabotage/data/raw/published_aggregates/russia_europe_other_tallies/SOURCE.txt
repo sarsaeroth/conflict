@@ -1,0 +1,11 @@
+Two further published tallies of Russian-linked incidents in Europe, each a one-off count.
+ (1) U.S. Helsinki Commission staff, "Spotlight on the Shadow War: Inside Russia's Attacks on NATO Territory", press release of 12 December 2024: "nearly 150 hybrid operations" mapped in NATO territory since February 2022.
+     https://www.csce.gov/publications/spotlight-on-the-shadow-war-inside-russias-attacks-on-nato-territory/
+     Licence: not stated (US government publication). Only the press release was read; the report and its map were not opened.
+ (2) EBU Investigative Journalism Network, "Playing with Fire: Are Russia's Hybrid Attacks the New European War?", 12 March 2025: close to 80 incidents since the start of 2024, split by strength of the link to Russia.
+     https://investigations.news-exchange.ebu.ch/playing-with-fire-are-russias-hybrid-attacks-the-new-european-war/
+     Licence: not stated.
+Date read: 2026-12-14
+Transcribed (other_tallies.csv, 7 rows), from page text.
+Not checked: both counts include non-kinetic activity (election interference, cyber, influence), so they are not comparable with the Leiden, CSIS or GLOBSEC/ICCT counts. The EBU map data were not opened.
+Not found: no Bellingcat tally of Russian operations in Europe was located (Bellingcat publishes case investigations, not a count). S&P Global's November 2025 note returned 403 and was skipped.

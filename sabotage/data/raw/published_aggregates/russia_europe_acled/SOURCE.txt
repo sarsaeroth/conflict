@@ -1,0 +1,10 @@
+Source: ACLED published reports on events tagged "suspected Russian activity" in Europe. The ACLED event data themselves need an account and were NOT downloaded; only figures printed in the two open reports were transcribed.
+ (1) Nichita Gurcov, "Testing the waters: Suspected Russian activity challenges Europe's support for Ukraine", ACLED, 22 May 2025.
+     https://acleddata.com/report/testing-waters-suspected-russian-activity-challenges-europes-support-ukraine
+ (2) Cristian Vlas and Maksym Beznosiuk, "From sabotage to escalation: Russia's hybrid threats ramp up across Europe", ACLED, 30 October 2026.
+     https://acleddata.com/report/sabotage-escalation-russias-hybrid-threats-ramp-across-europe
+Date read: 2026-12-14
+Licence: not stated on the report pages (the site links to ACLED's Terms and Conditions, not read here).
+Transcribed (acled_suspected_russian_activity.csv, 30 rows): the two HTML tables in report (1), 190 events January 2022 - April 2025 by country and by type of activity; six figures from its text; two figures from the text of report (2).
+How read: the saved HTML converted to text; tables are real HTML tables.
+Not checked: both reports have time-series charts and maps that are images; they were not read (no by-eye readings). So there is NO monthly or yearly ACLED series here apart from "10 instances" for early 2022 (wording ambiguous, see note in the CSV) and "more than half ... in 2024" (no number). The tag means a credible source suspects Russia, not attribution; report (1) includes drone overflights (59 of 190). Report (2) reviews 2025-2026 events but prints no totals.

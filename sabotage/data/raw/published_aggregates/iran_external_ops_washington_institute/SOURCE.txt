@@ -1,0 +1,37 @@
+Published counts from the Washington Institute "Iranian External Operations" dataset (Matthew Levitt)
+Transcribed 2026-12-14. File: levitt_dataset_published_counts.csv (65 rows).
+
+What this is: the dataset itself is shown only as an interactive map and timeline on washingtoninstitute.org. It was NOT opened or copied. These rows are the counts that the author printed in four openly readable publications. Each row is one printed number with its period, source, page and how it was read.
+
+Sources (all fetched 2026-12-14 with a plain request, no account):
+1. Matthew Levitt, "Trends in Iranian External Assassination, Surveillance, and Abduction Plots", CTC Sentinel 15:2, February 2022.
+   https://ctc.westpoint.edu/trends-in-iranian-external-assassination-surveillance-and-abduction-plots/ (article HTML)
+   https://ctc.westpoint.edu/wp-content/uploads/2022/02/CTC-SENTINEL-022022.pdf (issue PDF; page numbers in the CSV are PDF page numbers of this file)
+   Dataset then: 98 cases, December 1979 to December 2021. 44 rows.
+2. Matthew Levitt, "Introducing the Iranian External Operations Interactive Map and Timeline", Washington Institute, 2024 (PDF created 7 August 2024).
+   https://www.washingtoninstitute.org/sites/default/files/pdf/IranExternalOpsMapEssayLevitt2024.pdf  2 rows.
+3. Matthew Levitt and Sarah Boches, "Iranian External Operations in Europe: The Criminal Connection", ICCT, 16 October 2024.
+   https://icct.nl/publication/iranian-external-operations-europe-criminal-connection  Dataset then: 218 plots. 10 rows.
+4. Matthew Levitt, "Tehran's Homeland Option: Terror Pathways for Iran to Strike in the United States", CTC Sentinel 18:8, August 2025 (reprint PDF on the Washington Institute site).
+   https://www.washingtoninstitute.org/sites/default/files/pdf/Levitt20250820-CTCSentinel.pdf  9 rows.
+
+Licence or terms as stated: source 2 prints "(c) 2024 The Washington Institute for Near East Policy. All rights reserved." Sources 1, 3 and 4: not stated in the pages and files read. Only individual figures are transcribed, with citation.
+
+How read: every number was read by me from the page text or the PDF text layer (pdftotext). No number was read off a chart. The 2022 article has five bar charts (Figures 1-5) with no data labels; they were not read. The body text gives the same categories.
+
+Known oddities, all as printed:
+- No source prints counts by single year. The finest time split available is "whole period" against "past decade" (2022 article), 2021-2024 for Europe (ICCT), "since January 2020" (2024 essay), and "past five years" / "past 10 years" (2025 article). Period bounds in the CSV for phrases like "past decade" are my reading of the phrase and are flagged in period_note.
+- The dataset grows and is revised between publications (98 cases to Dec 2021; 218 plots by Oct 2024), and the word used changes (cases, plots, operations). Do not difference the totals to get counts for the years in between.
+- 2025 article: 157 cases in five years, split 75 Iranian agents + 22 criminal proxies + 55 terrorist proxies = 152, not 157. Not explained.
+- 2025 article: "27 plots in the United States" "since then"; the start point (2011 plot, or the early-2012 assessment) is ambiguous.
+- ICCT: of 16 Europe plots with criminal perpetrators, the three target counts sum to 17.
+- 2022 article: categories overlap, so target and operation-type counts sum to more than 98.
+- The author says the dataset is open-source and not comprehensive.
+
+Not obtained / not checked:
+- washingtoninstitute.org HTML pages (/policy-analysis/..., /pdf/view/...) returned HTTP 403 to a plain request. Not worked around. Only direct PDF files under /sites/default/files/pdf/ were served. So the map page, the "Mapping Iranian External Operations Worldwide" page and any later update notes were not read.
+- warontherocks.com (Levitt, 6 May 2026 article) not used: its robots.txt carries content-signal restrictions.
+- No openly downloadable appendix table of dated plots was found. The only dated list is the interactive timeline itself, which was not copied.
+- Counts by target country beyond "Europe" and "United States" are not printed in these sources.
+- The CTC Sentinel November/December 2026 article by Smith and Levitt (see ../iran_plots_official_tallies) gives no new dataset totals.
+Scratch copies of the files read: .work/published/items23/dl/

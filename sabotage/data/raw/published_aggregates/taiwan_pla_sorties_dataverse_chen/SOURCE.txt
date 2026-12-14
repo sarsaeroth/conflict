@@ -1,0 +1,16 @@
+Source: Harvard Dataverse, "PLA sorties around Taiwan (2020-2025)", Chen, Yenming, doi:10.7910/DVN/3HNOBO, version 1.0 (released 2026-01-04). Producer field: "Chen", affiliation "Taiwan MND".
+URLs: https://doi.org/10.7910/DVN/3HNOBO ; file via https://dataverse.harvard.edu/api/access/datafile/13303258?format=original (JapanandBattleship.csv, 59,964 bytes, sha256 3d9de2fb9eb54f420a8f2dd3a642595ea8dedc2427d7478470acaa0a5a36690f)
+Date downloaded: 2026-12-14
+Licence as stated in the Dataverse record: CC0 1.0 (text in LICENSE_CC0-1.0.txt, from https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt). Same depositor as the event list already in ../../comparison/taiwan_events_dataverse.
+This is a full dataset downloaded as is, not a transcription. Nothing in it was edited.
+
+What a row is: one date. 1,775 rows, 2015-03-30 to 2026-01-01, 1,758 distinct dates (17 dates appear twice: 2020-12-15, 2021-07-25, 2024-02-27 to 29, 2024-07-09, 2025-01-11 to 20, 2025-01-27; on most of these the two rows carry different counts).
+Columns: date (YYYY/M/D); eleven columns on PLA activity near Japan (Air Activities, Joint Activities, Battleships pass, Carrier activities, Yonaguni, Miyako, Osumi, Tsushima, backToPort, ToPacific, ShipTypes), filled on few rows; remark; pla_aircraft_sorties (filled on 1,773 rows); plan_vessel_sorties (1,223 rows, from 2022-08 on); a second "remark" column holding TRUE/FALSE, meaning not documented.
+Rows per year: 2015: 7, 2016: 7, 2017: 23, 2018: 14, 2019: 7, 2020: 107, 2021: 234, 2022: 296, 2023: 339, 2024: 365, 2025: 375, 2026: 1 (duplicates included, so not every day of 2024 is present).
+
+Checked on 2026-12-14, and what it showed:
+- The definition of pla_aircraft_sorties changes. To July 2022 the monthly sums track aircraft entering the ADIZ (2022-01: 140 here against 143 in CSIS chart data; 2021 sums to 940 against 972). From August 2022 they track MND's total of aircraft detected around Taiwan (2022-08: 820 here against 800 in CSIS chart data for 5-31 Aug; 2023 sums to 4,573 against 4,711 printed by Jamestown; 2024: 4,923 against 5,105). The description does not say this.
+- The date convention is mixed. Against Median Monitor (../../comparison/taiwan_mnd_medianmonitor/days.json, activity dates) on 477 overlapping single-row days from 2024-08-31, the aircraft count matches the same date on 130 days and the date one day later on 316: most rows after August 2024 carry the publication date (activity day + 1). Earlier spike days match activity dates (2023-04-08: 71, 2023-04-10: 91, 2024-10-14: 153), others do not (2022-08-03 carries 49, which CSIS chart data put on 2022-08-05; 2022-08-05 carries 49 where CSIS chart data give a total of 68).
+- Absent dates before 2022-08 are days with no row, not known zeros.
+Not checked: any other row against MND bulletins; the Japan columns; the duplicates.
+Use: a rough daily series for total aircraft and PLAN vessels from 2023-04-24 to 2024-08-30, the stretch for which ../taiwan_pla_csis_charts/ has only monthly figures. Do not run a day-level sequence test on it without a one-day tolerance, and prefer the CSIS chart data where both exist.

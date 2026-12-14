@@ -1,0 +1,26 @@
+Official UK tallies of Iran-backed plots (MI5 and ministers), 2022-2026
+Transcribed 2026-12-14. File: uk_official_tallies.csv (8 rows; one row per statement, several rows restate the same figure).
+
+Sources (fetched 2026-12-14, no account):
+- Intelligence and Security Committee of Parliament, "Iran" (HC 1116), 10 July 2025.
+  https://isc.independent.gov.uk/wp-content/uploads/2025/07/Intelligence-and-Security-Committee-of-Parliament-Iran.pdf  (paras 161-162, printed pp.51-52, PDF pp.63-64)
+- gov.uk statements, read through the public content API (https://www.gov.uk/api/content/<path>):
+  /government/speeches/statement-on-security-threat-to-uk-based-journalists (20 Feb 2023)
+  /government/speeches/protecting-national-security (4 Mar 2025)
+  /government/speeches/update-on-counter-terrorism-policing-operations (6 May 2025)
+  /government/speeches/national-security-update (19 May 2025)
+  /government/speeches/foreign-secretary-statement-on-iran-13-january-2026
+  /government/news/support-for-irgc-outlawed-in-crackdown-on-foreign-state-proxies (13 Jul 2026)
+- Levitt and Boches, ICCT, 16 Oct 2024: https://icct.nl/publication/iranian-external-operations-europe-criminal-connection
+- Smith and Levitt, CTC Sentinel Nov/Dec 2026: https://ctc.westpoint.edu/wp-content/uploads/2026/11/CTC-SENTINEL-112026_article-5.pdf
+
+Licence as stated: the ISC report prints "licensed under the terms of the Open Government Licence v3.0 except where otherwise stated". gov.uk pages are published under OGL v3.0 unless stated otherwise (standard site terms; the licence line on each page was not re-read). ICCT and CTC Sentinel: not stated.
+
+The series in short, as printed: at least 10 threats (Jan-Nov 2022) -> 15 (to Feb 2023; "at least 15" to mid-2023) -> 20 plots (Jan 2022 to Oct 2024) -> "more than twenty ... over last year alone" (stated Jan 2026) -> more than 50 arrests in the year to Oct 2026. The unit changes (threats, attempts, plots, arrests) and the counts are cumulative, not annual, except the 2025 and 2026 figures.
+
+Not obtained / not checked:
+- MI5's own speech pages (mi5.gov.uk) returned HTTP 403 to a plain request. Not worked around. The MI5 figures are therefore taken from ministers and the ISC quoting MI5, and from two secondary articles. The exact wording and dates of the October 2025 and October 2026 MI5 speeches were not read; the "year" covered by the "more than twenty" figure is not defined in the pages read.
+- A re-hosted copy of the 2025 MI5 speech on globalsecurity.org was not used (its robots.txt says ai-input=no).
+- US Department of Justice: justice.gov answered with a bot-check page. Not worked around; no list of indictments was built. The CTC Sentinel August 2025 article (see ../iran_external_ops_washington_institute) names US cases in its text and prints "27 plots in the United States".
+- Europol TE-SAT: one search found no printed count of Iran-linked plots; the TE-SAT PDFs themselves were not opened.
+- Other governments' tallies (Germany, Sweden, Australia, the 14-government statement of July 2025) were not searched.

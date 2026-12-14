@@ -1,0 +1,29 @@
+Submarine cable damage around Taiwan: published incident tables and counts. Date read: 2026-12-14.
+
+moda_2025_fault_incidents.csv (32 rows) and moda_fault_causes_by_year.csv (8 rows)
+ Source: Ministry of Digital Affairs (MODA), "2025 Analysis Report on Causes of Submarine Communication Cable Damage in Taiwan and Improvement Strategies", public version, English, March 2026.
+ URL: https://www-api.moda.gov.tw/File/Get/moda/zh-tw/kvoO9EgPeK2nDIu ; press release https://moda.gov.tw/en/press/press-releases/19392
+ The PDF is already stored at sabotage/data/raw/comparison/taiwan_cable_faults_moda/ and was read from there (pdftotext -layout).
+ Licence: not stated in the PDF.
+ Transcribed: Table 4 (4 domestic faults, 2025), Table 5 (3 international faults within 24 nm), Table 6 (25 international faults beyond 24 nm), each with month, cable, location, category, cause; Table 8 (faults by cause, 2022, 2023, 2024, 2025, with MODA's subtotal and grand-total rows) and Table 7 (2025 by cable type). Row sums in Table 8 were checked against the printed subtotals and agree.
+ Limits: month only, no day, no vessel names. Incident-level rows exist for 2025 only. Table 8 covers domestic cables plus international cables within 24 nm from 2022; nothing for 2017-2021. Percentage rows of Tables 7-8 not transcribed.
+
+dated_incidents_press_and_thinktank.csv (14 rows, 9 distinct incidents; some incidents have two source rows)
+ https://www.thenewslens.com/amparticle/181232  (CNA reports of 16-17 Feb 2023, in Chinese: times and distances of the 2 and 8 Feb 2023 Matsu breaks; May 2022 and Dec 2021 faults)
+ https://news.ltn.com.tw/news/focus/breakingnews/4758853  (Taipei Times, 5 Aug 2024, on a National Audit Office report)
+ https://globaltaiwan.org/2025/03/countering-chinas-subsea-cable-sabotage/  (Global Taiwan Institute, 19 Mar 2025, Table 1: four dated incidents Jan-Feb 2025)
+ https://tsm.schar.gmu.edu/wp-content/uploads/2025/03/TSM_Memo_Cables_WalbergConnell.pdf  (Taiwan Security Monitor memo, 6 Mar 2025)
+ https://www.digitimes.com/news/a20250122VL205.html  (22 Jan 2025)
+ Licence: not stated on any of them (GTI: "All Rights Reserved"). Only dates, cable names, causes and vessel names transcribed.
+
+published_counts_other.csv (13 rows): yearly or multi-year counts printed in the same pages plus
+ https://www.pbs.org/newshour/world/taiwan-blames-chinese-ships-for-cut-internet-cables  (AP, 8 Mar 2023: Matsu cables cut 27 times in five years)
+ https://www.globalsecurity.org/wmd/library/news/taiwan/2025/taiwan-250722-cna03.htm  (CNA, 21 Jul 2025, quoting Recorded Future)
+
+What was not found or not checked
+ - No open report with a DATED incident table for 2017-2022 was found. For 2017-2020 there is not even a yearly count from a source I could open; the "27 times in five years" total is not broken down by year (2021: 5 and 2022: 4 are the only yearly Matsu figures found).
+ - Day-level dates for the 2025 faults after February (September FNAL/RNAL, October Taiwan-Matsu No. 2, and all beyond-24-nm faults) were not found; MODA gives months only.
+ - The counts disagree across sources because scopes differ (Matsu cables only; ten domestic cables; domestic plus international within 24 nm): see the note column. They must not be added together.
+ - Cause conflict: MODA Table 4 lists the February 2025 Taiwan-Matsu No. 2 fault as vessel anchor damage; GTI Table 1 (written March 2025, before MODA's report) lists the 22 Jan / 16 Feb Taiwan-Matsu No. 2 outage as natural deterioration. Both are transcribed as printed.
+ - Vessel name spellings vary (Shunxin 39 / Shunxing 39 / Xingshun 39; Hong Tai 58 / Hongtai 58).
+ - The CNA article is in Chinese and was read by me without a second reader. The Recorded Future report, the Taiwan Security Monitor map graphic (an image), Coast Guard Administration press releases and Legislative Yuan records were not opened. taiwannews.com.tw returned 403 and was skipped; two guessed Wikipedia page titles did not exist and no Wikipedia table was used.

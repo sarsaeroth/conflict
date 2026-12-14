@@ -1,0 +1,34 @@
+Source: data files behind charts published by CSIS (China Power Project and Asia Maritime Transparency Initiative). The charts compile Taiwan Ministry of National Defense daily reports; most credit "Gerald C. Brown and Ben Lewis" (the Taiwan ADIZ Violations database) alongside CSIS.
+Date: 2026-12-14
+Licence / terms: not stated for the chart data. The pages carry "(c) 2026 by the Center for Strategic and International Studies. All rights reserved." The underlying figures are MND releases. Figures were transcribed with citation; the pages and chart files themselves are not stored here.
+
+Pages read (all fetched with a generic User-Agent; robots.txt of chinapower.csis.org and amti.csis.org disallows nothing, crawl-delay 10 s was kept):
+- https://chinapower.csis.org/analysis/2022-adiz-violations-china-dials-up-pressure-on-taiwan/ (Ben Lewis, 23 Mar 2023)
+- https://chinapower.csis.org/tracking-the-fourth-taiwan-strait-crisis/ (China Power Team, 5 Aug 2022, updated 8 Nov 2023)
+- https://chinapower.csis.org/tracking-chinas-april-2023-military-exercises-around-taiwan/ (10 Apr 2023, updated 8 Nov 2023)
+- https://chinapower.csis.org/analyzing-chinas-response-to-taiwan-president-tsai-ing-wen-transit/ (26 Apr 2023, updated 23 Jan 2024)
+- https://chinapower.csis.org/china-respond-inauguration-taiwan-william-lai-joint-sword-2024a-military-exercise/ (24 May 2024, updated 31 Oct 2024)
+- https://chinapower.csis.org/china-taiwan-joint-sword-2024b-coast-guard/ (29 Oct 2024, updated 5 Nov 2024)
+- https://chinapower.csis.org/china-increased-military-activities-indo-pacific-2025/ (5 Feb 2026, updated 7 May 2026)
+- https://amti.csis.org/the-skys-the-limit-comparing-chinas-adiz-intrusions/ (AMTI, 26 Jul 2024)
+Chart data: Datawrapper charts serve their data at https://datawrapper.dwcdn.net/<id>/<version>/dataset.csv (ids d04Wm, AT42r, 3HUjX, rYBCf, o18jD, iha9c, K5qxP, UC3qN, DRccX); Flourish charts carry their data inside the public embed page https://flo.uri.sh/visualisation/<id>/embed (ids 19804546, 26940827, 26770612, 16554089, 18090521, 19804673, 19962100). These are the files a browser loads to draw the chart; no login, no access control. Each row's source_locator names the chart. Not taken: the linked Google Sheet (Taiwan ADIZ Violations database, view-only) and Flourish chart 19924476 (AIS tracks of coast guard vessels).
+
+Files (every row: period, measure, value, author, title, year, URL, chart, read_from = chart_data_file, note):
+- monthly.csv, 382 rows. Aircraft entering the ADIZ per month: Sep 2020-Oct 2024 (chart 19804546), Jan 2022-Dec 2025 (26940827), 2022 (d04Wm), Sep 2020-Jun 2024 (AMTI UC3qN, with Japan's scrambles in the same file). ADIZ-only and median-line crossings per month, Sep 2020-Sep 2022 (AT42r). Combat against support aircraft, Oct 2020-Sep 2022 (3HUjX). PLAN vessels and official ships per month, Aug 2022-Dec 2025 (26770612; sums of daily counts).
+- daily.csv, 1,558 rows. Aircraft entering the ADIZ per day, 2020-09-09 to 2022-10-13, 765 days with no gap (rYBCf). Total aircraft and PLAN vessels around Taiwan per day, 2022-08-05 to 2023-04-23, 262 days with no gap (iha9c; o18jD repeats 2022-08-05 to 2022-10-13). 2024-05-13 to 2024-05-27 (18090521) and 2024-09-30 to 2024-10-27 (19804673): vessels, aircraft in the ADIZ, and other aircraft.
+- exercise_day_index.csv, 176 rows. August 2022 against April 2023 by day from the start of the exercise (-14 to +14): total aircraft, ADIZ incursions, median-line crossings (16554089), PLAN vessels (K5qxP). The source gives a day index; the date_derived column is mine (day 0 = 2022-08-04 and 2023-04-08).
+- exercise_peaks.csv, 8 rows. Highest single-day aircraft and vessel counts in the four exercises (19962100).
+- fiscal_year_amti.csv, 25 rows. Japan's scrambles against Chinese aircraft by Japanese fiscal year 2002-2023 and Taiwan incursions for 2021-2023 (DRccX).
+
+Checks made:
+- The monthly ADIZ series from chart 19804546 has every month from Sep 2020 to Oct 2024. Where sources overlap they agree except Oct 2022 (96 in d04Wm, 97 elsewhere) and Mar 2024 (139 in AMTI, 140 in ChinaPower).
+- The daily ADIZ file sums to the monthly values (Aug 2022: 445 against 446).
+- Dates are activity dates: 2021-10-04 = 56, 2022-08-05 = 49 in the ADIZ and 68 in total, 2023-04-10 = 91, 2024-10-14 = 153.
+- o18jD and iha9c differ on five overlapping values (2022-08-31 aircraft 63/62, 09-04 8/7, 09-14 24/22, 10-10 26/24; 10-02 vessels 4/8). Both are kept.
+Doubtful:
+- Sep 2020 is 69 in the later charts and 26+22=48 in AT42r, which seems to start on 17 Sep; the daily file starts 9 Sep 2020 (10 and 11 aircraft on 9 and 10 Sep, before MND's regular reports began on 17 Sep).
+- In AT42r "ADIZ Incursions" excludes aircraft that crossed the median line (Aug 2022: 144 + 302 = 446). In charts 18090521 and 19804673 "Aircraft around Taiwan" is likewise the stacked remainder outside the ADIZ, inferred from the totals, not stated by CSIS. In chart 16554089 the same label is the full total, and its August 2022 day 1 value (49) is the ADIZ count where iha9c gives a total of 68.
+- A 0 in the daily ADIZ file does not distinguish "no report" from "none".
+- Vessel months are sums of daily counts, not distinct ships. Official ships are 0 before May 2024 because MND did not report them.
+- Chart 19804673 gives month and day only; the year 2024 and chart o18jD's year 2022 come from the page.
+Not checked: any value against the MND bulletins themselves. Median-line crossings per month after Sep 2022 were not found in any chart.

@@ -1,0 +1,8 @@
+Source: Seth G. Jones, "Russia's Shadow War Against the West", CSIS Brief, March 2025 (16-page PDF with text layer).
+URLs: https://www.csis.org/analysis/russias-shadow-war-against-west (landing page)
+      https://csis-website-prod.s3.amazonaws.com/s3fs-public/2025-03/250318_Jones_Russia_Shadow.pdf (PDF linked from that page)
+Date read: 2026-12-14
+Licence: "(c) 2025 by the Center for Strategic and International Studies. All rights reserved." Only figures were transcribed; the PDF is not stored here.
+Transcribed (csis_shadow_war_2025.csv, 24 rows): attacks per year 2022, 2023, 2024 (text, p. 9); incidents by target (Figure 2, p. 10) and by weapon (Figure 3, p. 12), whose bar value labels are printed in the PDF text layer; the percentage shares given in the text.
+How read: pdftotext output of the downloaded PDF. Nothing read by eye.
+Not checked / not available: the incident-level CSIS database is not published. No monthly series. No 2025 count is printed (figures total 52 against 3+12+34 = 49 for 2022-2024, so 3 incidents in January-March 2025 is implied but NOT stated and is not in the CSV). Figure 4 (map) not transcribed. The printed percentages are rounded and are not always exactly consistent with the figure counts (e.g. Electronic Attack 8 of 52 = 15%; Illegal Migrant Wave 4 of 52 = 8%; Firearm 1 of 52 = 2%).

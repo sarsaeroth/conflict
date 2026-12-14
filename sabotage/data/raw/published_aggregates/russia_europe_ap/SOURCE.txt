@@ -1,0 +1,7 @@
+Source: Associated Press tally of incidents in Europe blamed on Russia, its proxies or Belarus (reporter Emma Burrows). AP's own site (apnews.com) returned HTTP 403 and was not used; the same wire stories were read on member sites.
+ https://www.ksat.com/news/world/2025/03/21/this-ap-map-shows-sabotage-across-europe-that-has-been-blamed-on-russia-and-its-proxies/  (21 March 2025: 59 incidents)
+ https://www.adn.com/nation-world/2025/12/18/russia-is-trying-to-overwhelm-europe-with-its-sabotage-campaign-western-officials-say/  (18 December 2025: 145 incidents; arson/explosives and vandalism by year)
+Date read: 2026-12-14
+Licence: not stated; AP copyright. Only numbers transcribed.
+Transcribed (ap_tally.csv, 7 rows): the two totals, and the yearly counts the December 2025 story prints for arson-and-explosives plots (2023, 2024, 2025 to date) and vandalism (2024, 2025).
+Not checked: the AP map and its underlying list were not opened (interactive, on apnews.com). The two totals use different inclusion (the March 2025 count names cyberattacks, propaganda and espionage). No total by year is printed. Any later AP update was not searched for.

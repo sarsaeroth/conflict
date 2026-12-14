@@ -1,0 +1,39 @@
+Freedom House transnational repression database: counts printed in its open reports, 2021-2026
+Transcribed 2026-12-14. File: fh_tnr_published_counts.csv (97 rows).
+
+What this is: Freedom House does not publish the incident-level database. These rows are the counts printed in its reports, press releases and project page: totals, new incidents per year, counts by origin (perpetrator) state, by tactic, by host region, and a few attributes. Each row is one printed number. The column database_edition says which yearly edition a cumulative figure belongs to.
+
+Sources (fetched 2026-12-14 with a plain request, no account; all on freedomhouse.org):
+- 2021 report "Out of Sight, Not Out of Reach" (Schenkkan and Linzer, Feb 2021; data Jan 2014 - Nov 2020): /sites/default/files/2021-02/Complete_FH_TransnationalRepressionReport2021_rev020221.pdf
+- 2022 report "Defending Democracy in Exile" (Gorokhovskaia and Linzer, June 2022; data to Dec 2021): /sites/default/files/2022-05/Complete_TransnationalRepressionReport2022_NEW_0.pdf
+- "Still Not Safe: Transnational Repression in 2022" (Gorokhovskaia, Schenkkan, Vaughan, April 2023): /sites/default/files/2023-11/FH_TransnationalRepression2023_Update.pdf
+- Press release 16 Feb 2024 (data to 2023): /article/new-data-more-20-percent-worlds-governments-engage-transnational-repression
+- Press release 6 Feb 2025 (data to 2024): /article/new-data-mass-incidents-mark-dramatic-year-transnational-repression-23-governments-silence
+- "Ten Findings from Ten Years of Data on Transnational Repression", 6 Feb 2025: /article/ten-findings-ten-years-data-transnational-repression
+- "Collaboration and Resistance: Tracking Transnational Repression in 2025" (Gorokhovskaia and Vaughan, April 2026): /sites/default/files/2026-04/FH_TransnationalRepression2026_final%20%281%29.pdf
+- Project page: /report/transnational-repression (counters: 1,375 cases, 54 origin countries, 107 host countries)
+Page numbers in the CSV are PDF page numbers.
+
+Licence or terms as stated: not stated in the PDFs or pages read. Only individual figures are transcribed, with citation.
+
+How read: from the PDF text layer (pdftotext) or the page HTML, by me. One exception, marked in read_from: the ten values in the "Top 10 Origin States" figure of the April 2023 update are numbers printed inside the figure (present in the text layer); I paired each number with the country label printed directly above it. Turkey 132 is confirmed in the body text; the other nine pairings rest on label position. Nothing was estimated from bar heights or map shading.
+
+New incidents per year as printed: 2021: 85; 2022: 79; 2023: 125; 2024: 160; 2025: 126. Years 2014-2020 are not printed individually (608 in total to Nov 2020).
+Cumulative totals as printed: 608 (to Nov 2020), 735 (to 2021), 854 (to 2022), 1,034 (to 2023), 1,219 (to 2024), 1,375 (to 2025).
+The cumulative totals rise by more than the printed yearly counts (for example 735 to 854 is 119 against 79 printed for 2022), because each edition also adds earlier incidents found later. Do not difference the cumulative totals to get yearly counts, and do not difference a country's cumulative count across editions to get its yearly count.
+
+Counts by origin state are printed only for some states in each edition (top lists and examples): China 214 / 229 / 253 / 272; Turkey 123 / 132; Tajikistan 43 / 64 / 92; Russia 32 / 41 / 46; Egypt 42 / 42 / 45; and so on. There is no full table by origin state and year in any report. Per-year counts by origin state exist only for Belarus 2021, Russia and Cambodia 2023 ("at least"), Tajikistan 2024.
+
+Known oddities, all as printed:
+- 2022 report on Belarus in 2021: "29 times" (p.11), "31 percent" of 85 (p.6), and endnote 7 "25 of 85 cases" (p.39) do not agree with each other.
+- 2022 report endnote 43 uses 734 as the denominator, not 735.
+- 2026 report: Interpol-linked incidents are "at least 11" on p.1 and "11" on p.4.
+- The 2021 report's period ends November 2020, not December.
+- The number of origin governments is "at least 54" in 2026 against 48 a year earlier, with six named as new in 2025.
+
+Not obtained / not checked:
+- The 2022 report's chart of tactics by origin country (PDF p.7, 36 countries) and the 2026 report's world map of incidents by host country (PDF p.8-9, shaded bands 0, 1-10, 11-50, 51-100, 101-200, 201+) are images; not read.
+- The 2021 report's country case studies and regional sections were searched for printed counts but not read line by line; a count printed as a word may have been missed.
+- Freedom House's separate reports on journalists (Dec 2023) and US campuses (Jan 2024), and its country pages, were not read.
+- No count for 2026 exists yet.
+Scratch copies of the files read: .work/published/items23/dl/fh/

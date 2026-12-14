@@ -1,0 +1,15 @@
+Source: figures from two IISS reports AS QUOTED IN PRESS. The IISS site itself (https://www.iiss.org/research-paper/2025/08/the-scale-of-russian--sabotage-operations--against-europes-critical--infrastructure/) returned HTTP 403 to a plain request and was not used; no IISS document was opened.
+ (1) Charlie Edwards and Nate Seidenstein, "The Scale of Russian Sabotage Operations Against Europe's Critical Infrastructure", IISS, 19 August 2025.
+ (2) An IISS report on Russian sabotage in Europe published 26 November 2026 (title not seen).
+Press pages read (2026-12-14):
+ https://texty.org.ua/articles/115838/how-russia-is-waging-a-shadow-war-against-the-west-data-analysis/  (incidents by year 2022-2024, "Data: IISS")
+ https://stratnewsglobal.com/russia/russias-expanding-sabotage-threatens-europe/  (+246% 2023 to 2024; at least 25 incidents Jan-May 2025)
+ https://www.intellinews.com/russian-sabotage-operations-in-europe-almost-quadrupled-in-2024-iiss-says-438039/
+ https://www.rferl.org/a/russia-sabotage-europe-hybrid-attacks/33508179.html
+ https://www.aljazeera.com/news/2026/11/27/russias-hybrid-war-on-europe-evolving-but-failing-iiss  (Al Jazeera and Reuters)
+ https://www.devdiscourse.com/article/international/4013075-russian-sabotage-attacks-in-europe-up-16-iiss-says  (Reuters copy)
+ https://www.latintimes.com/iiss-russian-sabotage-europe-increased-2026-602015
+ https://united24media.com/world/europe-faces-growing-risk-of-russian-sabotage-targeting-railways-and-energy-networks-iiss-warns-24759  (cites CNN)
+Licence: not stated for the figures; each outlet's own copyright applies to its text. Only numbers transcribed.
+Transcribed (iiss_press_quoted.csv, 12 rows; 4 are qualitative statements with the value left blank).
+Not checked: none of these numbers was verified against an IISS document. The Texty yearly counts (6, 13, 44) are Texty's count from the IISS data it mapped; 13 to 44 is +238%, not the +246% quoted elsewhere, so the IISS's own yearly counts may differ by one or two. The 16% and 14% figures for the year to September 2026 conflict (report against press release, per Latin Times). The Poland figure (29) is third-hand via CNN. Blocked and skipped: iiss.org (403), hstoday.us (403), odessa-journal.com (403).

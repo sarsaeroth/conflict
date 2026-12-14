@@ -1,0 +1,12 @@
+Source: AITA Moriki, "Chinese PLA Intrusions into Taiwan's ADIZ (2)", NIDS Commentary No. 275, National Institute for Defense Studies (Japan Ministry of Defense), 28 September 2023; one total from NIDS Commentary No. 246 (17 November 2022) by the same author.
+URLs: https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary275e.pdf ; https://www.nids.mod.go.jp/english/publication/commentary/pdf/commentary246e.pdf
+Date: 2026-12-14
+Terms as stated in the PDF: "The views expressed in this paper do not represent the official views of the National Institute for Defense Studies. We do not permit any unauthorized reproduction or unauthorized copying." The PDFs and the figure image are therefore not stored here; only numbers were transcribed, with citation.
+What was transcribed (nids_monthly_adiz_by_type.csv, 117 rows): Figure 1 on p. 2 of No. 275, aircraft intruding into Taiwan's ADIZ per month from 17 Sep 2020 to 16 Sep 2023, in three classes (patrol and AEW; fighters and bombers; helicopters, transport, UAV): 37 months x 3 classes = 111 rows, plus six totals from the text.
+How read: the figure is a raster image with a number printed on each bar segment. The numbers were read from the enlarged image by eye (read_from = figure_printed_labels_read_by_eye). Bar heights were not measured. Segments with no printed number are left blank (14 of the helicopter/transport/UAV rows, all before 2022-02).
+Doubtful:
+- My readings sum to 3,978 aircraft; the paper prints 4,025 (by class: 899 / 2,786 / 293 read, 906 / 2,822 / 297 printed). So about 47 aircraft are missing from the labels or misread. December 2022 is the likely place: 163 here against 207 in the CSIS chart data.
+- The labels 47 and 48 for February and March 2022 sit between bars and were assigned by position.
+- Apart from December, 2022 months agree with the CSIS monthly series to within 3; 2023 months differ from it by up to 17 in either direction (Jan 110 against 126, Feb 130 against 113): this is the author's own tally from MND releases.
+- September 2020 and September 2023 are part months.
+Not read: the monthly labels in Figure 2 of No. 246 (same series to Sep 2022), and Figure 2 of No. 275 (aircraft types).

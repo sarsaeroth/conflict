@@ -3,7 +3,7 @@
 __pycache__/
 .ipynb_checkpoints/
 # 53 MB MITRE ATT&CK STIX bundle; re-download (see CLAUDE.md)
-extension/data/attack_enterprise.json
+cyber/extension/data/attack_enterprise.json
 
 # Beads / Dolt files (added by bd init)
 .dolt/
@@ -12,4 +12,4 @@ extension/data/attack_enterprise.json
 .beads/proxieddb/
 *.gate.lock*
 materials/
-p2/data/raw/NMC_Documentation-6.0.zip
+economy/data/raw/NMC_Documentation-6.0.zip

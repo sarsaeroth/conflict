@@ -65,13 +65,13 @@ extension/
 ## Reproducing
 
 ```bash
-.venv/bin/python extension/scripts/01_ingest_mitre_attack.py
-.venv/bin/python extension/scripts/02_ingest_mstic.py
-.venv/bin/python extension/scripts/03_merge_catalog.py
-.venv/bin/python extension/scripts/04_campaigns_to_incidents.py
-.venv/bin/python extension/scripts/05_unified_incident_table.py
-.venv/bin/python extension/scripts/06_code_targets.py
-.venv/bin/python extension/scripts/07_unified_visibility.py
+.venv/bin/python cyber/extension/scripts/01_ingest_mitre_attack.py
+.venv/bin/python cyber/extension/scripts/02_ingest_mstic.py
+.venv/bin/python cyber/extension/scripts/03_merge_catalog.py
+.venv/bin/python cyber/extension/scripts/04_campaigns_to_incidents.py
+.venv/bin/python cyber/extension/scripts/05_unified_incident_table.py
+.venv/bin/python cyber/extension/scripts/06_code_targets.py
+.venv/bin/python cyber/extension/scripts/07_unified_visibility.py
 ```
 
-Run from the repository root. Scripts assume the venv at `.venv` and DCID v2.0 already normalized at `data/processed/dcid_v2_normalized.csv` (run `scripts/01_load_inspect.py` first). `data/attack_enterprise.json` is git-ignored; see `CLAUDE.md` for the download URL.
+Run from the repository root. Scripts assume the venv at `.venv` and DCID v2.0 already normalized at `cyber/data/processed/dcid_v2_normalized.csv` (run `cyber/scripts/01_load_inspect.py` first). `data/attack_enterprise.json` is git-ignored; see `CLAUDE.md` for the download URL.

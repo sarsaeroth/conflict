@@ -64,9 +64,9 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 
 | Part | Where | State |
 |---|---|---|
-| **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `scripts/`, `notebooks/p1_cyber_conflict.ipynb`, `artifacts/` | Analysis and notebook complete |
-| **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `extension/` (see `extension/README.md`) | Built; open limitations tracked in beads |
-| **P2** — war economy analysis: does material capability win interstate wars? (COW wars + NMC + Maddison GDP) | `p2/` | First pass complete; research question is a reconstruction, awaiting confirmation |
+| **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `cyber/` (`scripts/`, `notebooks/cyber_conflict.ipynb`, `artifacts/`) | Analysis and notebook complete |
+| **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
+| **P2** — war economy analysis: does material capability win interstate wars? (COW wars + NMC + Maddison GDP) | `economy/` | First pass complete; research question is a reconstruction, awaiting confirmation |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
 Iowa State, Fall 2019, Mark Nieman) whose original code was lost. `materials/` (git-ignored)
@@ -80,26 +80,30 @@ research design and evidence, conclusion and policy implications.
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 # P1 pipeline (run in order; each reads earlier steps' output; about six minutes)
-for s in scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
+for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 
 # P2 pipeline
-for s in p2/scripts/0*.py; do .venv/bin/python "$s"; done
+for s in economy/scripts/0*.py; do .venv/bin/python "$s"; done
 
-# Extension pipeline (needs data/processed/dcid_v2_normalized.csv from P1 step 01)
-for s in extension/scripts/0*.py; do .venv/bin/python "$s"; done
+# Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
+for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
 ```
 
 There is no test suite. The check is reproducibility: re-running a pipeline must
-leave `artifacts/`, `data/processed/`, `extension/catalog/` and `extension/artifacts/`
+leave `artifacts/`, `data/processed/`, `extension/catalog/` and `extension/artifacts/` (all under `cyber/`)
 unchanged apart from float noise (~1e-16) and the timestamp in `mnlogit_summary.txt`.
 Snapshot outputs into `.work/` before a run and diff afterwards.
 
-`extension/data/attack_enterprise.json` (53 MB MITRE ATT&CK enterprise STIX bundle) is
+`cyber/extension/data/attack_enterprise.json` (53 MB MITRE ATT&CK enterprise STIX bundle) is
 git-ignored. Re-download from
 `https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json`;
 a newer bundle will change campaign counts.
 
 ## Architecture Overview
+
+Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
+`materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
+start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/pgclark/conflict`.
 
 - `data/raw/` — DCID 1.5 and 2.0 source files and codebooks. Never edited.
   Also `mid/` (COW MID 5.0 incident files) and `eurepoc/` (EuRepoC v1.3.2, CC BY-NC 4.0:
@@ -116,9 +120,9 @@ a newer bundle will change campaign counts.
 - `scripts/14..16` — `14` collapses DCID's duplicate same-day records into campaigns and
   reports date precision; `15` is the robustness suite (collapsed campaigns, within-dyad,
   leave-one-dyad-out, by-incident, multiple-test correction); `16` draws the figures.
-- `notebooks/p1_cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
+- `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
-- `notebooks/p1_working_log.ipynb` — the chronological record, including the original
+- `notebooks/working_log.ipynb` — the chronological record, including the original
   tit-for-tat headline that later sections overturn. Not re-executed; do not treat its
   header or section 7 as current.
 - `extension/scripts/01..07` — ingest MITRE and MSTIC actor catalogs → alias-match into
@@ -126,8 +130,8 @@ a newer bundle will change campaign counts.
   (496 incidents, the primary output) → target coding → visibility/flip analysis.
 - `extension/catalog/actor_supplement_fvey_western.csv` — hand-curated, with citations.
   A source file, not a generated one.
-- `p2/` — mirrors the P1 layout. `scripts/01..03`: load/normalize COW + Maddison →
-  war-side table and participant event-time panel → tests and figures. `notebooks/p2.ipynb`
+- `economy/` — mirrors the P1 layout. `scripts/01..03`: load/normalize COW + Maddison →
+  war-side table and participant event-time panel → tests and figures. `notebooks/war_economy.ipynb`
   runs the scripts and holds the findings and caveats.
 - COW lists the eventual winner as side 1 in nearly every war, so never model `side 1 wins`
   with an intercept or treat the side label as neutral.
@@ -136,6 +140,8 @@ a newer bundle will change campaign counts.
 
 - Scripts locate files relative to `__file__`; no absolute paths. Run them from anywhere.
 - Scripts are numbered and run in order; a new step gets the next number.
+- Commits correspond to beads issues whenever possible: one commit per issue, with the
+  issue id in the message.
 - Outputs must be deterministic: seed every RNG (`np.random.default_rng(2026)`,
   `N_PERM = 10_000`) and never let a result depend on `set` iteration order.
 - Country codes: ISO-2 in the extension (`ZZ` = unattributed, `TARGET_UNKNOWN` = target

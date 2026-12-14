@@ -1,0 +1,72 @@
+# Conflict
+
+Two quantitative analyses of interstate conflict. Both recreate term projects from
+PolS 357 (International Security Policy, Iowa State University, Fall 2019) whose original
+code was lost, and then go further than the originals did. This is a hobby project, not a
+publication.
+
+| Folder | Question | Read this |
+|---|---|---|
+| [`cyber/`](cyber/) | When one state conducts a cyber operation against another, what does the target do next? | [`cyber/notebooks/cyber_conflict.ipynb`](cyber/notebooks/cyber_conflict.ipynb) |
+| [`economy/`](economy/) | Does the materially stronger side win interstate wars? | [`economy/notebooks/war_economy.ipynb`](economy/notebooks/war_economy.ipynb) |
+
+## Cyber conflict
+
+The original project claimed that states answer cyber operations in kind: the severity of
+one incident predicts the severity of the next. Rebuilt and checked against a second
+dataset, that claim does not hold. What does:
+
+- **The severity of the next incident is unpredictable.** The apparent tit-for-tat pattern
+  comes from single operations recorded several times in the data.
+- **Operations meant to be noticed are the ones that get answered.** Disruptive and
+  destructive operations draw a reply about twice as often as espionage (29% against 15%).
+  How severe they are makes no difference.
+- **Those same operations cluster with military action; espionage does not.** 38% of
+  coercive cyber operations are followed within 90 days by a military action from the
+  target, against 23% expected by chance.
+- **Defense contractors are targeted to be read, not to be hurt**, though that gap is only
+  suggestive.
+
+Data: the Dyadic Cyber Incident Dataset 2.0, the European Repository of Cyber Incidents
+1.3, and Correlates of War militarized-dispute incidents. `cyber/extension/` holds an
+earlier hand-built supplement to the first of these (see its own README).
+
+## War economy
+
+A first pass on 77 decided interstate wars since 1816. The side with more iron and steel
+production won 75% of them, more energy consumption 73%, more military spending 71%; the
+side with more soldiers won 58%, which is not distinguishable from a coin flip. The
+advantage of the industrially stronger side has shrunk over time. The research question
+here is a reconstruction of the original project and may change.
+
+Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 6.0, and the
+Maddison Project Database 2023.
+
+## Running it
+
+```bash
+python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
+
+for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done   # about seven minutes
+for s in economy/scripts/0*.py; do .venv/bin/python "$s"; done
+```
+
+Each folder has the same layout: `data/raw/` (source files, never edited), `scripts/`
+(numbered, run in order), `data/processed/` and `artifacts/` (generated tables and
+figures), and `notebooks/` (the write-up, which reads the generated files). Re-running the
+scripts reproduces every table and figure.
+
+`cyber/notebooks/working_log.ipynb` is the step-by-step record of how the cyber analysis
+developed, including the original headline and the tests that overturned it.
+
+## Data credits and licence
+
+- **DCID 2.0**: Maness, Valeriano, Hedgecock, Macias and Jensen, Dyadic Cyber Incident and
+  Campaign Dataset.
+- **EuRepoC**: European Repository of Cyber Incidents, Global Dataset v1.3,
+  <https://doi.org/10.5281/zenodo.14965395>, licensed CC BY-NC 4.0. Because of that licence
+  this repository is for non-commercial use.
+- **Correlates of War**: Militarized Interstate Disputes 5.0, Inter-State War Data 4.0,
+  National Material Capabilities 6.0.
+- **Maddison Project Database 2023**: Bolt and van Zanden.
+- **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.

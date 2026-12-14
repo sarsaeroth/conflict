@@ -4,7 +4,7 @@
 - COW Inter-State War Data v4.0 (war-participant, 1823-2003)
 - Maddison Project Database 2023 (GDP per capita and population)
 
-Writes p2/data/processed/{nmc,wars,gdp}.csv keyed on COW ccode.
+Writes economy/data/processed/{nmc,wars,gdp}.csv keyed on COW ccode.
 """
 from __future__ import annotations
 

@@ -79,7 +79,7 @@ research design and evidence, conclusion and policy implications.
 ```bash
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
-# P1 pipeline (run in order; each reads earlier steps' output; about six minutes)
+# P1 pipeline (run in order; each reads earlier steps' output; about seven minutes)
 for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 
 # P2 pipeline
@@ -120,6 +120,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 - `scripts/14..16` — `14` collapses DCID's duplicate same-day records into campaigns and
   reports date precision; `15` is the robustness suite (collapsed campaigns, within-dyad,
   leave-one-dyad-out, by-incident, multiple-test correction); `16` draws the figures.
+- `scripts/17` — comparison with Kostyuk and Gartzke (2024): leave-one-dyad-out on the
+  90-day cyber/military clustering, and the same question in their directed dyad-year
+  design. Both of their papers are in `materials/` and were read in full.
 - `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
 - `notebooks/working_log.ipynb` — the chronological record, including the original

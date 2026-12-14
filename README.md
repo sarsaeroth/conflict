@@ -57,18 +57,22 @@ two sides affect who wins an interstate war. On 96 finished wars from 1823 to 20
 - **A build-up before a war is barely visible and does not predict the winner.** Initiators'
   spending rises slightly faster than peacetime states' in the years before; as a warning
   sign it is no better than the base rate. A late gain in the spending balance did not
-  help the side that made it.
-- **Long wars go to the side that keeps mobilizing.** By the fourth year the eventual
-  winners had four times their pre-war forces and the losers one and a half. GDP rises
-  on both sides until the loser's collapses at the end.
+  help the side that made it, and a ten-year stock of spending cannot be told apart from
+  the last budget.
+- **War slows growth in its first two years, then stops doing so.** GDP rises on both
+  sides through a long war until the loser's collapses at the end. The winners' far
+  greater mobilization in long wars is a fact about the two world wars, not a general one.
+- **Outside backing points the expected way and proves nothing.** Targets with a major
+  power's defense pact lost less often (47% against 71%), on 15 cases.
 - **Energy use can stand in for GDP** when comparing two sides (it adds twelve wars and
   changes nothing), but not for changes in spending over time.
 
-Most of these results are near the conventional threshold of significance; the notebook
-says which.
+Most of these results are near the conventional threshold of significance. Corrected
+together, 8 of 29 headline tests survive; the notebook says which.
 
 Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 7.0, and the
-Maddison Project Database 2023. Wars since 2003 are hand-coded and provisional
+Maddison Project Database 2023, Correlates of War Formal Alliances 4.1, and the Major
+Protégé Dataset 1.1 (McManus and Nieman 2019). Wars since 2003 are hand-coded and provisional
 (`economy/data/raw/wars_extension_2004_2026.csv`, with a source note on every row).
 
 ## Running it

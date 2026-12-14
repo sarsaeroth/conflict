@@ -66,7 +66,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 |---|---|---|
 | **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `cyber/` (`scripts/`, `notebooks/cyber_conflict.ipynb`, `artifacts/`) | Analysis and notebook complete |
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
-| **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
+| **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
 Iowa State, Fall 2019, Mark Nieman) whose original code was lost. `materials/` (git-ignored)
@@ -145,10 +145,13 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `04` core test of GDP and military-spending ratios, oriented by initiator; `05` war
   duration; `06` initiator effects; `07` Fearon framing (regret, costs, predictability,
   pre-war power shifts); `08` GDP after war against pre-war trend with a peacetime placebo;
-  `09` figures and the multiple-test table; `10` describes the wars added after 2003;
+  `09` figures; `10` describes the wars added after 2003;
   `11` pre-war build-up against peacetime years; `12` energy use as a stand-in for GDP and spending;
   `13` whether a shift in the spending balance before the war predicts the winner; `14`
-  economies year by year during a war (winners against losers, Germany in the world wars). `notebooks/war_economy.ipynb` only reads
+  economies year by year during a war (winners against losers, Germany in the world wars);
+  `15` outside backing (COW alliances in `data/raw/alliances/`, Major Protégé Dataset in
+  `data/raw/protege/`); `16` collects one test per claim from steps 4-15 and corrects them
+  together (`headline_tests_adjusted.csv`). A new headline test goes into `16`. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.

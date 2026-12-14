@@ -13,7 +13,14 @@ Adds, per event:
 - `discrete`: a single dated act (day or week precision, not a span of months);
 - `official`: a named official, prosecutor or court publicly linked it to Russia (or, with
   russia_not_named, to another state or an unnamed one);
-- days from the incident to each response.
+- days from the incident to each response;
+- `tier`: the kind of physical effect, under the inclusion rule agreed on 2026-12-14
+  (conflict-zdj.1.20). A violence to persons (killing, attempt, abduction, poisoning);
+  B destruction or damage (arson, explosion, cable cut, damage to property); C physical
+  interference without damage (jamming, drones closing airports, hoax bomb threats that
+  close schools, engineered border crossings); D means acquired but not used
+  (reconnaissance of targets, sabotage preparation). Blank = out of scope: influence
+  operations and symbolic acts such as graffiti and defaced memorials.
 
 Writes data/processed/incidents.csv and artifacts/incidents_summary.csv.
 """
@@ -30,6 +37,15 @@ DATES = ["incident_date", "incident_end_date", "public_date", "first_official_at
          "charge_or_trial_date", "conviction_date", "expulsion_date", "sanctions_date", "other_response_date"]
 OFFICIAL = ["official_definite", "official_suspected", "court"]
 # words in `other_response` that mark a step aimed at Russia or at the means used, as against an inquiry at home
+TIER = {"Assassination": "A", "Assassination (plot)": "A", "Sabotage": "B", "Sabotage (attempt)": "B", "Arson": "B",
+        "Disruption": "C", "Disruptive immigration": "C", "Reconnaissance": "D", "Sabotage (preparation)": "D"}
+# categories the list uses loosely, placed by reading each row (event_id: tier)
+TIER_BY_EVENT = {12: "A",                       # letter bombs sent to people
+                 88: "B", 137: "B",             # incendiary parcel plots
+                 32: "C", 70: "C", 95: "C",     # hoax bomb threats that closed schools
+                 136: "C",                      # drones over a base
+                 85: "D", 90: "D", 127: "D",    # plots and preparation of unclear aim
+                 36: "B", 37: "B"}              # cars of a minister and a journalist smashed (not graffiti)
 OUTWARD = r"summon|sanction|expel|closed|closure|seiz|board|detain|escort|NATO|consulate"
 
 
@@ -55,6 +71,8 @@ def main() -> None:
     for name, col in (("public", "public_date"), ("attribution", "first_official_attribution_date"), ("arrest", "arrest_date"),
                       ("charge", "charge_or_trial_date"), ("conviction", "conviction_date")):
         d[f"days_to_{name}"] = (d[col] - d["incident_date"]).dt.days.astype("Int64")
+    d["tier"] = d["event_id"].map(TIER_BY_EVENT).fillna(d["category"].map(TIER))
+    d["in_scope"] = d["tier"].notna()
     d = d.sort_values("event_id")
     d.to_csv(PROC / "incidents.csv", index=False, date_format="%Y-%m-%d")
 
@@ -68,6 +86,13 @@ def main() -> None:
     t = pd.DataFrame(rows)
     t.to_csv(ART / "incidents_summary.csv", index=False)
     print(t.to_string(index=False))
+    named = d["official"] & ~d["russia_not_named"]
+    by = pd.DataFrame([{"tier": k, "events": int(m.sum()), "clean": int((m & d["clean"]).sum()),
+                        "official_naming_russia": float(named[m & d["clean"]].mean()), "arrests": float(d.loc[m & d["clean"], "arrests"].mean()),
+                        "outward_response": float(d.loc[m & d["clean"], "outward_response"].mean())}
+                       for k, m in [(t, d["tier"] == t) for t in "ABCD"] + [("out of scope", ~d["in_scope"])]])
+    by.to_csv(ART / "incidents_by_tier.csv", index=False)
+    print("\nby tier (shares are of clean events):\n" + by.round(2).to_string(index=False))
     print("\nflags:", {f: int(d[f].sum()) for f in FLAGS})
     print("clean discrete events by year:", d[d["clean"] & d["discrete"]].groupby(d["incident_date"].dt.year.astype("Int64")).size().to_dict())
     neg = d[(d[[c for c in d.columns if c.startswith("days_to_")]] < 0).any(axis=1)]

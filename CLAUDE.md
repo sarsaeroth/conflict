@@ -102,7 +102,7 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight project folders not yet started (`sabotage/`, `markets/`, `climate/`, `drafting/`,
+eight newer project folders (`sabotage/` and `markets/` started, the rest not: `climate/`, `drafting/`,
 `chokepoints/`, `fishing/`, `training/`, `trade/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
@@ -162,6 +162,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   (`sabotage/data/raw/leiden/`, CC BY 4.0) into `sabotage/data/processed/leiden_events.csv`. Dates there are
   year and month only, and a third of rows are spans of months: never run a day-level
   sequence test on it.
+- `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and
+  Manifold; their snapshots in `markets/data/raw/` are source files and a re-run changes them, so
+  the reproducibility check covers only `03` (contracts coded by kind) and `05` (calibration).
+  Contracts in one event are not independent: bootstrap or cluster on `event`.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.
 - `economy/data/raw/wars_extension_2004_2026.csv` is a hand-coded source file (wars since

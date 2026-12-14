@@ -1,6 +1,6 @@
 # Do markets know who will win?
 
-**Status:** not started; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
+**Status:** data collection and first analysis done; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
 
 **Scope of venues.** Polymarket and Kalshi are two examples, not the limit. The project covers any market that has put a price on a conflict event: other prediction venues (PredictIt, Betfair, Manifold, Metaculus, the defunct Intrade), and conventional markets that price war (bonds, war-risk shipping insurance, oil, currencies, defence shares).
 
@@ -13,3 +13,18 @@
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),
 `notebooks/` (the write-up, which only reads `artifacts/`).
+
+## State on 2026-12-14
+
+Steps 01, 02, 04 and 06 are downloads: their snapshots in `data/raw/` are the source files, and re-running them changes counts. Steps 03 and 05 read only the snapshots.
+
+| Step | What it does |
+|---|---|
+| `01_download_polymarket.py` | 3,975 closed events (25,797 contracts) under conflict-related tags |
+| `02_download_kalshi.py` | 1,784 finished contracts in 200 series |
+| `03_code_contracts.py` | One table of contracts, coded by kind of event from the wording |
+| `04_download_prices.py` | Price paths for the 4,047 contracts tested |
+| `05_calibration.py` | Calibration, bias and skill against a base rate |
+| `06_download_manifold.py` | 8,501 resolved Manifold questions (play money, from 2022); not yet coded |
+
+First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, conflict contracts were priced at 0.285 on average and 27.9% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.139 against 0.196).

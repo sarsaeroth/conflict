@@ -1,0 +1,13 @@
+Coder's notes on batch 1 (37 events), 2026-12-14. Kept as provenance; the merge step applies them.
+Thinnest rows: 89 (one outlet, no day, no official statement); 81 (placed or only planned is disputed); 97 (matched by inference to the Bollnas water-tower break-in of 2024-10-13);
+101 (Dutch military intelligence confirms a 2024 hack of an unnamed facility; date and target only from the list); 29 (one report as relayed by others).
+Same activity: 1 and 17 (North Sea mapping); 25 and 109 (Portal Kombat); 45 and 113 (Doppelganger; their public, attribution and sanctions dates precede the rows' own years).
+Linked: 37 (journalist's car, same night and case as the Estonian interior minister's car); 73 (fire 1 of 2 by the same man; the second is Radom, event 74).
+Doubtful as Russian-linked or as described: 125 (one outlet's unnamed sources, may not be deliberate); 97 (speculative); 129, 141, 145 (suspicion only, no culprit named);
+117 (unnamed officials via one newspaper); 9 (known only from planning documents, no evidence it was carried out); 69 (done openly by uniformed border guards: not deniable);
+57 (target was a small water mill; coded date is when the video was posted); 77 and 85 (prosecutors never named Russia).
+List's own dates that look wrong: 13 (stunts were 11 Feb and 5 Mar 2023, not Dec 2022); 33 (night of 30-31 Oct 2023, not November); 125 (cargo arrived 16-18 July 2025);
+141 (nights of 31 Oct-1 Nov and 1-2 Nov 2025); 145 (drones 1 Dec 2025; 4 Dec is the first press report); 61 (March 2024 is unsourced; coded to the year).
+Before use: for spans with no known first day (1, 17, 45, 49, 109, 113, 117) the incident date is the list's year start with precision 'year', not a sourced date;
+six rows name an official attributor without a date (5, 49, 53, 81, 129, 141); 145 attribution date inferred from "on Tuesday";
+several sites refused automated access; some source URLs were used only through search summaries.

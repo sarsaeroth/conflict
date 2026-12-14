@@ -1,0 +1,10 @@
+Coder's notes on batch 4 (36 events), 2026-12-14. Kept as provenance; the merge step applies them.
+Attribution that does not name Russia: 28, 140 (Belarus blamed); 32 ("hostile states"); 124, 128 (unnamed foreign service); 136 ("could be Russia, no concrete indications").
+Linked or duplicate rows: 124 and 128 (same Serbian network, same 11 arrests, 29 Sep 2025); 84 and 88 (same July 2024 parcel campaign); 68 and 96 (same convicted man).
+Doubtful as Russian-linked or wrongly described: 12 (Spanish pensioner convicted, ministry found no Russian link); 64 (episode found is April 2023, not 2024; coded 2023);
+20 (found Nov 2023, public 23 May 2024; list's January 2023 looks like estimated burial time); 8 (only the depot owner blamed Russia);
+104 (press reporting only; trial was for property damage); 108 (minor fault, no official link); 132, 92 (no official naming of Russia); 16, 112 (activity starts before the list's span).
+Dates to treat with care: 36 (conviction May 2024, day unknown, left blank); 68 (attribution date derived from "Monday evening"); 76 (arrest inferred from reports of 2 June);
+80 (attribution date from a report URL not opened); 116 (coded on the Tallinn fire of 31 Jan 2025); 144 (public date least certain);
+4, 24, 68 (one date each rests on a search summary, not an opened page).
+Sources that refused automated access (Guardian, BBC, Le Monde, DW, Politico, as.com) were not opened; some of their URLs remain in `sources` for rows 56, 84, 92, 104, 120, 132.

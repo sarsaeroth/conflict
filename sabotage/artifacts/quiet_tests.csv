@@ -1,0 +1,5 @@
+set,answer,acts,answered,later_acts_if_answered,later_acts_if_not,difference,p_within_country,acts_that_can_move_within_country,p_within_country_year,acts_that_can_move_within_country_year
+clean discrete,arrest within 30 days,39,13,0.7692307692307693,1.0,-0.23076923076923073,0.3004,24,0.1624,22
+clean discrete,official naming Russia within 30 days,39,12,1.0,0.8888888888888888,0.11111111111111116,0.8803,29,0.3729,20
+all dated,arrest within 30 days,54,15,1.1333333333333333,1.0256410256410255,0.10769230769230775,0.4755,32,0.25,26
+all dated,official naming Russia within 30 days,54,14,1.1428571428571428,1.025,0.11785714285714288,1.0,42,0.2512,22

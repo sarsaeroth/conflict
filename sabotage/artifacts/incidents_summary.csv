@@ -1,0 +1,5 @@
+set,events,dated_to_day,official_or_court,official_naming_russia,arrests,convicted,outward_response
+all events,146,70,92,86,46,17,24
+clean,94,46,74,68,37,15,16
+clean and discrete,43,42,35,33,21,8,5
+"clean, discrete, destructive",30,29,26,25,16,7,3

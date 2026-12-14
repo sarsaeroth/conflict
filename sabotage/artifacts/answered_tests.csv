@@ -1,0 +1,13 @@
+set,group,answer,n_in_group,share_in_group,n_others,share_others,p_fisher
+clean discrete,destructive act,official naming Russia,30,0.8333333333333334,13,0.6153846153846154,0.13979079729656166
+clean discrete,destructive act,arrests,30,0.5333333333333333,13,0.38461538461538464,0.5097882908433107
+clean discrete,significant or major damage,official naming Russia,10,0.9,33,0.7272727272727273,0.40676360222272145
+clean discrete,significant or major damage,arrests,10,0.4,33,0.5151515151515151,0.7205127812047836
+clean discrete,border state,official naming Russia,18,0.9444444444444444,25,0.64,0.02838782693695074
+clean discrete,border state,arrests,18,0.6111111111111112,25,0.4,0.22314250965168958
+all dated,destructive act,official naming Russia,40,0.675,32,0.40625,0.031947323405585426
+all dated,destructive act,arrests,40,0.45,32,0.34375,0.46933384065755723
+all dated,significant or major damage,official naming Russia,13,0.7692307692307693,59,0.5084745762711864,0.12484780109503593
+all dated,significant or major damage,arrests,13,0.38461538461538464,59,0.4067796610169492,1.0
+all dated,border state,official naming Russia,24,0.75,48,0.4583333333333333,0.024361681421463256
+all dated,border state,arrests,24,0.5833333333333334,48,0.3125,0.04105051595215539

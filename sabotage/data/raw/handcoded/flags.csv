@@ -1,0 +1,84 @@
+# Flags on Leiden events, built on 2026-12-14 from the four coders' notes (batch_*_coder_notes.txt). A source file, edited by hand.
+# doubtful: the Russian link was ruled out, withdrawn, never made by a named official, or the event may not have happened as described.
+# duplicate: the same activity as another row (other_id), usually the list slicing one campaign by year.
+# russia_not_named: an official attributed it, but to Belarus, "hostile states" or an unnamed foreign service.
+# not_an_incident: a standing condition, warning or plan, with nothing to date.
+# not_deniable: carried out openly by uniformed state personnel.
+# not_found: the coder could not find the event at all.
+# list_error: the list's own date or description is wrong (corrected in the coded row).
+event_id,flag,other_id,detail
+8,doubtful,,only the depot owner blamed Russia
+9,not_an_incident,,known only from Kremlin planning documents
+12,doubtful,,a Spanish pensioner acting alone was convicted; ministry found no Russian link
+15,doubtful,,researcher or media attribution only
+17,duplicate,1,North Sea mapping activity
+19,duplicate,7,Kinder des Krieges campaign
+20,doubtful,,unnamed intelligence sources only
+30,doubtful,,Finnish police concluded a Chinese-owned ship dragged its anchor
+38,duplicate,34,continuation of the Finnish border migration campaign
+46,not_an_incident,,standing condition or warning
+51,duplicate,23,Voice of Europe operation
+54,doubtful,,suspect was corresponding with an undercover Polish agent
+59,not_found,,
+66,not_found,,
+66,duplicate,58,apparently the same Bulgarian network
+69,not_deniable,,uniformed Russian border guards removed the buoys openly
+70,doubtful,,interior minister disputed blaming Russia
+77,doubtful,,prosecutors never named Russia
+79,doubtful,,researcher or media attribution only
+85,doubtful,,prosecutors never named Russia
+86,duplicate,84,same parcel campaign as the Leipzig and Birmingham parcels
+88,duplicate,84,same July 2024 parcel campaign
+91,doubtful,,Bundeswehr withdrew the sabotage suspicion two days later
+92,doubtful,,no official naming of Russia
+94,not_an_incident,,standing condition or warning
+97,doubtful,,matched by inference; no Swedish authority linked it to Russia
+98,not_an_incident,,standing condition or warning
+99,doubtful,,never conclusively attributed
+104,doubtful,,press reporting only; trial was for property damage
+107,not_found,,
+107,duplicate,91,same site
+108,doubtful,,"minor cable fault, no suspect vessel, no official link"
+109,duplicate,25,Portal Kombat network
+113,duplicate,45,Doppelganger campaign
+114,duplicate,18,monthly Dam protests
+115,duplicate,27,Baltic GPS jamming
+117,doubtful,,unnamed officials via one newspaper
+118,doubtful,,Danish services found no evidence of foreign state involvement
+119,doubtful,,no source links it to Russia; case closed unsolved
+125,doubtful,,one outlet's unnamed sources; may not be deliberate
+126,doubtful,,one newspaper's account
+127,doubtful,,prosecution did not confirm the pro-Russian link
+128,duplicate,124,same Serbian network and arrests
+129,doubtful,,"suspicion only, no culprit named"
+130,doubtful,,no official Russian attribution
+131,doubtful,,no named official attributes it to Russia
+132,doubtful,,no official naming of Russia
+138,doubtful,,no official Russian attribution
+139,doubtful,,misdescribed; nobody attributes the drones
+141,doubtful,,suspicion only; defence minister could not prove Russia was behind it
+142,doubtful,,unnamed security sources only
+143,doubtful,,no named official attributes it to Russia
+145,doubtful,,"suspicion only, no culprit named"
+146,doubtful,,crew convicted but no state named
+28,russia_not_named,,officials blame Belarus
+32,russia_not_named,,hostile states
+123,russia_not_named,,"charge says ""foreign power"""
+124,russia_not_named,,unnamed foreign service
+134,russia_not_named,,officials blame Belarus
+136,russia_not_named,,"could be Russia, no concrete indications"
+140,russia_not_named,,officials blame Belarus
+13,list_error,,"stunts were February and March 2023, not December 2022"
+20,list_error,,found November 2023; the list's January 2023 is an estimated burial time
+22,list_error,,"fire was 25 June 2023, not March"
+33,list_error,,"night of 30-31 October 2023, not November"
+57,list_error,,target was a small water mill; date is when the video was posted
+58,list_error,,"painted the night of 13-14 May 2024, not March"
+61,list_error,,March 2024 is unsourced
+64,list_error,,"episode was April 2023, not April 2024"
+74,list_error,,both depots were set alight; not just an attempt
+125,list_error,,cargo arrived July 2025; August is when it became public
+139,list_error,,"concerns Thales Belgium plants, not FN Herstal"
+141,list_error,,sightings began a day earlier than listed
+142,list_error,,Brussels airport also closed on 4 November 2025
+145,list_error,,drones appeared 1 December 2025; 4 December is the first press report

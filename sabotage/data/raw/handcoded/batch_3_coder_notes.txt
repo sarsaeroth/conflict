@@ -1,0 +1,12 @@
+Coder's notes on batch 3 (36 events), 2026-12-14. Kept as provenance; the merge step applies them.
+Not found: 59 (Paris balcony stencils), 107 (second Koeln-Wahn break-in, January 2025).
+Thin: 47 (only the source article's URL date), 7 and 19 (only the Reuters publication date 2025-02-18), 3 (month only).
+Same activity sliced by year: 7 and 19 (Kinder des Krieges); 23 and 51 (Voice of Europe; Czech exposure and sanctions 2024-03-27, EU sanctions 2024-05-27);
+27 and 115 (GPS jamming; Estonia summoned the Russian charge 2024-05-08, probably not the first attribution); 91 and 107 (Koeln-Wahn).
+Doubtful as Russian-linked or wrongly described: 91 (Bundeswehr withdrew the sabotage suspicion 2024-08-16); 119 (Gotland pump: no Russian link, case closed unsolved 2025-04-14);
+139 (the report concerns Thales Belgium plants, not FN Herstal; nobody attributes the drones); 131, 143 (no named official attributes these drones to Russia);
+99 (Yi Peng 3: never conclusively attributed); 103 (Eagle S: link is to the shadow fleet; court dismissed the case 2025-10-03, appeal ordered it reopened);
+79, 15 (researcher or media attribution only); 127 (prosecution did not confirm the pro-Russian link); 123 (charge says "foreign power").
+Dates resting on inference: 95 (week of 2024-09-02); 75 (2024-06-06 per most reports); 63 (conviction 2026-01-29 inferred from "Thursday"); 67 (first suspicion 2024-05-21 from a report's date);
+55 (charge date from a single outlet); 143 (2025-11-06 following the list's source); 83 and 11 (first attribution left blank).
+Guardian, AP, BBC, Politico, Focus and some Reuters pages refused automated access; where a row cites one, the date comes from the URL or secondary reports, as its notes say.

@@ -1,0 +1,13 @@
+Coder's notes on batch 2 (37 events), 2026-12-14. Kept as provenance; the merge step applies them.
+Not found: 66 (1,000 stickers in Paris, April 2024).
+Same activity or continuation: 18 and 114 (monthly Dam protests split by year); 34 and 38 (Finnish border migration campaign); 58 and 66 (apparently the same Bulgarian network);
+86 (same operation as the DHL Leipzig and Birmingham parcels, events 84 and 83).
+Doubtful as Russian-linked or disproved: 30 (Balticconnector: Finnish police concluded the Newnew Polar Bear dragged its anchor; no official attribution to Russia);
+54 (Wiktor Z. was corresponding with an undercover Polish agent, never Russian intelligence); 118 (Danish services found no evidence of foreign state involvement, 2025-03-18);
+134 (Polish officials blame Belarus); 130, 138, 146 (no official Russian attribution); 142 (unnamed security sources only); 70 (minister disputed blaming Russia);
+94, 46, 98 (standing conditions or warnings, not datable incidents); 126 (one newspaper's account).
+Errors in the list's own coding: 22 (Karnobat fire was 2023-06-25, not March 2023); 58 (red hands painted night of 13-14 May 2024, not March);
+74 (both depots were set alight, Radom on 2024-05-30: not just an attempt); 142 (Brussels airport also closed 2025-11-04).
+Before use: about ten rows list a source URL that could not be opened (dates come from the other URLs or search summaries); 38, 58, 98 have an attribution level but no date;
+86 attribution date 2024-10-25 is "foreign intelligence", Russia named in early November 2024; 10 incident date is the first arrest; 50 incident date is the day police were notified;
+many month- and year-precision dates simply carry the list's own month, unconfirmed (the notes say so).

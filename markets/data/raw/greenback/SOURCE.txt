@@ -1,0 +1,4 @@
+greenback.txt: daily high and low price of 100 greenback dollars in gold dollars, New York, from 1862.
+Source: EH.net database "Greenback Series", https://eh.net/database/greenback-series/, transcribed there from
+W. C. Mitchell, A History of the Greenbacks (1903). Downloaded 2026-12-14.
+Used by Willard, Guinnane and Rosen (1996), "Turning Points in the Civil War: Views from the Greenback Market", AER 86(4).

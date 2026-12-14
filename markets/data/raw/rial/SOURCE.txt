@@ -1,0 +1,4 @@
+gregorian_imp.min.json: daily free-market rates for the Iranian rial (US dollar, euro, pound;
+sell and buy, in toman = 10 rials), scraped from bonbast.com.
+Source: https://github.com/SamadiPour/rial-exchange-rates-archive (MIT licence), latest release, downloaded 2026-12-14.
+The maintainers do not vouch for the figures.

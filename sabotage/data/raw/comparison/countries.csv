@@ -13,7 +13,7 @@ Israel,core,democracy,yes (Iran; Syria; Lebanon),no,yes,no,yes,Iran's nuclear pr
 Pakistan,core,hybrid (army-led),yes (India),no,yes,alleged,no,India; Afghanistan,Mumbai 2008 through proxies,South Asia Terrorism Portal; Global Terrorism Database (to 2020)
 India,core,democracy,yes (Pakistan),no,alleged,alleged,no,Pakistan-based militants; Sikh separatists abroad,killing in Canada 2023 (alleged),court filings; press chronologies
 United States,core,democracy,varies,no,yes,no,yes,Iran's nuclear programme; militant groups,Stuxnet (with Israel),DCID (in repo); Bureau of Investigative Journalism strike data
-Ukraine,wartime,democracy,yes (since 2014),no,yes,no,no,Russia,killings and sabotage inside Russia since 2022,ACLED
+Ukraine,excluded pair,democracy,yes (since 2014),no,yes,no,no,Russia,acts inside Russia are part of an open war: the Ukraine-Russia pair is out of scope,ACLED
 Belarus,core,autocracy,no,yes,no,yes,yes,Poland; Lithuania; Latvia; exiles,engineered border crossings 2021; balloons 2025,Leiden list (several rows blame Belarus)
 Saudi Arabia,dissidents,autocracy,no,no,no,yes,no,exiles,Istanbul consulate killing 2018,Freedom House transnational repression data
 Rwanda,dissidents,autocracy,yes (DR Congo at times),no,alleged,yes,no,exiles; eastern Congo,exile killings in South Africa,Freedom House transnational repression data

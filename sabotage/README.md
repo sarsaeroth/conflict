@@ -1,6 +1,6 @@
 # Gray-zone sabotage as a sequence
 
-**Status:** data collection started; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.1` (`bd show conflict-zdj.1`).
+**Status:** first analysis and notebook complete for Russia in Europe (`notebooks/sabotage.ipynb`); the comparison across senders is designed and its data are being collected. Tracked as `conflict-zdj.1` (`bd show conflict-zdj.1`).
 
 **General question.** How do states answer deniable coercion below the threshold of war, and does answering deter it? Russian sabotage in Europe is one case; cyber operations (cyber/) are another. Others: Chinese air and maritime pressure on Taiwan and in the South China Sea, Iranian plots abroad, North Korean provocations.
 
@@ -16,7 +16,20 @@
 | ACLED, events tagged as suspected Russian activity | Not obtained: needs a free account and key | Day-level dates |
 | IISS database, Soufan Center, Sahaidachnyi Security Center, AP, Eurovision News Spotlight | Not checked for downloads | Other lists named in the literature |
 
-The Leiden list has no day-level dates, and only 51 of its events are both physically destructive and dated to a single month. Tests of what follows an incident need exact dates, from ACLED or from dating the Leiden events by hand out of their source links.
+Every Leiden event was then coded by hand to the day, with the official response to it
+(`data/raw/handcoded/`: four batches, `flags.csv`, the coders' notes and a blind re-check of 14 events).
+`data/raw/comparison/countries.csv` is a provisional list of countries for the comparison across senders.
+
+**Steps.** `01` load the list; `02` aid announcements; `03` who is targeted; `04` operations after aid, by month;
+`05` how the list changed between editions; `06` merge the hand-coding, flags and effect tiers into
+`data/processed/incidents.csv`; `07` how often and how fast acts are answered, and whether fewer follow;
+`08` timing against aid by day, escalation, and the answer by kind of act; `09` figures; `10` all headline
+tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
+
+**Findings so far** (tests and caveats in the notebook): a third of the list is doubtful or duplicated and its
+latest year is half complete; targets are large and front-line states, not states that have just announced
+aid; acts became more violent in 2024; the answer is arrests and statements, rarely a step against Russia;
+no evidence that answering reduces later acts. Four of 15 headline tests survive correction.
 
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),

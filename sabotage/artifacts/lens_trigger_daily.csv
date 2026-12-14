@@ -1,0 +1,9 @@
+set,trigger,window_days,act_country_pairs,announcements_before_acts,expected_if_unrelated,ratio,p_more_than_chance,p_two_sided
+"in scope, clean, dated",military aid,14,33,4,5.3408,0.7489514679448772,0.7273,0.7149
+"in scope, clean, dated",military aid,30,33,5,11.4724,0.43582859732924234,0.9707,0.1404
+"in scope, clean, dated",heavy weapons,14,33,2,2.2537,0.8874295602786529,0.625,1.0
+"in scope, clean, dated",heavy weapons,30,33,3,4.8747,0.6154224875376947,0.8214,0.5671
+all dated,military aid,14,79,7,12.3215,0.5681126486223268,0.9158,0.2646
+all dated,military aid,30,79,20,26.4617,0.7558093395360086,0.8512,0.3764
+all dated,heavy weapons,14,79,5,5.9152,0.8452799567216662,0.6554,0.8673
+all dated,heavy weapons,30,79,12,12.6727,0.9469173893487575,0.5738,0.9162

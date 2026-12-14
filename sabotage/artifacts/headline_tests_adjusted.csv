@@ -1,0 +1,16 @@
+group,claim,p,p_adjusted,survives_5pct
+targeting,larger economies see more operations (count model),2.33391429786925e-08,3.500871446803875e-07,True
+targeting,border states see more operations (count model),0.00044594001365268573,0.003344550102395143,True
+answer,kind of act changes whether arrests follow,0.0030996900309969004,0.015498450154984501,True
+escalation,acts became more violent or destructive (2024-25 v 2022-23),0.009,0.033749999999999995,True
+answer,border states name Russia more often,0.02838782693695074,0.08516348081085223,False
+answer,kind of act changes whether Russia is named,0.04709529047095291,0.11773822617738226,False
+answer,kind of act changes whether a step is aimed at Russia,0.05929407059294071,0.12705872269915866,False
+signal,"operations follow aid announcements, by month",0.1252695197055847,0.2106,False
+answer,destructive acts are named more often,0.13979079729656166,0.2106,False
+signal,"acts follow aid announcements, by day (30 days)",0.1404,0.2106,False
+quiet,fewer acts follow an arrest within 30 days,0.1624,0.22145454545454546,False
+escalation,acts did more damage (2024-25 v 2022-23),0.266,0.3325,False
+targeting,states giving more military aid see more operations (count model),0.3387449971487344,0.39085961209469355,False
+quiet,fewer acts follow an official naming within 30 days,0.3729,0.39953571428571427,False
+answer,border states name Russia sooner after the public report,0.4807210934908597,0.4807210934908597,False

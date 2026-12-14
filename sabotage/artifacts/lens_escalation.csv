@@ -1,0 +1,7 @@
+row,events,violent_or_destructive,heavy_damage,hired_or_recruited_agents
+2022,4,0.0,0.0,0.5
+2023,9,0.3333333333333333,0.1111111111111111,0.3333333333333333
+2024,32,0.75,0.25,0.59375
+2025,10,0.4,0.2,0.5
+trend in violent_or_destructive: odds ratio per year 1.85 (p=0.098); 2024-25 0.67 v 2022-23 0.23 (Fisher p=0.009),55,,,
+trend in heavy_damage: odds ratio per year 1.62 (p=0.310); 2024-25 0.24 v 2022-23 0.08 (Fisher p=0.266),55,,,

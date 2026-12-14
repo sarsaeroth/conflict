@@ -81,8 +81,14 @@ Protégé Dataset 1.1 (McManus and Nieman 2019). Wars since 2003 are hand-coded 
 
 ## Planned
 
-Eight further projects have a folder and a statement of their question, and no analysis yet:
-`sabotage/` (gray-zone sabotage in Europe as a sequence), `markets/` (do bond and
+**Sabotage** (`sabotage/notebooks/sabotage.ipynb`): are deniable operations below the threshold of war signals, are they
+answered, and does answering buy quiet? Russia in Europe, 2022-2025, from the Leiden list re-coded by hand to the day.
+A third of the list is doubtful or duplicated; targets are large and front-line states, not states that have just
+announced aid; the acts became more violent in 2024; the answer is arrests and statements, rarely a step against
+Russia; nothing shows that answering reduces later acts. 4 of 15 headline tests survive correction.
+
+Seven further projects have a folder and a statement of their question, and little or no analysis yet:
+`markets/` (do bond and
 prediction markets know who will win), `climate/` (climate shocks, food scarcity and
 political change), `drafting/` (who bears Russia's war deaths), `chokepoints/` (closed
 straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),

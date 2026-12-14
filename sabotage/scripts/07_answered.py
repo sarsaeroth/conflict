@@ -1,6 +1,7 @@
 """Sabotage step 07: is a deniable operation answered, how fast, and is it quieter afterwards?
 
-Uses data/processed/incidents.csv (step 06). Two sets of events throughout:
+Uses data/processed/incidents.csv (step 06). Three sets of events throughout (the third
+is the first restricted to acts with a physical effect, tiers A to D):
 - "clean discrete": single dated acts that no coder flagged as doubtful, duplicated,
   missing, a standing condition or openly done (the main set);
 - "all dated": every event dated to the day or week, whatever its flags (the wide set).
@@ -137,7 +138,8 @@ def figure(d: pd.DataFrame, m: pd.Series) -> None:
 def main() -> None:
     d = load()
     rng = np.random.default_rng(2026)
-    sets = {"clean discrete": d["clean"] & d["discrete"], "all dated": d["dated"]}
+    sets = {"clean discrete": d["clean"] & d["discrete"], "all dated": d["dated"],
+            "in scope, clean, discrete": d["in_scope"] & d["clean"] & d["discrete"]}  # tiers A-D only (step 06)
     whole = {"all events": d["event_id"] > 0, "clean": d["clean"], **sets}
     out = {"answered_rates": rates(d, whole), "answered_speed": speed(d, sets), "answered_tests": predictors(d, sets), "quiet_tests": quiet(d, sets, rng)}
     for k, v in out.items():

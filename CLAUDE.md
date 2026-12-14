@@ -66,6 +66,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 |---|---|---|
 | **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `cyber/` (`scripts/`, `notebooks/cyber_conflict.ipynb`, `artifacts/`) | Analysis and notebook complete |
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
+| **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | First analysis and notebook complete (Russia in Europe); cross-sender comparison designed, not run |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -165,7 +166,11 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   compares the list's two editions. `sabotage/data/raw/handcoded/` (batches, `flags.csv`, coder notes)
   is a hand-coded source file: day-level dates and official responses per event. `06` merges
   it into `incidents.csv`; day-level tests use rows with `clean` and `discrete` set (43 acts).
-  `07` tests how often and how fast acts are answered and whether fewer follow.
+  `07` tests how often and how fast acts are answered and whether fewer follow; `08` the
+  signal, brinkmanship and face-saving readings; `09` figures; `10` all headline tests
+  corrected together (a new headline test goes there). `notebooks/sabotage.ipynb` only reads
+  `artifacts/`; it is built by `.work/tools/nb_sabotage.py`. Scope rule and tiers A-D: see
+  the notebook's section 4. `data/raw/comparison/countries.csv` is provisional, from memory.
 - `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and
   Manifold; their snapshots in `markets/data/raw/` are source files and a re-run changes them, so
   the reproducibility check covers only `03` (contracts coded by kind) and `05` (calibration).

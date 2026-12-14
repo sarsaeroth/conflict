@@ -33,13 +33,17 @@ VARIANTS = {"milex5": "military spending, five-year pre-war average", "milex_per
             "milex_burden": "military spending as a share of GDP",
             "milex_ppp25": "military spending at purchasing power (income elasticity 0.25)",
             "milex_ppp100": "military spending in units of own average income"}
-ERAS = [(1816, 1913, "1816-1913"), (1914, 1945, "1914-1945"), (1946, 2003, "1946-2003")]
+ERAS = [(1816, 1913, "1816-1913"), (1914, 1945, "1914-1945"), (1946, 2026, "1946-2020")]
 WORLD_WARS = ("World War I", "World War II")
 
 
-def load() -> pd.DataFrame:
+def load(include_ongoing: bool = False) -> pd.DataFrame:
+    """Finished wars. Wars still being fought have no outcome and no final length, so they
+    are left out of every test and only described (step 10)."""
     s = pd.read_csv(PROC / "war_sides.csv", parse_dates=["start_date", "end_date"])
-    s["decided"] = s["result"] != "no decision"
+    if not include_ongoing:
+        s = s[~s["ongoing"]].reset_index(drop=True)
+    s["decided"] = s["result"].isin(["initiator wins", "target wins"])
     s["init_won"] = (s["result"] == "initiator wins").astype(float)
     s["era"] = ""
     for lo, hi, name in ERAS:

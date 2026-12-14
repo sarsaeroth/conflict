@@ -12,4 +12,4 @@ cyber/extension/data/attack_enterprise.json
 .beads/proxieddb/
 *.gate.lock*
 materials/
-economy/data/raw/NMC_Documentation-6.0.zip
+economy/data/raw/NMC*.zip

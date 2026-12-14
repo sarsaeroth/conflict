@@ -1,0 +1,11 @@
+wars,result,n_wars,estimate,p
+"COW list, 1823-2003",initiator won,77,0.6623376623376623,0.005870707889737201
+"COW list, 1823-2003",side with more GDP won,52,0.6538461538461539,0.03648340000835981
+"COW list, 1823-2003",GDP: odds ratio per doubling,52,1.2491654086967627,0.030566812607331326
+"COW list, 1823-2003",side with more military spending won,53,0.7169811320754716,0.0021901868838920535
+"COW list, 1823-2003",military spending: odds ratio per doubling,53,1.2005532048597536,0.03263528208363031
+with wars since 2003,initiator won,78,0.6666666666666666,0.004334880883507413
+with wars since 2003,side with more GDP won,53,0.660377358490566,0.027008317653722358
+with wars since 2003,GDP: odds ratio per doubling,53,1.2559524836552445,0.027435637712338354
+with wars since 2003,side with more military spending won,54,0.7222222222222222,0.0014962588853935084
+with wars since 2003,military spending: odds ratio per doubling,54,1.2034798521531638,0.03133061326796378

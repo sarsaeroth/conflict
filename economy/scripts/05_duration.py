@@ -107,7 +107,7 @@ def main() -> None:
     for i, v in enumerate(counts):
         ax.text(i, v / len(s) + 0.02, f"{v}", ha="center", fontsize=9)
     ax.set_ylim(0, 1), ax.set_ylabel("Share of wars")
-    ax.set_title(f"Most interstate wars are over within a year (n={len(s)}, 1823-2003)")
+    ax.set_title(f"Most interstate wars are over within a year (n={len(s)}, 1823-2020)")
     fig.savefig(ART / "fig_duration.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
 

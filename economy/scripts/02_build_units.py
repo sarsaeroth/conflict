@@ -18,6 +18,7 @@ RAW = PROC.parent / "raw"
 SWITCH = 1914  # NMC reports military spending in pounds before this year and dollars from it
 WINDOW = range(-5, 11)
 COVERAGE = 0.9
+LAST_DATA_YEAR = 2022
 
 
 def baseline(sy: pd.DataFrame, ccode: int, start: int) -> pd.Series:
@@ -25,6 +26,9 @@ def baseline(sy: pd.DataFrame, ccode: int, start: int) -> pd.Series:
     for y in (start - 1, start):
         if (ccode, y) in sy.index:
             return sy.loc[(ccode, y)]
+    # Capability data end in 2022. For a war that starts later, use the latest year there is.
+    if start - 1 > LAST_DATA_YEAR and (ccode, LAST_DATA_YEAR) in sy.index:
+        return sy.loc[(ccode, LAST_DATA_YEAR)]
     return pd.Series(np.nan, index=INDICATORS)
 
 
@@ -91,6 +95,8 @@ def main() -> None:
             "initiator_side": int(g.loc[g["initiator"], "side"].mode().iloc[0]) if g["initiator"].any() else 0,
             "winner_side": winner, "bat_death": g["bat_death"].sum(min_count=1),
             "start_date": g["start_date"].min(), "end_date": g["end_date"].max(),
+            "ongoing": bool(g["ongoing"].any()), "source": g["source"].iloc[0],
+            "capability_year": min(start - 1, LAST_DATA_YEAR),
         }
         row["days"] = (row["end_date"] - row["start_date"]).days + 1
         for side in (1, 2):
@@ -118,8 +124,8 @@ def main() -> None:
         for col in ("deaths", "milper", "tpop", "gdp"):
             sides[f"{col}_{name}"] = np.where(own == 1, sides[f"{col}_side1"], sides[f"{col}_side2"])
     sides["result"] = np.select(
-        [sides["winner_side"] == 0, sides["winner_side"] == sides["initiator_side"]],
-        ["no decision", "initiator wins"], default="target wins")
+        [sides["ongoing"], sides["winner_side"] == 0, sides["winner_side"] == sides["initiator_side"]],
+        ["ongoing", "no decision", "initiator wins"], default="target wins")
     sides.to_csv(PROC / "war_sides.csv", index=False)
     decided = sides[sides["winner_side"] > 0]
     print(f"wars: {len(sides)}; decided (one side won, the other lost): {len(decided)}")

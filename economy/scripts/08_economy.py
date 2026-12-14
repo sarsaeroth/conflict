@@ -60,6 +60,7 @@ def main() -> None:
     g = g[~g["gdp_interpolated"]]
     lg = np.log(g.set_index(["ccode", "year"])["gdp"])
     wars = pd.read_csv(PROC / "wars.csv")
+    wars = wars[~wars["ongoing"]]
     wars = wars.sort_values(["war_num", "ccode", "start_year"]).drop_duplicates(["war_num", "ccode"])
     war_days = wars.groupby("war_num")["days_at_war"].max()
 
@@ -72,7 +73,7 @@ def main() -> None:
                      "start_year": r.start_year, "end_year": r.end_year, "outcome": r.outcome,
                      "role": "initiator" if r.initiator else "other participant",
                      "length": "a year or more" if war_days[r.war_num] >= 365 else "under a year",
-                     "era": "1816-1913" if r.start_year <= 1913 else "1914-1945" if r.start_year <= 1945 else "1946-2003",
+                     "era": "1816-1913" if r.start_year <= 1913 else "1914-1945" if r.start_year <= 1945 else "1946-2020",
                      "where": "own region" if region(r.ccode) in FOUGHT.get(r.where_fought, set()) else "elsewhere",
                      **{f"k{k}": v for k, v in gp.items()}})
     e = pd.DataFrame(rows)

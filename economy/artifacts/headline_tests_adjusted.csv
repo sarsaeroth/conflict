@@ -1,17 +1,17 @@
 test,p,p_adjusted,survives_at_0.05
-Side with more military spending wins more than half,0.0021901868838920535,0.035042990142272856,True
-Initiators win more than half of decided wars,0.005870707889737201,0.03576629192312258,True
-Military-spending ratio matters less in long wars,0.006706179735585484,0.03576629192312258,True
-Upsets last longer,0.015756920626627566,0.04864453334447975,True
-Initiator's side loses fewer men,0.01602027478889998,0.04864453334447975,True
-Initiators win fewer long wars,0.028476393670569547,0.04864453334447975,True
-GDP ratio raises initiator's odds,0.030566812607331326,0.04864453334447975,True
-GDP ratio matters less in long wars,0.031067237652344634,0.04864453334447975,True
-Stronger initiators (composite index) win more than weaker ones,0.03261773356545895,0.04864453334447975,True
-Military-spending ratio raises initiator's odds,0.03263528208363031,0.04864453334447975,True
-Initiators are the bigger military spender,0.03558272445223169,0.04864453334447975,True
-Side with more GDP wins more than half,0.03648340000835981,0.04864453334447975,True
-Losers' GDP below peacetime baseline five years on,0.04092589383457219,0.050370330873319616,False
-"Initiator, not target, was gaining before the war",0.04482852238579864,0.0512325970123413,False
-All participants' GDP below peacetime baseline five years on,0.16114819049511575,0.17189140319479013,False
-Side with more military personnel wins more than half,0.1945051658673991,0.1945051658673991,False
+Side with more military spending wins more than half,0.0014962588853935084,0.023940142166296134,True
+Initiators win more than half of decided wars,0.004334880883507413,0.03377208528421457,True
+Military-spending ratio matters less in long wars,0.006332265990790231,0.03377208528421457,True
+Initiator's side loses fewer men,0.012400602797937593,0.039736041618225706,True
+Upsets last longer,0.012417513005695532,0.039736041618225706,True
+Side with more GDP wins more than half,0.027008317653722358,0.04177415102395171,True
+Initiators are the bigger military spender,0.027119992403126333,0.04177415102395171,True
+Initiators win fewer long wars,0.027275039106874406,0.04177415102395171,True
+GDP ratio raises initiator's odds,0.027435637712338354,0.04177415102395171,True
+GDP ratio matters less in long wars,0.028741098574799583,0.04177415102395171,True
+Stronger initiators (composite index) win more than weaker ones,0.03054799849169517,0.04177415102395171,True
+Military-spending ratio raises initiator's odds,0.03133061326796378,0.04177415102395171,True
+Losers' GDP below peacetime baseline five years on,0.037091019303657394,0.0456504852968091,True
+"Initiator, not target, was gaining before the war",0.059808338334316175,0.06835238666778991,False
+All participants' GDP below peacetime baseline five years on,0.1426946237244877,0.15220759863945357,False
+Side with more military personnel wins more than half,0.15971168311801956,0.15971168311801956,False

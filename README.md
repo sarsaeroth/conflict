@@ -35,26 +35,32 @@ earlier hand-built supplement to the first of these (see its own README).
 ## War economy
 
 The original project asked how the ratio of GDP and the ratio of military spending between
-two sides affect who wins an interstate war. On 95 wars from 1823 to 2003:
+two sides affect who wins an interstate war. On 96 finished wars from 1823 to 2020:
 
 - **The stronger side usually wins, but not by much.** The side with more military spending
-  won 72% of decided wars and the side with more GDP 65%. The size of the economy
+  won 72% of decided wars and the side with more GDP 66%. The size of the economy
   predicts the winner; the share of it spent on the military does not.
 - **Material strength decides short wars, not long ones.** Two wars in three end within a
   year. In those the stronger side won seven or eight times in ten; in longer wars, about
   half.
 - **Starting a war has paid less over time.** Initiators won 76% of 19th-century wars and
-  34% of wars since 1945.
+  36% of wars since 1945.
 - **In hindsight, close to half of initiators should not have attacked**, and most losers
   on either side were visibly the weaker party beforehand.
 - **The typical war leaves little mark on GDP.** Losers end about 6% below their pre-war
   path; winners are indistinguishable from peacetime.
+- **Three wars since 2003 meet the same definition.** The Correlates of War list ends in
+  2003; it is extended here by hand to December 2026. Nagorno-Karabakh (2020) fits every
+  pattern above. Russia–Ukraine and the 2026 war with Iran, both unfinished and in no
+  test, were started by the far stronger side and have outlasted the period in which
+  strength has decided wars.
 
 Most of these results are near the conventional threshold of significance; the notebook
 says which.
 
-Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 6.0, and the
-Maddison Project Database 2023.
+Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 7.0, and the
+Maddison Project Database 2023. Wars since 2003 are hand-coded and provisional
+(`economy/data/raw/wars_extension_2004_2026.csv`, with a source note on every row).
 
 ## Running it
 
@@ -62,7 +68,7 @@ Maddison Project Database 2023.
 python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done   # about nine minutes
-for s in economy/scripts/0*.py; do .venv/bin/python "$s"; done
+for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 ```
 
 Each folder has the same layout: `data/raw/` (source files, never edited), `scripts/`

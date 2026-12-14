@@ -1,0 +1,16 @@
+# Hand-coded extension of COW Inter-State War Data v4.0 (which ends with the 2003 invasion of Iraq), on COW's rules:
+# sustained combat between states, at least 1,000 battle deaths among combatants within twelve months; a participant
+# needs 1,000 troops committed or 100 battle deaths. Coded 2026-12-13 from press and Wikipedia summaries; PROVISIONAL.
+# Outcome codes as in COW: 1 win, 2 lose, 5 ongoing at the cut-off. End dates of ongoing wars are the cut-off date.
+# Battle deaths are military deaths; -9 where no usable estimate exists.
+# Checked against UCDP/PRIO Armed Conflict Dataset v26.1, which differs: it codes the 2020 Nagorno-Karabakh war as a
+# conflict inside Azerbaijan, and counts the 2025 Israel-Iran fighting as a war (see wars_extension_not_included.csv).
+WarNum,WarName,ccode,StateName,Side,StartYear1,StartMonth1,StartDay1,EndYear1,EndMonth1,EndDay1,WhereFought,Initiator,Outcome,BatDeath,ongoing,note
+9001,Second Nagorno-Karabakh,373,Azerbaijan,1,2020,9,27,2020,11,10,2,1,1,2906,0,"Azerbaijani Defence Ministry list of 2,906 servicemen (Oct 2021). Azerbaijan opened the offensive and regained most of the territory; ceasefire 10 Nov 2020."
+9001,Second Nagorno-Karabakh,371,Armenia,2,2020,9,27,2020,11,10,2,2,2,3825,0,"Armenian official figure of 3,825 servicemen, including Artsakh forces."
+9002,Russo-Ukrainian,365,Russia,1,2022,2,24,2026,12,13,2,1,5,289136,1,"Full-scale invasion of 24 Feb 2022; fighting since 2014 was below COW's interstate-war coding. Deaths: 289,136 documented by name by BBC News Russian and Mediazona to 17 Nov 2026, a lower bound. Ongoing; short truces in April, May and December 2026."
+9002,Russo-Ukrainian,369,Ukraine,2,2022,2,24,2026,12,13,2,2,5,-9,1,"No usable independent count of Ukrainian military deaths was found."
+9002,Russo-Ukrainian,731,North Korea,1,2024,10,1,2026,12,13,2,2,5,2251,1,"Troops deployed to Kursk from autumn 2024 (start day approximate); about 11,000 deployed, 2,251 reported killed by April 2026 (South Korean and Ukrainian intelligence estimates, press reports)."
+9003,Iran War of 2026,2,United States of America,1,2026,2,28,2026,12,13,6,1,5,23,1,"US and Israeli strikes of 28 Feb 2026 opened the war. 23 US service deaths reported by early December 2026. Ongoing: ceasefire of April-June collapsed on 8 July."
+9003,Iran War of 2026,666,Israel,1,2026,2,28,2026,12,13,6,1,5,41,1,"41 Israeli soldiers killed to 5 Aug 2026, mostly on the Lebanon front against Hezbollah, so this overstates deaths against Iran."
+9003,Iran War of 2026,630,Iran,2,2026,2,28,2026,12,13,6,2,5,1221,1,"HRANA documented 1,221 military deaths to 7 April 2026, a lower bound; Israeli estimates run from 3,000 to over 6,000. Saudi Arabia, the UAE and Kuwait made limited strikes and are not coded as participants."

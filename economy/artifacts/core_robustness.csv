@@ -1,59 +1,59 @@
 model,sample,term,n_wars,estimate,ci_low,ci_high,p,stronger_side_won
-GDP alone,"GDP observed, not interpolated",initiator's chance at parity,29,0.646847924041327,0.4484431422259335,0.8049285979308992,0.1441485435845302,
-GDP alone,"GDP observed, not interpolated",GDP: odds ratio per doubling,29,1.2115154191578532,0.9693340686232723,1.5142040895579743,0.09174925085830275,
-GDP alone,two-state wars only,initiator's chance at parity,36,0.8046388048271104,0.6159388607681938,0.9136264873034133,0.0032662815809217367,
-GDP alone,two-state wars only,GDP: odds ratio per doubling,36,1.5001111171607866,1.0020020360398387,2.245837116981579,0.04887528297288303,
-GDP alone,without the world wars,initiator's chance at parity,51,0.6932026367580635,0.5455312390047027,0.8096347895151796,0.01154058666296949,
-GDP alone,without the world wars,GDP: odds ratio per doubling,51,1.2346209857267887,1.0092472351688484,1.510322669491358,0.0404160850885583,
-GDP alone,undecided wars counted as initiator not winning,initiator's chance at parity,67,0.5198317326119306,0.3967905572522986,0.6405133747664693,0.7548673934351031,
-GDP alone,undecided wars counted as initiator not winning,GDP: odds ratio per doubling,67,1.0859456853348552,0.945410652364891,1.2473712122319456,0.2435886647108657,
+GDP alone,"GDP observed, not interpolated",initiator's chance at parity,30,0.6570989736181848,0.46090704221667667,0.8111465217876406,0.11423374443362966,
+GDP alone,"GDP observed, not interpolated",GDP: odds ratio per doubling,30,1.2212292889175624,0.9751285167783809,1.5294404280549296,0.08175147286792182,
+GDP alone,two-state wars only,initiator's chance at parity,37,0.8088045363370937,0.622501088529764,0.9156256619687295,0.002694816616327132,
+GDP alone,two-state wars only,GDP: odds ratio per doubling,37,1.5169282368804728,1.0111728397298327,2.275645849487121,0.044045477766970785,
+GDP alone,without the world wars,initiator's chance at parity,52,0.6980113437363838,0.5515737607415765,0.812853692772841,0.009235318960829455,
+GDP alone,without the world wars,GDP: odds ratio per doubling,52,1.241074644632792,1.013621284149334,1.5195678086446813,0.03653292770109527,
+GDP alone,undecided wars counted as initiator not winning,initiator's chance at parity,68,0.5257803562865212,0.40310807461248704,0.6454177108929103,0.683229261985463,
+GDP alone,undecided wars counted as initiator not winning,GDP: odds ratio per doubling,68,1.0892064806553563,0.947997368561656,1.2514494204784996,0.22775887659473237,
 GDP alone,1816-1913,initiator's chance at parity,20,0.8037718862613745,0.5172434875247408,0.9399739789288383,0.03932103363311244,
 GDP alone,1816-1913,GDP: odds ratio per doubling,20,1.6001430417318319,0.8836184799090029,2.8976960217790837,0.12076209234069162,
 GDP alone,1914-1945,initiator's chance at parity,11,0.557693398214965,0.27075231830085295,0.8106779057486908,0.7101859749608714,
 GDP alone,1914-1945,GDP: odds ratio per doubling,11,1.1444673626927702,0.6429892515116775,2.0370566711489686,0.6464432025641429,
-GDP alone,1946-2003,initiator's chance at parity,21,0.617027052817466,0.3912239042910207,0.8015591236244415,0.3091234757282878,
-GDP alone,1946-2003,GDP: odds ratio per doubling,21,1.1530117651206193,0.9223679461862756,1.4413294997982093,0.2111865829135734,
-GDP alone,any one war left out,GDP: odds ratio per doubling,51,1.2432325288446913,1.2176618665270407,1.3440745982194344,0.0677585637489373,
-military spending alone,two-state wars only,initiator's chance at parity,29,0.7309325513434822,0.5036805515715914,0.8791064648607329,0.04667143836435792,
-military spending alone,two-state wars only,military spending: odds ratio per doubling,29,1.5331505709162738,1.0342777973092094,2.2726492623317633,0.03335501674771868,
-military spending alone,without the world wars,initiator's chance at parity,51,0.5939227759347949,0.44482187978027593,0.7275102280200726,0.21563255609726573,
-military spending alone,without the world wars,military spending: odds ratio per doubling,51,1.1895370212429484,1.006020547128808,1.406530243289727,0.04233875375171016,
-military spending alone,undecided wars counted as initiator not winning,initiator's chance at parity,66,0.45148507998688236,0.3291099302929396,0.5800233277519425,0.4609784618526147,
-military spending alone,undecided wars counted as initiator not winning,military spending: odds ratio per doubling,66,1.126326190132368,0.9862445802679157,1.2863043427153473,0.07916350439275043,
+GDP alone,1946-2020,initiator's chance at parity,22,0.6328925809611116,0.40979162131646163,0.8106315869119535,0.24049829168267778,
+GDP alone,1946-2020,GDP: odds ratio per doubling,22,1.1641226335377481,0.9291142460256604,1.4585735949176637,0.18653500666308354,
+GDP alone,any one war left out,GDP: odds ratio per doubling,52,1.2497916957622077,1.2243979048063507,1.352625083905179,0.06165705495219134,
+military spending alone,two-state wars only,initiator's chance at parity,30,0.739434176133754,0.5156396979820166,0.883240400630313,0.03706361999368819,
+military spending alone,two-state wars only,military spending: odds ratio per doubling,30,1.5516974277375029,1.0401845037190747,2.314747911200813,0.03131595646073212,
+military spending alone,without the world wars,initiator's chance at parity,52,0.60115780486428,0.45317944434315277,0.7327100025580109,0.1787981604134481,
+military spending alone,without the world wars,military spending: odds ratio per doubling,52,1.1923343528278734,1.007413581267236,1.411199169208282,0.040769576719364584,
+military spending alone,undecided wars counted as initiator not winning,initiator's chance at parity,67,0.4591237629299441,0.3369412453717338,0.5864268864974976,0.5313279637359181,
+military spending alone,undecided wars counted as initiator not winning,military spending: odds ratio per doubling,67,1.1272224161511104,0.9869021040243353,1.28749383580422,0.07746558867926837,
 military spending alone,1816-1913,initiator's chance at parity,21,0.7612369329044608,0.4218829917504909,0.9330176001456919,0.12326925582505877,
 military spending alone,1816-1913,military spending: odds ratio per doubling,21,2.642519755807634,1.109773047393186,6.292197018332914,0.02814465568696414,
 military spending alone,1914-1945,initiator's chance at parity,12,0.403604765867191,0.16941607323287286,0.6918614775683817,0.5233942270539366,
 military spending alone,1914-1945,military spending: odds ratio per doubling,12,1.0499656283793513,0.791072872447478,1.3935856722874036,0.7357162632336908,
-military spending alone,1946-2003,initiator's chance at parity,20,0.5242389638579312,0.302882542997693,0.736464443908365,0.8380777981026446,
-military spending alone,1946-2003,military spending: odds ratio per doubling,20,1.1436748831921069,0.9269788781207821,1.411027014009323,0.21037994184258646,
-military spending alone,any one war left out,military spending: odds ratio per doubling,52,1.1950114183888014,1.1813127500294713,1.2802651120540909,0.056994361655126155,
-"military spending, five-year pre-war average alone",all decided wars with data,initiator's chance at parity,47,0.6200794587487468,0.46565684376565003,0.7534987457103047,0.12596879233299257,0.7446808510638298
-"military spending, five-year pre-war average alone",all decided wars with data,"military spending, five-year pre-war average: odds ratio per doubling",47,1.2138784301522443,1.0086986234091968,1.460793946767512,0.04020435941430098,0.7446808510638298
-"military spending, five-year pre-war average alone",wars under a year,initiator's chance at parity,35,0.6354338636997428,0.44005127634246244,0.7944815627334876,0.17159904021809547,
-"military spending, five-year pre-war average alone",wars under a year,"military spending, five-year pre-war average: odds ratio per doubling",35,1.3803780066036766,1.0719720008518854,1.7775123227107639,0.012465815841370206,
+military spending alone,1946-2020,initiator's chance at parity,21,0.5459397137504153,0.32582058576097916,0.7494547770350881,0.6918995323401236,
+military spending alone,1946-2020,military spending: odds ratio per doubling,21,1.148334417165128,0.9291391299093151,1.4192405541833952,0.20059217971879761,
+military spending alone,any one war left out,military spending: odds ratio per doubling,53,1.1986345246079146,1.1838174540292599,1.2850554927541966,0.055302838664830045,
+"military spending, five-year pre-war average alone",all decided wars with data,initiator's chance at parity,48,0.627135451563494,0.4739275066623983,0.7584644614733613,0.10262272910410873,0.75
+"military spending, five-year pre-war average alone",all decided wars with data,"military spending, five-year pre-war average: odds ratio per doubling",48,1.2193154756032578,1.0119227399669388,1.4692131823168364,0.0371089777991771,0.75
+"military spending, five-year pre-war average alone",wars under a year,initiator's chance at parity,36,0.6448830967015291,0.45131250455981475,0.8003707352523917,0.13981551783886328,
+"military spending, five-year pre-war average alone",wars under a year,"military spending, five-year pre-war average: odds ratio per doubling",36,1.3914698653744366,1.0775307624859405,1.7968752760043973,0.01132982314562673,
 "military spending, five-year pre-war average alone",wars of a year or more,initiator's chance at parity,12,0.5917000632615909,0.3088977799096064,0.824519513066021,0.5364608477732313,
 "military spending, five-year pre-war average alone",wars of a year or more,"military spending, five-year pre-war average: odds ratio per doubling",12,0.8921679509976043,0.6220592277896579,1.2795624873463165,0.5351669175588025,
-military spending per soldier alone,all decided wars with data,initiator's chance at parity,53,0.5351372116263887,0.38030203004973745,0.6834837424673204,0.6609222233804828,0.660377358490566
-military spending per soldier alone,all decided wars with data,military spending per soldier: odds ratio per doubling,53,1.425410789978,0.9918088434651283,2.0485761279231256,0.05542668521540722,0.660377358490566
-military spending per soldier alone,wars under a year,initiator's chance at parity,38,0.5122164456737411,0.31875353145823654,0.7020872459972992,0.9056704837994232,
-military spending per soldier alone,wars under a year,military spending per soldier: odds ratio per doubling,38,2.3247467148201824,1.227695320478719,4.402107915471941,0.009606162670635939,
+military spending per soldier alone,all decided wars with data,initiator's chance at parity,54,0.5427910416963619,0.3886356421175146,0.6891650345957125,0.5903065538629029,0.6666666666666666
+military spending per soldier alone,all decided wars with data,military spending per soldier: odds ratio per doubling,54,1.4289533320834573,0.9929156751990932,2.0564763718358914,0.05464502731885843,0.6666666666666666
+military spending per soldier alone,wars under a year,initiator's chance at parity,39,0.5218904472152647,0.32870621251550797,0.7087411737630193,0.8303793316839517,
+military spending per soldier alone,wars under a year,military spending per soldier: odds ratio per doubling,39,2.3609217991742066,1.2376662704897463,4.503598324296543,0.009132011646701117,
 military spending per soldier alone,wars of a year or more,initiator's chance at parity,15,0.5732485763132262,0.28955242045378027,0.8157469771947055,0.6276929902028379,
 military spending per soldier alone,wars of a year or more,military spending per soldier: odds ratio per doubling,15,0.8561166712065381,0.4869766506842392,1.5050737107989332,0.5894234006522114,
-military spending as a share of GDP alone,all decided wars with data,initiator's chance at parity,40,0.6380967071483348,0.47583029882644096,0.773990025934268,0.09406924937364941,0.575
-military spending as a share of GDP alone,all decided wars with data,military spending as a share of GDP: odds ratio per doubling,40,1.1475610310525581,0.7970125566277017,1.6522905555747163,0.4592672837335193,0.575
-military spending as a share of GDP alone,wars under a year,initiator's chance at parity,30,0.6135552496065533,0.42446985273731597,0.7736458566859068,0.23732079035757936,
-military spending as a share of GDP alone,wars under a year,military spending as a share of GDP: odds ratio per doubling,30,1.2757875197991189,0.8529945000463297,1.9081410203545082,0.23568812183296717,
+military spending as a share of GDP alone,all decided wars with data,initiator's chance at parity,41,0.6486257095677794,0.4888858296114404,0.7808234758163066,0.06763766007942702,0.5609756097560976
+military spending as a share of GDP alone,all decided wars with data,military spending as a share of GDP: odds ratio per doubling,41,1.132204366797037,0.7867191969726318,1.6294082223073976,0.5038246873691992,0.5609756097560976
+military spending as a share of GDP alone,wars under a year,initiator's chance at parity,31,0.6290513105318288,0.44354141225626253,0.7829769580622992,0.1703271366820196,
+military spending as a share of GDP alone,wars under a year,military spending as a share of GDP: odds ratio per doubling,31,1.2549087766783433,0.8400739897509466,1.874592068076301,0.26747091458806305,
 military spending as a share of GDP alone,wars of a year or more,initiator's chance at parity,10,0.7716236087580433,0.3800010013006434,0.9490466534514838,0.1621465517687144,
 military spending as a share of GDP alone,wars of a year or more,military spending as a share of GDP: odds ratio per doubling,10,0.5270145292578712,0.16364396367860165,1.6972475354751737,0.2830796842156402,
-military spending at purchasing power (income elasticity 0.25) alone,all decided wars with data,initiator's chance at parity,40,0.632769232032959,0.46003562396105335,0.7770279565388486,0.1299847193710911,0.75
-military spending at purchasing power (income elasticity 0.25) alone,all decided wars with data,military spending at purchasing power (income elasticity 0.25): odds ratio per doubling,40,1.2725085982697546,1.0313012720992858,1.5701310339453978,0.024614873132976195,0.75
-military spending at purchasing power (income elasticity 0.25) alone,wars under a year,initiator's chance at parity,30,0.6099511985947752,0.38174239874854393,0.7984079120891053,0.34567225567780224,
-military spending at purchasing power (income elasticity 0.25) alone,wars under a year,military spending at purchasing power (income elasticity 0.25): odds ratio per doubling,30,1.5188125757708173,1.1191184620048675,2.0612577833690953,0.007312898753870146,
+military spending at purchasing power (income elasticity 0.25) alone,all decided wars with data,initiator's chance at parity,41,0.6415224134101181,0.47050939372495987,0.7827994595327866,0.10324358910051602,0.7560975609756098
+military spending at purchasing power (income elasticity 0.25) alone,all decided wars with data,military spending at purchasing power (income elasticity 0.25): odds ratio per doubling,41,1.278911707237295,1.0343349308266543,1.5813206207793904,0.023104782009151004,0.7560975609756098
+military spending at purchasing power (income elasticity 0.25) alone,wars under a year,initiator's chance at parity,31,0.6244061641694356,0.3981539992268889,0.8068620773329729,0.27962853098155505,
+military spending at purchasing power (income elasticity 0.25) alone,wars under a year,military spending at purchasing power (income elasticity 0.25): odds ratio per doubling,31,1.5360789368424608,1.1250281814834893,2.097315017566689,0.006904961497249041,
 military spending at purchasing power (income elasticity 0.25) alone,wars of a year or more,initiator's chance at parity,10,0.7412298471820493,0.3754444970429776,0.9317362322461301,0.18647340365259768,
 military spending at purchasing power (income elasticity 0.25) alone,wars of a year or more,military spending at purchasing power (income elasticity 0.25): odds ratio per doubling,10,0.7279750574264305,0.4107361661495446,1.290238668785905,0.2769141746649558,
-military spending in units of own average income alone,all decided wars with data,initiator's chance at parity,40,0.6535398935758311,0.4773217362889321,0.7957673580442737,0.08640002648363591,0.675
-military spending in units of own average income alone,all decided wars with data,military spending in units of own average income: odds ratio per doubling,40,1.370269611639641,1.0448908857712718,1.7969711805813098,0.02275981596998904,0.675
-military spending in units of own average income alone,wars under a year,initiator's chance at parity,30,0.636742438399097,0.4102078590207443,0.8154188052953679,0.23402583420019885,
-military spending in units of own average income alone,wars under a year,military spending in units of own average income: odds ratio per doubling,30,1.5555894931906542,1.1049511315412086,2.1900142026642277,0.011347104173441858,
+military spending in units of own average income alone,all decided wars with data,initiator's chance at parity,41,0.6626263091659224,0.4881302293708687,0.8017913285190699,0.06707932283901308,0.6829268292682927
+military spending in units of own average income alone,all decided wars with data,military spending in units of own average income: odds ratio per doubling,41,1.3819054419556627,1.0495615114254462,1.8194861660972075,0.02118856048444046,0.6829268292682927
+military spending in units of own average income alone,wars under a year,initiator's chance at parity,31,0.6512813344444063,0.42675339093142645,0.8241124543748481,0.1831504361910401,
+military spending in units of own average income alone,wars under a year,military spending in units of own average income: odds ratio per doubling,31,1.5776795652987803,1.1124755404011613,2.2374180108838915,0.010529873938415594,
 military spending in units of own average income alone,wars of a year or more,initiator's chance at parity,10,0.6957291329704476,0.35736023762963237,0.9038647920717251,0.251600927653836,
 military spending in units of own average income alone,wars of a year or more,military spending in units of own average income: odds ratio per doubling,10,0.7396942710392999,0.3766765811274165,1.4525660527413577,0.38119402744077147,

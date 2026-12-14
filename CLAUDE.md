@@ -83,7 +83,7 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 
 # P2 pipeline
-for s in economy/scripts/0*.py; do .venv/bin/python "$s"; done
+for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -145,10 +145,14 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `04` core test of GDP and military-spending ratios, oriented by initiator; `05` war
   duration; `06` initiator effects; `07` Fearon framing (regret, costs, predictability,
   pre-war power shifts); `08` GDP after war against pre-war trend with a peacetime placebo;
-  `09` figures and the multiple-test table. `notebooks/war_economy.ipynb` only reads
+  `09` figures and the multiple-test table; `10` describes the wars added after 2003. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.
+- `economy/data/raw/wars_extension_2004_2026.csv` is a hand-coded source file (wars since
+  2003 on COW's rules, coded 2026-12-13, provisional); step 01 appends it. Wars with
+  `ongoing` set have no outcome: `04_core.load()` drops them and every test goes through
+  it. NMC is v7.0 (to 2022); a war starting later uses 2022 capabilities.
 - COW lists the eventual winner as side 1 in nearly every war, so never model `side 1 wins`
   with an intercept or treat the side label as neutral.
 

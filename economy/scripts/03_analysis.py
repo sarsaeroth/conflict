@@ -85,7 +85,7 @@ def q1(sides: pd.DataFrame) -> pd.DataFrame:
     print(fit.summary().tables[1])
 
     # By era: does the economic edge matter more in the industrial age?
-    d["era"] = pd.cut(d["start_year"], [1815, 1913, 1945, 2003], labels=["1816-1913", "1914-1945", "1946-2003"])
+    d["era"] = pd.cut(d["start_year"], [1815, 1913, 1945, 2026], labels=["1816-1913", "1914-1945", "1946-2020"])
     era = []
     for e, g in d.groupby("era", observed=True):
         for ind in ["cinc", "milper", "pec"]:
@@ -104,7 +104,7 @@ def q1(sides: pd.DataFrame) -> pd.DataFrame:
     ax.axvline(0.5, color="k", ls="--", lw=1)
     ax.set_xlim(0, 1)
     ax.set_xlabel("Share of decided wars won by the side stronger on this indicator")
-    ax.set_title("Interstate wars 1823-2003: does the stronger side win?")
+    ax.set_title("Interstate wars 1823-2020: does the stronger side win?")
     fig.savefig(ART / "fig_stronger_side_wins.png", dpi=150, bbox_inches="tight")
     plt.close(fig)
     return tab
@@ -171,6 +171,7 @@ def q2(panel: pd.DataFrame) -> None:
 
 def main() -> None:
     sides = pd.read_csv(PROC / "war_sides.csv")
+    sides = sides[~sides["ongoing"]]
     panel = pd.read_csv(PROC / "war_panel.csv")
     tab = q1(sides)
     print("\n", tab.round(3).to_string(index=False))

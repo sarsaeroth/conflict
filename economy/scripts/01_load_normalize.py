@@ -1,7 +1,8 @@
 """P2 step 1: load and normalize the three raw sources.
 
-- COW National Material Capabilities v6.0 (state-year, 1816-2016)
-- COW Inter-State War Data v4.0 (war-participant, 1823-2003)
+- COW National Material Capabilities v7.0 (state-year, 1816-2022)
+- COW Inter-State War Data v4.0 (war-participant, 1823-2003), plus the hand-coded wars since
+  2003 in data/raw/wars_extension_2004_2026.csv
 - Maddison Project Database 2023 (GDP per capita and population)
 
 Writes economy/data/processed/{nmc,wars,gdp}.csv keyed on COW ccode.
@@ -43,7 +44,7 @@ RUSSIA_CCODE = 365  # COW treats Russia/USSR as one state; Maddison splits it.
 
 
 def load_nmc() -> pd.DataFrame:
-    df = pd.read_csv(RAW / "NMC-60-abridged.csv")
+    df = pd.read_csv(RAW / "NMC-70-abridged.csv")
     comps = ["milex", "milper", "irst", "pec", "tpop", "upop", "cinc"]
     df[comps] = df[comps].where(df[comps] != -9)
     return df.drop(columns=["version"])
@@ -52,6 +53,13 @@ def load_nmc() -> pd.DataFrame:
 def load_wars() -> pd.DataFrame:
     df = pd.read_csv(RAW / "Inter-StateWarData_v4.0.csv")
     df.columns = [c.strip() for c in df.columns]
+    df["ongoing"], df["source"] = 0, "COW 4.0"
+    # Wars since 2003, hand-coded on COW's rules (see the file's header). Provisional.
+    ext = pd.read_csv(RAW / "wars_extension_2004_2026.csv", comment="#")
+    ext["source"] = "extension"
+    for col in ("StartMonth2", "StartDay2", "StartYear2", "EndMonth2", "EndDay2", "EndYear2"):
+        ext[col] = -8
+    df = pd.concat([df, ext], ignore_index=True)
     out = pd.DataFrame({
         "war_num": df["WarNum"],
         "war_name": df["WarName"].str.strip(),
@@ -64,6 +72,8 @@ def load_wars() -> pd.DataFrame:
         "outcome_code": df["Outcome"],
         "bat_death": df["BatDeath"].where(df["BatDeath"] >= 0),
         "where_fought": df["WhereFought"],
+        "ongoing": df["ongoing"].astype(bool),
+        "source": df["source"],
     })
     # Exact dates. A participant can have two spells of fighting; days_at_war adds them.
     def date(prefix: str, n: int) -> pd.Series:
@@ -74,7 +84,8 @@ def load_wars() -> pd.DataFrame:
     s1, e1, s2, e2 = date("Start", 1), date("End", 1), date("Start", 2), date("End", 2)
     out["start_date"], out["end_date"] = s1, e2.fillna(e1)
     out["days_at_war"] = (e1 - s1).dt.days + 1 + ((e2 - s2).dt.days + 1).fillna(0)
-    out["outcome"] = out["outcome_code"].map({1: "win", 2: "lose"}).fillna("other")
+    out["outcome"] = out["outcome_code"].map({1: "win", 2: "lose", 5: "ongoing"}).fillna("other")
+    out.loc[~out["ongoing"] & (out["outcome"] == "ongoing"), "outcome"] = "other"
     return out
 
 

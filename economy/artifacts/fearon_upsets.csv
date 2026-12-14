@@ -1,3 +1,3 @@
 measure,n_upsets,median_upsets,n_expected,median_expected,p
-duration in days,28,243.5,49,111.0,0.015756920626627566
-"battle deaths, both sides",28,12984.0,49,5002.0,0.1749267042424526
+duration in days,28,243.5,50,107.5,0.012417513005695532
+"battle deaths, both sides",28,12984.0,50,5501.0,0.16244745968459906

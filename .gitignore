@@ -23,3 +23,9 @@ markets/data/raw/informal_reach_yemen_jmmi/*
 markets/data/raw/informal_reach_afghanistan_jmmi/*
 markets/data/raw/informal_wfp_food_prices/*
 !markets/data/raw/informal_*/SOURCE.txt
+markets/data/raw/street_worldbank_rtfx/*
+markets/data/raw/street_wfp_exchange_rates/*
+# CC BY-NC-ND: kept out of the repository, fetched from the URL in its SOURCE.txt
+markets/data/raw/street_yemeni_rial/*
+!markets/data/raw/street_*/SOURCE.txt
+!markets/data/raw/street_worldbank_rtfx/urls.txt

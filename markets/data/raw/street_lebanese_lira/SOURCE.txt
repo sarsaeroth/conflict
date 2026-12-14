@@ -1,0 +1,17 @@
+What: Parallel-market ("black market") rate of the Lebanese lira against the US dollar, a Kaggle upload
+  titled "Dollar to LBP (Parallel Market) Exchange Rate 2018 - 2021" by user najielkotob.
+File: kaggle_najielkotob_dollar-to-lbp-parallel-market-exchange-rate.zip (as downloaded), holding
+  usd-to-lbp-buy-exchange_20211231.csv with columns DateTime (D/M/YYYY HH:MM), "USD to LBP".
+Units: Lebanese pounds per 1 US dollar (buy rate, by the file name).
+URL: https://www.kaggle.com/api/v1/datasets/download/najielkotob/dollar-to-lbp-parallel-market-exchange-rate
+  (page: https://www.kaggle.com/datasets/najielkotob/dollar-to-lbp-parallel-market-exchange-rate)
+Licence: "Unknown" on Kaggle.
+Downloaded: 2026-12-14 (no login needed).
+Coverage (checked by opening the file): 2018-12-01 to 2021-12-31; 4282 rows on 1107 distinct days.
+  One row a day until early 2020, then several a day (1151 rows in 2020, 2732 in 2021).
+Known problems:
+  - The uploader does not say where the numbers come from (they look like lirarate.org quotes). Unverified.
+  - Stops at the end of 2021, so it misses the later collapse (Beirut was 89,700 in the WFP file for 2026-11) and the 2024 war with Israel.
+    Monthly cover for later years: street_wfp_exchange_rates (Beirut, 2020-05 to 2026-11) and
+    street_worldbank_rtfx (2012 on).
+  - The first rows (December 2018) sit at 1515, close to the official peg; it was 1740 by 2019-10-17.

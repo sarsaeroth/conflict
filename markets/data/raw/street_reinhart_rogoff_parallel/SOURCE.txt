@@ -1,0 +1,18 @@
+What: Reinhart and Rogoff's monthly official and parallel (black, free) market exchange rates, the data
+  behind "The Modern History of Exchange Rate Arrangements: A Reinterpretation" (QJE 2004). Compiled largely
+  from Pick's Currency Yearbook / World Currency Yearbook and Pick's Black Market Yearbooks.
+File: 33_data.xls, listed on Carmen Reinhart's old site as "Exchange_Rates_(Official And Parallel).xls".
+Units: by the strings in the file, local currency per US dollar for the official and the parallel rate, and a
+  premium defined as (parallel - official) / official in percent. NOT confirmed cell by cell.
+URL: http://web.archive.org/web/20160411223943id_/http://www.carmenreinhart.com/user_uploads/data/33_data.xls
+  (Internet Archive copy; the link on the current page
+   https://carmenreinhart.com/exchange-rates-official-and-parallel/ is dead: its href is "#")
+Licence/terms: not stated. Cite Reinhart and Rogoff (2004).
+Downloaded: 2026-12-14. 3,759,104 bytes; Excel 97 format, last saved 2002.
+Coverage: monthly, labels run from 1946M1 to 1998M12; country names found in the file include ARGENTINA,
+  ISRAEL, IRAQ and "IRAN, I.R. OF".
+NOT VERIFIED BY OPENING: the workbook could not be read here (no xlrd in the project's Python). Sheet names,
+  the list of countries, which years each country has, and the layout are unknown. Only text strings were
+  looked at. Reading it needs xlrd (old .xls) or a conversion to .xlsx.
+Known problems: ends in 1998; monthly, so it places a war's turning points only to the month; Pick's quotes
+  for closed economies (Iraq, Iran in the 1980s) are thin and sometimes repeated.

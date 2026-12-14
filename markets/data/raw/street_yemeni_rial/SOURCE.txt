@@ -1,0 +1,16 @@
+What: Daily unofficial exchange rates of the Yemeni rial in Sana'a (old notes, Houthi-held) and Aden (new
+  notes, government-held), from the ACAPS Yemen Economic Tracking Initiative (YETI). ACAPS takes them from
+  the Telegram channel YemenSul.
+File: telegram_exchange_rates.csv, columns buy, currency (us_dollar or saudi), datetime (date), location
+  (sanaa or aden), sell, uid, url_number. Rows are NOT in date order.
+Units: Yemeni rials per 1 US dollar, or per 1 Saudi riyal.
+URL: https://yemen.yeti.acaps.org/api/telegram_exchange_rates/?format=csv+%28non-paginated%29
+  (linked from https://yemen.yeti.acaps.org/xr-commodities/)
+Licence: CC BY-NC-ND 4.0 (stated in the site footer). Non-commercial, no derivatives: credit ACAPS YETI and
+  do not republish a modified copy.
+Downloaded: 2026-12-14.
+Coverage (checked by opening the file): 8168 rows.
+  Sana'a: 2017-07-07 to 2026-12-13, 2332 days for each currency.
+  Aden:   2019-12-30 to 2026-12-13, 1752 days for each currency.
+Known problems: about 2330 of some 3450 calendar days for Sana'a and 1750 of 2540 for Aden, so there are
+  gaps (not mapped); a single Telegram source; Aden starts only when the two note issues split.

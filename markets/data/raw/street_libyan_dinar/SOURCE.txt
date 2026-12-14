@@ -1,0 +1,18 @@
+What: Daily parallel-market price of the US dollar in Libyan dinars, from the GitHub project
+  lasss02/lyd-parallel-index, which reads prices out of two public Telegram channels (suqalmushir, lydollar).
+Files: daily.csv (data/clean/daily.csv in the repository): date, rate (parallel close), rate_open, rate_min,
+  rate_max, sources_independent, quotes_count, cheque_rate (dollar paid by bank cheque), official_base,
+  official_with_tax, premium_pct, premium_with_tax_pct, status (confirmed / ok / flagged / no_data), flags, raw_ids.
+  official_rates.csv (data/ref/official_rates.csv): the official rate and the tax on foreign currency.
+Units: Libyan dinars per 1 US dollar; premiums in percent over the official rate.
+URL: https://raw.githubusercontent.com/lasss02/lyd-parallel-index/HEAD/data/clean/daily.csv
+     https://raw.githubusercontent.com/lasss02/lyd-parallel-index/HEAD/data/ref/official_rates.csv
+  (commit e0b4ba9bf9965efe9acd7951715436ad1a69bae1, 2026-12-14; page https://github.com/lasss02/lyd-parallel-index)
+Licence: MIT (LICENSE file in the repository).
+Downloaded: 2026-12-14.
+Coverage (checked by opening the file): 2023-01-01 to 2026-12-13, one row per day, 1443 rows; the project
+  reports 55 days with no price, 11 flagged, 430 confirmed by two sources.
+Known problems: a hobby project by one author, prices parsed from Arabic text by rule; from some point only
+  one channel is active (sources_independent = 1 on recent days); the repository updates daily, so a later
+  download will differ. Nothing before 2023: for 2017-22 only the monthly series in street_wfp_exchange_rates
+  and street_worldbank_rtfx.

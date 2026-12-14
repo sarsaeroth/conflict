@@ -1,0 +1,31 @@
+What: World Bank Real Time Prices, exchange-rate part (RTFX): monthly estimates of the UNOFFICIAL exchange
+  rate by local market, built by the World Bank Development Economics Data Group from WFP and other price
+  surveys, with gaps filled by a machine-learning model.
+Files: global_currency_YYYY.csv for 2007 to 2026 (20 files, one per year, all countries);
+  country_files/real-time-currency-prices-for-syrian-arab-republic.csv and ...-for-yemen.csv (Syria and
+  Yemen are not in the global files); urls.txt lists the 20 exact download URLs.
+  Columns: ISO3, country, adm1_name, adm2_name, mkt_name, lat, lon, geo_id, DATES (first of month), year,
+  month, currency, then exchange_rate_unofficial (the observed value, blank when not surveyed) and
+  o_/h_/l_/c_exchange_rate_unofficial (the model's open, high, low, close for the month),
+  inflation_exchange_rate_unofficial, trust_exchange_rate_unofficial (a 0-10 confidence score). The files
+  also carry wages and a few non-food prices.
+Units: local currency per 1 US dollar.
+URL: https://data.humdata.org/dataset/global-real-time-currency-prices (files listed in urls.txt)
+     https://data.humdata.org/dataset/syrian-arab-republic-real-time-prices
+     https://data.humdata.org/dataset/yemen-real-time-prices
+Licence: CC BY 4.0 (stated on HDX). Credit the World Bank.
+Downloaded: 2026-12-14.
+Coverage (checked by opening the files): monthly. Countries with a non-blank exchange_rate_unofficial in the
+  global files, first month to last: AFG 2014-02, ARM 2007, BDI, BFA, BGD, CAF, CMR, COD, COG 2011, ETH 2007,
+  GIN 2009, GMB, GNB, GTM, HTI, IDN, IRQ 2012, KEN, LAO 2011, LBN 2012, LBR 2014, LBY 2017, LKA, MDG 2010, MLI,
+  MMR 2007, MOZ, MRT, MWI, NER, NGA, SDN 2007, SEN, SOM 2007, SSD 2016-10, TCD, UGA (2007-01 unless shown),
+  all to 2026-08 (LBR 2026-06). Syria file 2011-01 on, Yemen file 2009-01 on (their date ranges on HDX:
+  Syria to 2025-12, Yemen to 2026-03; the two country files were not summarised beyond the header).
+Known problems:
+  - Monthly, and largely MODELLED: most cells are estimates, not quotes. Use the trust score, and prefer
+    street_wfp_exchange_rates where an observed WFP quote exists.
+  - Not a war-outcome price by itself: a monthly mean cannot date a turning point to a day.
+  - Many of the 37 countries are not at war; for several (CFA-franc states, Indonesia) "unofficial" is just the
+    market rate.
+  - 159 MB in all (each file under 9 MB). Consider git-ignoring it; it can be fetched again from urls.txt.
+  - Ukraine has an RTFX file on the World Bank Microdata Library (catalog 8690) that was not downloaded.

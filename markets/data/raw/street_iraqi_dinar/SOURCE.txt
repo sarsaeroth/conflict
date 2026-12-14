@@ -1,0 +1,17 @@
+What: Daily parallel-market price of the US dollar in Iraqi dinars for Baghdad, Basra and Erbil, from the
+  GitHub project HusseinKh90/Iraq-parallel-exchange-rate, parsed from three public Telegram channels
+  (dollariraqi, iqborsa, dollar_price).
+Files: consensus_city_day.csv: date, city, n_sources, n_used, consensus_open, consensus_close, min_close,
+  max_close, spread, spread_pct, outlier_sources, sources. One row per city and day.
+  daily_fx.csv: the project's published wide table (baghdad/basra/erbil open and close, channels_used).
+Units: Iraqi dinars per 1 US dollar (the channels quote per 100 dollars; the files are per dollar).
+URL: https://raw.githubusercontent.com/HusseinKh90/Iraq-parallel-exchange-rate/HEAD/data/consensus_city_day.csv
+     https://raw.githubusercontent.com/HusseinKh90/Iraq-parallel-exchange-rate/HEAD/data/daily_fx.csv
+  (commit a481bccb6a9f242f242c7ab2a3430eccc96fc36b)
+Licence: no LICENSE file. The README says the data are "free to download and use".
+Downloaded: 2026-12-14.
+Coverage (first and last rows read; not otherwise checked): consensus_city_day.csv 2017-05-18 to 2026-12-14,
+  9378 city-day rows; daily_fx.csv 2020-12-01 to 2026-12-14, 1537 days (so it has gaps).
+Known problems: hobby project, rule-based parsing of Arabic posts, many days rest on one channel; the early
+  years (2017-20) are sparse; the gap between street and official rates matters mainly after the December 2020
+  devaluation and the 2022-23 US dollar-transfer restrictions.

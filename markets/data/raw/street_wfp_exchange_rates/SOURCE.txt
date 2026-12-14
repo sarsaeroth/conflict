@@ -1,0 +1,30 @@
+What: World Food Programme food-price files by country (WFP VAM, via the Humanitarian Data Exchange). Kept
+  because they contain OBSERVED unofficial exchange rates collected by WFP price monitors: rows with
+  commodity = "Exchange rate (unofficial)" or "Exchange rate". All other rows are food and fuel prices.
+Files: wfp_food_prices_<iso3>.csv for afg, eth, irq, lbn, lby, sdn, som, ssd, yem. Columns: date (15th of the
+  month), admin1, admin2, market, market_id, latitude, longitude, category, commodity, commodity_id, unit,
+  priceflag (actual / aggregate / forecast), pricetype, currency, price, usdprice.
+Units: for the exchange-rate rows the unit reads "USD/LCU" but the price is local currency per 1 US dollar
+  (Beirut 89,700 in 2026-11).
+URL: https://data.humdata.org/dataset/wfp-food-prices-for-<country>  (country = afghanistan, ethiopia, iraq,
+  lebanon, libya, sudan, somalia, south-sudan, yemen); the file is the wfp_food_prices_<iso3>.csv resource.
+Licence: CC BY-IGO (stated on HDX). Credit WFP.
+Downloaded: 2026-12-14.
+Coverage of the exchange-rate rows (checked by opening the files), monthly:
+  AFG "Exchange rate"              2014-02 to 2026-12, 39 markets, 3224 rows
+  ETH "Exchange rate (unofficial)" 2017-02 to 2025-06, 1 market, 82 rows
+  IRQ "Exchange rate (unofficial)" 2021-01 to 2026-11, 18 markets, 1258 rows
+  LBN "Exchange rate (unofficial)" 2020-05 to 2026-11, 1 market (Beirut), 79 rows
+  LBY "Exchange rate (unofficial)" 2017-06 to 2026-10, 1 market, 105 rows
+  SDN "Exchange rate (unofficial)" 2014-01 to 2026-11, 2 markets, 153 rows
+  SOM "Exchange rate"              2012-01 to 2021-11, 25 markets (SOS) and 5 (Somaliland shilling)
+  SSD "Exchange rate (unofficial)" 2016-10 to 2026-11, 42 markets, 1684 rows
+  YEM "Exchange rate (unofficial)" 2016-06 to 2026-10, 24 markets, 2544 rows (north and south differ)
+Known problems:
+  - Monthly only.
+  - Afghanistan and Somalia are labelled "Exchange rate" without "unofficial"; whether that is a street
+    rate was not checked.
+  - The Syria file (wfp_food_prices_syr.csv, 35 MB) was over the size limit and NOT downloaded; whether it
+    has exchange-rate rows is unknown. The Myanmar, Ukraine, Venezuela and Palestine files were downloaded,
+    found to have no exchange-rate rows, and deleted.
+  - Files are 54 MB together, almost all of it food prices.

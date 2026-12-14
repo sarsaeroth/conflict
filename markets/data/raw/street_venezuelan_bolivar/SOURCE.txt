@@ -1,0 +1,27 @@
+Two sources.
+
+1. kaggle_unestudiantemas_bolivardolar-price-20102021.zip
+What: Daily parallel dollar price in Venezuela taken from DolarToday, a Kaggle upload ("Bolivar-Dolar Price
+  2010-2021") by user unestudiantemas. Three CSVs of the same series in different date formats; use
+  Bolivar-Dolar_Price_2010-2021.csv (date as M-D-YYYY, Bolivar_Dolar).
+Units: bolivars per 1 US dollar, in the currency of the day: bolivar fuerte until 2018-08-18, bolivar
+  soberano from 2018-08-19 (100,000 old for 1 new; the series drops from 5,921,486 to 59.21 on that day).
+URL: https://www.kaggle.com/api/v1/datasets/download/unestudiantemas/bolivardolar-price-20102021
+Licence: "Unknown" on Kaggle; the uploader credits DolarToday for the data.
+Downloaded: 2026-12-14 (no login needed).
+Coverage (checked by opening the file): 2010-06-23 to 2021-02-14, 3723 rows, near-daily (148 rows in 2010,
+  305 to 366 in each later full year).
+Known problems: third-hand copy of DolarToday, not checked against another source; weekend values repeat;
+  the redenomination must be handled before any return is computed.
+
+2. dolarapi_historicos_paralelo.json and dolarapi_historicos_oficial.json
+What: Daily history from DolarApi Venezuela: "paralelo" (parallel rate) and "oficial" (central bank rate).
+  JSON list of {fuente, compra, venta, promedio, fecha}; only promedio is filled.
+Units: bolivars (current, post-2021 "digital" bolivar) per 1 US dollar.
+URL: https://ve.dolarapi.com/v1/historicos/dolares/paralelo and .../oficial
+Licence/terms: not stated on the endpoint.
+Downloaded: 2026-12-14.
+Coverage (checked): paralelo 2026-02-14 to 2026-12-14, 287 rows; oficial 2023-01-03 to 2026-12-15, 950 rows.
+Known problems: the parallel history starts only in February 2026, so nothing here covers 2021-02-15 to
+  2026-02-13, which includes the 2024 election and the January 2026 events. How DolarApi builds "paralelo"
+  is not documented in the file.

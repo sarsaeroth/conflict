@@ -1,0 +1,15 @@
+What: Daily candles for USDT/RUB on Rapira, a Russian crypto exchange (order book between private parties).
+  Covers the whole war, including the period after Binance dropped the ruble (Jan 2024) and after Moscow
+  Exchange stopped dollar trading (June 2024).
+File: rapira_USDT_RUB_1D.json, one JSON array of [open time ms UTC, open, high, low, close, volume].
+Units: rubles per 1 USDT. Volume unit not documented (looks like USDT); not verified.
+URL: https://api.rapira.net/market/history?symbol=USDT/RUB&resolution=1D&from=1483228800000&to=1797206400000
+Licence/terms: not stated. Public endpoint without a key; robots.txt of rapira.net disallows nothing.
+Downloaded: 2026-12-14.
+Coverage (checked by opening the file): 2020-01-19 to 2026-12-14, 2518 daily candles (348 to 366 a year).
+  The last candle is the day of download and is incomplete.
+Known problems:
+  - Undocumented endpoint, found by trial; field meanings inferred from the values.
+  - Not checked against a second source except by eye against Binance USDT/RUB on a few 2022-23 dates
+    (2022-02-24 close 88.13 here, 84.98 on Binance; 2022-03-07 127.85 here, 124.70 on Binance).
+  - How much the exchange traded in 2020-21 is unknown; early prices may be thin.

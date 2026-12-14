@@ -1,0 +1,15 @@
+What: Ilzetzki, Reinhart and Rogoff, "Unified market analysis 1946 - 2021 June": for each country and month a
+  dummy that is 0 if the exchange market was unified and 1 if there were dual, multiple or parallel rates
+  ("n.a." if no data). It says WHERE and WHEN a parallel market existed; it does NOT hold the rates.
+File: Unified_market_analysis_1946-2021_June.xlsx. Sheets: Figure_9, Unified, WUnified, Advanced, WAdvanced,
+  IUnified, WIUnified, Independence, GDPSH. Sheet "Unified": row of ISO3 codes across, months down, header
+  "Source: IMF, Pick's, Pick and Sedillot".
+Units: 0/1 indicator.
+URL: https://www.ilzetzki.com/_files/ugd/b3763a_48a9a40476c6465da949a3456b1b3e4c.xlsx?dn=Unified%20market%20analysis_1946%20-%202021_June.xlsx
+  (from https://www.ilzetzki.com/irr-data)
+Licence/terms: not stated. Cite Ilzetzki, Reinhart and Rogoff (QJE 2019; 2022 update).
+Downloaded: 2026-12-14. 12.4 MB.
+Coverage: monthly, 1946-01 to 2021-06 by the title; about 199 countries and territories. Only the sheet list
+  and the first six rows of "Unified" were read.
+Known problems: an indicator only; the underlying parallel rates after 1998 are not published by the authors
+  (the 1946-1998 rates are in street_reinhart_rogoff_parallel).

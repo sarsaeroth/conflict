@@ -1,0 +1,21 @@
+What: Binance spot order-book candles for USDT/UAH and USDT/RUB (Tether priced in hryvnia and in rubles).
+  An exchange order book between private parties, not Binance's P2P desk and not a cash street rate.
+Files: daily/<SYMBOL>_1d_NNN.json and hourly/<SYMBOL>_1h_NNN.json, raw API pages of up to 1000 candles,
+  in time order (page 001 first). Each candle is a JSON array:
+  [open time ms UTC, open, high, low, close, base volume (USDT), close time ms, quote volume (UAH or RUB),
+   number of trades, taker buy base volume, taker buy quote volume, unused].
+Units: local currency (UAH or RUB) per 1 USDT.
+URL: https://data-api.binance.vision/api/v3/klines?symbol=<USDTUAH|USDTRUB>&interval=<1d|1h>&limit=1000&startTime=<ms>
+  (same data as the monthly zips under https://data.binance.vision/?prefix=data/spot/monthly/klines/USDTUAH/1d/)
+Licence/terms: not stated on the endpoint; Binance public market data, subject to Binance's terms of use.
+Downloaded: 2026-12-14.
+Coverage (checked by opening the files):
+  USDTUAH daily 2020-06-24 to 2026-09-28, 2288 days; hourly 54,866 candles over the same span.
+  USDTRUB daily 2019-12-25 to 2024-01-30, 1498 days; hourly 35,896 candles. Binance stopped the ruble pair then.
+Known problems:
+  - The first daily candle of each pair has a spurious low (5.5 for UAH, 22 for RUB): thin first-day trading.
+  - USDT is not exactly one dollar; in a panic it can trade away from par.
+  - Hours with no trades are missing from the hourly files (fewer candles than calendar hours); not checked where.
+  - Binance restricted Russian users in stages from 2022 and sold its Russian business in 2023, so who is
+    trading the ruble pair changes over time.
+  - Why the UAH pair ends on 2026-09-28 was not checked (probably a delisting).

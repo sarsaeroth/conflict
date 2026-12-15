@@ -1,0 +1,38 @@
+Formal Bilateral Influence Capacity (FBIC) Index, Diplometrics, Frederick S. Pardee Institute for
+International Futures, University of Denver. Version 20261030.
+Harvard Dataverse, doi:10.7910/DVN/SLLEIR, version 3 (released 2026-11-02). Retrieved 2026-12-14,
+no account (files not restricted).
+
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/SLLEIR
+File URLs: https://dataverse.harvard.edu/api/access/datafile/<id>?format=original
+  14399989 Diplometrics_FBIC-excerpt_1995-2025_20261030 (original csv, 110,139,503 bytes)
+  14399983 Diplometrics_FBIC Codebook_20261030.pdf (renamed here: space replaced by underscore)
+  13119253 README.txt
+
+Licence: CC0 1.0 (Dataverse metadata field "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0). Citation asked for (codebook p.1): Moyer, J.D.,
+Meisel, C.J., Matthews, A.S., Doran, W., Bohl, D.K., Castor, H., Green, C., Szymanski-Burgos, A.,
+Kunz, S. 2026. "Formal Bilateral Influence Capacity (FBIC) Codebook." Version 20261030. Pardee
+Institute, University of Denver. The codebook also asks that each input's original source be cited.
+
+File Diplometrics_FBIC-excerpt_1995-2025_20261030.csv (opened with pandas 2026-12-14):
+1,224,772 rows x 10 columns. Row = directed country pair-year: the capacity of country A to
+influence country B (the index multiplies "bandwidth" between A and B by "dependence of B on A").
+Coverage 1995-2025, 202 countries on each side.
+Columns: countrya, countryb, year, iso3a, iso3b, unregiona, unregionb, directeddyadid, fbic,
+fbic_plus. fbic is present in 90% of rows (30,061 pairs in 1995; 40,082 in 2025). fbic_plus (adds
+other official flows, finance and diplomacy inputs) is present only from 2009.
+Check row: China->Kenya fbic 0.098 (2000), 0.159 (2023); United States->Kenya 0.059, 0.162.
+
+Doubtful / to keep in mind:
+- This is an EXCERPT: the two headline indices only. The sub-indices (economic/security/political
+  bandwidth and dependence) and all input variables are in the full file, which README.txt says
+  "exceeds the Harvard Dataverse file size limit" and is offered at
+  https://korbel.du.edu/pardee/content/formal-bilateral-influence-capacity and on a Google Drive
+  folder. NOT fetched: size unknown (certainly large), and the terms on those pages were not read.
+- 2024 and 2025 values are preliminary and partly estimated (codebook changelog: 2025 aid and GDP
+  estimated; normalisation window is 1960-2023 so values can exceed 1).
+- Inputs include trade (BACI/IMF), OECD aid, SIPRI arms, alliances, IGO co-membership, embassies:
+  the index is built from several of the same series this project would use as "presence", so it
+  is a comparison for a home-built measure, not an independent check.
+- The three report PDFs in the Dataverse entry were not downloaded.

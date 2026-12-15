@@ -1,0 +1,42 @@
+World Bank International Debt Statistics (IDS): external debt of low- and middle-income countries, incl. by creditor country
+Fetched: 2026-12-14 (API reports lastupdated 2026-11-05)
+
+Files
+1. IDS_CSV.zip (12 MB) - bulk download, unmodified.
+   URL: https://databank.worldbank.org/data/download/IDS_CSV.zip (redirects to
+        https://databankfiles.worldbank.org/public/ddpext_download/IDS_CSV.zip)
+   Main member IDS_ALLCountries_Data.csv: 63,230 rows x 70 columns. A row: debtor economy x series; year columns 1970-2033
+   (years after the latest actual are scheduled debt service projections). 134 debtor economies/aggregates, 577 series.
+   Counterpart is "World" (WLD) only in the bulk file. Other members: series/country/footnote metadata.
+   Useful series for lending by institution: DT.DOD.DIMF.CD (use of IMF credit), DT.DIS.DIMF.CD (IMF purchases),
+   DT.DOD.MIBR.CD / DT.DIS.MIBR.CD (IBRD stock / disbursements), DT.DOD.MIDA.CD / DT.DIS.MIDA.CD (IDA),
+   DT.DOD.BLAT.CD (bilateral), DT.DOD.DPPG.CD (public and publicly guaranteed, PPG).
+2. ids_ppg_debt_by_creditor.csv (184,471 rows x 7 columns) - built on 2026-12-14 from the World Bank API (source 6), which
+   has the creditor ("Counterpart-Area") dimension that the bulk file lacks. NOT a file the Bank publishes as such: it is the
+   API's JSON flattened to long form, null values dropped, nothing else changed.
+   URL pattern (20 calls, 10 creditors x 2 pages):
+   https://api.worldbank.org/v2/sources/6/country/all/series/DT.DOD.DPPG.CD;DT.DIS.DPPG.CD;DT.COM.DPPG.CD;DT.DOD.BLAT.CD/counterpart-area/<code>/time/all?format=json&per_page=20000&page=<n>
+   Creditor codes fetched: 730 China, 302 United States, 087 Russian Federation, 004 France, 005 Germany, 012 United Kingdom,
+   701 Japan, 646 India, 566 Saudi Arabia, WLD World (all creditors). The API lists 304 counterpart codes in all
+   (other countries, multilaterals such as 907 IMF, BND bondholders); only these ten were fetched.
+   A row: debtor x creditor x series x year. Columns: country_code (ISO-3 or WB aggregate code), country, counterpart_code,
+   counterpart, series_code, year, value_usd (current US$).
+   Series: DT.DOD.DPPG.CD external debt stock, PPG; DT.DOD.BLAT.CD PPG bilateral debt stock; DT.DIS.DPPG.CD disbursements, PPG;
+   DT.COM.DPPG.CD commitments, PPG.
+   Coverage: 134 debtor codes; 1970-2025 for stocks and commitments; disbursement rows run to 2033 (many zeros: projections /
+   padding - use years <= 2024 or so and check). China as creditor: 124 debtors with a PPG stock, 4,996 debtor-years.
+   Russia as creditor: 84 debtors, from 1975.
+   The fetch script is kept in .work/trade_influence/B/ids_fetch.py (scratch, git-ignored).
+
+Licence: World Bank open data, Creative Commons Attribution 4.0 (CC BY 4.0). In IDS_SeriesMetaData.csv the "License Type"
+  field reads "CC BY-4.0" for 2 series and is blank for the other 575. The Bank's dataset terms page
+  (https://www.worldbank.org/en/about/legal/terms-of-use-for-datasets) redirected to the general site terms when fetched, so
+  the CC BY sentence is NOT quoted from the terms page here; the Data Catalog entry for IDS
+  (https://datacatalog.worldbank.org/search/dataset/0038015) was not opened. Verify before redistribution.
+
+Doubtful / traps:
+- country_code includes aggregates (LMY, MIC, SSA, IDA, LDC, EAP, ...): drop them before country analysis.
+- Only low- and middle-income debtors that report to the Debtor Reporting System: no high-income countries.
+- PPG debt only: Chinese lending to private or non-guaranteed state-owned borrowers, and hidden debt, is absent, so
+  this understates Chinese credit against AidData/BU (see Horn, Reinhart and Trebesch).
+- "Germany, Fed. Rep. of" is the Bank's label for Germany. Russia before 1992 is not the USSR series.

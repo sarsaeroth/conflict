@@ -1,0 +1,64 @@
+table,variable,coef,se,n,pairs,r2,published_coef,matches_published_to_2dp
+"Table 1 col 1: formal members only, year effects",gattFF,-0.0700806300721932,0.025703892955463846,381656,17359,0.6129838439875531,-0.07,True
+"Table 1 col 1: formal members only, year effects",gattFO,-0.21115097237576014,0.025005706341566715,381656,17359,0.6129838439875531,-0.21,True
+"Table 1 col 1: formal members only, year effects",ptarecip,0.3344102421679389,0.02660182764196143,381656,17359,0.6129838439875531,0.33,True
+"Table 1 col 1: formal members only, year effects",ptanonrecip,0.13936332889573944,0.03499394909584715,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",gsp,-0.09700937511572022,0.02161075862657877,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",currencyunion,1.0096279290490697,0.07506397593429076,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",colorbit,1.7548198753585638,0.10394521468715541,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",gdp,0.7711781260726491,0.005180320654013234,381656,17359,0.6129838439875531,0.77,True
+"Table 1 col 1: formal members only, year effects",distance,-0.7084821470109336,0.014992868503446426,381656,17359,0.6129838439875531,-0.71,True
+"Table 1 col 1: formal members only, year effects",share_language,0.3565316537519531,0.03401699223192772,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",share_border,0.5769519729595654,0.05949640777972937,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",landlocked,-0.1421373139368371,0.01975488465006842,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",island,0.2368898336803526,0.03165849717226561,381656,17359,0.6129838439875531,,
+"Table 1 col 1: formal members only, year effects",land_area,-0.09502765102917585,0.00487337119217889,381656,17359,0.6129838439875531,,
+"Table 1 col 2: formal members only, pair and year effects",gattFF,0.0702184973152834,0.01908696789537671,381656,17359,0.8392823424130753,0.07,True
+"Table 1 col 2: formal members only, pair and year effects",gattFO,-0.015640384379549954,0.01855852151640102,381656,17359,0.8392823424130753,-0.02,True
+"Table 1 col 2: formal members only, pair and year effects",ptarecip,0.34819167747067764,0.021834428198486102,381656,17359,0.8392823424130753,0.35,True
+"Table 1 col 2: formal members only, pair and year effects",ptanonrecip,-0.07010521894702322,0.03133525800357137,381656,17359,0.8392823424130753,,
+"Table 1 col 2: formal members only, pair and year effects",gsp,-0.10490103592216532,0.01874230385032471,381656,17359,0.8392823424130753,,
+"Table 1 col 2: formal members only, pair and year effects",currencyunion,0.49122588659553673,0.0858579575952313,381656,17359,0.8392823424130753,0.49,True
+"Table 1 col 2: formal members only, pair and year effects",colorbit,0.8804374473000189,0.0794716150259976,381656,17359,0.8392823424130753,0.88,True
+"Table 1 col 2: formal members only, pair and year effects",gdp,0.6650065980748875,0.011221941421840775,381656,17359,0.8392823424130753,0.67,True
+"Table 2 col 1: five kinds of participation, pair and year effects",gattFF,0.34090268445131855,0.03375642439548095,381656,17359,0.8396780019508389,0.34,True
+"Table 2 col 1: five kinds of participation, pair and year effects",gattNN,0.4471286428880594,0.06824040169991358,381656,17359,0.8396780019508389,0.45,True
+"Table 2 col 1: five kinds of participation, pair and year effects",gattFN,0.38065674092787083,0.03582897774905513,381656,17359,0.8396780019508389,0.38,True
+"Table 2 col 1: five kinds of participation, pair and year effects",gattFO,0.20041112841112452,0.02958290824224437,381656,17359,0.8396780019508389,0.2,True
+"Table 2 col 1: five kinds of participation, pair and year effects",gattNO,0.17263168698499728,0.03931123358528278,381656,17359,0.8396780019508389,0.17,True
+"Table 2 col 1: five kinds of participation, pair and year effects",ptarecip,0.3444058185582106,0.02173208057574753,381656,17359,0.8396780019508389,,
+"Table 2 col 1: five kinds of participation, pair and year effects",ptanonrecip,-0.051794551933246856,0.031244813182432107,381656,17359,0.8396780019508389,,
+"Table 2 col 1: five kinds of participation, pair and year effects",gsp,-0.09802469227623539,0.01866507710225635,381656,17359,0.8396780019508389,,
+"Table 2 col 1: five kinds of participation, pair and year effects",currencyunion,0.4959544013926955,0.08608744362643264,381656,17359,0.8396780019508389,,
+"Table 2 col 1: five kinds of participation, pair and year effects",colorbit,0.8078108013036785,0.0798246836576061,381656,17359,0.8396780019508389,,
+"Table 2 col 1: five kinds of participation, pair and year effects",gdp,0.6612795334209532,0.011179066326368893,381656,17359,0.8396780019508389,,
+"Table 2 col 2: any participation, pair and year effects",gattPP,0.35436176536242026,0.032775810010994035,381656,17359,0.8396596649917258,0.35,True
+"Table 2 col 2: any participation, pair and year effects",gattPO,0.20022394540074895,0.028782926436005093,381656,17359,0.8396596649917258,0.2,True
+"Table 2 col 2: any participation, pair and year effects",ptarecip,0.34343606433004803,0.021729754038985184,381656,17359,0.8396596649917258,,
+"Table 2 col 2: any participation, pair and year effects",ptanonrecip,-0.053209042675537305,0.03125883128185774,381656,17359,0.8396596649917258,,
+"Table 2 col 2: any participation, pair and year effects",gsp,-0.0985552774420588,0.018689118690394774,381656,17359,0.8396596649917258,,
+"Table 2 col 2: any participation, pair and year effects",currencyunion,0.49202613639490933,0.08552830705485431,381656,17359,0.8396596649917258,,
+"Table 2 col 2: any participation, pair and year effects",colorbit,0.8360344453352897,0.0795037511258381,381656,17359,0.8396596649917258,,
+"Table 2 col 2: any participation, pair and year effects",gdp,0.6610501576747627,0.011187173035462189,381656,17359,0.8396596649917258,,
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round1,0.859062884185414,0.07822174125523829,381656,17359,0.8400146510580779,0.86,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round2,0.5788306188226493,0.0594655898101037,381656,17359,0.8400146510580779,0.58,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round3,0.6568482310819825,0.05988939476844455,381656,17359,0.8400146510580779,0.66,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round4,0.4752050298765431,0.05243520968437658,381656,17359,0.8400146510580779,0.48,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round5,0.33026484689162183,0.04872999394197735,381656,17359,0.8400146510580779,0.33,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round6,0.23165183754053498,0.0508844642574351,381656,17359,0.8400146510580779,0.23,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round7,0.21362144120366855,0.05632971971608377,381656,17359,0.8400146510580779,0.21,True
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round8,0.09774817832030536,0.05866749120114418,381656,17359,0.8400146510580779,0.1,True
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round1,0.1534472888370222,0.06285465165111331,381656,17359,0.8400146510580779,0.15,True
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round2,0.16949531339108548,0.051131463008488,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round3,0.2237613334677988,0.05671375668466306,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round4,0.18615423773673,0.04859033956318655,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round5,0.15445690694450187,0.04664756418729296,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round6,0.13013797479323275,0.049493647459862886,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round7,0.11820767869510362,0.05448169132870617,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round8,0.021219946174284132,0.053906151814564346,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",ptarecip,0.3459076777937662,0.021810208068683862,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",ptanonrecip,-0.047584117817345395,0.03131790062396169,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gsp,-0.09413059147131686,0.018668001743685127,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",currencyunion,0.4775541576206823,0.08430167693050528,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",colorbit,0.7666568224674801,0.07966515127099423,381656,17359,0.8400146510580779,,
+"Table 4: participation by negotiating round, pair and year effects",gdp,0.6606744932718587,0.011211578938653103,381656,17359,0.8400146510580779,,

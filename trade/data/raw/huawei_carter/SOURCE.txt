@@ -1,0 +1,20 @@
+SOURCE - Carter and Carter, replication data for "Exporting the Tools of Dictatorship: The Politics of China's
+Technology Transfers" (Huawei transfers by country-year)
+Retrieved 2026-12-14 from Harvard Dataverse, no login.
+
+Dataset: https://doi.org/10.7910/DVN/4URCQT  (Carter, Erin Baggott; Carter, Brett Logan; published 2024-12-27)
+Files fetched: https://dataverse.harvard.edu/api/access/datafile/10596304?format=original (dataFile_China_Huawei.csv),
+ .../10596306 (README.txt), .../10596294?format=original (AidData_Project_Level.tab)
+Licence: "CC0 1.0" (dataset metadata, http://creativecommons.org/publicdomain/zero/1.0).
+
+dataFile_China_Huawei.csv - 3,858 rows, 28 columns. A row is a country-year, 175 countries, 2000-2021. Key variables:
+ cabb (3-letter code), COWcode, year, china.huawei (value of Huawei transfers; non-missing in 128 rows, positive in 64
+ rows across 39 countries), china.oda, china.oof, china.military, V-Dem digital repression items, polity2, controls.
+AidData_Project_Level.tab - comma-separated despite the name; 165 rows, 70 columns. A row is one Huawei-linked project
+ drawn from AidData's Chinese finance data (commitment years 2002-2017, 64 recipients), with the column
+ "Recommended For Huawei Aggregates" (153 Yes).
+Not downloaded: the R scripts (not needed), FOTN 2011-2023 Score Data.csv, political-regime-bmr.tab, and
+ V-Dem-CY-Full+Others-v12.csv (357 MB, over the size limit).
+Doubtful: the Huawei measure covers Chinese state-financed Huawei projects recorded by AidData, not Huawei's commercial
+ contracts, so it understates presence; units of china.huawei were not checked against the paper (presumably constant USD).
+ Third-party content inside a CC0 deposit: AidData's own licence is ODC-By (attribution).

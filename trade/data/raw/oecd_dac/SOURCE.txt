@@ -1,0 +1,32 @@
+OECD DAC2A: official development assistance (ODA) disbursements by donor, recipient and year
+Fetched: 2026-12-14 from the OECD SDMX API (no account), dataflow OECD.DCD.FSD:DSD_DAC2@DF_DAC2A version 1.7
+URL: https://sdmx.oecd.org/public/rest/data/OECD.DCD.FSD,DSD_DAC2@DF_DAC2A,/..206+240.USD.V?dimensionAtObservation=AllDimensions
+     (Accept: application/vnd.sdmx.data+csv; charset=utf-8; labels=both)
+Data Explorer page for the same table: https://data-explorer.oecd.org/ (search "DAC2A")
+
+Files
+- dac2a_oda_disbursements_current_usd.csv.gz (13 MB): the API response, byte-for-byte, gzip-compressed locally.
+  Uncompressed it is 229,408,307 bytes, sha256 fbc3d3d2ff8c82a303b6e844dbae5fa291534667056f4b3b22eae675040f197e.
+  NOTE: that is over the project's 200 MB cap; the size was not known before the request (the API sends no length). The
+  uncompressed copy was deleted and only the gzip kept. Read with pandas.read_csv (it handles .gz).
+- dac2a_code_labels_extracted.csv: code -> label for each dimension, extracted from the file above (derived, for convenience).
+
+A row: donor x recipient x measure x year. 1,104,652 rows x 12 columns, all with a value.
+Columns (each "CODE: Label"): DATAFLOW, DONOR, RECIPIENT, MEASURE, UNIT_MEASURE (USD), PRICE_BASE (V = current prices),
+  TIME_PERIOD (year), OBS_VALUE (US$ millions), BASE_PER (empty), UNIT_MULT (6 = millions), FLOW_TYPE (D), OBS_STATUS (A).
+Measures: 206 "Official development assistance (ODA), disbursements" (net; 558,947 rows) and 240 "Gross ODA" (545,705 rows).
+Coverage: 1960-2025; 182 donor codes and 277 recipient codes, both including aggregates (e.g. DAC_EC "DAC Members",
+  DACEU_EC, regional recipient totals): filter to country codes before use. Check: USA -> Kenya net ODA 2023 = 821.6, 2024 = 816.4.
+Constant-price series (PRICE_BASE Q, base 2024) exist in the dataflow and were not fetched.
+
+Licence: OECD says its data are open under CC BY 4.0 since 1 July 2024 ("Creative Commons Attribution 4.0 International",
+  OECD terms and conditions, https://www.oecd.org/en/about/terms-conditions.html). NOT VERIFIED DIRECTLY: www.oecd.org
+  answered HTTP 403 (challenge page) to the script and was not retried; the statement is from a web search summary of that
+  page and of the OECD press release of July 2024. The terms also warn that some data carry third-party restrictions.
+  Verify by opening the terms page in a browser before redistribution.
+
+Doubtful / traps:
+- China and Russia are NOT donors in this table (China does not report to the OECD; no RUS donor code present). It measures the
+  Western (DAC), EU-institution, multilateral and reporting non-DAC (e.g. UAE, Saudi Arabia, Turkiye) side only.
+- Net ODA can be negative (loan repayments).
+- 2025 is preliminary.

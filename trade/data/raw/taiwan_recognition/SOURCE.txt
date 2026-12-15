@@ -1,0 +1,27 @@
+SOURCE - Recognition of Taiwan (ROC) and switches to the PRC, from two Wikipedia articles
+Retrieved 2026-12-14 through the MediaWiki API (action=parse, prop=wikitext).
+
+Sources (text licence CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; attribution: Wikipedia contributors):
+ - "Foreign relations of Taiwan", revision 1391317723, https://en.wikipedia.org/w/index.php?oldid=1391317723
+ - "Dates of establishment of diplomatic relations with the People's Republic of China", revision 1391128902,
+   https://en.wikipedia.org/w/index.php?oldid=1391128902
+The two .wikitext files are the full article source at those revisions. The three CSVs were machine-parsed from the
+wikitext tables (references stripped, footnotes moved to `note`); each row has read_from and source.
+
+roc_current_allies.csv - 12 rows, 7 columns: states with full relations with the ROC and the year established.
+roc_to_prc_switches.csv - 125 rows, 6 columns: one row per period of ROC relations for 108 states that now recognise the
+ PRC (state, roc_relations_from, roc_relations_to, note). Mostly YEAR ONLY. Switches since 2000 in the table: North
+ Macedonia 2001, Nauru 2002 and 2024, Liberia 2003, Dominica 2004, Vanuatu (3-10 Nov 2004), Grenada 2005, Senegal 2005,
+ Chad 2006, Costa Rica 2007, Malawi 2008, Gambia 2013, Sao Tome and Principe 2016, Panama 2017, Dominican Republic 2018,
+ El Salvador 2018, Burkina Faso 2018, Solomon Islands 2019, Kiribati 2019, Nicaragua 2021, Honduras 2023.
+prc_relations_established.csv - 193 rows, 6 columns: country (formal name at the time), date PRC relations were first
+ established (day-level), decade section, note. Day-level switch dates for first-time recognitions (e.g. Costa Rica
+ 1 June 2007, Malawi 28 December 2007, Panama 13 June 2017, Dominican Republic 1 May 2018, El Salvador 21 August 2018,
+ Solomon Islands 21 September 2019, Honduras 26 March 2023).
+Doubtful / limits:
+ - prc_relations_established lists FIRST establishment; for states that left and came back (Gambia, Burkina Faso,
+   Sao Tome, Kiribati, Nicaragua, Nauru, Liberia, Senegal, Chad...) the resumption date is only in the note text or absent.
+   Day-level dates for those switches still need a primary source.
+ - The switch table gives "to" as the year ROC relations ended; Malawi is 2008 there but PRC relations date 28 Dec 2007.
+ - One row (Federal Republic of Yugoslavia) has no date. Wikipedia is a tertiary source; no open replication dataset
+   of recognition switches was found on Harvard Dataverse (one search).

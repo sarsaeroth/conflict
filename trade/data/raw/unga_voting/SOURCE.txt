@@ -1,0 +1,42 @@
+United Nations General Assembly Ideal Points (Voeten; method of Bailey, Strezhnev and Voeten 2017)
+Harvard Dataverse, doi:10.7910/DVN/LEJUQZ, version 39.0 (released 2026-07-30). Retrieved 2026-12-14,
+no account.
+
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/LEJUQZ
+File URLs:    https://dataverse.harvard.edu/api/access/datafile/<id>?format=original
+              ids: 11837234 AgreementScores.csv; 13642051 IdealPointDyads1946-2025 (original csv);
+              14098429 IdealpointestimatesFP_2026FP.csv; 11824371 IdealpointsJuly2025 (original dta);
+              13642024 Codebook txt; 11824621 Codebook docx (renamed here: spaces removed)
+
+Licence: CC0 1.0 (Dataverse metadata field "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0). Citation asked for by convention:
+  Bailey, M.A., Strezhnev, A., Voeten, E. (2017). Estimating Dynamic State Preferences from United
+  Nations Voting Data. Journal of Conflict Resolution 61(2): 430-456; and the Dataverse entry
+  (Voeten, E., "United Nations General Assembly Ideal Points").
+
+Files (all opened with pandas 2026-12-14):
+- IdealpointestimatesFP_2026FP.csv: 11,612 rows x 15 cols. Row = country-year. 1946-2025, 200
+  distinct iso3c, about 191-192 states a year in the 2020s. Key: ccode (COW), iso3c, year, session,
+  IdealPointFP (posterior mean; higher = closer to the US/Western position), NVotesFP, quantiles.
+  This is the newest estimate file.
+- IdealpointsJuly2025.dta: 11,440 x 24, country-year 1946-2024; the previous release, with three
+  variants side by side (idealpointfp, idealpointall, idealpointlegacy).
+- IdealPointDyads1946-2025.csv: 929,383 x 10. Row = country pair-year, each pair once.
+  1946-2025. Key: ccode1/iso3c1, ccode2/iso3c2, year, AbsIdealDiff.
+- AgreementScores.csv: 1,823,352 x 11 (145 MB). Row = directed country pair-year (both orders),
+  1946-2024. Key: ccode1, ccode2 (COW), year, agree (share of votes on which the two voted the
+  same, 0-1; mean 0.81), IdealPointDistance. China = 710, US = 2, Russia = 365.
+- Codebook_IdealPointEstimates1946-2025.txt, Codebook_UNGA_Ideal_Points.docx (docx not opened).
+
+Not taken: the two older files AgreementScoresAll_Jun2024.csv / IdealpointestimatesAll_Jun2024.csv
+and the .Rdata copies (same content, older or duplicate).
+Doubtful / to keep in mind:
+- This Dataverse entry no longer carries the raw roll-call votes. They exist as
+  Data/UNVotes.RData (8.6 MB, MIT licence, last pushed 2024-04, figures dated Apr 2020) in
+  https://github.com/evoeten/United-Nations-General-Assembly-Votes-and-Ideal-Points : NOT
+  downloaded (no R here to open and verify it).
+- AgreementScores ends 2024; ideal points run to 2025. "year" is the calendar year from
+  version 2025 on, not the session.
+- The ideal point is one dimension (US-led order vs. not). Agreement with China specifically
+  should be taken from AgreementScores (ccode 710), which is high for most of the Global South
+  regardless of Chinese presence: compare changes, not levels.

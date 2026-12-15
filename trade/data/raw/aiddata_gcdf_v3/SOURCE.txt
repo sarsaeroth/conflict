@@ -1,0 +1,43 @@
+AidData Global Chinese Development Finance Dataset, Version 3.0
+Retrieved 2026-12-14, no account or form.
+
+Landing page: https://www.aiddata.org/data/aiddatas-global-chinese-development-finance-dataset-version-3-0
+File URL:     https://docs.aiddata.org/ad4/datasets/AidDatas_Global_Chinese_Development_Finance_Dataset_Version_3_0.zip
+File here:    AidDatas_Global_Chinese_Development_Finance_Dataset_Version_3_0.zip (28,561,122 bytes; kept zipped, as downloaded)
+
+Licence: Open Data Commons Attribution License (ODC-By) 1.0. Stated in the workbook's own
+"License" sheet: "The original dataset produced by AidData is licensed using the Open Data
+Commons Attribution License (ODC-By)." Same sentence in AidData's GitHub README
+(https://github.com/aiddata/gcdf-geospatial-data). Full licence:
+https://opendatacommons.org/licenses/by/1-0/ . The landing page itself prints no licence.
+Attribution required. Citation asked for:
+  Custer, S., Dreher, A., Elston, T.B., et al. 2023. Tracking Chinese Development Finance: An
+  Application of AidData's TUFF 3.0 Methodology. Williamsburg, VA: AidData at William & Mary.
+  Dreher, A., Fuchs, A., Parks, B.C., Strange, A., Tierney, M.J. 2022. Banking on Beijing.
+  Cambridge University Press.
+
+Inside the zip:
+  AidDatasGlobalChineseDevelopmentFinanceDataset_v3.0.xlsx (26.4 MB), sheets Contents, Guide,
+    Definitions, CountryList, GCDF_3.0, License
+  TUFF Methodology 3.0.pdf, Field Definitions_GCDF 3.0.pdf
+  ADM Location Data/GCDF_3.0_ADM1_Locations.csv, GCDF_3.0_ADM2_Locations.csv, README pdf
+  (__MACOSX and .DS_Store entries are packaging debris)
+
+Sheet GCDF_3.0 (opened with pandas, 2026-12-14): 20,985 rows x 126 columns.
+A row is one project/commitment (loan, grant, etc.) from a Chinese official-sector
+institution to a recipient country.
+Coverage: commitment years 2000-2021; 154 distinct values of Recipient (page says 165 low- and
+middle-income countries; regional/multi-country recipients are among the values). Rows by
+region: Africa 9,348; Asia 5,546; America 2,844; Oceania 1,333; Europe 1,208; Middle East 651;
+Multi-Region 55.
+Key variables: AidData Record ID; Recommended For Aggregates (Yes 17,957 / No 3,028: filter on
+Yes before summing, otherwise umbrella agreements, cancelled and suspended projects and pledges
+are double counted); Recipient; Recipient ISO-3; Recipient Region; Commitment Year;
+Commitment Date (MM/DD/YYYY); Status; Flow Type; Flow Class (ODA-like / OOF-like / Vague);
+Sector Name; Funding Agencies; Implementing Agencies; Amount (Constant USD 2021);
+Amount (Nominal USD); Adjusted Amount (...) ; Interest Rate; Maturity; Collateralized.
+
+Doubtful / to keep in mind:
+- Commitments, not disbursements. Low- and middle-income recipients only (no high-income countries).
+- ADM csv files and pdfs were listed but not opened.
+- Ends 2021. AidData has announced later releases; none was checked here beyond this page.

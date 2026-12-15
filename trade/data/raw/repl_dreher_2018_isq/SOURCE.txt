@@ -1,0 +1,25 @@
+Replication data for: Dreher, A., Fuchs, A., Parks, B., Strange, A.M., Tierney, M.J. "Apples and
+Dragon Fruits: The Determinants of Aid and Other Forms of State Financing from China to Africa."
+International Studies Quarterly 62(1), 2018.
+Harvard Dataverse, doi:10.7910/DVN/RTFF2X, version 1 (released 2018-08-12). Retrieved 2026-12-14,
+no account.
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/RTFF2X
+File URLs: https://dataverse.harvard.edu/api/access/datafile/3205318?format=original (dragon_fruits,
+original Stata dta); https://dataverse.harvard.edu/api/access/datafile/3205319 (.do)
+Licence: CC0 1.0 (Dataverse metadata "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0).
+
+Files:
+- dragon_fruits.dta (opened with pandas): 901 rows x 73 columns. Row = African recipient
+  country-year: 53 countries, 1997-2013 (time); 110 country-years recognise Taiwan. Key variables: recipient_iso3, time (year);
+  OFn_* / OFa_* (number and constant-2009-USD amount of Chinese official finance projects, by
+  ODA / other official flows, sector, grant / loan); LINLINECHN, LINLINEUSA (lagged UN General
+  Assembly voting in line with China / the US; variants k/h/c = key, human-rights, country votes
+  by the variable names, unlabelled in the file); Ltaiwanr (recognises Taiwan, from Rich 2009);
+  supporttibet3way (support for China on Tibet, 2008); Ltrade_con (trade with China);
+  LtradeDAC_con; dac_odac_con (DAC aid commitments); Lunsc; Lpolity2; LDebtGDP.
+- econometrics_final_ISQ_replication_file.do: Stata code, kept as documentation. Not run.
+- Not taken: the supplementary .docx.
+Doubtful: Chinese finance here is AidData's first Africa dataset (to 2013), superseded by
+../aiddata_gcdf_v3/. Alignment here is a cause of aid (lagged), the reverse of this project's
+question. Unlabelled variables' meanings are inferred from names.

@@ -34,3 +34,6 @@ sabotage/data/raw/comparison/*/*
 !sabotage/data/raw/comparison/*/SOURCE.txt
 # Daily figures from the data files behind CSIS charts, which credit a view-only database: held out until the user decides
 sabotage/data/raw/published_aggregates/taiwan_pla_csis_charts/daily.csv
+# Trade project downloads: data ignored until each licence is reviewed; source notes tracked
+trade/data/raw/*/*
+!trade/data/raw/*/SOURCE.txt

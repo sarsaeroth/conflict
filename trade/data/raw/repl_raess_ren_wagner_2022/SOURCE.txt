@@ -1,0 +1,24 @@
+Replication data for: Raess, D., Ren, W., Wagner, P. "Hidden Strings Attached? Chinese
+(Commercially Oriented) Foreign Aid and International Political Alignment." Foreign Policy
+Analysis 18(3), 2022.
+Harvard Dataverse, doi:10.7910/DVN/NO3EAU, version 1 (released 2023-02-27). Retrieved 2026-12-14,
+no account.
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/NO3EAU
+File URLs: https://dataverse.harvard.edu/api/access/datafile/<id>?format=original
+  5370292 adcfa (original csv); 5370293 fpadata.RDS; 5370291 RaessRenWagnerInstructions.pdf;
+  5370290 RaessRenWagnerFPA.R
+Licence: CC0 1.0 (Dataverse metadata "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0).
+
+Files:
+- adcfa.csv (opened; needs encoding latin1): 5,466 rows x 54 columns. Row = one Chinese official
+  finance project, 2000-2014: this is AidData's older "Global Chinese Official Finance" v1.0 as the
+  authors used it. Superseded for our purposes by ../aiddata_gcdf_v3/.
+- fpadata.RDS (1.8 MB): the paper's analysis panel (recipient-year: Chinese aid by type and UN
+  General Assembly voting alignment with China). NOT OPENED: R serialised format and no R here.
+  Shape, years and variable names are therefore unverified.
+- RaessRenWagnerFPA.R: the authors' script, kept as documentation of how variables were built.
+  Not run. RaessRenWagnerInstructions.pdf: not opened.
+- Not taken: steeldata.RDS (1.7 KB), the log pdf.
+Use: a published design to compare with (does Chinese aid, split by commercial orientation,
+predict UN voting with China). Not a source of new measures.

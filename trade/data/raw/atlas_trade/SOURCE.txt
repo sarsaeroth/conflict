@@ -1,0 +1,42 @@
+Harvard Growth Lab, Atlas of Economic Complexity: International Trade Data, country-pair totals
+Retrieved 2026-12-14 from Harvard Dataverse, no account.
+
+Datasets:
+  International Trade Data (HS, 92), doi:10.7910/DVN/T4CHWJ, version 18 (released 2026-04-22)
+    https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/T4CHWJ
+  International Trade Data (SITC, Rev. 2), doi:10.7910/DVN/H8SFD2, version 18 (released 2026-04-22)
+    https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/H8SFD2
+File URLs: https://dataverse.harvard.edu/api/access/datafile/<id>?format=original
+  13685107 hs92_country_country_year.csv   13685109 hs92_country_year.csv   13685113 hs92_data_dictionary.csv
+  13685154 sitc_country_country_year.csv   13685143 sitc_country_year.csv   13685147 sitc_data_dictionary.csv
+
+Licence: CC0 1.0 (Dataverse metadata field "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0) on both datasets. Cite: The Growth Lab at Harvard
+University, "International Trade Data (HS, 92)" / "(SITC, Rev. 2)", Harvard Dataverse.
+The Growth Lab builds these from UN Comtrade with its own mirror-reconciliation; the cleaned
+series is theirs and is what the CC0 mark covers.
+
+Files (all opened with pandas 2026-12-14):
+- hs92_country_country_year.csv: 879,014 rows x 7. Row = reporter-partner-year, goods trade.
+  1995-2024, 232 country codes on each side. Columns: country_id, country_iso3_code,
+  partner_country_id, partner_iso3_code, year, export_value, import_value (current USD;
+  exports of `country` to `partner`, imports of `country` from `partner`).
+- sitc_country_country_year.csv: 1,314,514 x 7. Same layout, 1962-2024.
+- hs92_country_year.csv: 6,755 x 9; sitc_country_year.csv: 12,633 x 9. Row = country-year totals
+  (export_value, import_value) plus eci, coi, diversity, growth_proj. Use these as denominators
+  for partner shares.
+- *_data_dictionary.csv: column descriptions for the whole dataset family.
+
+Not taken (over the 200 MB limit or not needed): the product-level files in the same datasets,
+e.g. hs92_country_country_product_year_6_2020_2024.csv (2.86 GB),
+hs92_country_product_year_4.csv (452 MB). Telecom equipment (HS 8517) by partner would need those.
+
+Doubtful / to keep in mind:
+- Goods only; no services.
+- Values are the Growth Lab's reconciled estimates, not raw reports; they differ from BACI and
+  from IMF Direction of Trade. Small states and re-export hubs (e.g. via Hong Kong, UAE) are the
+  usual trouble.
+- Country codes are "augmented" ISO-3 (a few non-standard codes); not checked one by one.
+- HS92 and SITC totals for the same pair-year differ slightly (seen in the first rows).
+- Overlaps with cepii_gravity/ (fetched by another agent for the WTO work; its trade flows stop
+  about 2020-2021). This source runs to 2024.

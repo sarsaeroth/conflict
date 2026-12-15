@@ -1,0 +1,14 @@
+SOURCE - CSIS Reconnecting Asia: Huawei "Safe City" and cloud/e-government deals (aggregate figures only)
+Retrieved 2026-12-14.
+
+Status: the underlying deal lists are CLOSED for this project. The site footer reads "Copyright (c) 2026 Center for
+Strategic and International Studies. All rights reserved." and no reuse licence is given. The 2021 page links a
+"Download the Data" Google Sheet (https://docs.google.com/spreadsheets/d/1N8MCQcKkGe7ezQT3L6kNmYI4U9G3iFr4MePDSF40co4/);
+it was NOT downloaded. The 2019 brief offers no data file.
+
+File: huawei_csis_aggregates.csv - 21 rows, 8 columns (dataset, measure, group, unit, value, period, read_from, source).
+Each row is one aggregate figure printed in the text of the two openly readable reports. No country-level figures are
+printed in either report, so there is nothing by country here. Read as text, not from charts.
+
+URLs: https://reconasia.csis.org/watching-huaweis-safe-cities/ ; https://reconasia.csis.org/huawei-global-cloud-strategy/
+Doubtful: the cloud report says "Africa" 36 percent in Key Findings and "sub-Saharan Africa" 36 percent in the body.

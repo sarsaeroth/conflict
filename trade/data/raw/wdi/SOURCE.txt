@@ -1,0 +1,23 @@
+World Bank, World Development Indicators: GDP and population.
+
+Retrieved: 2026-12-14 (files stamped "Last Updated Date 2026-11-11")
+URL pattern: https://api.worldbank.org/v2/country/all/indicator/<CODE>?downloadformat=csv
+  NY.GDP.MKTP.CD     GDP (current US$)
+  NY.GDP.MKTP.KD     GDP (constant 2015 US$)
+  NY.GDP.MKTP.PP.KD  GDP, PPP (constant international $)
+  SP.POP.TOTL        Population, total
+Each <CODE>.zip is unpacked into <CODE>/ (data file API_*.csv plus country and indicator metadata).
+No account needed.
+
+Licence: CC BY 4.0. https://datacatalog.worldbank.org/public-licenses : the World Bank "licenses
+datasets under the Creative Commons Attribution 4.0 International license (CC-BY 4.0)".
+
+Each API_*.csv, opened 2026-12-14: 4 preamble lines, then a header; a row is a country or
+aggregate (266 rows, of which about 50 are regional or income aggregates: use
+Metadata_Country_*.csv, where aggregates have an empty Region); columns Country Name, Country
+Code (ISO-3), Indicator Name, Indicator Code, then one column per year 1960-2025 (71 columns).
+Non-empty in 2025: GDP current 234, GDP constant 234, GDP PPP 233 (series starts 1990),
+population 265.
+
+Doubtful: nothing before 1960; for earlier years the repo has Maddison under economy/, and
+cepii_gravity has GDP from 1949.

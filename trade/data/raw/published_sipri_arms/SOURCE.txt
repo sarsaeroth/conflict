@@ -1,0 +1,26 @@
+Figures transcribed from a SIPRI publication, because the SIPRI Arms Transfers Database itself is CLOSED for redistribution.
+Date: 2026-12-14
+
+Why closed: SIPRI terms (https://www.sipri.org/about/terms-and-conditions): "Any reproduction ... of the data requires
+authorization, except where this is covered by SIPRI's fair-use policy"; fair use = non-commercial research use AND
+"the reproduction of less than 10 per cent of a published data set", with reference to the source. The database
+(https://armstransfers.sipri.org/) is free to query without an account but was NOT downloaded. The World Bank's WDI copies
+(MS.MIL.XPRT.KD, MS.MIL.MPRT.KD) carry "SIPRI terms and conditions" as licence, so they are closed too.
+
+File: sipri_fs2603_top_suppliers_recipients_2021_25.csv (65 rows x 15 columns)
+Source: George, M., Djokic, K., Hussain, Z., Wezeman, P. D. and Wezeman, S. T., "Trends in International Arms Transfers, 2025", SIPRI Fact Sheet, March 2026,
+  https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf
+  (authors as printed on the title page; landing page:
+  https://www.sipri.org/publications/2026/sipri-fact-sheets/trends-international-arms-transfers-2025)
+  Table 1 (p. 2): the 25 largest suppliers, share of global exports 2021-25 and 2016-20, % change in volume, and the three main
+  recipients with their share of the supplier's exports. Table 2 (p. 6): the 40 largest recipients, same layout, with the
+  three main suppliers. This is two printed summary tables (far under 10% of the database), used under the fair-use policy
+  for non-commercial research, with the source cited per row.
+A row: one supplier (table 1) or one recipient (table 2). Columns: table, role, rank, country, share_global_2021_25_pct,
+  share_global_2016_20_pct, pct_change_volume, partner1..3, partner1..3_share_pct, read_from, source.
+How read: numbers taken from the PDF text layer (pdftotext -layout) and parsed by script, then spot-checked by eye against
+  the text for about 15 rows. No value read off a chart. "<0.05" kept as printed. "Houthi rebels" had a footnote mark removed.
+Units: per cent of SIPRI trend-indicator-value volume over five years. Country names as printed (USA, UK, UAE, DRC, Türkiye).
+
+Doubtful: page numbers are from the text layout (pages 2 and 6). Only top-3 partners, one period:
+  a description of who arms whom in 2021-25, not a panel. Africa: only Egypt, Morocco, Algeria among recipients.

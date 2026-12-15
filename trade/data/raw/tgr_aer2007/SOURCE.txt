@@ -1,0 +1,47 @@
+Tomz, Goldstein and Rivers (2007), "Do We Really Know That the WTO Increases Trade? Comment",
+American Economic Review 97(5): 2005-2018 (the readme uses the working title "Membership Has Its
+Privileges: The Impact of the GATT on International Trade"). Authors' replication archive, which
+also carries Rose's (2004) dataset.
+
+Retrieved: 2026-12-14
+Linked from: https://tomz.people.stanford.edu/publications
+  "Replication files": https://drive.google.com/uc?export=download&id=1Iwgv7dEe_zeLA1PXw4wkQ7ud9CeG3arG
+        (served as tgr_aer2007.zip, 5,657,414 bytes)   -> unpacked_replication/
+  "Dataset":           https://drive.google.com/uc?export=download&id=1i918LPAWmnHqOWK-1KBAIOgBd6hWsA5F
+        (served as tgr_aer2007_merged.zip, 7,377,954 bytes) -> unpacked_merged/
+No account or request needed. The same archive is at openICPSR
+(https://www.openicpsr.org/openicpsr/project/113225/version/V1/view, DOI 10.3886/E113225V1), where
+downloading needs a login; that copy was not used.
+
+Licence: NONE STATED in the archive or on the author's page. The readme says of Rose's file "The
+data were kindly provided by Rose." DOUBTFUL under the open-data rule, as for grt_io2007.
+
+Files, all opened with pandas 2026-12-14:
+  unpacked_replication/gattmbr.dta   GATT/WTO participation status by country-year.
+        8,559 rows x 4 (ctyname, imf, year, gattmbr), 208 countries/territories, 1948-2002.
+        Only participants are listed. gattmbr: col 3,234; art33 1,242; art26:5 1,225; orig 1,043;
+        wto 930; df 811; prov 74. Year ranges: orig 1948-94, art33 1949-96, art26:5 1950-96,
+        col 1948-2002, df 1949-96, prov 1953-89, wto 1995-2001.
+        THIS IS THE AUTHORS' PARTICIPATION CODING AS A STAND-ALONE TABLE.
+  unpacked_replication/gattprov.dta  dyad-years in which country 2 had accepted country 1's
+        provisional membership. 7,354 rows x 5 (imf1, imf2, ctyname1, ctyname2, year), 1953-1989.
+  unpacked_replication/gatt35.dta    dyad-years with Article XXXV / XIII invoked. 2,363 rows x 7
+        (imf1, imf2, names, year, art351, art352), 1948-2001.
+  unpacked_replication/roseaer04.dta Rose (2004) "Do We Really Know That the WTO Increases
+        Trade?" AER 94(1). 234,597 rows x 64, undirected pair-years, 1948-1999. ltrade = log
+        average real bilateral trade; ldist, lrgdp, lrgdppc, comlang, border, landl, island,
+        lareap, comcol, curcol, colony, comctry, custrict (currency union), regional (RTA),
+        gsp, onein/bothin/nonein (Rose's GATT/WTO membership), join1, join2 (accession years),
+        cty1, cty2 (IMF codes).
+  unpacked_replication/step1.do, step2.do   Stata code (not run here); table1..5.log,
+        classify.log the authors' output.
+  unpacked_merged/TGR2007.dta        Rose's data merged with the authors' participation
+        variables (the output of step1.do). 234,597 rows x 345, 1948-1999. gattmbr1, gattmbr2,
+        and derived dummies (gattff, gattfn, gattnn, ...), art35 variables, round dummies.
+  unpacked_merged/merged.log
+
+Doubtful / not checked:
+  - No licence (above). Rose's own website (faculty.haas.berkeley.edu/arose) returned 404 on
+    2026-12-14, so his terms could not be read; the AEA copy of his data is behind the same
+    openICPSR login.
+  - gattmbr.dta ends in 2002; nothing here codes participation after that.

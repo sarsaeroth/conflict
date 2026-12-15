@@ -1,0 +1,24 @@
+table,variable,rise_in_trade_pct,ci_low_pct,ci_high_pct,n
+"Table 2 col 1: five kinds of participation, pair and year effects",gattFF,40.62163874839835,31.61885433137044,50.24021736657791,381656
+"Table 2 col 1: five kinds of participation, pair and year effects",gattNN,56.38154600843648,36.80378070572525,78.76105328253757,381656
+"Table 2 col 1: five kinds of participation, pair and year effects",gattFN,46.324524698933956,36.40141653751235,56.969532075795094,381656
+"Table 2 col 1: five kinds of participation, pair and year effects",gattFO,22.19050147743826,15.307078134822639,29.484840764504973,381656
+"Table 2 col 1: five kinds of participation, pair and year effects",gattNO,18.842831085203994,10.029867883109688,28.36167826131144,381656
+"Table 2 col 2: any participation, pair and year effects",gattPP,42.52707067993606,33.658944310178725,51.983587641253656,381656
+"Table 2 col 2: any participation, pair and year effects",gattPO,22.167631632022445,15.46640196588347,29.257775114421225,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round1,136.09471757706365,102.53616380904896,175.2136439216148,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round2,78.39510917124812,58.768671845844956,100.44769919799772,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round3,92.8703915744004,71.50890737843262,116.89245482733651,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round4,60.83439222387306,45.125981754382984,78.2430782504691,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round5,39.13365708372039,26.459771376077512,53.077728378309395,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round6,26.0680730707628,14.10150803726391,39.28964937592856,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round7,23.815385203244777,10.872997163052567,38.26855957075681,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPP_round8,10.268507013611394,-1.7092344186051434,23.705859518835947,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round1,16.584633238641764,3.07144180892589,31.86947294853464,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round2,18.47067947626848,7.173373031383412,30.958851985173673,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round3,25.077246627535786,11.918682261310988,39.78289690186494,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round4,20.460804206804294,9.51782902854712,32.49719683876886,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round5,16.702398634447935,6.505632079362478,27.875395705694572,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round6,13.898552377579998,3.3685349659370534,25.50124888568146,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round7,12.547782486388105,1.148906176406883,25.231243929733438,381656
+"Table 4: participation by negotiating round, pair and year effects",gattPO_round8,2.1446690224174114,-8.096963091881715,13.527623903552977,381656

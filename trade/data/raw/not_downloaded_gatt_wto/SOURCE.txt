@@ -1,0 +1,58 @@
+Sources looked at on 2026-12-14 and NOT downloaded, with the reason. No data files here.
+
+CLOSED OR BLOCKED
+  USITC Dynamic Gravity Dataset and ITPD-E
+      https://www.usitc.gov/data/gravity/dgd.htm , https://gravity.usitc.gov/
+      Both returned HTTP 403 to an automated fetch. Not retried another way. Terms and current
+      version therefore unread (US government work, so probably public domain: unverified).
+  IMF data portal, IMTS / DOTS       https://data.imf.org/en/datasets/IMF.STA:IMTS
+      Terms: "The IMF prohibits bulk download of information by automated technology without
+      explicit permission"; bulk export behind sign-in. Redistribution is allowed, so the copy
+      republished by Our World in Data was taken instead: see ../imf_imts_owid/.
+  openICPSR project 113225 (AEA copy of the Tomz-Goldstein-Rivers archive; also the AEA copy of
+      Rose 2004)   https://www.openicpsr.org/openicpsr/project/113225/version/V1/view
+      Download needs an account. The same archive is on the author's page: ../tgr_aer2007/.
+  UN Comtrade bulk                   https://comtradeplus.un.org/
+      Bulk download needs a registered account and subscription key. Not visited.
+
+OPEN TO DOWNLOAD BUT NO LICENCE STATED (left for the owner to decide)
+  Mario Larch's Regional Trade Agreements Database (Egger and Larch 2008), version 2026-01-11,
+      1950-2025, 280 x 280 country pairs by year, dummies rta, cu, fta, psa, eia, cueia, ftaeia,
+      psaeia; a second file lists individual agreements.
+      https://www.ewf.uni-bayreuth.de/en/research/daten/01rta-data/index.html
+      files under https://www.ewf.uni-bayreuth.de/pool/dokumente/ : rta_20260111_csv.zip,
+      rta_20260111_dta.zip, rta_individual_agreements_20260111_csv.zip, readme_RTA3.pdf
+      Only term: "In case you use our data, we would kindly like to ask you to refer to the data
+      as: Mario Larch's Regional Trade Agreements Database from Egger and Larch (2008)".
+      (File URLs as resolved by a page reader; not requested.)
+  DESTA, Design of Trade Agreements, v2.3 (September 2025)
+      https://www.designoftradeagreements.org/downloads/
+      Treaty list, dyadic list, withdrawals, content coding, depth indices, as CSV/XLSX.
+      Only term: "Please cite the data as: Dür, Andreas, Leonardo Baccini and Manfred Elsig.
+      2014." No licence text on the page.
+  Correlates of War Trade v4.0, 1870-2014
+      https://correlatesofwar.org/data-sets/bilateral-trade/
+      https://correlatesofwar.org/wp-content/uploads/COW_Trade_4.0.zip
+      Citation request only, no licence. Ends 2014, so no use for the extension.
+
+OPEN AND LICENSED, NOT TAKEN
+  CEPII Gravity, CSV and Stata archives (Etalab 2.0): 206,707,748 and 224,906,562 bytes, over
+      the 200 MB limit. The R-format archive was taken: ../cepii_gravity/.
+  CEPII BACI, version 202601 (Etalab 2.0), HS 6-digit product x exporter x importer x year, to 2024
+      https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37
+      BACI_HS92_V202601.zip (1995-2024)  2,417,732,497 bytes
+      BACI_HS17_V202601.zip (2017-2024)    794,583,540 bytes
+      BACI_HS22_V202601.zip (2022-2024)    301,386,611 bytes
+      all at https://www.cepii.fr/DATA_DOWNLOAD/baci/data/ . All over 200 MB.
+  CEPII TRADHIST (historical bilateral trade and gravity, 1827-2014): page not opened; ends too
+      early for the extension.
+
+NOT FOUND
+  Rose's own website: https://faculty.haas.berkeley.edu/arose/ and /arose/RecRes.htm returned
+      404. His 2004 dataset is inside ../tgr_aer2007/ (roseaer04.dta).
+  A Harvard Dataverse or journal copy of the Goldstein-Rivers-Tomz IO archive: none found by
+      web search (Dataverse itself was not queried).
+  A currency-union series past 2004: CEPII Gravity 202211 has none. de Sousa's currency-union
+      data (http://jdesousa.univ.free.fr/data.htm) could not be opened (TLS certificate
+      mismatch); terms unread. Rose's strict currency union is in ../grt_io2007 (to 2004) and
+      ../tgr_aer2007 (to 1999).

@@ -1,0 +1,12 @@
+SOURCE - Countries that have signed MoUs in the Belt and Road Initiative (HKU Data Repository) - membership list, no dates
+Retrieved 2026-12-14 via the figshare API (https://api.figshare.com/v2/articles/20462994).
+
+Dataset: Man, Chun Yin and Palmer, David Alexander (2022), https://doi.org/10.25442/hku.20462994.v1
+ https://datahub.hku.hk/articles/dataset/Countries_that_have_signed_MoUs_in_the_Belt_and_Road_Initiative_BRI_/20462994
+Files: https://ndownloader.figshare.com/files/36624183 (BRI_Regions.xlsx), https://ndownloader.figshare.com/files/36638805 (Readme.pdf)
+Licence: "CC BY-NC 4.0" (figshare metadata; https://creativecommons.org/licenses/by-nc/4.0/). Non-commercial use only.
+
+BRI_Regions.xlsx - 149 rows, 2 columns (CN, EN: country name in Chinese and English). A row is a country that had signed
+a BRI MoU "up until March 2022" (the Readme says March 2020 in one place), collected from the official Belt and Road Portal.
+No signing dates. Useful only as a cross-check on the Nedopil list in ../bri_mou/.
+Not kept: BRI_Regions.zip (4.8 MB shapefile of Natural Earth polygons with a Y/N flag).

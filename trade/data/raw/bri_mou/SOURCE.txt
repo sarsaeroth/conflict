@@ -1,0 +1,22 @@
+SOURCE - Countries of the Belt and Road Initiative with likely MoU dates (Green Finance & Development Center, Nedopil)
+Retrieved 2026-12-14.
+
+Page: https://greenfdc.org/countries-of-the-belt-and-road-initiative-bri/
+File: https://greenfdc.org/wp-content/uploads/2025/05/25_05_BRI-countries-public.xlsx
+Terms (page text): "you can download the full Excel (.xls) file ... and use with proper citation." The map on the page is
+marked "(c) Copyright Nedopil 2025 (Creative Commons 4.0)" without saying which CC 4.0 licence; site footer
+"(c) 2021 Green Finance & Development Center, FISF Fudan University".
+Cite as (from the file's own "copyright" sheet): Nedopil, Christoph (2025): "Countries of the Belt and Road Initiative";
+Shanghai, Green Finance & Development Center, FISF Fudan University, www.greenfdc.org
+
+25_05_BRI-countries-public.xlsx - sheet "BRI countries": 152 rows, 6 columns (Country, Country Code [ISO-3], Region,
+IncomeGroup, Likely date of joining, Likely date of exit). A row is a country. 148 rows have a date (2013-12-01 to
+2025-05-14); 4 say "uncertain" (Austria, Congo Dem. Rep., Niger, Russian Federation). Two exits: Italy and Panama.
+Regions: Sub-Saharan Africa 44, Europe & Central Asia 35, East Asia & Pacific 25, Latin America & Caribbean 23,
+Middle East & North Africa 19, South Asia 6. Sheet "copyright": the citation line.
+Doubtful:
+ - Reuse is permitted "with proper citation" but no named licence covers the file; treat as stated free-reuse terms, not CC.
+ - Dates are "likely" dates; many are first-of-month placeholders (month-level precision stored as a day).
+ - Exit dates in the file (Italy 2023-06-12, Panama 2025-05-04) look like day/month swaps of the page text
+   ("Italy in December 2023", "Panama in February 2025"): Italy is probably 6 Dec 2023 stored month-first; Panama's
+   stored date matches neither reading of February. Check both against news reports before use.

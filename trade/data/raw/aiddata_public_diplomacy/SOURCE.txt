@@ -1,0 +1,25 @@
+SOURCE - AidData, China's Global Public Diplomacy Dashboard Dataset, Version 3.0 (includes Confucius Institutes)
+Retrieved 2026-12-14, no login or form.
+
+Page: https://www.aiddata.org/data/chinas-global-public-diplomacy-dashboard-dataset-version-3
+File: https://docs.aiddata.org/ad4/datasets/Chinas_Global_Public_Diplomacy_Dashboard_Dataset_v3.zip (12.1 MB; unpacked here)
+Licence: README p. 17 "DATA LICENSE AND ATTRIBUTION - ODC Attribution License (ODC-By)" ... "freely share, modify, and use
+this Database subject only to the attribution requirements".
+Cite: AidData. (2022). China's Global Public Diplomacy Dashboard Dataset, Version 3.0. Retrieved from http://china-dashboard.aiddata.org
+
+Confucius-Institutes.xlsx - 576 rows, 8 columns. A row is one Confucius Institute: region, country (column name has a
+ trailing space: "country "), city, name, status (448 Active, 128 Closed), host institution, year_opened (2004-2021),
+ year_closed ("In operation" or a year, 2014-2022). 149 countries; 56 institutes in the AF region. Country-year counts of
+ open institutes can be built from year_opened/year_closed.
+ChinesePublicDiplomacy.xlsx - 4,793 rows, 18 columns. A row is a receiving country-year, 203 countries, 1999-2021
+ (124 rows have year "Date Not Available", so the column is mixed type). Variables: confucius_institutes (3,654 non-missing),
+ confucius_classrooms, sister_cities_established, outbound/inbound_political_visits, broader_cadre_visits, ccp_visits,
+ ambassador_op_eds, journalist_visits, content_sharing_partnerships, outbound_chinese_students, inbound_students_to_china,
+ expert_deployments, joint_resource_developments, scholarships, training_programs. Coverage differs a lot by variable.
+ChineseFinancialPublicDiplomacyProjectDetails.xlsx - 10,741 rows, 71 columns. A row is a project from AidData's Global
+ Chinese Development Finance Dataset Version 2.0 (subset used for the dashboard; superseded by v3.0 in ../aiddata_gcdf_v3/
+ if that folder holds it - use that one for finance).
+Perceptions.xlsx - 6 rows, 4 columns: regional averages only.
+README_ChinaGlobalPublicDiplomacy_v3.0.pdf, AidData_Geocoding-Methodology-updated-2017-06.pdf - documentation.
+confucius_institutes looks like a running stock (Kenya: 2, 3, 3, 4, 4 ... 4 over 2011-2021), not checked against the
+README definition. Doubtful: visits and students columns cover only some regions/years (earlier versions were East Asia and South/Central Asia only).

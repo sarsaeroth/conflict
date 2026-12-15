@@ -1,0 +1,49 @@
+CEPII Gravity database, version 202211 (the latest on the CEPII page on 2026-12-14).
+Conte, Cotterlaz and Mayer (2022), "The CEPII Gravity Database", CEPII Working Paper 2022-05.
+
+Retrieved: 2026-12-14
+Page:  https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=8
+Files: https://www.cepii.fr/DATA_DOWNLOAD/gravity/data/Gravity_rds_V202211.zip   (121,731,344 bytes)
+       https://www.cepii.fr/DATA_DOWNLOAD/gravity/doc/Gravity_documentation.pdf
+No account needed.
+
+Licence: Etalab Open Licence 2.0. The page says "Licence: Etalab 2.0"; the documentation says
+"The data is distributed under the Etalab Open Licence 2.0, meaning that it can be freely used,
+modified, and shared as long as a proper reference is made to the source."
+Licence text: https://www.etalab.gouv.fr/wp-content/uploads/2018/11/open-licence.pdf
+
+WHY THE R FORMAT: the CSV archive (Gravity_csv_V202211.zip) is 206,707,748 bytes and the Stata
+one 224,906,562, both over the 200 MB limit set for this download, so the R archive was taken.
+Same data. pandas cannot read .rds; use pyreadr, or get approval for the CSV archive
+(https://www.cepii.fr/DATA_DOWNLOAD/gravity/data/Gravity_csv_V202211.zip).
+
+Files (unpacked/):
+  Gravity_V202211.rds     the data (gzip-compressed R data.frame, 132 MB)
+  Countries_V202211.csv   252 country records (country_id, iso3, iso3num, names, first_year,
+                          last_year, ...)
+  Label_*.csv             code labels for the categorical columns
+
+Gravity_V202211.rds, read 2026-12-14 with a streaming reader written for the purpose
+(.work/trade/tools/rds_peek.py; every column read in full):
+  A row is origin x destination x year. 4,699,296 rows, 87 columns, 252 country ids, years
+  1948-2021 (rows exist for 2021 but trade does not, see below).
+  Trade flows, thousands of current US dollars, origin = exporter, destination = importer:
+    tradeflow_imf_o / _d        IMF DOTS, exporter- / importer-reported   1948-2020
+    tradeflow_comtrade_o / _d   UN Comtrade                               1962-2020
+    tradeflow_baci, manuf_tradeflow_baci   CEPII BACI                     1996-2020
+    LAST YEAR OF TRADE DATA: 2020 (tradeflow_imf_d has 28,207 non-missing rows in 2020).
+  Membership (0/1, by country-year, 1948-2021): gatt_o, gatt_d, wto_o, wto_d, eu_o, eu_d.
+    gatt is formal contracting-party status only: no colonial, de facto or provisional
+    participation.
+  Agreements: fta_wto, fta_wto_raw (0/1), rta_type, rta_coverage (WTO notifications), to 2021.
+  Size: gdp_o/d and gdpcap_o/d (current US$ thousands, 1949-2021), gdp_ppp_*, pop_o/d,
+    *_pwt_* (Penn World Table, to 2017).
+  Geography and history: dist, distcap, distw_harmonic, distw_arithmetic, contig,
+    comlang_off, comlang_ethno, comcol, col45, col_dep_ever, col_dep, sibling, heg_o/d,
+    empire, comrelig, legal origin, comleg_*.
+  Other: diplo_disagreement, scaled_sci_2021, entry_cost/proc/time (2003-2019).
+  NOT in this version: a currency-union variable, GSP.
+
+Doubtful:
+  - Units and definitions above are from the documentation, not checked against another source.
+  - The documentation's overview still says "1948 to 2019"; the file itself runs to 2021.

@@ -1,0 +1,21 @@
+SOURCE - Dated decisions on Huawei/ZTE in 5G and Clean Network joins, transcribed from two Wikipedia articles
+Retrieved 2026-12-14 through the MediaWiki API (action=parse, prop=wikitext).
+
+Sources (text licence CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ ; attribution: Wikipedia contributors):
+ - "Concerns over Chinese involvement in 5G wireless networks", revision 1391265312,
+   https://en.wikipedia.org/w/index.php?oldid=1391265312
+ - "The Clean Network", revision 1386392660, https://en.wikipedia.org/w/index.php?oldid=1386392660
+The two .wikitext files are the full article source at those revisions. Share-alike applies to copies and adaptations.
+
+File: huawei_5g_decisions.csv - 61 rows, 8 columns (country, date, date_precision, actor, event_type, event, read_from,
+source); 40 countries. A row is one dated statement in the articles: a government ban or restriction, an operator
+choosing another vendor, a "no ban" statement, or a Clean Network join. TYPED BY HAND from prose; every row says which
+section it came from. Dates are as precise as the article gives (day, month, year, or none).
+Coverage: 2018-2023, mostly Europe, the Five Eyes and East Asia. Africa: none.
+Doubtful / limits:
+ - This is not a complete list of bans. Wikipedia's country sections are uneven and several known decisions are absent
+   or undated (Australia August 2018, Japan December 2018, Canada May 2022, Denmark, Baltic states, India).
+ - Clean Network "joins" on 2020-06-25 are a US State Department announcement, not national decisions; the article itself
+   says several listed countries never banned Huawei. The full official list of 53-60 "Clean Countries" was on
+   https://2017-2021.state.gov/the-clean-network/ which returned HTTP 403 to an automated request and was not retried.
+ - Wikipedia is a tertiary source: check each date against the cited primary source before using it in a test.

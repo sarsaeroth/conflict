@@ -1,0 +1,27 @@
+US foreign assistance by country, fiscal year and transaction type (ForeignAssistance.gov "country summary" file)
+Fetched: 2026-12-14
+URL: https://s3.amazonaws.com/files.explorer.devtechlab.com/us_foreign_aid_country.csv  (Last-Modified 2026-09-02)
+File: us_foreign_aid_country.csv (2.4 MB)
+
+Licence: work of the United States Government; not subject to copyright in the US (17 U.S.C. 105), i.e. public domain.
+  NOT QUOTED FROM THE SITE: https://foreignassistance.gov/data and its robots.txt answered HTTP 403 (challenge page) to
+  the script, so the site's own terms page was not read and not retried. The file itself is served openly (HTTP 200) from the
+  S3 bucket that ForeignAssistance.gov's data page links to; that URL was known from memory, not read off the page today.
+
+A row: recipient (country or regional "World"/region entry) x fiscal year x transaction type.
+Shape: 22,882 rows x 11 columns.
+Columns: Country Code (ISO-3 style), Country Name, Region ID, Region Name, Income Group Acronym, Income Group Name,
+  Transaction Type ID, Transaction Type Name, Fiscal Year, current_amount (US$), constant_amount (US$, constant).
+Transaction types: Obligations (12,012 rows, FY1946-2026, 246 recipient codes); Disbursements (5,554 rows, FY2001-2026);
+  Appropriated and Planned (2,742); President's Budget Requests (2,574).
+Coverage: 248 recipient codes, all regions (Sub-Saharan Africa 6,372 rows). Fiscal years 1946-2026.
+
+Doubtful / traps:
+- Fiscal Year is a string: one value is "1976tq" (the 1976 transition quarter).
+- FY2025 and FY2026 are partial (Kenya obligations: 978m in FY2024, 562m in FY2025, 67m in FY2026); 2025 also reflects the
+  dismantling of USAID. Treat 2025 on as incomplete.
+- Economic and military assistance are summed here. The split by agency/sector is only in the full transaction file
+  us_foreign_aid_complete.csv (same bucket, 3.75 GB: over the 200 MB cap, NOT downloaded).
+- Other files tried in the same bucket: us_foreign_aid_dac_sector.csv exists (223 KB, not downloaded: no country
+  dimension checked); greenbook and country_funding_agency names returned 403 (do not exist under those names).
+- constant_amount base year not stated in the file.

@@ -1,0 +1,54 @@
+IMF, International Trade in Goods (by partner country) (IMTS; called Direction of Trade
+Statistics, DOTS, until 2025), in the copy that Our World in Data republishes in its open data
+catalog.
+
+Retrieved: 2026-12-14
+Files:
+  meadow_trade.parquet     https://catalog.ourworldindata.org/meadow/imf/2026-10-05/trade/trade.parquet
+                           (32,751,675 bytes)
+  meadow_trade.meta.json   https://catalog.ourworldindata.org/meadow/imf/2026-10-05/trade/trade.meta.json
+  snapshot_trade.zip.dvc   https://raw.githubusercontent.com/owid/etl/master/snapshots/imf/2026-10-05/trade.zip.dvc
+                           (OWID's record of its download: IMF data accessed 2026-10-05,
+                           published by the IMF 2026-10-01)
+Original source: https://data.imf.org/en/datasets/IMF.STA:IMTS
+No account needed for the OWID catalog.
+
+WHY VIA OWID: the IMF's own portal was NOT used. Its terms say "The IMF prohibits bulk download
+of information by automated technology without explicit permission", and its bulk export sits
+behind a sign-in. The same terms allow redistribution, which is what OWID does; OWID's catalog
+entry is marked "non_redistributable": false.
+
+Licence: IMF terms, https://www.imf.org/en/About/copyright-and-terms (read 2026-12-14):
+  "Users may download, extract, copy, create derivative works, publish, distribute, and use Data
+  obtained from IMF Sites subject to these conditions: Distributed or reproduced Data must appear
+  accurately with attribution to the IMF as the source"
+  "For any potential commercial reuse of IMF Data, email copyright@imf.org to request permission."
+  "The policy of free access and free reuse of IMF Data ..."
+So: free reuse and redistribution with attribution, non-commercial without asking. Credit as
+"Source: International Monetary Fund, International Trade in Goods (by partner country),
+https://data.imf.org/en/datasets/IMF.STA:IMTS", and say it came through Our World in Data.
+OWID's own processing is CC BY 4.0.
+
+meadow_trade.parquet, opened 2026-12-14 (pandas + pyarrow; pyarrow is not in the project venv,
+it was installed into .work/trade/pylib for the check):
+  A row is reporter x partner x year x indicator. 5,114,753 rows; columns country (reporter,
+  ISO-3-like code, 237 values), counterpart_country (245 values), year, indicator, value.
+  Years 1948-2025. Values in US dollars (not thousands).
+  indicator:                                                    rows     years
+    Exports of goods, Free on board (FOB), US dollar         1,533,637  1948-2025
+    Imports of goods, Cost insurance freight (CIF), US dollar 1,657,397  1948-2025
+    Imports of goods, Free on board (FOB), US dollar           104,546  1948-2025
+    Trade balance goods, US dollar                           1,819,173  1948-2025
+  Import (CIF) rows per year, 2019-2025: 37,466; 37,122; 37,893; 37,898; 37,702; 37,822; 37,235.
+  LAST YEAR OF TRADE DATA: 2025.
+
+Doubtful:
+  - The partner list includes aggregates and special codes as well as countries; not separated
+    here.
+  - "Meadow" is OWID's lightly cleaned stage (format and names only, by their convention); that
+    it equals the IMF file value for value was not checked.
+  - The IMF fills gaps for late reporters from partner data; the file does not flag which
+    values are estimates.
+  - Whether taking the IMF's data from a redistributor fits the owner's rule is a judgement
+    call: the IMF's terms permit the redistribution, but the IMF's own site bars automated
+    bulk download.

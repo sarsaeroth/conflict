@@ -1,0 +1,20 @@
+SOURCE - Stance of 70 states on Huawei in 5G, as of 15 October 2021 (Christie, Jakobsen and Jakobsen)
+Retrieved 2026-12-14.
+
+Citation: Christie, O.S., Jakobsen, J. and Jakobsen, T.G., "The US Way or Huawei? An Analysis of the Positioning of
+Secondary States in the US-China Rivalry", Journal of Chinese Political Science 29(1):77-108 (March 2024; online
+22 May 2023). https://doi.org/10.1007/s11366-023-09858-y  (page fetched: https://link.springer.com/article/10.1007/s11366-023-09858-y ,
+tables at .../tables/1 and .../tables/2)
+Licence: open access, "licensed under a Creative Commons Attribution 4.0 International License" (article's Rights and
+permissions section; http://creativecommons.org/licenses/by/4.0/).
+
+File: huawei_stance_2021.csv - 70 rows, 8 columns. A row is one state. `stance` is the article's 1-4 scale
+(1 full use, 2 open approach/future use, 3 considerable restrictions or operators rejecting, 4 full ban; wording of
+Table 1 in `stance_label`), `table2_stance` the same value read independently from Table 2 (the two agree for all 70),
+`justification` the appendix text for the state with reference numbers removed.
+How read: machine-parsed from the article HTML (appendix and Table 2), not typed by hand. Counts match Table 2: 18/23/23/6.
+Coverage: 70 states chosen by economic size, excluding the US and China; one snapshot, no decision dates as a variable
+(some dates appear inside the justification text). Africa: Algeria, Angola, Egypt, Ethiopia, Ghana, Kenya, Morocco,
+Nigeria, South Africa only.
+Doubtful: the authors say the coding is a judgement from three or four sources per state and that positions were moving
+(Turkey and Canada changed in 2022). No replication dataset was found on Harvard Dataverse.

@@ -1,0 +1,25 @@
+US Bureau of Economic Analysis: US direct investment abroad, position on a historical-cost basis, by country
+Fetched: 2026-12-14. Index page: https://www.bea.gov/international/di1usdbal
+Files and URLs
+- usdia-detailedcountry-2009-2019.xlsx  https://apps.bea.gov/international/xls/usdia-current/usdia-detailedcountry-2009-2019.xlsx
+- usdia-detailedcountry-2020-2025.xlsx  https://apps.bea.gov/international/xls/usdia-current/usdia-detailedcountry-2020-2025.xlsx
+    Sheets: Position, Financial transactions, Income, Notes. Position sheet: one row per country/region (about 230 labels,
+    incl. regional totals and most African countries, e.g. Kenya, Ghana, Angola), one column per year. US$ millions.
+    Shapes: 248 x 12 (2009-2019) and 249 x 7 (2020-2025).
+- usdia-position-2010-2019.xlsx, usdia-position-2020-2025.xlsx  (same folder on apps.bea.gov)
+    One sheet per year; rows about 72-75 major countries; columns = industry of affiliate (All industries, Mining,
+    Manufacturing and its parts, ...). 96-98 rows x 19 columns per sheet.
+- Position_Abroad_1982-1989.xls, Position_Abroad_1990-1999.xls, Position_Abroad_2000-2009.xls
+    https://apps.bea.gov/international/xls/Position%20Abroad%201982-1989.xls (and 1990-1999, 2000-2009); saved with spaces
+    replaced by underscores. Old binary .xls: NOT OPENED (no xlrd in the project venv). A strings scan shows the title
+    "U.S. Direct Investment Position Abroad on a Historical-Cost Basis" and country names (China, Egypt, Nigeria), so they
+    appear to be the same country-by-industry layout; shape unconfirmed.
+
+Licence: US Government work, public domain (17 U.S.C. 105). No terms sentence was found on the pages fetched; not quoted.
+
+Doubtful / traps:
+- "(D)" = suppressed to avoid disclosing individual companies; "(*)" = less than $500,000. Common for small African hosts.
+- Positions can be negative. Historical cost, not market value.
+- Country detail for 2000-2008 exists only in the .xls files (major countries); detailed-country tables start in 2009.
+- BEA discontinued some annual detail tables on 2025-07-22; these files were still served on the fetch date.
+- Only the US side. Partner-level FDI for other investors is IMF CDIS / OECD (not fetched; see the hand-back notes).

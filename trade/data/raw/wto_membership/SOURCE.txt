@@ -1,0 +1,54 @@
+WTO website: members and their dates, GATT contracting parties and their dates, accession
+timelines (application and working-party dates).
+
+Retrieved: 2026-12-14 (pages saved as served; nothing edited)
+  org6_e.htm            https://www.wto.org/english/thewto_e/whatis_e/tif_e/org6_e.htm
+                        "Members and Observers". The table is built in the browser from
+                        news_vars_e.js, so the HTML itself holds no dates.
+  news_vars_e.js        https://www.wto.org/library/news/news_vars_e.js
+                        The site's data script (read as text, not run). Its `country` array has
+                        227 records: code (ISO-3-like), name, iso2a, status (MBR 166, ACC 22,
+                        TER 24, OTH 13, OBS 1), joindate (WTO membership date, all 166 members,
+                        1995-01-01 to 2024-08-30), gatt_mbr and gatt_date (126 records).
+  gattmem_e.htm         https://www.wto.org/english/thewto_e/gattmem_e.htm
+                        "The 128 countries that had signed GATT by 1994", with the date each
+                        became a contracting party (1948-1994).
+  completeacc_e.htm     https://www.wto.org/english/thewto_e/acc_e/completeacc_e.htm
+                        Completed accessions under Article XII: member, membership date,
+                        document symbols.
+  status_e.htm          https://www.wto.org/english/thewto_e/acc_e/status_e.htm
+                        Ongoing accessions summary table: date of application, working party
+                        established, memorandum, first meeting, offers (month/year).
+  accession_pages/a1_*_e.htm   https://www.wto.org/english/thewto_e/acc_e/<file name>
+                        60 pages, one per acceding or acceded government linked from the two
+                        pages above. Completed ones have a timeline ("Application received
+                        dd/mm/yyyy", "Accession Working Party established dd/mm/yyyy", GATT-era
+                        application dates where the request predates 1995); ongoing ones give at
+                        least "Working Party was established on <date>".
+  copyrights_permissions_e.htm  https://www.wto.org/english/info_e/copyrights_permissions_e.htm
+
+Terms (copyrights_permissions_e.htm): "This site and its contents are the copyright of the World
+Trade Organization. The WTO encourages the broadest possible dissemination of its information,
+particularly for educational purposes. Unrestricted official WTO documents and legal texts are
+free for public use. Other material such as official publications can be reproduced for
+non-commercial purposes provided attribution is given to the WTO and the WTO is informed.
+Commercial use of materials from the website requires written permission from the WTO."
+robots.txt allows these paths. About 75 requests were made, two seconds apart.
+
+Checked 2026-12-14 by parsing (.work/trade/tools/wto_parse.py; trial extracts in
+.work/trade/wto_extracted/, not source files):
+  - 166 members, every one with a join date.
+  - gattmem_e.htm: 128 dated entries.
+  - All 60 accession pages yield a working-party date; 38 yield an application date.
+
+Doubtful:
+  - Terms are "non-commercial with attribution, and the WTO is informed": not a standard open
+    licence. The facts (dates) are not copyrightable in most places, but the pages are.
+  - The 22 ongoing-accession pages are short; their application dates are in status_e.htm
+    (month and year only), not on the country pages.
+  - Members that joined in 1995-96 as GATT contracting parties have no accession page: they did
+    not go through Article XII.
+  - Nothing here covers GATT de facto, colonial or provisional participation; for that see
+    ../tgr_aer2007/unpacked_replication/gattmbr.dta (to 2002).
+  - The count of completed-accession pages was not reconciled against the WTO's figure of 37
+    Article XII members.

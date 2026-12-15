@@ -1,0 +1,24 @@
+Boston University Global Development Policy Center: Chinese Loans to Africa (CLA) Database
+CLOSED. Figures printed in the Center's own open policy brief transcribed instead. 2026-12-14.
+
+Why closed: the database page (https://www.bu.edu/gdp/chinese-loans-to-africa-database/) says
+"To download the data, please click here" and the link is a Microsoft Forms response page
+(forms.cloud.microsoft/...): a form must be filled in. Not downloaded. No licence is printed.
+The same Center's "China's Overseas Development Finance" database
+(https://www.bu.edu/gdp/chinas-overseas-development-finance/) is an interactive page; its
+download route was not established (see the main report) and nothing was taken from it.
+
+Transcribed from: Yue, M., Morro, D., Capirone, N. and Qi, Y. (2026). Selective Engagement and
+Strategic Retooling: Chinese Loans to Africa Database, 2000-2024. GCI Policy Brief 028, 01/2026.
+https://www.bu.edu/gdp/files/2026/01/GCI-PB-28-CLA-2026-EN.pdf (openly readable PDF, 18 pages;
+announcement page https://www.bu.edu/gdp/2025/11/13/selective-engagement-and-strategic-retooling-chinese-loans-to-africa-database-2000-2024/).
+
+File: bu_cla_printed_figures.csv, 20 rows x 7 columns
+(unit, period, measure, value, precision, read_from, source).
+A row is one number printed in the brief's text or its Table 1. Nothing was read off a chart.
+The yearly series (Figure 1) and the country totals (Figure 4) exist only as charts in the
+brief and were NOT transcribed; only the handful of values the text states are here.
+"precision" says whether the brief printed an exact figure or an "around"/bound.
+Commitments, not disbursements. Text read with pdftotext and checked against the layout by eye.
+
+For an open project-level alternative covering Africa 2000-2021 use ../aiddata_gcdf_v3/.

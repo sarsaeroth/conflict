@@ -1,0 +1,24 @@
+Replication data for: Struever, G. "What Friends Are Made Of: Bilateral Linkages and Domestic
+Drivers of Foreign Policy Alignment with China." Foreign Policy Analysis 12(2), 2016.
+Harvard Dataverse, doi:10.7910/DVN/2F3GAT, version 1 (released 2016-01-23). Retrieved 2026-12-14,
+no account.
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/2F3GAT
+File URLs: https://dataverse.harvard.edu/api/access/datafile/<id>?format=original
+  2777901 FPA-12-Nov-0157.R1 (original Stata dta); 2777903 .txt (readme); 2777902 .do
+Licence: CC0 1.0 (Dataverse metadata "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0).
+
+Files:
+- FPA-12-Nov-0157.R1.dta (opened with pandas): 5,938 rows x 58 columns. Row = country-year,
+  1978-2011. Key variables: ccode (COW), abbrev, year; pivv_all and issue variants (UN General
+  Assembly voting similarity with China: pivv_co, pivv_di, pivv_ec, pivv_hr, pivv_me, pivv_nu,
+  pivv_imp), pivv_china_us1; lagged explanatory variables: L1_trade_china_share_rec,
+  L1_imp_china_share_rec, L1_exp_china_share_rec, L1_ecodep_china2, L1_aid_projects1,
+  L1_armsimports_vol, L1_partnership (strategic partnership with China), L1_shared_igo3,
+  confinst (Confucius Institutes), antius.
+- .txt: the author's readme (variable definitions are in the article and its Table S-3; the
+  online appendix .doc was not downloaded).
+- .do: Stata code, kept as documentation. Not run.
+Doubtful: ends 2011; variable meanings taken from names and labels, not checked against Table S-3.
+Use: a published dependence-and-alignment panel to compare with; issue-specific voting similarity
+with China 1978-2011 is not available elsewhere in this folder.

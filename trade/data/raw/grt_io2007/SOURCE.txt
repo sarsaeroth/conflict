@@ -1,0 +1,46 @@
+Goldstein, Rivers and Tomz (2007), "Institutions in International Relations: Understanding the
+Effects of the GATT and the WTO on World Trade", International Organization 61(1): 37-67.
+Authors' replication archive.
+
+Retrieved: 2026-12-14
+Linked from: https://tomz.people.stanford.edu/publications  ("Replication files")
+File URL:    https://drive.google.com/uc?export=download&id=1KOiehKcmGDM3pVmj5pMLzxXrMoz7zvw7
+             (served as grt_io2007.zip, 5,685,265 bytes; no account or request needed)
+
+Licence: NONE STATED. The readme says only "This archive contains data, computer code, and
+output to replicate the analysis" and "The files in this archive are also available at
+http://www.stanford.edu/~tomz". No licence, no terms page, no restriction on redistribution
+either. DOUBTFUL under the open-data rule: freely downloadable, redistribution neither granted
+nor forbidden. Decide before committing the files to the repository.
+
+Files (unpacked/ is the zip's contents, untouched):
+  GRT_IO_2007.dta   the dataset (Stata), 45 MB
+  GRT_IO_2007.do    Stata code for every table (not run here)
+  GRT_IO_2007.log   the authors' output for every table: the numbers to replicate
+  readme.pdf/.doc   variable descriptions
+  rc_spline.ado/.hlp  third-party Stata program (Dupont and Plummer) the do-file calls
+
+GRT_IO_2007.dta, opened with pandas 2026-12-14:
+  A row is a directed dyad-year (importer = country 1, exporter = country 2) with positive
+  recorded imports. 381,656 rows, 25 columns, 163 countries, 17,359 directed dyads.
+  Years 1946-2004 (2004 is thin: 2,023 rows against 11,018 in 2003).
+  imports   natural log of imports by country 1 from country 2, constant 1967 US dollars
+            (no zeros or missing: minimum 11.51)
+  gdp       log of the product of the two GDPs, constant 1967 US dollars
+  gatt_1, gatt_2   participation status, string, the authors' own coding:
+            orig, art33, art26:5, wto (formal members); col, df, prov (nonmember participants:
+            colonial, de facto, provisional); out (non-participant).
+            Row counts by gatt_1: out 98,963; art33 83,286; wto 76,945; orig 55,833;
+            art26:5 41,612; df 12,315; col 8,583; prov 4,119.
+  gatt35_1, gatt35_2   Article XXXV / WTO Article XIII non-application invoked
+  colorbit, currencyunion (Rose's strict definition), gsp, ptarecip, ptanonrecip
+  distance (log km), share_border, landlocked, island, land_area, share_language
+  industrial_both, industrial_none
+  Identifiers: name_1, name_2, tomz_1, tomz_2 (the authors' 3-digit codes, which look like IMF
+  codes but were not checked against them), directed_dyad_id, year.
+
+Doubtful / not checked:
+  - No licence (above).
+  - Levels are not recoverable for GDP of each country separately (only the log product).
+  - Whether Harvard Dataverse or the journal holds a second copy was not established; a web
+    search found none.

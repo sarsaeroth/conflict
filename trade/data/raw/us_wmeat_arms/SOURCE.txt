@@ -1,0 +1,30 @@
+US Department of State, World Military Expenditures and Arms Transfers (WMEAT): arms transfer deliveries
+Fetched: 2026-12-14. Used as the open substitute for SIPRI's supplier-recipient data, which may not be redistributed.
+Index: https://www.state.gov/world-military-expenditures-and-arms-transfers/
+Files
+- WMEAT-2021-Tables-II-IV-Arms-Transfer-Deliveries-2009-2019.xlsx  https://www.state.gov/wp-content/uploads/2022/01/...
+- WMEAT-2019-Tables-II-IV-Arms-Transfer-Deliveries-2007-2017.xlsx  https://2017-2021.state.gov/wp-content/uploads/2019/12/...
+- WMEAT-2018-Tables-II-IV-Arms-Transfer-Deliveries-2006-2016.xlsx  https://2017-2021.state.gov/wp-content/uploads/2019/05/...
+- WMEAT-2017-Tables-II-IV-Arms-Transfer-Deliveries-2005-2015.xlsx  https://2017-2021.state.gov/wp-content/uploads/2019/05/...
+- WMEAT-2021-Sources-Data-and-Methods_508.pdf  https://www.state.gov/wp-content/uploads/2022/01/...
+  (file name completes each URL)
+
+Key sheets (same layout in all four editions)
+- "Table III": value of arms deliveries, cumulative over three years, recipient (rows: world, groups, about 170 countries;
+  285 rows x 15 columns) by supplier (columns: United States, European Union, France, Germany, Italy, United Kingdom,
+  Other EU, Russia, Other non-EU Europe, China, Other East Asia, Middle East, Others, Total). US$ billions, current,
+  rounded to 0.1; "*" = small positive value. Windows: 2013-2015 (WMEAT 2017), 2014-2016 (2018), 2015-2017 (2019),
+  2017-2019 (2021). Check: Egypt 2017-2019 = US 3.1, Russia 6.0, China 0.1, total 13.5.
+- "Table II.d"/"II.e": per country and year, arms exports and imports and total trade (constant / current US$ bn),
+  11 years per edition; together 2005-2019. No partner breakdown.
+- "Table IV.a-c": supplier by recipient GROUP (region, income, political group), yearly.
+
+Licence: US Government work, public domain (17 U.S.C. 105). No copyright or terms sentence in the files; not quoted.
+
+Doubtful / traps:
+- Only four overlapping three-year windows of supplier-recipient data, 2013-2019; nothing after 2019 (WMEAT 2021 is the
+  last edition; the legal reporting requirement was repealed). Earlier editions (WMEAT 2016 and before, at
+  https://2009-2017.state.gov/t/avc/rls/rpt/wmeat/index.htm) were not fetched and may add earlier windows.
+- Values are US-government estimates of deliveries in dollars (goods and services), not SIPRI trend-indicator values: US
+  figures are much larger relative to others than in SIPRI. Rounded to $100m, so small African recipients are mostly 0 or *.
+- Overlapping windows are not independent observations.

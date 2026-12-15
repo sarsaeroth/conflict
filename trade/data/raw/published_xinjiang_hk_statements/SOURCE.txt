@@ -1,0 +1,33 @@
+SOURCE - Signatories of competing UN joint statements on Xinjiang and Hong Kong, 2019-2024
+Retrieved 2026-12-14.
+
+1) govuk_critical_statements_2019_2024.csv - 293 rows, 10 columns. A row is a country on one statement CRITICAL of China.
+   Eight statements, each with the country list printed in the UK government's published text:
+   2019-10-29 UNGA Third Committee (23), 2020-06-30 HRC44 Hong Kong and Xinjiang (27 stated, 28 listed "as of 15 July"),
+   2020-10-06 Third Committee (39), 2021-06-22 HRC47 (44), 2021-10-21 Third Committee (43), 2022-10-31 Third Committee (50),
+   2023-10-18 Third Committee (51; the page notes Fiji announced its withdrawal on 30 October), 2024-10-22 Third Committee (15).
+   Source pages: https://www.gov.uk/government/speeches/... and /news/... (exact URL in each row), fetched through the
+   gov.uk content API (https://www.gov.uk/api/content/government/...); the eight JSON responses are in govuk_api_json/.
+   Licence: Open Government Licence v3.0, the standard gov.uk footer terms ("All content is available under the Open
+   Government Licence v3.0, except where otherwise stated"; quoted from memory of the footer, the API responses do not
+   carry it; https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/).
+   How read: machine-parsed from the statement text; names normalised (noted in read_from). listed_count equals
+   stated_count except HRC44.
+2) wikipedia_xinjiang_positions_2019_2021.csv - 768 rows (192 countries x 4 statements), 5 columns: position is
+   support / condemn / none / china for July 2019 (HRC41 letters), October 2019, October 2020 (Third Committee) and
+   March 2021 (HRC46). This is the only open source found for the PRO-CHINA side.
+   Source: Wikipedia, "International reactions to the persecution of Uyghurs in China", revision 1389936378,
+   https://en.wikipedia.org/w/index.php?oldid=1389936378 , table "Public statements of support and condemnation of Chinese
+   policies in Xinjiang, based on joint letters at the UN". Text licence CC BY-SA 4.0. Full wikitext kept alongside.
+   Counts parsed: 2019-07 support 49 + China / condemn 22; 2019-10 support 53 + China / condemn 23; 2020-10 support 44 +
+   China / condemn 39; 2021-03 support 62 / condemn 36.
+Doubtful / limits:
+ - Wikipedia's "March 2021" column is weak: the article text says Cuba's HRC46 statement had 64 signatories (table shows
+   62 + China), and the 36 "condemn" entries do not correspond to a single statement I could identify. Use the gov.uk file
+   for the critical side.
+ - Pro-China lists NOT found in open form: Hong Kong statement of 30 June 2020 (53 countries, read by Cuba; the list was
+   published by Axios, which returned HTTP 403), October 2021 (62, Cuba), October 2022 (66, Cuba), 2023 (72). Press
+   reports say the sponsors were not published for 2021.
+ - The 6 October 2022 Human Rights Council vote on holding a Xinjiang debate (a recorded vote, so both sides are known)
+   was not collected here.
+ - Statements are signed by governments of the day; membership of a statement is not a vote.

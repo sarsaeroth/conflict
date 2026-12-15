@@ -16,7 +16,14 @@ Outcomes (step 02 panel, 2005-2024): China's share of the country's trade and of
 imports, the US share of trade, Chinese loans and grants as a share of GDP (capped at the
 99th percentile, see step 03), and the UN voting lean toward China.
 
-Writes artifacts/bri_event_study.csv and bri_event_tests.csv.
+Because countries joined in different years, the pooled comparison above can mislead when
+the effect differs by joining year. A second version ("stacked") handles each joining year
+separately: joiners of that year are compared, over the window five years either side,
+only with countries that had not joined by the end of the window, with country and year
+effects of their own for each joining year; the after-minus-before difference is then
+pooled across joining years, and reported for each year with at least ten joiners.
+
+Writes artifacts/bri_event_study.csv, bri_event_tests.csv and bri_stacked_tests.csv.
 """
 from __future__ import annotations
 
@@ -72,6 +79,31 @@ def event_fit(d: pd.DataFrame, y: str, sample: str) -> tuple[pd.DataFrame, dict]
     return curve, test
 
 
+def stacked(d: pd.DataFrame, y: str, cohorts: list[int], label: str) -> dict:
+    parts = []
+    for c in cohorts:
+        w = d[d["year"].between(c - K, c + K) & d[y].notna()]
+        treated = w["join_year"] == c
+        clean = w["join_year"].isna() | (w["join_year"] > c + K)
+        w = w[treated | clean].copy()
+        w["treated"], w["post"] = (w["join_year"] == c).astype(float), (w["year"] >= c).astype(float)
+        w["unit"], w["time"] = w["iso3"] + f"_{c}", w["year"].astype(str) + f"_{c}"
+        parts.append(w)
+    s = pd.concat(parts, ignore_index=True)
+    s["did"] = s["treated"] * s["post"]
+    yv, x = s[y].to_numpy(float), s["did"].to_numpy(float)
+    for _ in range(200):                                    # sweep out unit and time effects by alternating demeaning
+        for g in ("unit", "time"):
+            k = pd.factorize(s[g])[0]
+            n = np.bincount(k)
+            yv = yv - (np.bincount(k, yv) / n)[k]
+            x = x - (np.bincount(k, x) / n)[k]
+    m = sm.OLS(yv, x).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(s["iso3"])[0]})
+    lo, hi = m.conf_int()[0]
+    return {"outcome": y, "label": OUTCOMES[y], "joining_years": label, "change_after_joining": m.params[0], "ci_low": lo, "ci_high": hi, "p": m.pvalues[0],
+            "joiners": int(s.loc[s["treated"] == 1, "iso3"].nunique()), "comparison_countries": int(s.loc[s["treated"] == 0, "iso3"].nunique())}
+
+
 def main() -> None:
     d = load()
     curves, tests = [], []
@@ -83,6 +115,14 @@ def main() -> None:
     t = pd.DataFrame(tests)
     t.to_csv(ART / "bri_event_tests.csv", index=False)
     print(t.drop(columns=["outcome"]).round(4).to_string(index=False))
+    sizes = d.drop_duplicates("iso3")["join_year"].value_counts()
+    all_c = sorted(int(c) for c in sizes.index if c + 1 <= 2024)
+    big = [c for c in all_c if sizes[c] >= 10]
+    st = [stacked(d, y, all_c, "all") for y in OUTCOMES] + [stacked(d, y, [c], str(c)) for c in big for y in OUTCOMES]
+    st = pd.DataFrame(st)
+    st.to_csv(ART / "bri_stacked_tests.csv", index=False)
+    print("\nStacked version (each joining year against countries not yet joined):")
+    print(st.drop(columns=["outcome"]).round(4).to_string(index=False))
     print("\nJoining years:", d.drop_duplicates("iso3")["join_year"].value_counts().sort_index().astype(int).to_dict())
     print("""
 Caveats

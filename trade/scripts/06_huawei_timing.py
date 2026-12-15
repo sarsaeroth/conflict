@@ -66,7 +66,7 @@ def cox(m: pd.DataFrame, label: str, pred: list[str] = PRED) -> list[dict]:
     Z = (m[pred] - m[pred].mean()) / m[pred].std()
     if "us_pact_core" in pred:
         Z["us_pact_core"] = m["us_pact_core"]
-    r = sm.PHReg(m["months"], Z, status=m["restricted"], ties="efron").fit()
+    r = sm.PHReg(m["months"], Z, status=m["restricted"], ties="efron").fit(method="bfgs", maxiter=1000, disp=0)   # the default Newton step fails on this sample
     ci = r.conf_int()
     return [{"model": label, "predictor": x, "hazard_ratio": np.exp(r.params[j]), "ci_low": np.exp(ci[j][0]), "ci_high": np.exp(ci[j][1]), "p": r.pvalues[j],
              "states": len(m), "restricted": int(m["restricted"].sum())} for j, x in enumerate(pred)]

@@ -343,3 +343,276 @@ COMPLETENESS
   attacks. Thin: Iran's announced arrests and executions of alleged Israeli cells (Oct 2023 - Feb 2026), anything
   inside Iran between the June 2025 ceasefire and 28 Feb 2026, Turkish cases of 2024-2025, Syria strikes with
   named mid-level Iranian dead (e.g. March 2024 Baniyas), Iraq, Malaysia.
+
+
+=====================================================================================
+SECOND PASS 2026-12-19
+======================
+Sender Israel. Web search worked this time: 71 searches used (cap 80), no helper agents. The first pass is in git;
+this pass rewrote israel.csv in place with the same header. 85 rows before, 95 after: 10 added, 0 removed, 66 of the
+85 old rows changed in at least one field. Rows are sorted by incident date; new rows are ISR-086 to ISR-095, so ids
+are no longer in date order. Working files: .work/sab_senders/israel_p2/ (p2_a..d.py hold every edit; changes.txt
+is the machine-made log reproduced below).
+
+OPEN-WAR PERIODS, AS CHECKED
+- 13-24 June 2025: as given, not re-checked.
+- 2026: war began 28 Feb 2026 (US and Israeli strikes on Iran). Two-week ceasefire from 8 April 2026, extended 21 April;
+  Iran fired missiles at Israel on 7 June (first since the truce); US-Iran memorandum 17 June; ceasefire resumed
+  28 June after a brief escalation; ceasefire collapsed 8 July 2026 after Iranian attacks on shipping; Wikipedia's
+  infobox still says "ongoing" in December 2026 and names no later ceasefire. Sources opened:
+  https://en.wikipedia.org/wiki/2026_Iran_war_ceasefire and https://en.wikipedia.org/wiki/2026_Iran_war (lead and
+  infobox only). One search for news coverage returned nothing later than June 2026, so the collapse on 8 July and the
+  state of things since rest on Wikipedia alone, and neither page read says whether Israel itself has fought Iran
+  directly since 8 July.
+- Rule applied: Israel-Iran acts are excluded for 28 Feb - 8 Apr 2026 and from 8 July 2026 on; the window
+  8 April - 8 July 2026 is treated as not open war. One row falls in it (ISR-095, Iran's announcement of 10 May 2026 of
+  two armed cells), flagged armed_conflict_short_of_war. Nothing else was searched for in that window, and nothing
+  between the June 2025 ceasefire and 28 Feb 2026 was found (one search, no results in range).
+
+ROWS ADDED (10)
+- ISR-086 Syria, Dimas and Damascus airport strikes, 7 Dec 2014 (army attribution; UN sanctions request 8 Dec).
+- ISR-087 Lebanon, Sidon car bomb wounding a Hamas member, 14 Jan 2018 (interior minister's office blamed Israel
+  26 Jan; one arrest). The Turkish handover of a second suspect was not confirmed.
+- ISR-088 Iran, tanker Sabiti, Red Sea, 11 Oct 2019. Weakest row: attribution_level none (no government or newspaper
+  tied this ship to Israel individually); kept because it was a named omission. Drop it if the rule is read strictly.
+- ISR-089 Syria, former MP shot at Ain al-Tineh, 16 Oct 2021 (cabinet attribution the same day).
+- ISR-090 Iran, Parchin drone attack, 25 May 2022 (media_only; Iran called it an accident).
+- ISR-091 Syria, al-Qaim convoy strike, 8 Nov 2022 (later_admitted, 14 Dec 2022). Fails the Syria rule as written (no
+  government attribution); kept on the admission. The first pass dated it 9 Nov; the reports say late on the 8th.
+- ISR-092 Syria, Mezzeh military airport, 13 Jan 2017 and ISR-093 Syria, Masyaf, 7 Sept 2017 (thin years; both have
+  an army attribution and an army warning the same day; UN letters seen in search results but not opened).
+- ISR-094 Iran, 13 arrested for a plot to kill a military official, announced 9-10 Jan 2023 (target's claim only).
+- ISR-095 Iran, two armed cells, announced 10 May 2026 (target's claim only; see war periods above).
+
+ROWS REMOVED: none.
+
+NAMED OMISSIONS NOT ADDED, AND WHY
+- Latakia port, 7 and 28 Dec 2021: Syrian state media attributed both, but the two reports opened (Al Jazeera, UPI)
+  show no Syrian response beyond that and no senior figure, so the Syria rule keeps them out. A Syrian UN letter may
+  exist; not found.
+- Other ship attacks 2019-2021: only Sabiti, Shahr-e Kord (ISR-038), Saviz (ISR-039) and the Baniyas tanker (ISR-041)
+  are rows. Iran told the IMO of three tankers attacked in the Red Sea in 2019 (search summary) and the Wall Street
+  Journal counted about a dozen; the others could not be broken into dated acts.
+- Iraq after 2019: one search. The Kalsu base blast of 19-20 April 2024 was blamed on nobody by the Iraqi government
+  (politicians pointed at Israel; the military inquiry named no one). No row. Nothing else found.
+- Sudan: one search. Nothing new with an official attribution; reported strikes near Khartoum in May 2015 have no
+  Sudanese attribution to Israel in what was found. The 2011 and 2012 rows stand.
+- 2016: nothing added. The 7 Dec 2016 Mezzeh strike (Syria blamed Israel) is mentioned in ISR-092's notes only, since no
+  response was seen. The second Iranian ministry announcement of 30 Aug 2023 (14 arrests, 43 bombs) is not a row.
+
+JUDGEMENT CALLS APPLIED
+- Pager and radio explosions (ISR-078, ISR-079) and Isfahan 19 Apr 2024 (ISR-075) stay in, flagged
+  armed_conflict_short_of_war, as instructed.
+- Rows resting only on Iran's announcement of a broken-up cell or a shot-down drone now begin their notes with
+  "Target's claim only": ISR-018, 044, 049, 052, 054, 058, 064, 065, 094, 095. Attribution level left at
+  official_definite (an Iranian state body named Israel in each); ISR-058 is mostly intelligence-gathering by the
+  account opened and may deserve dropping.
+- Flotilla rows: ISR-080 (Malta) none, ISR-081 (Tunisia) media_only, ISR-082 (Crete) none. Unchanged; confirmed that no
+  government attributed any of them to Israel.
+- target_played_down = yes went from 9 rows to 24. Added: ISR-004 (fire in a munitions store), 007 (Ukraine denied
+  involvement, closed its inquiry), 026-030 (Iraq: first blamed on an Islamic State drone, then no country named until
+  30 Sept 2019), 034 (port cyber attack 'failed'), 035 (Natanz 2020: sabotage confirmed, nobody named), 039 (Saviz:
+  'civilian ship', nobody named), 041 (Baniyas tanker), 043 (railway: 'no problems'), 053 (steel: 'unsuccessful'),
+  088 (Sabiti: 'avoiding haste'), 090 (Parchin: 'accident'). The Iraq coding is the most arguable: the armed force
+  that was hit blamed Israel at once, while the government held back.
+- Iraq rows: the Popular Mobilization Forces' deputy chairman's statement (reported 21 Aug 2019) is taken as the first
+  official attribution for the four earlier strikes although the force's chairman distanced himself from it; the
+  prime minister's own words came on 30 Sept 2019.
+- ISR-041 target_state changed from Iran to Syria (Syrian waters; Iranian media denied the ship was Iranian).
+- ISR-024 sender_acknowledged changed from denied to no (the minister deflected, he did not deny).
+- ISR-069 (al-Arouri) changed to later_admitted: Israel's internal security service took responsibility in its annual
+  report published 31 Dec 2024.
+- ISR-033 attribution level lowered to official_suspected: the early Syrian report opened did not name Israel.
+- ISR-014 (Shateri) lowered to official_suspected and week precision: sources give 12, 13 or the night before 14 Feb,
+  and Iran's embassy blamed 'armed terrorists'.
+
+DATES CORRECTED
+- ISR-013 Jamraya: 31 Jan -> 30 Jan 2013. ISR-025 Masyaf scientist: 5 Aug -> 4 Aug 2018. ISR-038 Shahr-e Kord:
+  13 Mar (week) -> 10 Mar 2021 (day). ISR-043 railway cyber attack: placeholder 15 Jul (month) -> 9 Jul 2021 (day).
+  ISR-065: 1 Sep -> 31 Aug 2023. ISR-002 first attribution: 18 Feb -> 31 Jan 2010 ("could be Mossad").
+  ISR-048 first attribution: 9 Mar -> 8 Mar 2022 (search summary; medium confidence).
+
+FIELD CHANGES (id | field | old -> new). Rewritten notes, sources and 'what' sentences are not itemised.
+ISR-001 | attributed_by | 'Iranian government' -> 'Iranian foreign ministry spokesman; chief prosecutor'
+ISR-002 | first_official_attribution_date | '2010-02-18' -> '2010-01-31'
+ISR-002 | attributed_by | 'Dubai police chief' -> 'Dubai police chief (31 Jan: could be Mossad or another party; 18 Feb: 99 percent sure it was Mossad)'
+ISR-002 | other_response | "Interpol notices for 11 suspects at Dubai's request; police chief sought arrest warrants for Israel's PM and Mossad chief" -> "Interpol red notices for 11 suspects on Dubai's evidence; police chief said an arrest warrant for Israel's PM would follow"
+ISR-003 | first_official_attribution_date | '' -> '2011-04-16'
+ISR-003 | attributed_by | 'Iranian civil defence chief (April 2011)' -> "Head of Iran's civil defence organisation, via the state news agency"
+ISR-004 | public_date | '' -> '2010-10-12'
+ISR-004 | target_played_down | 'unknown' -> 'yes'
+ISR-004 | confidence | 'medium' -> 'high'
+ISR-005 | first_official_attribution_date | '' -> '2010-11-29'
+ISR-005 | attributed_by | 'Iranian officials' -> 'President of Iran at a press conference; foreign ministry spokesman'
+ISR-006 | first_official_attribution_date | '' -> '2010-11-29'
+ISR-006 | attributed_by | 'Iranian officials' -> 'President of Iran at a press conference; foreign ministry spokesman'
+ISR-007 | target_played_down | 'unknown' -> 'yes'
+ISR-009 | first_official_attribution_date | '' -> '2011-07-24'
+ISR-011 | first_official_attribution_date | '' -> '2012-01-11'
+ISR-011 | attributed_by | 'Iranian government' -> 'Tehran province governor (same day); Iranian government'
+ISR-011 | arrest_date | '' -> '2012-01-16'
+ISR-011 | arrests_n | '14' -> ''
+ISR-012 | other_response_date | '' -> '2012-10-24'
+ISR-013 | incident_date | '2013-01-31' -> '2013-01-30'
+ISR-013 | public_date | '2013-01-31' -> '2013-01-30'
+ISR-013 | first_official_attribution_date | '' -> '2013-01-30'
+ISR-013 | attributed_by | 'Syrian government' -> 'Syrian army general command, via the state news agency'
+ISR-013 | other_response | '' -> 'Letters to the UN Secretary-General and Security Council; protest to the UN observer force on the Golan'
+ISR-013 | casualties | '' -> '7'
+ISR-013 | confidence | 'medium' -> 'high'
+ISR-014 | incident_date_precision | 'day' -> 'week'
+ISR-014 | first_official_attribution_date | '' -> '2013-02-14'
+ISR-014 | attributed_by | 'Revolutionary Guards spokesman (Iran)' -> "Revolutionary Guards spokesman (Iran): 'Zionist regime mercenaries and backers'"
+ISR-014 | attribution_level | 'official_definite' -> 'official_suspected'
+ISR-014 | confidence | 'medium' -> 'low'
+ISR-015 | attributed_by | 'Syrian government' -> 'Syrian information minister; government statement'
+ISR-017 | first_official_attribution_date | '' -> '2014-02-24'
+ISR-017 | attributed_by | "Lebanon's state news agency" -> "Lebanon's state news agency (two air attacks); the army said it was investigating"
+ISR-018 | incident_date_precision | 'day' -> 'week'
+ISR-018 | public_date | '' -> '2014-08-24'
+ISR-018 | first_official_attribution_date | '' -> '2014-08-24'
+ISR-018 | other_response | '' -> 'Guards said they reserved the right to respond'
+ISR-018 | other_response_date | '' -> '2014-08-24'
+ISR-019 | first_official_attribution_date | '' -> '2014-09-05'
+ISR-019 | attributed_by | "Lebanon's state news agency" -> 'Lebanese army'
+ISR-019 | attribution_level | 'official_suspected' -> 'official_definite'
+ISR-019 | casualties | '' -> '1'
+ISR-019 | confidence | 'medium' -> 'high'
+ISR-020 | first_official_attribution_date | '' -> '2015-01-19'
+ISR-020 | attributed_by | "Iran's Revolutionary Guards; Hezbollah" -> "Iran's Revolutionary Guards (statement of 19 Jan naming Israeli helicopters); Hezbollah"
+ISR-022 | conviction_date | '' -> '2025-12-23'
+ISR-023 | first_official_attribution_date | '' -> '2018-04-09'
+ISR-023 | attributed_by | 'Russian defence ministry; Syria' -> 'Russian defence ministry; Syrian state news agency citing a military source'
+ISR-024 | sender_acknowledged | 'denied' -> 'no'
+ISR-024 | first_official_attribution_date | '' -> '2018-04-21'
+ISR-024 | attributed_by | 'Malaysian home minister' -> 'Malaysian deputy prime minister, via the state news agency (foreign intelligence agency, no country named)'
+ISR-025 | incident_date | '2018-08-05' -> '2018-08-04'
+ISR-026 | first_official_attribution_date | '' -> '2019-08-21'
+ISR-026 | attributed_by | 'Iraqi military sources and Popular Mobilization Forces; later US officials' -> 'Popular Mobilization Forces deputy chairman (US and Israel, reported 21 Aug 2019); prime minister on 30 Sept 2019 (indications Israel was behind some attacks)'
+ISR-026 | target_played_down | 'no' -> 'yes'
+ISR-027 | first_official_attribution_date | '' -> '2019-08-21'
+ISR-027 | attributed_by | 'Iraqi military sources and Popular Mobilization Forces; later US officials' -> 'Popular Mobilization Forces deputy chairman (US and Israel, reported 21 Aug 2019); prime minister on 30 Sept 2019 (indications Israel was behind some attacks)'
+ISR-027 | target_played_down | 'no' -> 'yes'
+ISR-027 | confidence | 'medium' -> 'low'
+ISR-028 | first_official_attribution_date | '' -> '2019-08-21'
+ISR-028 | attributed_by | 'Iraqi military sources and Popular Mobilization Forces; later US officials' -> 'Popular Mobilization Forces deputy chairman (US and Israel, reported 21 Aug 2019); prime minister on 30 Sept 2019 (indications Israel was behind some attacks)'
+ISR-028 | target_played_down | 'no' -> 'yes'
+ISR-029 | first_official_attribution_date | '' -> '2019-08-21'
+ISR-029 | attributed_by | 'Iraqi military sources and Popular Mobilization Forces; later US officials' -> 'Popular Mobilization Forces deputy chairman (US and Israel, reported 21 Aug 2019); prime minister on 30 Sept 2019 (indications Israel was behind some attacks)'
+ISR-029 | target_played_down | 'no' -> 'yes'
+ISR-030 | attributed_by | 'Iraqi military sources and Popular Mobilization Forces; later US officials' -> 'Popular Mobilization Forces (blamed Israeli drones, day not given); prime minister on 30 Sept 2019 (indications Israel was behind some attacks)'
+ISR-030 | target_played_down | 'no' -> 'yes'
+ISR-030 | casualties | '6' -> '2'
+ISR-030 | other_response | '' -> 'President, prime minister and speaker jointly called the strikes a blatant act of aggression without naming a country; the foreign ministry threatened a UN complaint'
+ISR-030 | other_response_date | '' -> '2019-08-26'
+ISR-031 | attributed_by | 'Lebanese officials; prime minister' -> 'Lebanese prime minister and president'
+ISR-031 | other_response | "Prime minister called it an open attack on Lebanon's sovereignty; Hezbollah said it would shoot down Israeli drones" -> "President told the UN special coordinator it was a declaration of war; prime minister protested to the ambassadors of the Security Council's permanent members"
+ISR-031 | other_response_date | '' -> '2019-08-26'
+ISR-032 | first_official_attribution_date | '' -> '2019-08-26'
+ISR-032 | attributed_by | "Lebanon's state news agency" -> "Lebanon's state news agency; the president's 'declaration of war' statement the same day"
+ISR-033 | attributed_by | 'Syrian state media' -> "Syrian state news agency (a 'hostile target'; Israel not named in the report opened); Russian foreign ministry named Israel (search summary)"
+ISR-033 | attribution_level | 'official_definite' -> 'official_suspected'
+ISR-034 | public_date | '' -> '2020-05-10'
+ISR-034 | target_played_down | 'unknown' -> 'yes'
+ISR-034 | attributed_by | '' -> 'Washington Post, citing US and foreign officials (reported 18-19 May 2020)'
+ISR-035 | target_played_down | 'no' -> 'yes'
+ISR-035 | attributed_by | '' -> "Iran's atomic agency confirmed sabotage on 23 Aug 2020 without naming anyone"
+ISR-037 | first_official_attribution_date | '' -> '2020-11-27'
+ISR-037 | attributed_by | 'Iranian foreign minister' -> 'Iranian foreign minister and UN ambassador (serious indications of an Israeli role); president on 28 Nov'
+ISR-038 | incident_date | '2021-03-13' -> '2021-03-10'
+ISR-038 | incident_date_precision | 'week' -> 'day'
+ISR-038 | public_date | '2021-03-13' -> '2021-03-12'
+ISR-038 | attributed_by | "Iran's state shipping line called it a terrorist attack without naming a culprit in the listing read" -> "Iran's state shipping line called it terrorism and piracy and named no culprit"
+ISR-038 | target_played_down | 'unknown' -> 'no'
+ISR-038 | confidence | 'low' -> 'high'
+ISR-039 | target_played_down | 'unknown' -> 'yes'
+ISR-041 | target_state | 'Iran' -> 'Syria'
+ISR-041 | location | 'off Baniyas, Syria (Iranian tanker)' -> 'off the Baniyas refinery, Syrian coast'
+ISR-041 | public_date | '' -> '2021-04-24'
+ISR-041 | attributed_by | 'press reports (Jerusalem Post: Israel suspected)' -> 'Syrian oil ministry (drone attack, no state named); pro-Damascus television said an Israeli drone was suspected'
+ISR-041 | target_played_down | 'unknown' -> 'yes'
+ISR-041 | casualties | '' -> '3'
+ISR-041 | confidence | 'low' -> 'medium'
+ISR-042 | first_official_attribution_date | '2021-09-27' -> '2021-07-06'
+ISR-042 | attributed_by | "Iran's ambassador to the IAEA (cameras 'damaged by Israel'); government spokesman confirmed sabotage on 6 July 2021" -> 'Iranian government spokesman (6 July 2021); ambassador to the IAEA and atomic agency chief later'
+ISR-042 | confidence | 'medium' -> 'high'
+ISR-043 | incident_date | '2021-07-15' -> '2021-07-09'
+ISR-043 | incident_date_precision | 'month' -> 'day'
+ISR-043 | public_date | '' -> '2021-07-09'
+ISR-043 | target_played_down | 'unknown' -> 'yes'
+ISR-043 | confidence | 'low' -> 'medium'
+ISR-048 | first_official_attribution_date | '2022-03-09' -> '2022-03-08'
+ISR-048 | attributed_by | "IRGC and Iran's foreign ministry (Tehran Times headline of 9 March 2022: Israel will 'pay the price'); IRGC statement of 13 March" -> 'IRGC statement (8 March 2022: the Zionist regime will pay); IRGC statement of 13 March'
+ISR-052 | location | 'Zahedan, Sistan-Baluchestan' -> 'Sistan-Baluchestan province (place of arrests not stated)'
+ISR-052 | attributed_by | 'Iranian authorities (body not read; Tehran Times report)' -> 'Prosecutor general of Sistan-Baluchestan province, via the state news agency'
+ISR-052 | confidence | 'low' -> 'medium'
+ISR-053 | target_played_down | 'unknown' -> 'yes'
+ISR-055 | first_official_attribution_date | '' -> '2022-10-19'
+ISR-055 | attributed_by | 'New Straits Times and Al Jazeera citing unnamed Malaysian sources; no official Malaysian statement in the sources opened' -> "Kuala Lumpur police chief (investigating 'the Mossad element', involvement not confirmed)"
+ISR-055 | attribution_level | 'media_only' -> 'official_suspected'
+ISR-055 | arrest_date | '' -> '2022-09-29'
+ISR-055 | arrests_n | '' -> '18'
+ISR-055 | charge_or_trial_date | '' -> '2022-10-14'
+ISR-055 | confidence | 'medium' -> 'high'
+ISR-056 | casualties | '1' -> '2'
+ISR-061 | first_official_attribution_date | '2023-04-02' -> '2023-03-31'
+ISR-061 | attributed_by | "IRGC (statement on the second death naming Israel's attack)" -> "IRGC (statement of 31 March naming the 'Zionist regime'); Syrian state agency reported 'hostile missiles'"
+ISR-061 | other_response | '' -> 'IRGC said Israel would receive a response to the crime'
+ISR-061 | other_response_date | '' -> '2023-03-31'
+ISR-061 | confidence | 'medium' -> 'high'
+ISR-064 | location | 'several provinces (not read)' -> 'Tehran, Kerman, Isfahan, Kurdistan and Mazandaran provinces'
+ISR-064 | confidence | 'low' -> 'medium'
+ISR-065 | incident_date | '2023-09-01' -> '2023-08-31'
+ISR-065 | public_date | '2023-09-01' -> '2023-08-31'
+ISR-065 | first_official_attribution_date | '2023-09-01' -> '2023-08-31'
+ISR-065 | attributed_by | 'Iranian defence/intelligence officials (body not read; Tehran Times report)' -> "Defence ministry's intelligence unit, via state television; deputy defence minister"
+ISR-065 | confidence | 'low' -> 'medium'
+ISR-066 | first_official_attribution_date | '' -> '2023-12-02'
+ISR-066 | attributed_by | 'Iran (said Israeli strikes killed two Guards advisers); Syrian state news agency reported strikes from the Golan direction' -> "IRGC statement of 2 Dec; Syria's defence ministry said Israel attacked from the direction of the Golan"
+ISR-066 | confidence | 'medium' -> 'high'
+ISR-067 | attributed_by | '' -> 'Oil minister spoke of outside interference; state television reported the claim by a group Iran links to Israel'
+ISR-069 | sender_acknowledged | 'no' -> 'later_admitted'
+ISR-070 | public_date | '' -> '2024-01-02'
+ISR-070 | first_official_attribution_date | '' -> '2024-01-02'
+ISR-074 | first_official_attribution_date | '' -> '2024-04-17'
+ISR-074 | attributed_by | '' -> 'Lebanese interior minister (security agencies suspect Mossad)'
+ISR-074 | attribution_level | 'media_only' -> 'official_suspected'
+ISR-074 | confidence | 'low' -> 'medium'
+ISR-077 | first_official_attribution_date | '' -> '2024-09-09'
+ISR-077 | attributed_by | 'Syrian authorities (blamed Israel for the strikes, per Wikipedia citing Al Jazeera)' -> "Syrian health minister (9 Sept: 'Israeli strikes'); foreign ministry condemned the raids"
+ISR-077 | target_played_down | 'unknown' -> 'no'
+
+WHAT REMAINS UNVERIFIED
+- Wikipedia alone: no row now cites only Wikipedia (43 did). But ISR-027 (Camp Ashraf, 27 July 2019) still rests on
+  Wikipedia for the event itself, because no news page opened mentions it; and these single facts are still
+  Wikipedia's: day of ISR-026 and ISR-028; Mabhouh arrest, expulsion and warrant dates (ISR-002: Australia's expulsion
+  is in the column, though the UK's in March 2010 came first and its day was not opened); the 28 Aug 2011 sentence day
+  (ISR-001); Assad's 7 May 2013 remark (ISR-015); Hezbollah's 28 Jan 2015 attack (ISR-020); rockets of 20 Dec 2015
+  (ISR-021); Fakhrizadeh arrest, bill and indictment dates (ISR-037); Iraq airspace closure (ISR-028); 13 April and
+  1 Oct 2024 Iranian strike dates (ISR-073, ISR-076); pager admission of 10 Nov 2024 and the ILO complaint (ISR-078);
+  Isfahan confirmation of 5 May 2024 (ISR-075).
+- From a search summary, article not opened: UN letters on Jamraya (ISR-013), Mezzeh (ISR-092) and Masyaf (ISR-093);
+  Hezbollah's vow of 26 Feb 2014 (ISR-017); Russia naming Israel for ISR-033; the Iranian investigator on Shahr-e Kord
+  (ISR-038); the civil defence chief on the railway attack (ISR-043); the 8 March date for ISR-048; later Iranian
+  statements on the Natanz drone (ISR-018); Italy's frigate (ISR-082).
+- Still on a Tehran Times listing snippet for part of the row: ISR-042 (camera refusal), ISR-058, ISR-061 (second
+  death, 2 April). ISR-044 and ISR-049 were not re-opened.
+- Not found: any Lebanese state statement on ISR-016 or a Syrian one on ISR-020, ISR-025 and ISR-060; whether the Tunis
+  judgment of 23 Dec 2025 names Israel (ISR-022) and when Tunisia made its arrests; the day of the January 2024 Turkish
+  raids (ISR-070); the day of the Kermanshah strike (ISR-047, placeholder) and any Iranian official word on it; arrest
+  days for every Iranian cell row; the date of the Sidon arrest (ISR-087).
+- Not re-checked at all in this pass (first-pass sourcing stands): ISR-008, 040, 045, 050, 051, 057, 059, 062, 063,
+  068, 071, 072, 073, 079, 080, 081, 083, 084, 085.
+- Blocked or failed fetches, not worked around: csmonitor.com and globalsecurity.org (403), news.bbc.co.uk, npr.org
+  (timeout), one aol.com page (404). The Jerusalem Post page on Syria blaming Israel for ISR-025 served a headline only.
+- A page summariser read every source; long Times of Israel pages were read only for their first 100,000 characters,
+  which covered the article body in each case.
+
+COMPLETENESS ESTIMATE AFTER THE SECOND PASS
+- Perhaps 55-65% of what a full, unrationed search would give (first pass: about half). Better: 2010-2020 sourcing and
+  response columns, the named omissions, 2017. Still thin: 2016 (one row); Iran's announced cells before 2021 and from
+  Oct 2023 to Feb 2026 (not searched beyond one query); ship attacks; Lebanon 2010-2018; Turkish cases of 2024-2025;
+  media-only deaths in Iran in 2022; Syria strikes with a government attribution whose response was not looked up
+  (airports 2022-2023, Latakia 2021).
+- Response columns remain the weakest: 32 of 95 rows carry a response, several of them Iran's or Hezbollah's rather
+  than the target state's, and a blank still means "not in the page opened".

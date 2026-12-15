@@ -10,7 +10,7 @@ so) and most major news and government sites refused automated access. Coders' o
 estimates of completeness:
 
   file              rows   estimate        sample re-check by the lead coder
-  israel.csv          85   about half      8 of 48 helper rows, all matched
+  israel.csv          95   55-65%          second pass 19 Dec 2026 with search (see notes file)
   china.csv           62   a third-half    7 of 44 helper rows, all matched
   pakistan.csv        65   45-55%          second pass 19 Dec 2026 with search (see notes file)
   north_korea.csv     34   about half      about a third of helper rows, matched

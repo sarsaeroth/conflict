@@ -15,6 +15,7 @@ Writes artifacts/grt_replication.csv, grt_effects.csv.
 """
 from __future__ import annotations
 
+import zipfile
 from pathlib import Path
 
 import numpy as np
@@ -36,6 +37,11 @@ PUBLISHED = {"t1_c1": {"gattFF": -0.07, "gattFO": -0.21, "ptarecip": 0.33, "gdp"
 
 
 def load() -> pd.DataFrame:
+    if not (RAW / "GRT_IO_2007.dta").exists():           # the repo tracks the authors' zip; unpack the data file on first run
+        with zipfile.ZipFile(RAW.parent / "grt_io2007.zip") as z:
+            member = next(n for n in z.namelist() if n.endswith("GRT_IO_2007.dta"))
+            RAW.mkdir(exist_ok=True)
+            (RAW / "GRT_IO_2007.dta").write_bytes(z.read(member))
     d = pd.read_stata(RAW / "GRT_IO_2007.dta", convert_categoricals=False)
     f1, f2, n1, n2 = d["gatt_1"].isin(FORMAL), d["gatt_2"].isin(FORMAL), d["gatt_1"].isin(NMP), d["gatt_2"].isin(NMP)
     p1, p2 = d["gatt_1"] != "out", d["gatt_2"] != "out"

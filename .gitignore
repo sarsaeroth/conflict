@@ -38,3 +38,5 @@ sabotage/data/raw/published_aggregates/taiwan_pla_csis_charts/daily.csv
 trade/data/raw/*/*
 !trade/data/raw/*/SOURCE.txt
 !trade/data/raw/handcoded_huawei/*
+trade/data/processed/wto_panel.parquet
+!trade/data/raw/grt_io2007/grt_io2007.zip

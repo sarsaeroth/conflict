@@ -1,11 +1,10 @@
 """Markets step 04: download the price history of every contract to be tested.
 
-A download, like steps 01 and 02. For each contract in data/processed/contracts.csv that is
+A download, like step 01. For each contract in data/processed/contracts.csv that is
 resolved, traded (volume of 10,000 or more) and either in scope or a leader-exit contract,
-fetch the price of 'yes' over its life: twelve-hour buckets on Polymarket, daily candles
-(closing price) on Kalshi.
+fetch the price of 'yes' over its life: twelve-hour buckets on Polymarket.
 
-Writes data/raw/polymarket/prices.csv.gz and data/raw/kalshi/prices.csv.gz
+Writes data/raw/polymarket/prices.csv.gz
 (contract_id, timestamp in seconds, price of yes from 0 to 1) and prices_snapshot.txt.
 """
 from __future__ import annotations
@@ -23,8 +22,6 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw"
 POLY = "https://data-api.polymarket.com/v2/prices-history"
-KALSHI = "https://api.elections.kalshi.com/trade-api/v2"
-DAY = 86400
 
 
 def get(url: str, **params):
@@ -59,31 +56,15 @@ def polymarket(token: str) -> list[tuple[int, float]]:
             return out
 
 
-def kalshi(ticker: str, series: str, opened: str, closed: str) -> list[tuple[int, float]]:
-    start = int(pd.Timestamp(opened, tz="UTC").timestamp()) - DAY
-    end = int(pd.Timestamp(closed, tz="UTC").timestamp()) + 2 * DAY
-    for url in (f"{KALSHI}/historical/markets/{ticker}/candlesticks", f"{KALSHI}/series/{series}/markets/{ticker}/candlesticks"):
-        reply = get(url, period_interval=1440, start_ts=start, end_ts=end)
-        if reply and reply.get("candlesticks"):
-            out = []
-            for c in reply["candlesticks"]:
-                price = c.get("price", {})
-                close = price.get("close", price.get("close_dollars"))
-                if close is not None:
-                    out.append((c["end_period_ts"], float(close)))
-            return out
-    return []
-
-
 def main() -> None:
     d = pd.read_csv(ROOT / "data" / "processed" / "contracts.csv", dtype={"contract_id": str, "price_key": str, "event_title": str})
     d = d[d["usable"] & (d["in_scope"] | (d["kind"] == "leader exit or coup"))]
     notes = [f"downloaded {dt.date.today().isoformat()}"]
-    for exchange, folder in (("Polymarket", "polymarket"), ("Kalshi", "kalshi")):
+    for exchange, folder in (("Polymarket", "polymarket"),):
         rows, empty = [], 0
         sub = d[d["exchange"] == exchange]
         for i, r in enumerate(sub.itertuples()):
-            pts = polymarket(r.price_key) if exchange == "Polymarket" else kalshi(r.contract_id, r.event_title, r.opened, r.closed)
+            pts = polymarket(r.price_key)
             empty += not pts
             rows += [(r.contract_id, t, p) for t, p in pts]
             time.sleep(0.05)

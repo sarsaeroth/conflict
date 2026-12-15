@@ -43,10 +43,9 @@ trade/data/processed/wto_panel.parquet
 # Opinion: anyone can fetch it, but its terms do not allow republishing (markets/scripts/11)
 markets/data/raw/opinion/*
 !markets/data/raw/opinion/SOURCE.txt
-# Polymarket, Kalshi, Manifold: anyone can fetch them, but no permission to republish (terms in each SOURCE.txt).
+# Polymarket, Manifold: anyone can fetch them, but no permission to republish (terms in each SOURCE.txt).
 # Tables with one row per contract are ignored too; totals and test results are tracked.
 markets/data/raw/polymarket/*.gz
-markets/data/raw/kalshi/*.gz
 markets/data/raw/manifold/*.gz
 markets/data/processed/contracts.csv
 markets/data/processed/contracts_manifold.csv

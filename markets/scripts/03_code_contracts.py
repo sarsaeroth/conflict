@@ -1,11 +1,12 @@
 """Markets step 03: one table of finished yes/no contracts, coded by kind of event.
 
-Reads the two snapshots from steps 01 and 02 and writes one row per contract. The kind of
+Reads the snapshot from step 01 and writes one row per contract. The kind of
 event is assigned by rules on the wording of the question (below), not by hand, so it has
 errors in both directions; `audit_sample.csv` is a fixed random draw of in-scope and
 out-of-scope contracts to check the rules against. Read by eye on 2026-12-14: 59 of 60
 in-scope contracts were about fighting, and 2 of 60 out-of-scope ones should have been in
-(North Korean tests, since added to the rules).
+(North Korean tests, since added to the rules). That draw also held Kalshi contracts, dropped on
+2026-12-15 because its terms forbid storing its data; the sample drawn now is a new one, not yet read.
 
 In scope: questions about fighting between or inside states (a truce or peace deal, a strike
 or attack, an invasion or ground operation, territory changing hands, a nuclear or missile
@@ -15,7 +16,7 @@ Out of scope: everything else under the same tags (elections, what a politician 
 meetings, prices).
 
 Thin contracts are kept in the table and flagged: `traded` is true at 10,000 or more in
-volume (US dollars on Polymarket; contracts, each paying at most a dollar, on Kalshi).
+volume (US dollars).
 
 Writes data/processed/contracts.csv, artifacts/contracts_by_kind.csv, artifacts/audit_sample.csv.
 """
@@ -85,22 +86,10 @@ def polymarket() -> list[dict]:
     return rows
 
 
-def kalshi() -> list[dict]:
-    rows = []
-    for m in json.load(gzip.open(RAW / "kalshi" / "markets.json.gz", "rt")):
-        sub = m.get("yes_sub_title") or ""
-        q = m["title"] if not sub or sub.lower() in m["title"].lower() else f"{m['title']} [{sub}]"
-        rows.append({"exchange": "Kalshi", "contract_id": m["ticker"], "event_id": m.get("event_ticker"), "event_title": m["_series"],
-                     "question": " ".join(q.split()), "opened": (m.get("open_time") or "")[:10], "deadline": (m.get("expected_expiration_time") or "")[:10],
-                     "closed": (m.get("close_time") or "")[:10], "resolved_yes": {"yes": 1.0, "no": 0.0}.get(m.get("result"), np.nan),
-                     "volume": float(m.get("volume_fp") or 0), "price_key": m["ticker"]})
-    return rows
-
-
 def main() -> None:
     PROC.mkdir(parents=True, exist_ok=True)
     ART.mkdir(exist_ok=True)
-    d = pd.DataFrame(polymarket() + kalshi()).sort_values(["exchange", "contract_id"], kind="stable").reset_index(drop=True)
+    d = pd.DataFrame(polymarket()).sort_values(["exchange", "contract_id"], kind="stable").reset_index(drop=True)
     d["kind"] = d["question"].map(kind_of)
     d["in_scope"] = ~d["kind"].isin(["other", "leader exit or coup"])
     d["traded"] = d["volume"] >= MIN_VOLUME
@@ -123,9 +112,8 @@ def main() -> None:
     print(t.round(3).to_string(index=False))
     print("""
 Caveats
-- Coverage: Polymarket events under seventeen conflict-related tags and Kalshi series with a
-  conflict word in the title, as listed on the download date; contracts filed under other
-  tags or titles are missed. Nearly all are from 2025 and 2026.
+- Coverage: Polymarket events under seventeen conflict-related tags, as listed on the download
+  date; contracts filed under other tags are missed. Nearly all are from 2025 and 2026.
 - Coding: kinds come from wording rules and have not been fully checked by hand. Several
   contracts in one event (the same question with different deadlines) are not independent;
   tests must cluster on the event.

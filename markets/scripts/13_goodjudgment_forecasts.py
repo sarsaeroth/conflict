@@ -2,7 +2,7 @@
 
 The same questions were put to prediction markets (play stakes) and to polls (people giving
 probabilities, alone or in teams). This step reads both at the four times step 05 uses for
-Polymarket and Kalshi: a week after a question opened, and 30, 7 and 1 days before it closed.
+Polymarket: a week after a question opened, and 30, 7 and 1 days before it closed.
 
 Questions kept: closed, two options, not conditional on another event. `KIND` below is a hand coding
 of those about armed conflict or a leader leaving office, made on 2026-12-15 from the question

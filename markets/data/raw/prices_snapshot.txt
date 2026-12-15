@@ -1,3 +1,2 @@
 downloaded 2026-12-14
 Polymarket: 3612 contracts asked for, 19 with no price history, 228815 price points
-Kalshi: 435 contracts asked for, 0 with no price history, 6625 price points

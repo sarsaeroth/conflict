@@ -43,7 +43,7 @@ def forecasts() -> pd.DataFrame:
     c = pd.read_csv(PROC / "contracts.csv", dtype={"contract_id": str, "event_id": str})
     c = c[c["usable"] & (c["in_scope"] | (c["kind"] == "leader exit or coup"))].copy()
     p = pd.concat([pd.read_csv(RAW / f / "prices.csv.gz", dtype={"contract_id": str}).assign(exchange=x)
-                   for f, x in (("polymarket", "Polymarket"), ("kalshi", "Kalshi"))])
+                   for f, x in (("polymarket", "Polymarket"),)])
     series = {k: (g["timestamp"].to_numpy(), g["price_yes"].to_numpy()) for k, g in p.groupby(["exchange", "contract_id"], sort=True)}
     rows = []
     for r in c.itertuples():
@@ -138,7 +138,7 @@ def main() -> None:
     print("\n", b.round(3).to_string(index=False))
     print("""
 Caveats
-- Coverage: two exchanges, almost all 2025-2026, dominated by the Iran, Gaza, Ukraine and
+- Coverage: one exchange, almost all 2025-2026, dominated by the Iran, Gaza, Ukraine and
   Venezuela episodes: many contracts, few independent situations. Contracts under 10,000 in
   volume are left out.
 - Coding: kinds come from wording rules (step 03). Prices are twelve-hour or daily closes,

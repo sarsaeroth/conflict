@@ -198,8 +198,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   headline test goes there; a new step takes the next number below 99). `trade/data/raw/handcoded_huawei/` is a hand-compiled source file
   (300 decisions; `country_status.csv` is derived from it by `.work/trade_huawei/pass2/derive.py`). Other raw
   downloads are git-ignored with a tracked `SOURCE.txt` each. Fit `PHReg` with `method="bfgs"`: the default fails here.
-- `markets/` — started. `scripts/01`, `02`, `04`, `06`, `11` download from Polymarket, Kalshi,
-  Manifold and Opinion. Their terms do not allow republishing, so the data and every table with one row per
+- `markets/` — started. `scripts/01`, `04`, `06`, `11` download from Polymarket,
+  Manifold and Opinion. Kalshi was dropped on 2026-12-15 (its terms forbid storing its data): do not add it back; step `02` is unused. Their terms do not allow republishing, so the data and every table with one row per
   contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
   step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` and `14`.
   Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a

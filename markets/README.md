@@ -2,13 +2,13 @@
 
 **Status:** data collection and first analysis done; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
 
-**Scope of venues.** Polymarket and Kalshi are two examples, not the limit. The project covers any market that has put a price on a conflict event: other prediction venues (PredictIt, Betfair, Manifold, Metaculus, the defunct Intrade), and conventional markets that price war (bonds, war-risk shipping insurance, oil, currencies, defence shares).
+**Scope of venues.** Polymarket is the main source so far, not the limit. The project covers any market that has put a price on a conflict event: other prediction venues (PredictIt, Betfair, Manifold, Metaculus, the defunct Intrade), and conventional markets that price war (bonds, war-risk shipping insurance, oil, currencies, defence shares).
 
 What counts is that the price is set between private parties with money at stake, not by buying an asset from a government. Venues by type, each filed as a data task:
 
 | Type | Examples | Why it is worth having |
 |---|---|---|
-| Prediction exchanges | Polymarket, Kalshi, PredictIt, Betfair, Smarkets, Intrade (defunct) | A direct probability on a named event |
+| Prediction exchanges | Polymarket, Opinion, PredictIt, Betfair, Smarkets, Intrade (defunct) | A direct probability on a named event |
 | Play-money forecasting | Manifold, Metaculus | Reaches back before 2025; tests whether money matters |
 | Street currency rates | Iranian rial, ruble and hryvnia cash and stablecoin rates, Lebanese lira | What a belligerent's own population thinks, daily, across many wars |
 | Historical currency and note markets | Greenback gold price 1862-65, Confederate notes, belligerents' bonds and notes in neutral Zurich and Stockholm 1939-45 | The same idea a century earlier, with dated turning points already in the literature |
@@ -19,7 +19,7 @@ What counts is that the price is set between private parties with money at stake
 
 **Starting case.** Pre-war capability ratios rank the eventual winner of a war correctly 64 to 73% of the time (see `economy/`). Do markets do better? For recent wars, prediction-market contracts on ceasefires, strikes and outcomes; for older wars, sovereign bond yields at the outbreak.
 
-**Data to find or build.** Polymarket and Kalshi archives of settled contracts (public APIs, not yet tested; how many conflict contracts they hold is unknown). For older wars, the Meyer, Reinhart and Trebesch monthly bond prices, 1815-2016. Federle et al. (2026) already study how bond markets price war, so the question here is narrower: whether prices pick the winner.
+**Data to find or build.** Archives of settled prediction-market contracts (steps 01 to 14 below). For older wars, the Meyer, Reinhart and Trebesch monthly bond prices, 1815-2016. Federle et al. (2026) already study how bond markets price war, so the question here is narrower: whether prices pick the winner.
 
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),
@@ -27,14 +27,13 @@ Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited)
 
 ## State on 2026-12-15
 
-Steps 01, 02, 04 and 06 are downloads: their snapshots in `data/raw/` are the source files, and re-running them changes counts. Steps 03 and 05 read only the snapshots.
+Steps 01, 04 and 06 are downloads: their snapshots in `data/raw/` are the source files, and re-running them changes counts. Steps 03 and 05 read only the snapshots.
 
 | Step | What it does |
 |---|---|
 | `01_download_polymarket.py` | 3,975 closed events (25,797 contracts) under conflict-related tags |
-| `02_download_kalshi.py` | 1,784 finished contracts in 200 series |
 | `03_code_contracts.py` | One table of contracts, coded by kind of event from the wording |
-| `04_download_prices.py` | Price paths for the 4,047 contracts tested |
+| `04_download_prices.py` | Price paths for the 3,612 contracts tested |
 | `05_calibration.py` | Calibration, bias and skill against a base rate |
 | `06_download_manifold.py` | 8,501 resolved Manifold questions (play money, from 2022) |
 | `07_street_rial.py`, `08_download_crypto.py`, `10_iran_cross_market.py` | Tehran street rate, round-the-clock oil, gold and bitcoin, and how they moved with the prediction exchange in the 2026 Iran war |
@@ -44,10 +43,10 @@ Steps 01, 02, 04 and 06 are downloads: their snapshots in `data/raw/` are the so
 | `13_goodjudgment_forecasts.py` | Market price and poll on 303 of its questions at the times step 05 uses; conflict questions coded by hand |
 | `14_market_against_poll.py` | Market against poll on the same questions |
 
-First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, conflict contracts were priced at 0.285 on average and 27.9% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.139 against 0.196).
+First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, 2,136 conflict contracts in 849 events were priced at 0.278 on average and 28.0% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.142 against 0.196).
 
 Second result (`artifacts/gjp_market_against_poll.csv`, `fig_gjp_market_against_poll.png`): on 193 questions from 2012-2015, a week after opening, play-money markets forecast better than the plain average of a poll (Brier 0.146 against 0.164, p = 0.011). The lead disappears once the poll's average is pushed away from 50% by a factor fixed in advance (0.135, p = 0.061 in the poll's favour), and superforecasters beat the market (0.106, p < 0.001). On the 41 conflict questions the order is the same, but market against poll is not significant (p = 0.26) and the market does not beat a base rate (0.137 against 0.149, p = 0.77). Only 7 of the 41 resolved yes.
 
 ## What is not in the repository
 
-The terms of Polymarket, Kalshi, Manifold and Opinion give no permission to republish their data (read 2026-12-15; quoted in each folder's `SOURCE.txt`). Their files, and tables here with one row per contract, are git-ignored. Run steps 01, 02, 04, 06, 09 and 11 to fetch a current copy; counts will differ from the results above, which come from the copies of 14-15 December 2026. Kalshi's terms go further and object to storing its data for anything but trading there. The Good Judgment Project's larger files are ignored only for size; step 12 fetches identical copies.
+The terms of Polymarket, Manifold and Opinion give no permission to republish their data (read 2026-12-15; quoted in each folder's `SOURCE.txt`). Their files, and tables here with one row per contract, are git-ignored. Run steps 01, 04, 06, 09 and 11 to fetch a current copy; counts will differ from the results above, which come from the copies of 14-15 December 2026. Kalshi was used at first and dropped on 2026-12-15, because its terms forbid storing its data for anything but trading there; step number 02 is unused for that reason. The Good Judgment Project's larger files are ignored only for size; step 12 fetches identical copies.

@@ -154,3 +154,125 @@ ADDED BY THE COMPILING AGENT (after the helper finished)
 - Sample re-check against the cited Wikipedia pages: PAK-001, PAK-018, PAK-032, PAK-037 re-opened; dates, counts and
   attributions matched. For PAK-037 the 23 April 2025 date is the announcement of measures against Pakistan; an explicit
   dated attribution statement was not seen. No other rows were re-checked.
+
+SECOND PASS 2026-12-19
+(Web search available but rationed. Pakistan rows took 44 searches; pages were opened with one fetch each. Refused and not
+worked around: pib.gov.in, business-standard.com, deccanherald.com, globalsecurity.org, one Met Police page (404).
+Edits are in .work/sab_senders/second_pass/pakistan_edits.py.)
+
+A CHANGE TO THE LINE DRAWN FOR INDIA
+The first pass left out attacks that only a state police force attributed. The tasking for this pass named the Punjab cases,
+and the brief's rule 1 says "a government, prosecutor, court or intelligence service", which a state police chief or chief
+minister satisfies. So Punjab cases are now listed where the state police, the chief minister or the federal investigation
+agency put direction in Pakistan. attributed_by says which body spoke, so a user who wants central-government attribution
+only can filter them out. official_definite is used only where the ISI or the state was named on the record.
+
+ROWS ADDED (23; ids are not in date order)
+- PAK-046 Tarn Taran, 22 Sept 2019: four arrested with arms that police said drones flew in from Pakistan in about eight
+  trips in Aug-Sept 2019; nine charged 18 March 2020. Tier D. The pages opened do not name the ISI.
+- PAK-047 Ludhiana court bombing, 23 Dec 2021: federal charge sheet (7 Jan 2023) names a Pakistan-based handler and smuggler.
+- PAK-048 Mohali, 9 May 2022: rocket-propelled grenade at the police intelligence headquarters; state police chief on 13 May
+  2022: "at the behest of Pakistan's ISI".
+- PAK-049 Sarhali police station, Tarn Taran, 9 Dec 2022: same weapon; police on 16 Dec 2022: on the ISI's directions.
+- PAK-050 Nagrota (Ban toll plaza), 19 Nov 2020: four infiltrators killed before attacking; foreign ministry summoned
+  Pakistan's charge d'affaires on 21 Nov 2020. The tunnel found afterwards is in notes only (date not verified).
+- PAK-051 Indian consulate, Mazar-i-Sharif, 3-4 Jan 2016: Balkh police chief said on 12 Jan 2016 the attackers were Pakistani
+  soldiers (RFE/RL). India blamed no one at the time.
+- PAK-052 Cambridge, 31 Dec 2025: attempted arson at the exile's home, split out of PAK-041 (Met Police release).
+- PAK-053 Amritsar prayer-hall grenade attack, 18 Nov 2018: chief minister pointed to Pakistani backing (19 Nov) and a
+  Pakistan-made grenade (21 Nov).
+- PAK-054 to PAK-068: fifteen grenade or bomb incidents in Punjab and Chandigarh, 9 Sept 2024 to 8 April 2025, from a
+  Tribune (India) timeline of sixteen (the sixteenth, at a liquor trader's house on 16 Jan 2025, is left out as likely
+  extortion). Eleven are on police posts. Dates for the eight in Nov-Dec 2024 agree across two Tribune articles; the 2025
+  ones rest on one. ATTRIBUTION IS TO THE SERIES: police name foreign-based Khalistan handlers, one of them in Pakistan, and
+  unnamed senior officers name the ISI; no per-incident attribution date is recorded. Treat as one campaign in any test,
+  like the eight 2016-17 killings. Four are foiled (device failed).
+
+ROWS CHANGED (id | field | old -> new; notes and sources changed wherever a field did)
+- PAK-003 | incident_date, precision | 2011-09-01 month -> 2011-09-10 day; location now Combat Outpost Sayed Abad, Wardak;
+  casualties 82 -> 81.
+- PAK-005 | first_official_attribution_date blank -> 2011-10-02; attribution_level official_suspected -> official_definite.
+- PAK-006 | first_official_attribution_date blank -> 2012-12-08; other_response added (President to raise it with Pakistan).
+- PAK-007 | other_response -> high commissioner summoned; other_response_date blank -> 2013-01-09.
+- PAK-008 | attribution_level none -> official_suspected (veiled remark by India's foreign ministry spokesman; date blank).
+  WEAK ROW: CONFIRMED AND KEPT, still the weakest on rule 1.
+- PAK-009 | first_official_attribution_date blank -> 2013-08-06; other_response (protest) and its date 2013-08-06 added.
+- PAK-010 | first_official_attribution_date blank -> 2014-03-24; sender_acknowledged no -> denied.
+- PAK-011 | first_official_attribution_date 2014-05-25 -> 2014-05-26; casualties 0 -> 2.
+- PAK-012 | first_official_attribution_date blank -> 2015-07-30.
+- PAK-013 | charge_or_trial_date blank -> 2016-12-19.
+- PAK-014, 015, 016, 017, 020, 021, 023, 024 | first_official_attribution_date blank -> 2018-05-04 (first federal charge sheet
+  in the series; it says the group's Pakistan-based leader was backed by the ISI). PAK-024 | charge_or_trial_date -> 2018-05-04.
+- PAK-019 | first_official_attribution_date blank -> 2018-11-20; charge_or_trial_date blank -> 2018-11-20; arrests_n blank -> 4.
+- PAK-025 | first_official_attribution_date blank -> 2018-01-27 (interior ministry spokesman named the Haqqani network).
+- PAK-026 | first_official_attribution_date blank -> 2018-02-12.
+- PAK-028 | first_official_attribution_date 2019-02-15 -> 2019-02-14.
+- PAK-032 | attribution_level court -> media_only. The court established a paid murder plot run by a middleman in Pakistan;
+  prosecutors did not say he worked for the state (Dawn, both reports). The first pass's "payment offered by Pakistani
+  intelligence services" was Wikipedia's wording, not the prosecution's.
+- PAK-033 | attribution_level none -> official_suspected; first_official_attribution_date blank -> 2021-07-20; what rewritten
+  (drones confirmed by the police chief on 28 June 2021). WEAK ROW: CONFIRMED AND KEPT.
+- PAK-035 | location London area -> Royston, Hertfordshire; police closed the case by May 2024 with no suspect.
+- PAK-036 | incident_date 2024-12-25 -> 2024-12-24; public_date, first_official_attribution_date blank -> 2024-12-24;
+  other_response_date blank -> 2024-12-25 (envoy summoned); confidence medium -> high.
+- PAK-037 | charge_or_trial_date blank -> 2025-12-15.
+- PAK-038 | incident_date 2025-08-25 week -> 2025-08-27 day; first_official_attribution_date and other_response_date blank ->
+  2025-08-28; casualties 8 -> 10; location drops Kunar.
+- PAK-040 | sender_acknowledged no -> denied; public_date and first_official_attribution_date blank -> 2025-11-25.
+- PAK-041 | act_type assault and attempted arson -> assault; arrest_date blank -> 2026-01-21; charge_or_trial_date blank ->
+  2026-01-23. PAK-042 | same two dates. The Met Police release names no state and no foreign-power offence.
+- PAK-044 | WEAK ROW: CONFIRMED AND KEPT. location, what, target_type other -> state_forces, damage unknown -> minor,
+  casualties blank -> 0, arrests_n blank -> 1, confidence low -> medium.
+- PAK-045 | WEAK ROW: CONFIRMED AND KEPT. first_official_attribution_date blank -> 2026-08-17; attribution_level
+  official_suspected -> official_definite (Home Minister: ISI-backed); confidence low -> medium.
+- Confirmed against a news source with no field change beyond sources and notes: PAK-018, PAK-022, PAK-034, PAK-039.
+
+ROWS REMOVED (3)
+- PAK-030 (exiled journalist found dead in Uppsala, 2020): no act established. Swedish prosecutors found no crime and no
+  official body or journalistic investigation was found attributing it; family and activists only.
+- PAK-031 (exiled activist found drowned in Toronto, Dec 2020): Toronto police ruled the death non-criminal (Dawn, Al Jazeera
+  in search results); the broadcaster's investigation the first pass cited could not be found by search. Rights groups asked
+  for a fuller inquiry. No act established.
+- PAK-043 (Ghaziabad camera network, March 2026): espionage for information, out by rule. ThePrint (24 March 2026): police
+  describe filming of bases and stations and live camera feeds sent abroad, first arrests 14 March 2026, 18 held; no plan
+  for attack or sabotage is alleged.
+
+NAMED GAPS: WHAT WAS AND WAS NOT FILLED
+- Filled: drone arms drops (PAK-046), Ludhiana court (PAK-047), Mohali (PAK-048), Tarn Taran (PAK-049), Nagrota 2020
+  (PAK-050), Mazar-i-Sharif 2016 (PAK-051).
+- Jalalabad consulate, 2 March 2016: searched, attack confirmed, NO attribution found; not listed.
+- Plots against dissidents abroad: one search. Nothing new that is dated and physical. UK police gave threat-to-life
+  warnings to exiled critics in 2021-22 (Dawn, 9 Aug 2021, reporting the Guardian): warnings, not acts; number not given.
+- Not searched: tiffin bombs of Aug-Sept 2021, later drone recoveries, other border tunnels, the Colombo plot, the Gurdaspur
+  police-station grenade attack tied to the Pakistan-based gangster's network.
+- Government statement of 17 Aug 2026 ties three attacks to that network: a grenade at a house in Jalandhar (March 2025; this
+  is PAK-066), an explosion at a women's police station in Sirsa (Nov 2025) and a car bomb at a police station in Ambala
+  (Jan 2026). The last two have no day in the page opened and are not rows.
+
+STILL UNVERIFIED
+- Sources are Wikipedia alone for PAK-001, PAK-027, PAK-029 (not searched, or search found nothing new for PAK-001).
+- Act dates of PAK-015, 016, 017, 020, 021, 023 still rest on Wikipedia (only the shared attribution has a news source).
+- PAK-002 and PAK-004: event details still from Wikipedia (attribution from Dawn).
+- PAK-041, PAK-042, PAK-052: that a foreign-state offence was charged and dropped rests on Wikipedia; the state was never
+  named officially.
+- First attribution dates that are "first verified", possibly not first: PAK-033 (20 July 2021; suspicion voiced within
+  days), PAK-010 (24 March 2014; a vaguer council statement came earlier), PAK-047 (blank; state police spoke in Dec 2021).
+- arrest_date is blank wherever only the day arrests were announced is known (PAK-048, 049, 044, 053).
+- Casualties for PAK-048 to PAK-068: mostly not stated in the pages opened. PAK-048 and PAK-049 carry 0 on the strength of
+  search summaries of other reports; otherwise 0 is entered only where a page says no one was
+  hurt or the device failed.
+- No Indian foreign-ministry text, charge sheet or judgment was read directly; all are as reported by the press.
+
+COUNTS AFTER THE SECOND PASS
+- 65 rows: tier A 42, tier B 21, tier D 2. official_definite 22, official_suspected 40, media_only 3.
+- 40 rows have a first_official_attribution_date (13 before). 64 have day precision.
+- Rows whose sources are Wikipedia alone: 3, down from 42.
+
+COMPLETENESS (revised)
+- Major attacks in India with central-government attribution: 70-80 per cent, as before, now with news sources.
+- Punjab low-level cases: perhaps 40 per cent of the dated ones for 2018-2025 (the 2021 tiffin bombs, 2023 and late-2025 to
+  2026 incidents are missing).
+- Jammu tunnels, drone recoveries and tier D generally: still under 10 per cent.
+- Attacks in Afghanistan blamed on Pakistan by Kabul or Washington: about a third, unchanged in number.
+- Acts against exiles: the convicted plot and the UK attacks; two unestablished deaths removed.
+- Overall perhaps 45-55 per cent of what a full search would find.

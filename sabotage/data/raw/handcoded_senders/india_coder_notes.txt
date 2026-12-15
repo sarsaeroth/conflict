@@ -106,3 +106,93 @@ COMPLETENESS (honest estimate)
 - Surveillance and preparation abroad: poor (one borderline row).
 - Overall: roughly 40 to 50 per cent of what a searched compilation should reach. Dates in the rows are
   sound where confidence is high; low-confidence rows should be re-checked before use.
+
+SECOND PASS 2026-12-19
+(Web search available but rationed. India rows took 15 searches; pages were opened with one fetch each. Refused and not
+worked around: theguardian.com, cbc.ca, dea.gov, deccanherald.com, thestatesman.com, indiatvnews.com. The Guardian report of
+4 April 2024 was read in the full reprint carried by Pakistan Today. Edits are in .work/sab_senders/second_pass/india_edits.py.)
+
+ROWS ADDED (7; ids are not in date order)
+- IND-025 Karachi, 12 Sept 2023: seminary head shot dead. The only killing besides Rawalakot and Sialkot with an on-record
+  attribution near the time: Karachi's police chief said on 13 Sept 2023 that first findings pointed to Indian intelligence
+  (Dawn). On 3 Oct 2023 the same force announced four arrests and called it a street robbery. Coded official_suspected,
+  target_played_down=yes; arrest_date left blank because only the announcement day is known.
+- IND-026 Karachi, 30 Sept 2023; IND-027 Karachi, 13 Nov 2023; IND-028 Pakistan-administered Kashmir, week of 5 Nov 2023
+  (abduction and beheading); IND-029 Karachi, Dec 2023 (month only); IND-030 Swabi, 17 Feb 2025; IND-031 Turbat, March 2025
+  (month only). All media_only: the link to India is made by Indian press lists of "unknown gunmen" killings, not by any
+  Pakistani official. IND-026 has a Dawn report of the shooting; the others rest on Indian press only.
+
+ROWS CHANGED (id | field | old -> new; notes and sources also changed wherever a field did)
+- IND-003 | first_official_attribution_date | 2020-06-30 -> 2020-06-29 (paramilitary chief tied it to Indian intelligence on
+  the day; the Prime Minister's statement in parliament on 30 June is confirmed by Dawn). No longer Wikipedia-only.
+- IND-004 | conviction_date | blank -> 2022-01-12 (four death sentences, one five-year term; three more death sentences
+  reported 8 March 2023). The verdict reports do not mention India.
+- IND-005 | conviction_date | 2022-11-12 -> 2022-11-10 (Dawn: Thursday; Wikipedia's date was wrong).
+- IND-006, IND-007, IND-009, IND-010 | attributed_by | media / unnamed officials -> Pakistani investigators and case documents
+  as reported by the Guardian. Still media_only (no named official). IND-007 | location | Karachi -> Akhtar Colony, Karachi.
+- IND-008 | incident_date, precision | 2022-09-01 month -> 2022-09-19 day; arrests_n blank -> 3 (two Indian press lists).
+- IND-013 | conviction_date | blank -> 2026-02-13 (guilty plea; sentence of 235 months on 20 Nov 2026 is in notes).
+- IND-015 | first_official_attribution_date 2024-10-14 -> blank; attribution_level official_suspected -> media_only;
+  expulsion_date 2024-10-14 -> blank; confidence medium -> high; location now gives the street. The federal police statement
+  of 14 Oct 2024 was read: it speaks of "homicides" linked to Indian agents and names no victim, so the link to this killing
+  is the press's. Date 20 Sept 2023 confirmed by the police account in the Tribune (India).
+- IND-017 | act_type killing -> shooting (death disputed); first_official_attribution_date blank -> 2024-04-15;
+  attribution_level media_only -> official_suspected (Interior Minister: all evidence so far points to India);
+  target_played_down unknown -> no; location Lahore -> Islampura, Lahore.
+- IND-019 | incident_date 2025-03-16 -> 2025-03-15; casualties 1 -> 2 (armed guard also killed); location and what updated.
+- IND-020 | location | Sindh province -> Matli, Badin district, Sindh.
+- IND-024 | incident_date 2026-04-28 day -> 2026-04-26 week (Indian reports are dated 27 April, so 28 was wrong; no page
+  giving the day could be opened).
+
+ROWS REMOVED (1)
+- IND-011 (death of a Sikh activist in Birmingham, 15 June 2023). Removed: fails rule 1. No government, prosecutor, court or
+  journalist asserts a state act; police found no suspicious circumstances; the claim is the family's and supporters', who
+  have asked for an inquest. One search found no later official finding. Keep as a lead only.
+
+DECISIONS ASKED FOR
+- German spying convictions: OUT, as espionage for information. Dawn/AFP, 12 Dec 2019: a Frankfurt court gave a man an
+  18-month suspended sentence and his wife a fine for reporting to Indian intelligence since 2015 on the Kashmiri movement
+  and on the internal affairs of Sikh temples in Cologne and Frankfurt. Nothing in the judgment as reported concerns
+  preparation for harm, so it is not tier D. A further man went on trial in Frankfurt in August 2020 (search summary only).
+  By the same reading IND-002 (Australia) stays flagged BORDERLINE and should be dropped in a strict run.
+- US case dates: guilty plea 13 Feb 2026 and sentence 20 Nov 2026 verified (Al Jazeera). The date the Indian officer was
+  charged is NOT verified in a page opened (recalled as mid-October 2024); the extradition date is likewise not verified.
+- Lahore 2021 verdict: 12 Jan 2022 (Dawn).
+
+BORDERLINE EXCLUSIONS ADDED (dated in Indian press lists, not listed)
+- Karachi, 26 Feb 2023 (former Al-Badr commander) and Qazi Ahmad, Sindh, 1 Aug 2023 (cleric tied to Jamaat-ud-Dawa): both
+  claimed by a Sindhi separatist group.
+- Khyber district, 3 or 4 March 2023 and North Waziristan, about 20 Oct 2023: figures tied to Islamic State or sectarian
+  groups, not wanted by India. Bajaur, 9 or 10 Nov 2023: claimed by Islamic State.
+- A preacher's son, Punjab, Oct 2023, and a "mysterious road accident", Dec 2023: no act established.
+
+TALLIES AND LEADS NOT TURNED INTO ROWS
+- Guardian, 4 April 2024 (reprint read): officials of two Pakistani agencies suspect India in up to 20 killings since 2020,
+  about 15 of them in 2023; investigators hold files on seven. Six are named and all six are rows (IND-006, 007, 009, 010,
+  014, 016). Pakistan's Foreign Office made the general accusation official on 5 April 2024 (Dawn) without naming cases.
+- Interior Minister, 15 April 2024: India "directly involved in two to four" similar killings.
+- Indian press lists (ThePrint 10 Dec 2023; Organiser 1 June 2025, a partisan weekly with at least two wrong dates; Aaj Tak
+  19 May 2025) also give, on one list each or with clashing dates: Sialkot district, two men, about 15 Nov 2023; Bajaur,
+  25 Nov 2023; Tank, 17 and 21 Dec 2023; Khyber Pakhtunkhwa, 20 May 2024; Peshawar, March and April 2025. Not listed.
+- 2026: press reports of a commander killed at the group's Muridke base after Eid prayers (March; one report blames his own
+  family), IND-024 (late April), and one in Quetta (reported 15 May). Only IND-024 is a row.
+
+STILL UNVERIFIED
+- IND-024 rests on Wikipedia plus a search summary. IND-029 and IND-031 are month-only placeholders. IND-027, 028, 030 have
+  no Pakistani source. IND-008 has no Nepali source. Whether the IND-017 victim died.
+- The charge date of the Indian officer in the US case; the Canadian terrorist listing (Sept 2025) and the July 2026 US
+  charges against the gang's leaders (both Wikipedia only); Australian removals (year only).
+- Not searched this pass: IND-001 (still Wikipedia plus one Dawn page), IND-018, IND-021 to IND-023, shots at activists'
+  homes in Canada and California in 2024, anything in Bangladesh, Sri Lanka, Nepal beyond IND-008, or the Gulf.
+
+COUNTS AFTER THE SECOND PASS
+- 30 rows: tier A 28, tier D 2. official_definite 12, official_suspected 2, media_only 16.
+- Killings and shootings of wanted men in Pakistan: 17 rows (2 official_definite, 2 official_suspected, 13 media_only).
+- Rows whose sources are Wikipedia alone: 1 (IND-024), down from 9.
+
+COMPLETENESS (revised)
+- Killings in Pakistan: 17 against press tallies of 20 (to April 2024) and "more than 30" (to 2026); perhaps 60 per cent of
+  the datable ones up to mid-2025, and under a third of those reported in 2026.
+- Canada, United States: unchanged (headline acts only).
+- Proxy attacks Pakistan pinned on India: unchanged, about a third.
+- Overall roughly 50 to 60 per cent. The official rows are sound; the media_only killings should be used as a group, if at all.

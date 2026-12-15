@@ -13,3 +13,5 @@ Known problems:
   - Not checked against a second source except by eye against Binance USDT/RUB on a few 2022-23 dates
     (2022-02-24 close 88.13 here, 84.98 on Binance; 2022-03-07 127.85 here, 124.70 on Binance).
   - How much the exchange traded in 2020-21 is unknown; early prices may be thin.
+
+Licence audit, 2026-12-15: no terms found. Git-ignored.

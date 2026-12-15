@@ -1,0 +1,7 @@
+dcid_2.0.tab       Dyadic Cyber Incident Dataset 2.0, Harvard Dataverse, https://doi.org/10.7910/DVN/CQOMYV, CC0 1.0. The file the analysis uses.
+eurepoc/           European Repository of Cyber Incidents 1.3, https://doi.org/10.5281/zenodo.14965395, CC BY-NC 4.0.
+worldbank/         World Bank, IT.NET.USER.ZS, CC BY 4.0.
+mid/               Correlates of War: not republished, see mid/SOURCE.txt.
+
+Not in the repository, because no licence is stated where they are offered (https://drryanmaness.wixsite.com/cyberconflict/cyber-conflict-dataset,
+read 2026-12-15): DCID 1.5, the February 2023 workbook of 2.0, and both codebooks. No script needs them.

@@ -7,3 +7,5 @@ derived/senkaku_daily_parsed.csv: NOT a source file. Parsed here from the PDFs (
 derived/senkaku_monthly_check.csv: per month, the parsed day counts and vessel totals against the totals printed at the foot of each PDF. All 172 months match on all four numbers.
 Yearly contiguous-zone vessel totals from the parse: 2013 819, 2018 615, 2019 1097, 2020 1161, 2021 1222, 2022 1201, 2023 1282, 2024 1352, 2025 1380.
 Doubtful: the series starts in September 2012 (days 1-13 of that month are blank in the PDF and appear as 0); the 2008-2012 incidents are not in these files. In August 2016 some cells carry a bracketed number, e.g. "6[11]", which is the number of intrusions; only the vessel count is kept. Territorial-sea vessels are a subset of contiguous-zone vessels. Weather stops entries, so zeros are not all choices.
+
+Licence audit, 2026-12-15: the site terms (https://www.kaiho.mlit.go.jp/questions/post-1.html) apply the Japanese government Public Data License 1.0. Credit: Japan Coast Guard website; derived/ is our own parsing of its monthly PDFs, not the Coast Guard product.

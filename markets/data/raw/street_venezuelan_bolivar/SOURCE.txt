@@ -25,3 +25,5 @@ Coverage (checked): paralelo 2026-02-14 to 2026-12-14, 287 rows; oficial 2023-01
 Known problems: the parallel history starts only in February 2026, so nothing here covers 2021-02-15 to
   2026-02-13, which includes the 2024 election and the January 2026 events. How DolarApi builds "paralelo"
   is not documented in the file.
+
+Licence audit, 2026-12-15: Kaggle file: licence "Unknown". DolarApi (https://dolarapi.com/docs/uso) allows keeping a local copy and publishing work based on the data, citing the service; it does not say the series may be republished and notes that part comes from third parties. Both git-ignored.

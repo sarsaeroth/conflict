@@ -32,14 +32,11 @@ markets/data/raw/street_yemeni_rial/*
 # Cross-sender comparison downloads: ignored until each source and licence has been reviewed
 sabotage/data/raw/comparison/*/*
 !sabotage/data/raw/comparison/*/SOURCE.txt
-# Daily figures from the data files behind CSIS charts, which credit a view-only database: held out until the user decides
-sabotage/data/raw/published_aggregates/taiwan_pla_csis_charts/daily.csv
 # Trade project downloads: data ignored until each licence is reviewed; source notes tracked
 trade/data/raw/*/*
 !trade/data/raw/*/SOURCE.txt
 !trade/data/raw/handcoded_huawei/*
 trade/data/processed/wto_panel.parquet
-!trade/data/raw/grt_io2007/grt_io2007.zip
 # Opinion: anyone can fetch it, but its terms do not allow republishing (markets/scripts/11)
 markets/data/raw/opinion/*
 !markets/data/raw/opinion/SOURCE.txt
@@ -55,3 +52,39 @@ markets/artifacts/audit_sample_manifold.csv
 # Good Judgment Project (CC0): ignored for size only; step 12 fetches and checks them
 markets/data/raw/goodjudgment/pm_transactions.*
 markets/data/raw/goodjudgment/survey_fcasts.*
+# Licence audit, 2026-12-15 (conflict-zdj.12). Anyone can fetch these, but their terms forbid republishing or state no permission.
+# Correlates of War and Major-Protege: scripts 00_download_restricted.py fetch them; steps 01, 02 and 08 rebuild the tables
+cyber/data/raw/mid/*
+!cyber/data/raw/mid/SOURCE.txt
+cyber/data/raw/dcid_1.5*
+cyber/data/raw/dcid_2.0_*
+cyber/data/processed/cross_domain_events.csv
+economy/data/raw/COW-country-codes.csv
+economy/data/raw/Inter-StateWarData_v4.0.csv
+economy/data/raw/NMC*
+economy/data/raw/alliances/
+economy/data/raw/protege/
+economy/data/processed/nmc.csv
+economy/data/processed/wars.csv
+economy/data/processed/war_sides.csv
+economy/data/processed/war_panel.csv
+trade/data/raw/grt_io2007/grt_io2007.zip
+markets/data/raw/crypto/hyperliquid_*
+markets/data/raw/greenback/greenback.txt
+markets/data/raw/informal_killicoat_weaponomics/Small-Arms-Survey*
+markets/data/raw/informal_killicoat_weaponomics/transcribed*
+markets/data/raw/informal_sas_*/*
+!markets/data/raw/informal_sas_*/SOURCE.txt
+markets/data/raw/street_hryvnia_cash_minfin/*.gz
+markets/data/raw/street_irr_unified_market/*.xlsx
+markets/data/raw/street_lebanese_lira/*.zip
+markets/data/raw/street_reinhart_rogoff_parallel/*.xls
+markets/data/raw/street_ruble_usdt_rapira/*.json
+markets/data/raw/street_venezuelan_bolivar/*.zip
+markets/data/raw/street_venezuelan_bolivar/*.json
+sabotage/data/raw/published_aggregates/taiwan_pla_csis_charts/*.csv
+sabotage/data/raw/published_aggregates/taiwan_adiz_nids/*.csv
+# Reviewed and open: Japan Coast Guard (Public Data License 1.0) and Median Monitor (Taiwan open government licence)
+!sabotage/data/raw/comparison/japan_senkaku_jcg/derived/
+!sabotage/data/raw/comparison/japan_senkaku_jcg/derived/*.csv
+!sabotage/data/raw/comparison/taiwan_mnd_medianmonitor/days.json

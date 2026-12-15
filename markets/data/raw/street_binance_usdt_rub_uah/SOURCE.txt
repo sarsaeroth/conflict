@@ -19,3 +19,5 @@ Known problems:
   - Binance restricted Russian users in stages from 2022 and sold its Russian business in 2023, so who is
     trading the ruble pair changes over time.
   - Why the UAH pair ends on 2026-09-28 was not checked (probably a delisting).
+
+Licence audit, 2026-12-15: Binance Vision Dataset Terms 1.0 (https://github.com/binance/binance-public-data, TERMS_AND_CONDITIONS.md) put the data under CC BY-NC-SA 4.0. These files stay under that licence. Credit Binance Vision.

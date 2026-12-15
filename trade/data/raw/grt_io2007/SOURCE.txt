@@ -44,3 +44,5 @@ Doubtful / not checked:
   - Levels are not recoverable for GDP of each country separately (only the log product).
   - Whether Harvard Dataverse or the journal holds a second copy was not established; a web
     search found none.
+
+Licence audit, 2026-12-15: no licence found, so the zip is git-ignored. To run trade/scripts/01, download it from the File URL above into this folder.

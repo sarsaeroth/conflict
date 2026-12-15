@@ -15,3 +15,5 @@ Coverage (first and last rows read; not otherwise checked): consensus_city_day.c
 Known problems: hobby project, rule-based parsing of Arabic posts, many days rest on one channel; the early
   years (2017-20) are sparse; the gap between street and official rates matters mainly after the December 2020
   devaluation and the 2022-23 US dollar-transfer restrictions.
+
+Licence audit, 2026-12-15: the README now states CC BY 4.0. Cite Hussein, H. K. (2026), Iraq Parallel Exchange Rate, https://doi.org/10.5281/zenodo.23209867.

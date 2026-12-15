@@ -1,0 +1,7 @@
+Correlates of War, Militarized Interstate Disputes 5.0 (dispute-level and incident-level files).
+Fetch with cyber/scripts/00_download_restricted.py, which checks checksums. Page: https://correlatesofwar.org/data-sets/mids/
+Terms, https://correlatesofwar.org/data-sets/ (read 2026-12-15): "Data are not to be used for any commercial activity"; "Users agree to cite
+each of the datasets they use"; "Users agree not to distribute the dataset to any third party without written permission of the COW
+director and data host"; "Users agree to ask permission for any dissemination, posting, or other use of the data that is not covered
+by the above restrictions."
+The files are therefore git-ignored.

@@ -26,3 +26,5 @@ Known problems:
   - The report prints two FAL averages (LYD 2,240 in Table 6, LYD 2,180 in Table 12); both kept.
   - The underlying listing-level database is not published.
   - Transcribed by hand from pdftotext output; not re-checked against page images.
+
+Licence audit, 2026-12-15: the Small Arms Survey terms (https://www.smallarmssurvey.org/terms-of-use) ask readers "to request permission before reproducing any material from this website". Its PDFs and the tables transcribed whole from them are git-ignored; fetch the PDFs from the addresses above.

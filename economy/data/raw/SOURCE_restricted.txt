@@ -1,0 +1,17 @@
+Files used here but not in the repository. Fetch them with economy/scripts/00_download_restricted.py, which checks checksums.
+
+Correlates of War: Inter-StateWarData_v4.0.csv, NMC-70-abridged.csv (National Material Capabilities 7.0), COW-country-codes.csv,
+alliances/alliance_v4.1_by_directed_yearly.csv (Formal Alliances 4.1).
+Terms, https://correlatesofwar.org/data-sets/ (read 2026-12-15): "Data are not to be used for any commercial activity"; "Users agree to cite
+each of the datasets they use"; "Users agree not to distribute the dataset to any third party without written permission of the COW
+director and data host"; "Users agree to ask permission for any dissemination, posting, or other use of the data that is not covered
+by the above restrictions."
+
+protege/Major_Protege_Dataset_v1.1.csv: Major-Protege Support Signaled Dataset 1.1, from https://www.marknieman.net/research.html
+No licence or terms stated there (read 2026-12-15), so not republished.
+
+Also kept out: the tables that copy rows or values from these files (data/processed/nmc.csv, wars.csv, war_sides.csv, war_panel.csv);
+steps 01 and 02 rebuild them.
+
+In the repository: mpd2023.xlsx (Maddison Project Database 2023, CC BY 4.0), prices/ (UK index: Open Government Licence; US index: Federal
+Reserve Bank of Minneapolis, offered "for research and informational purposes"), and the two hand-coded war lists.

@@ -13,3 +13,5 @@ Coverage: monthly, 1946-01 to 2021-06 by the title; about 199 countries and terr
   and the first six rows of "Unified" were read.
 Known problems: an indicator only; the underlying parallel rates after 1998 are not published by the authors
   (the 1946-1998 rates are in street_reinhart_rogoff_parallel).
+
+Licence audit, 2026-12-15: no terms on https://www.ilzetzki.com/irr-data beyond a request to cite. Git-ignored.

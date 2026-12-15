@@ -16,3 +16,5 @@ NOT VERIFIED BY OPENING: the workbook could not be read here (no xlrd in the pro
   looked at. Reading it needs xlrd (old .xls) or a conversion to .xlsx.
 Known problems: ends in 1998; monthly, so it places a war's turning points only to the month; Pick's quotes
   for closed economies (Iraq, Iran in the 1980s) are thin and sometimes repeated.
+
+Licence audit, 2026-12-15: https://carmenreinhart.com says "All Rights Reserved". Git-ignored.

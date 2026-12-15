@@ -1,0 +1,4 @@
+binance_1h.csv.gz      Binance Vision public market data, CC BY-NC-SA 4.0 (Binance Vision Dataset Terms 1.0, read 2026-12-15). Credit Binance Vision.
+hyperliquid_*.csv.gz   Hyperliquid public interface. No terms on the data were found, so the files are git-ignored.
+Both are fetched by markets/scripts/08_download_crypto.py. Hyperliquid keeps only about 5,000 candles a series, so a later run cannot
+recover the same window.

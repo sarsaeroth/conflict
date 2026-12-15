@@ -114,7 +114,7 @@ beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
 start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/pgclark/conflict`.
 
-- `data/raw/` — DCID 1.5 and 2.0 source files and codebooks. Never edited.
+- `data/raw/` — DCID 2.0 (`dcid_2.0.tab`, CC0); DCID 1.5 and the codebooks are local only. Never edited.
   Also `mid/` (COW MID 5.0 incident files) and `eurepoc/` (EuRepoC v1.3.2, CC BY-NC 4.0:
   credit the source and keep the repo non-commercial).
 - `scripts/01..06` — P1: load/normalize → consecutive within-dyad pairs → descriptives →
@@ -188,8 +188,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   from published work in place of closed datasets. `notebooks/sabotage.ipynb` only reads
   `artifacts/`; it is built by `.work/tools/nb_sabotage.py`. Scope rule and tiers A-D: see
   the notebook's section 4. `data/raw/comparison/countries.csv` is provisional, from memory.
-- `trade/` — `notebooks/trade_influence.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_trade.py`. `scripts/01` replicates Goldstein, Rivers and Tomz (2007) from the tracked zip in
-  `trade/data/raw/grt_io2007/`; `02` builds `data/processed/influence_panel.csv` (country-year presence and UN
+- `trade/` — `notebooks/trade_influence.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_trade.py`. `scripts/01` replicates Goldstein, Rivers and Tomz (2007) from the authors' zip in
+  `trade/data/raw/grt_io2007/` (git-ignored, no licence); `02` builds `data/processed/influence_panel.csv` (country-year presence and UN
   alignment; China, the US and Russia are not rows); `03` presence against later alignment (Chinese finance is
   capped at the 99th percentile: the Marshall Islands' ship finance otherwise drives the result); `04` and `06`
   Huawei stance and timing (`US_TIE` in `04` is a hand list, because COW alliances end in 2012); `05` Belt and Road
@@ -208,6 +208,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   refer to option (a), yes); `14` tests market against poll.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
   stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.
+  Audited 2026-12-15 for the whole repository (conflict-zdj.12). Correlates of War forbids redistribution: its files and every table
+  that copies its rows (`economy/data/processed/` except `gdp.csv`, `cyber/data/processed/cross_domain_events.csv`) are git-ignored;
+  `00_download_restricted.py` in `cyber/scripts/` and `economy/scripts/` fetches them by checksum. Never `git add -f` an ignored data file.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.
 - `economy/data/raw/wars_extension_2004_2026.csv` is a hand-coded source file (wars since

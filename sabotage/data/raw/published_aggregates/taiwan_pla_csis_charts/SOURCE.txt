@@ -32,3 +32,5 @@ Doubtful:
 - Vessel months are sums of daily counts, not distinct ships. Official ships are 0 before May 2024 because MND did not report them.
 - Chart 19804673 gives month and day only; the year 2024 and chart o18jD's year 2022 come from the page.
 Not checked: any value against the MND bulletins themselves. Median-line crossings per month after Sep 2022 were not found in any chart.
+
+Licence audit, 2026-12-15: the publisher reserves all rights and these tables copy whole charts, so the CSV files are git-ignored. No script reads them.

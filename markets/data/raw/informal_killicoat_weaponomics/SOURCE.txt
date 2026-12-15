@@ -34,3 +34,7 @@ Known problems:
     several countries.
   - Transcription made from pdftotext with columns assigned by character position, then checked against the page images
     of all seven pages.
+
+Licence audit, 2026-12-15: the Small Arms Survey terms (https://www.smallarmssurvey.org/terms-of-use) ask readers "to request permission before reproducing any material from this website". Its PDFs and the tables transcribed whole from them are git-ignored; fetch the PDFs from the addresses above.
+
+Licence audit, 2026-12-15: World Bank working paper 4202 is CC BY 3.0 IGO (dc.rights field of its repository record), so wps4202.* stay in the repository.

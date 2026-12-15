@@ -10,3 +10,5 @@ Doubtful:
 - Apart from December, 2022 months agree with the CSIS monthly series to within 3; 2023 months differ from it by up to 17 in either direction (Jan 110 against 126, Feb 130 against 113): this is the author's own tally from MND releases.
 - September 2020 and September 2023 are part months.
 Not read: the monthly labels in Figure 2 of No. 246 (same series to Sep 2022), and Figure 2 of No. 275 (aircraft types).
+
+Licence audit, 2026-12-15: the publisher reserves all rights and these tables copy whole charts, so the CSV files are git-ignored. No script reads them.

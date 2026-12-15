@@ -17,3 +17,5 @@ Known problems:
     for that period; Binance USDT/UAH (see street_binance_usdt_rub_uah) was 31.6 on 2022-03-07.
   - Weekend rows repeat or barely move.
   - Not parsed into a table: that needs an analysis step.
+
+Licence audit, 2026-12-15: the page footer allows copying with a link to www.minfin.com.ua, but the user agreement (https://minfin.com.ua/ua/using-rules/, 6.3 and 6.4) limits use to personal, non-commercial purposes and bans passing material on. The stricter reading is followed: git-ignored.

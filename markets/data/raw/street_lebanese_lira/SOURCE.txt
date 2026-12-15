@@ -15,3 +15,5 @@ Known problems:
     Monthly cover for later years: street_wfp_exchange_rates (Beirut, 2020-05 to 2026-11) and
     street_worldbank_rtfx (2012 on).
   - The first rows (December 2018) sit at 1515, close to the official peg; it was 1740 by 2019-10-17.
+
+Licence audit, 2026-12-15: licence "Unknown" gives no permission. Git-ignored.

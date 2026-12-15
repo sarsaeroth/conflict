@@ -153,9 +153,11 @@ Each folder has the same layout: `data/raw/` (source files, never edited), `scri
 figures), and `notebooks/` (the write-up, which reads the generated files). Re-running the
 scripts reproduces every table and figure.
 
-Some steps need files that are not in the repository. `trade/` downloads are git-ignored: each
-folder under `trade/data/raw/` has a `SOURCE.txt` with the address to fetch from. The same holds
-for the Kiel aid tracker used by `sabotage/`.
+Some steps need files that are not in the repository, because their publishers let anyone download
+them but do not let others pass them on. In `cyber/` and `economy/` the first step
+(`00_download_restricted.py`) fetches them from the publishers and checks they match the copies used
+here. In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
+`data/raw/` has a `SOURCE.txt` with the address to fetch from and the terms.
 
 `cyber/notebooks/working_log.ipynb` is the step-by-step record of how the cyber analysis
 developed, including the original headline and the tests that overturned it.
@@ -163,17 +165,22 @@ developed, including the original headline and the tests that overturned it.
 ## Data credits and licence
 
 - **DCID 2.0**: Maness, Valeriano, Hedgecock, Macias and Jensen, Dyadic Cyber Incident and
-  Campaign Dataset.
+  Campaign Dataset (Harvard Dataverse, doi:10.7910/DVN/CQOMYV, CC0).
 - **EuRepoC**: European Repository of Cyber Incidents, Global Dataset v1.3,
   <https://doi.org/10.5281/zenodo.14965395>, licensed CC BY-NC 4.0. Because of that licence
   this repository is for non-commercial use.
 - **Correlates of War**: Militarized Interstate Disputes 5.0, Inter-State War Data 4.0,
-  National Material Capabilities 6.0.
-- **Maddison Project Database 2023**: Bolt and van Zanden.
+  National Material Capabilities 7.0, Formal Alliances 4.1. Not included here: the project's terms
+  do not allow passing the data on.
+- **Major-Protege Support Signaled Dataset 1.1**, from marknieman.net. Not included here.
+- **Maddison Project Database 2023**: Bolt and van Zanden (CC BY 4.0).
 - **Price indices**: UK Office for National Statistics long-run Retail Prices Index (Open
   Government Licence); Federal Reserve Bank of Minneapolis Consumer Price Index 1800-.
 - **World Bank**: Individuals using the Internet (% of population), indicator
   IT.NET.USER.ZS, licensed CC BY 4.0.
+- **Markets**: Good Judgment Project (Harvard Dataverse, doi:10.7910/DVN/BPCDH5, CC0); Binance Vision
+  (CC BY-NC-SA 4.0; those files stay under that licence); The Migrants' Files (CC BY); parallel exchange rates
+  for Iraq (Hussein 2026, CC BY 4.0), Libya and Iran (MIT).
 - **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.
 - **Sabotage**: Schuurman, *Russian Operations Against Europe Dataset* (Harvard Dataverse,
   doi:10.7910/DVN/TQ0FMQ, CC BY 4.0); Kiel Institute, Ukraine Support Tracker; Japan Coast Guard

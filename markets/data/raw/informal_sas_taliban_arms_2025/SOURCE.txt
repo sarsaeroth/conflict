@@ -15,3 +15,5 @@ appear in the running text (e.g. US M4 average of USD 2,310). No price table exi
 
 Licence: not stated.
 Known problems: chart-only; values would have to be read off the bars.
+
+Licence audit, 2026-12-15: the Small Arms Survey terms (https://www.smallarmssurvey.org/terms-of-use) ask readers "to request permission before reproducing any material from this website". Its PDFs and the tables transcribed whole from them are git-ignored; fetch the PDFs from the addresses above.

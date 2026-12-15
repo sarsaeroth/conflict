@@ -1,0 +1,430 @@
+Iran list: coder notes. The lead coder was cut off before writing a summary; these are the notes of the five slices, joined as they stood. iran.csv (100 rows) was merged from the slices by the coder's own build script on 2026-12-19. No sample re-check was done on this list.
+
+===== iran_partA_notes.txt =====
+IRAN PART A (acts 2010-01-01 to 2019-12-31) - coder notes
+Written 2026-12-14. Rows: iran_partA.csv (24). Row store: iran_partA_rows.py, built by iran_partA_build.py.
+
+ACCESS LIMITS THIS SESSION (shape everything below)
+- WebSearch: one search succeeded, then "budget used up". All other sources were reached by direct URL.
+- Could not be fetched: reuters.com, apnews.com, theguardian.com, theatlantic.com, bbc, web.archive.org,
+  state.gov archives (403), consilium.europa.eu (403), cnn.com (451), iranwire (403), alarabiya (403),
+  vanguardngr (403), iranprimer.usip.org (certificate error). justice.gov press releases load but come back EMPTY.
+- So many rows rest on Wikipedia pages opened in this session plus one or two outlets (RFE/RL / Radio Farda,
+  Times of Israel, Al Jazeera, ABC, NBC, Ynet, Daily Sabah, NL Times, US Treasury, CTC Sentinel Feb 2022).
+  No indictment or judgment was read directly. Treat dates sourced to Wikipedia alone as needing a second check.
+
+JUDGEMENT CALLS
+- Israeli-diplomat attacks of Feb 2012 (Tbilisi, New Delhi, Bangkok): target_state is the host state;
+  first_official_attribution_date is Israel's (13/14 Feb 2012), because Israel's officials were the target.
+  No Georgian attribution found; India's came as a police finding reported 30 July 2012; a Thai official said on
+  17 Feb 2012 no link to any group was found (hence target_played_down = yes for Bangkok only).
+- Burgas 18 July 2012 (proxy rule): LISTED, flagged. Only Israel tied it to Iran itself; Bulgaria blamed Hezbollah
+  alone (5 Feb 2013). If the proxy rule is read as needing the TARGET state's attribution to Iran, drop the row.
+- Ruhollah Zam, October 2019: NOT LISTED. The Revolutionary Guards themselves announced on 14 Oct 2019 that they
+  had lured and arrested him (Wikipedia, citing BBC 14 Oct 2019); other reports say he was detained in Iraq and
+  handed over, and an Iraqi government source disputed the Guards' account (Al Arabiya headline, 18 Oct 2019, not
+  opened). I read the announcement as the sender openly claiming the act (criterion 3 fails), although it hid where
+  and how. If the lead coder lists later abductions the same way (Sharmahd 2020, Chaab 2020), add this one for
+  consistency: target_state Iraq, tier A abduction, public_date 2019-10-14, sender_acknowledged later_admitted/claimed.
+- Dutch killings (Almere 2015, The Hague 2017): attribution_level = official_suspected because the sources opened
+  give the Dutch wording as "strong indications" / "reason to believe". The lead's date of 8 Jan 2019 for the letter
+  to parliament could only be confirmed to the month. The June 2018 expulsion of two embassy staff and the January
+  2019 EU listing are entered on both rows (they answer both killings together). One source (Wikipedia, citing
+  Reuters 6 July 2018) implies the expulsion was reported in July, another says 7 June 2018: entered as 2018-06.
+- Karimian 2017: listed with attribution by the US Treasury on 29 Jan 2024 (network "found to be behind" it, network
+  works for the intelligence ministry). No Turkish official attribution found. Could be argued media_only/suspected.
+- Molavi 2019: first attribution = US Secretary of State "a week after" (suspected), so month precision 2019-11;
+  level set to official_definite on the strength of the Jan 2024 Treasury text. Turkey itself never accused Iran
+  on the record in the sources opened (anonymous officials, then prosecutors' arrest of a consulate employee).
+- Albania: ONE row for the plot against the exile opposition group (act dated 2018 at year precision; expulsion of
+  the ambassador announced 19 Dec 2018; police chief's October 2019 statement folded in as the same plot).
+  If the October 2019 disclosure describes a separate cell/plot (March 2019?), it needs its own row.
+- Germany Jan 2018 raids: listed as tier D but borderline with plain espionage; the prosecutor confirmed spying on
+  "institutions and persons", the Israeli/Jewish targets come from a magazine report.
+- Bahrain: three rows (30 Sept 2015 explosives cache; 6 Jan 2016 cell planning bombings; 30 June 2016 roadside
+  bomb). All rest on Bahraini government claims made during a diplomatic break with Iran; the state link in the
+  2015 cache source is only "links to Iran". Perpetrator_type militant_proxies, conflict_context none (domestic
+  unrest, not armed conflict; the lead coder may prefer another flag).
+- Kenya June 2012 and Nov 2015: tier D (cache / plot), not A, since no named person was about to be attacked.
+- US row for the two agents who watched exile-group members: incident date left BLANK (not verifiable here).
+- Media-only rows: Istanbul May 2011 bomb; Sofia synagogue surveillance 2012.
+
+BORDERLINE EXCLUSIONS (one line each)
+- Zam abduction Oct 2019: openly announced by the Guards (see above).
+- Monica Witt (indicted 13 Feb 2019): espionage and cyber targeting, no physical act.
+- Hezbollah operatives Kourani and el-Debek (US, Canada, Panama surveillance, charged 2017): tied by US
+  prosecutors to Hezbollah, not to the Iranian state; proxy rule.
+- Bangkok January 2012 arrest of a Hezbollah operative with bomb chemicals: Hezbollah only; proxy rule.
+- Pune 2012 Iranian student collecting intelligence (CTC footnote): espionage.
+- Israel Sept 2013 arrest of an Iranian-Belgian photographing the US embassy in Tel Aviv: not opened; likely
+  tier D but unverified (Israel as target state). Lead for the lead coder.
+- The Times, 2 June 2014, "Iranian agent admits kidnap of Briton" (CTC footnote): could not be opened; this may be
+  the 2013 Dubai abduction of a British-Iranian businessman. UNVERIFIED LEAD, possibly a real tier A row.
+- Nov 2010 London report of a dissident as suspected target (Guardian, not opened); Feb 2011 California "foiled
+  hit" (plot dates from 2009, outside the period).
+- Central African Republic / Chad 2019 (alleged Quds Force-backed armed group): recruitment and training, no act.
+- Bahrain, 3 March 2018 announcement of 116 arrests of members of Guards-built cells: a tally, not an act.
+- 2016 plot around the Albania-Israel football match (about 20 arrests in Albania and Kosovo): reported as an
+  Islamist plot; the Iran link is one TV report.
+
+TALLIES NOT BROKEN DOWN
+- Dutch government figure cited by CTC Sentinel: four Iranian-agent plots in Europe, 2015-2019.
+- New Yorker (2013) via Wikipedia: at least thirty alleged Quds Force attacks or plots 2011-2013.
+- Kenyan police court testimony (July 2012): about 100 kg of explosives shipped in, 15 kg recovered.
+
+LEADS FROM THE TASK LIST THAT I COULD NOT VERIFY FROM ANY SOURCE OPENED (no rows written)
+- May 2011 killing of a Saudi diplomat in Karachi (official tie to Iran not checked).
+- Cyprus July 2012 (Hezbollah operative surveilling Israeli tourists); Bulgaria Jan 2012; Turkey, South Africa,
+  Nepal reports of 2012.
+- Nigeria Feb 2013 cell (source 403); Azerbaijan 2013; Bosnia 2013 expulsion of Iranian diplomats.
+- Uruguay 2015 (device near Israeli embassy, Iranian diplomat's departure); Jordan 2015 (Quds Force-linked man
+  with explosives); Kuwait Abdali cell, Aug 2015, and Kuwait's July 2017 expulsion of Iranian diplomats.
+- Kenya Nov 2016 (two Iranians filming the Israeli embassy).
+- Sweden 2019 arrest of an Iraqi-Swede spying on Ahwazis (probably espionage only; not checked).
+- Kenya 2012: conviction and life sentences (2013) and later appeals not dated here.
+- Denmark: 26 June 2020 conviction date comes from a Reuters headline cited on Wikipedia, not opened.
+These are real gaps, not exclusions. With search or Reuters/AP/Guardian/state.gov access most would become rows.
+
+FOR OTHER SLICES / THE LEAD CODER
+- Bahrain Nov 2017 oil pipeline explosion blamed on Iran (oil infrastructure; lead only, not opened).
+- Saved leads file mentions 2020 South Africa ambassador plot, 2020 Chaab abduction, 2021 Ethiopia/UAE embassy
+  plot, 2021 US plot of the Zindashti network (Treasury jy2052, opened: sanctions 29 Jan 2024 also name the
+  Oct 2020 abduction of Habib Chaab from Turkey as intelligence-ministry sponsored) - all Part B years.
+- Kuwait May 2026 and Netherlands (Schoonhoven) March 2026 items in the leads file - 2026 slice.
+
+LEAST SURE OF
+1. Albania row: year, whether one plot or two, and what exactly was planned.
+2. US surveillance row: no incident date; Bahrain 30 June 2016 and Baku Jan 2012 rows rest on Wikipedia only.
+3. Dutch dates at month precision (attribution, expulsion, EU listing) and the Denmark conviction date.
+
+COMPLETENESS
+Roughly 24 of perhaps 40-45 listable acts for 2010-2019, i.e. a bit over half. The famous cases are in; the
+gaps are the dull foiled plots of 2012-2016 listed above plus Gulf cases (Kuwait, more Bahrain, Saudi).
+
+===== iran_partB_notes.txt =====
+IRAN, PART B (acts dated 2020-01-01 to 2023-12-31) - coder notes
+Files: iran_partB.csv (30 rows), iran_partB_rows.py (row data), iran_partB_build.py (writes the CSV).
+
+WORKING CONDITIONS (they shape everything below)
+- WebSearch was unavailable for the whole run (shared budget used up): zero searches were made.
+- Could not be fetched from here: justice.gov (pages come back empty), reuters.com, apnews.com, theguardian.com,
+  news.sky.com, lemonde.fr, dw.com, politico.eu, washingtonpost.com, axios.com, iranwire.com, azertag.az,
+  alarabiya.net, minister.homeaffairs.gov.au, bbc. No workaround was attempted.
+- So many rows rest on Wikipedia articles, Times of Israel, Jerusalem Post, Al Jazeera, VOA, France 24, RFE/RL,
+  Iran International, US Treasury and gov.uk, and several official primary documents (DOJ indictments, the German
+  verdict, the Dutch AIVD statement, the Australian minister's speech) were NOT opened.
+
+DATE CONVENTIONS USED
+- Foiled plot: incident_date = day of arrest or, where that is not given, the day of the official announcement or
+  of the first press report (said in each row's notes).
+- Month or year precision is entered as the first day of the period (e.g. 2021-01-01 with precision "year").
+  Rows affected: IRN-B-03, 04, 07, 11, 15, 19, 29.
+- Blank arrest_date with arrests_n filled means arrests are reported but no opened source gives the day.
+
+JUDGEMENT CALLS
+- Sharmahd (IRN-B-01): Iran announced his capture on 1 Aug 2020 but never said he was taken from Dubai, so
+  sender_acknowledged = no. first_official_attribution_date (2024-01-29, US Treasury) is only the earliest official
+  statement I opened; an earlier US or German statement almost certainly exists. UAE said nothing that I found.
+- Chaab (IRN-B-03): month only (October 2020). The day (9 Oct per memory) is not in any source opened.
+- UK November 2022 (IRN-B-15 and IRN-B-16): the ITV "wedding" plot and the police warnings/summons of 11 Nov 2022
+  are very probably one plot. Kept as two rows (one media_only, one official) for the lead coder to merge.
+- Germany November 2022 (IRN-B-18): three acts (Essen shots, Bochum incendiary, Dortmund plan) in ONE row because no
+  opened source dates them separately. Should be split once dated. The Duesseldorf court finding (Dec 2023) and the
+  summoning of the Iranian envoy are in the task lead but unverified here; attribution_level is therefore
+  media_only, which understates it.
+- France Dec 2023 arsons (IRN-B-29): four fires in one row, spanning into Jan 2024 (overlaps the next slice).
+- Saint-Ouen-l'Aumone (IRN-B-23/24/25): three rows by date; the dates come from the NCRI's own site (a party).
+- Brazil Nov 2023 (IRN-B-27): Hezbollah plot. Listed under the proxy rule because the Israeli PM's office said it
+  was "directed and financed by Iran" (Times of Israel); Al Jazeera's wording of the same statement is weaker.
+- Tanzania/Ghana/Senegal (IRN-B-09): one row for three countries, target_state set to Tanzania (first named with a
+  concrete target). Media only.
+- Kenya Nov 2021 (IRN-B-10): weak; no source asserts Iranian state direction. Drop if the bar is strict.
+- Ethiopia Feb 2021 (IRN-B-05): Ethiopia did not name Iran; the Iran link is from US/Israeli officials in press I
+  could not open. Coded media_only, target_played_down = yes (declined to blame anyone). Sudan plot folded in.
+- Istanbul June 2022 (IRN-B-12): arrest day and count conflict across sources (14 vs 22 June; 5, 8 or 10), left blank.
+  A reported May 2022 kidnap plot against Israeli tourists in Turkey is folded into this row.
+- Greece, Cyprus 2021, Brazil, Istanbul: the attribution is by Israel (an ally working with the target state), not by
+  the target state itself. Coded official_definite with attributed_by saying so.
+- Alinejad July 2022 (IRN-B-13): attribution_level = court (convictions 20 March 2025 for murder-for-hire on Iran's
+  behalf). arrests_n = 3 counts the gunman and the two organisers charged Jan 2023.
+
+BORDERLINE EXCLUSIONS (one line each)
+- Colombia, autumn 2021, plot to kill an Israeli national (and Americans): sources opened attribute it to Hezbollah
+  only (Washington Institute note, March 2022; CTC Sentinel Feb 2022); no government tie to the Iranian state seen.
+- Turkey, Feb 2022, plot against Israeli-Turkish businessman Yair Geller: named in the lead and listed (date only) by
+  CTC Sentinel; no source with facts could be opened. NOT listed - needs a row.
+- India, 29 Jan 2021, blast near the Israeli embassy in New Delhi: no source could be opened. NOT listed - needs a row.
+- Sweden, Iranian couple arrested 2021 over a plan to kill Swedish Jews (disclosed 2024): only a second-hand line in
+  doku.nu (Sapo revealed two IRGC-linked agents with false asylum identities planned to kill Swedish Jews); no dates
+  opened. NOT listed - needs a row.
+- Paris 2022 plot against Bernard-Henri Levy: no source opened. Not listed. (Pompeo/Paris is listed, IRN-B-11.)
+- UK, Tugendhat Feb 2023: Iran gathered intelligence on UK-based Israeli and Jewish individuals 2020-2022 as
+  preparation for lethal operations - general statement, no dated act.
+- Azerbaijan, 27 Jan 2023, gunman attack on the Azerbaijani embassy in Tehran (1 killed): inside Iran, so outside
+  the territory rule; Baku called it terrorism, Iran a personal motive.
+- Azerbaijan, Feb 2023, 39 arrested as an Iranian espionage network; and the 2023-24 "coup plot" arrests: espionage
+  or no dated physical act in the sources opened. A July 2023 Baku plot against the Israeli embassy (Afghan suspect)
+  is known to me but no source was opened.
+- Azerbaijan, 6 April 2023 expulsion of four Iranian embassy staff: recorded in IRN-B-22 but not explicitly tied to
+  the Mustafa shooting.
+- Albania, 2020 expulsion of Iranian diplomats: no specific physical act described.
+- Thailand 2022 police alert over Iranian agents watching dissidents: alert only.
+- Treasury 1 June 2023: Quds Force plots to kidnap/kill dissidents in Turkey via an airline owner, and IRGC-IO
+  "failed operations" against Israelis in Asia: undated, not broken into acts.
+- Treasury 8 Dec 2023: two MOIS officers recruited people in the US for lethal targeting of US officials and for
+  surveillance of religious sites and businesses: undated.
+- Berlin and London NCRI offices 2023: nothing official tying them to Iran found; not listed.
+- Salman Rushdie stabbing, Aug 2022: no official attribution of direction by the Iranian state; not listed.
+
+TALLIES (not rows)
+- UK: Met Police/MI5 "15 plots since the start of 2022" to kidnap or kill (Matt Jukes, by 18 Feb 2023; Tugendhat in
+  Parliament, Feb 2023). MI5's McCallum: at least 10 between 1 Jan and 16 Nov 2022.
+- US: a 2025 book says Iran tried to kill US officials at least three times in the three years before Nov 2024.
+- Israel, July 2012 style tallies and later Mossad tallies not opened for this period.
+
+NOT MY SCOPE (seen in passing)
+- 15 Nov 2022 drone attack on an Israeli-owned tanker off Oman; 17 Feb 2023 drone attack on an Israeli-owned vessel
+  (ships: lead coder). Albania cyber attack July 2022 (cyber).
+
+LEAST SURE OF
+1. IRN-B-18 (Germany): dates, split into acts, and attribution level.
+2. First-attribution dates in IRN-B-01 (Sharmahd) and IRN-B-07 (Cyprus 2021, date read from a footnote URL).
+3. IRN-B-20 (Dovtaev): arrest/charge days are derived from weekday wording; conviction date (Dec 2023) left blank.
+Also unverified against primary documents: IRN-B-04 (Zindashti/Maryland), IRN-B-14 (Bolton), IRN-B-17 (Georgia),
+IRN-B-28 (Vidal-Quadras; the Dutch attribution and summons of April 2025 not opened, so no attribution date).
+No Iranian denial was looked up case by case: "no" often just means none appeared in the sources opened.
+
+COMPLETENESS
+Rough estimate: 60-65% of the publicly reported acts for 2020-2023 that meet the rule. Known gaps: the three
+"needs a row" items above, the Azerbaijan 2023 plots, further Turkey cases (2021-2023 arrests of Iranian-run
+networks), and anything reported only in languages or outlets I could not reach.
+
+===== iran_partD_notes.txt =====
+IRAN slice D (acts dated 2024-01-01 to 2024-12-31): coder notes
+Files: iran_partD.csv (18 rows), iran_partD_rows.py (row data), iran_partD_build.py (writer).
+WebSearch was refused on the first try (session budget used up); everything rests on WebFetch of pages
+addressed directly. Each page was read through WebFetch's summarising model, not as raw text, so a date
+can be mis-read by that model: re-check any row you rely on.
+
+JUDGEMENT CALLS
+- Month-only dates are written YYYY-MM-01 in incident_date with precision "month" (as slice B did);
+  month-only dates in other columns are written YYYY-MM.
+- Foiled plots are dated at the arrests. Where only a charge or court date was given (France Marco Polo
+  4 May; US Shakeri co-defendants 7 Nov) that date is used with precision "week".
+- Attribution date = earliest ACT-SPECIFIC official statement I opened. The Swedish security service's
+  general statement of 30 May 2024 (Iran uses criminal networks in Sweden) names no act and its page
+  returned empty, so it is not used as an attribution date for any row. If the lead coder accepts it as
+  a generic attribution, the Stockholm (Jan, May), Gothenburg and Brussels rows could move to
+  official_suspected with date 2024-05-30, but that date must first be confirmed from a readable source
+  (Times of Israel, 3 Feb 2026, says only "in May 2024 Swedish intelligence claimed...", and that Tehran
+  denied it).
+- Stockholm 31 Jan 2024: attribution date 2025-03-12 is the US Treasury designation of Foxtrot (an ally,
+  not Sweden). Sanctions_date is the same release. UK sanctions on Foxtrot 14 Apr 2025 cite no single act.
+- Copenhagen 2 Oct 2024: Danish court (3 Feb 2026) convicted for terrorism; the prosecutor spoke of a
+  "Middle Eastern terrorist organisation", not of Iran. Coded official_suspected on the Swedish service's
+  remark reported 4 Oct 2024, attribution date left blank because no Danish statement naming Iran was found.
+- US Shakeri case: one row for the linked New York plots (Trump tasking, Alinejad surveillance, two Jewish
+  New Yorkers) and a separate row for Sri Lanka (different territory, different arrests).
+- Marco Polo: one row under France for the killing plots in Paris, Munich and Berlin, including the
+  scouting trips to Germany. I found no separate German case "scouting of Jewish targets Feb-Apr 2024";
+  if one exists it is not in this slice.
+- Zvi Kogan (UAE): listed as media_only. Only unnamed Israeli officials in Israeli media tied it to Iran;
+  UAE gave no motive; Iran's embassy denied. Lead coder may prefer to drop it.
+- Asif Merchant: perpetrator_type recruited_locals is a poor fit (a Pakistani recruit sent in by the IRGC;
+  the "hitmen" were undercover officers).
+- Irwin Cotler: media_only because the RCMP's attribution reached the public only through Cotler and CBC.
+
+NOTE-ONLY (not rows)
+- Southern France arsons Dec 2023-Jan 2024 (four Israeli-owned firms): same cell as Marco Polo; slice B
+  has the row (IRN-B-29). Not repeated.
+- 22 Oct 2024 US indictment of IRGC Brig. Gen. Ruhollah Bazghandi and three others: acts of 2022
+  (Alinejad, Brooklyn). Earlier slice. Sources opened: Al Jazeera 22 Oct 2024, Times of Israel 22 Oct 2024.
+- 29 Jan 2024 US indictment and US/UK sanctions on the Zindashti network: acts of Dec 2020-Mar 2021
+  (Maryland). Earlier slice.
+- 5 March 2024 FBI alert on Majid Dastjani Farahani (recruiting for killings of US officials): an alert,
+  no dated act. Not opened beyond the saved Wikipedia text.
+- Plot against Amir Abbas Fakhravar (US), "revealed 2024": undated in the saved Wikipedia text; not
+  verified; not listed.
+- Azerbaijan, plot to kill Rabbi Shneor Segal: recruitment late 2024, arrests early January (2025),
+  public April 2025 (Shafaq News, citing Washington Post and Azerbaijani officials). Belongs to the 2025
+  slice. The "2023-2024 coup and assassination plot" in Azerbaijan in the Wikipedia text was not verified.
+- Lure-and-abduct plan against Iran International's Babak Itzhaki via Turkey (reported 30 Dec 2024,
+  IranWire / Channel 12): media only, undated, no physical act. Not listed.
+- UK: Foxtrot-recruited Norwegian teenager arrested with firearms in Huddersfield, March 2025 (target
+  unknown; convicted 2026): 2025 slice.
+- Sweden: 2025 and 2026 items seen (shots outside embassy May 2025; expulsion of an Iranian embassy
+  employee and summoning of the ambassador 16 Sept 2026; Iraqi charged Dec 2026 over synagogue plots in
+  Germany and Sweden): later slices.
+- Germany: IRGC operative arrested in Denmark June 2025, plots against German Jewish leaders, jailed
+  Oct 2026: later slice.
+- Australia: ASIO also suspects Iran in further attacks (unspecified); January 2025 Sydney childcare
+  centre attack alleged: later slice. AFP release of 21 Feb 2025 on an "Iranian organised crime syndicate"
+  is a drug case, out of scope.
+- Cyber: Sweden attributed a July 2023 SMS hack to an IRGC group (announced Sept 2024). Lead coder's
+  (cyber), and 2023.
+- Hezbollah claymore plot against a former Israeli defence official (Shin Bet, 17 Sept 2024): tied to
+  Hezbollah only in the text seen. Borderline exclusion.
+
+TALLIES
+- UK: "more than 20 Iran-backed plots" since 2022 (gov.uk, 14 Apr 2025; MI5 gave 20 in Oct 2024, not opened).
+- UK: "at least 15" threats to UK-based people since January 2022 (figure quoted in Jan 2024; saved Wikipedia text).
+- Sweden: Foxtrot is credited with about 35 murders 2022-2026 plus attacks on Israeli targets (Wikipedia,
+  citing BBC); not broken down.
+
+SEARCHED AND NOT FOUND / NOT REACHABLE
+- Day-level sources for the May 2024 Stockholm shooting (lead: 17 May) and the Oct 2024 Stockholm shooting
+  (lead: 1 Oct; the one report opened says "Monday evening", i.e. 30 Sept). Both left below day precision.
+- Brussels embassy incident: only one second-hand source (JNS relaying Israel Hayom/SVT). No Belgian source.
+- Elbit Gothenburg: June 2024 explosives and 10 Oct 2024 shooting found; no act-specific official attribution.
+- Haarlem: date of the AIVD annual report and of the Dutch summoning of Iran's ambassador (lead: April
+  2025), arrest dates, Iranian reaction: not confirmed (Reuters blocked; AIVD page not tried by guessable URL).
+- Not reachable: sakerhetspolisen.se (empty), fdd.org (403), cnn.com (451), cbc.ca (403), justice.gov,
+  timesofindia. Several Wikipedia titles and Times of Israel topic slugs guessed returned 404.
+- NOT SEARCHED AT ALL for 2024 (no addressable page found without search): Iran-recruited cells inside
+  Israel announced by Shin Bet in 2024 (plots against officials and scientists, arsons); Thailand (Israeli
+  warning Nov 2024); Nepal; India; Turkey; Cyprus; Iraqi Kurdistan; East Africa; Latin America other than
+  Peru; Norway; other UK National Security Act arrests; Germany other than Marco Polo. The Israel-internal
+  cases are probably the largest single gap (several cells in 2024) if the lead coder counts Israel as a
+  target state for 2024.
+
+COMPLETENESS
+Roughly 50-60% of listable 2024 acts outside Israel, and well under half if Iran-run cells inside Israel
+count. The best-known cases are in; the dull foiled plots outside Europe and North America are thin.
+
+LEAST SURE
+1. IRN-D-05 Brussels (single second-hand source, month uncertain) and IRN-D-17 Kogan (no official attribution).
+2. Day and attribution fields of the Swedish rows D-04, D-07, D-10, D-13 (no Swedish official or court
+   source could be opened; D-10's day conflicts between the lead and the report).
+3. IRN-D-03 Zeraati day (29 vs 30 March), IRN-D-09 Merchant (Wikipedia only), IRN-D-11 Cotler (Wikipedia
+   only), and arrest counts/dates for the two Australian rows (Wikipedia, not police releases).
+
+===== iran_partE_notes.txt =====
+Iran slice E (acts dated 2025-01-01 to 2025-12-31) - coder notes
+Files: iran_partE.csv (8 rows), iran_partE_rows.py (rows), iran_partE_build.py (writer).
+
+METHOD / LIMITS
+- WebSearch: 3 searches answered, the 4th returned "budget used up"; everything else by WebFetch of
+  directly addressable pages (Times of Israel articles and topic pages, Iran International, Al Jazeera,
+  Euronews, JPost, Ynet, counterterrorism.police.uk, gov.uk, NOS, CTC Sentinel, Wikipedia).
+- Blocked or empty here: cnn.com (451), hansard.parliament.uk (403), commonslibrary.parliament.uk (403),
+  thesoufancenter.org (403), greekcitytimes.com (403), express.co.uk, itv.com (timeout),
+  washingtoninstitute.org map (script only), generalbundesanwalt.de (guessed URL 404). Not tried
+  because listed as blocked: Reuters, AP, Guardian, BBC, justice.gov, Washington Post.
+
+THE JUNE 2025 WAR (exclusion window)
+- Israel-Iran war 13-24 June 2025. Per Wikipedia "Twelve-Day War" (opened): the US bombed three Iranian
+  nuclear sites on 22 June, Iran fired at a US base in Qatar on 23 June, ceasefire 24 June; Wikipedia's
+  infobox lists the US as a belligerent. So the US was an open belligerent from 22 June (it helped
+  intercept Iranian fire before that). No act against Israel or the US in 13-24 June was found or listed.
+- IRN-E Cyprus row overlaps the window (surveillance 11 May-22 June, detention 20 June) but the target
+  is a British base and the UK was not a belligerent; listed.
+
+JUDGEMENT CALLS
+- Month/year precision dates are written as the first day (2025-01-01) with incident_date_precision set
+  to month (Azerbaijan) or year (Mexico). Do not read those as day-level dates. The Azerbaijan
+  arrest_date 2025-01-01 is likewise "early January" only.
+- UK, 3 May 2025, five arrests ("Israeli embassy plot"): police said only "a specific premises";
+  the embassy and Unit 840 come from British media (Telegraph, Times, The National). The Home Secretary
+  said Iranian nationals were involved in both operations but did not blame the state in what I opened.
+  Coded media_only. I found no charges; I did not find a source for what became of the four held
+  (my recollection that they were released from terrorism custody later in May is NOT verified).
+- UK, 3 May 2025, three arrests (Iran International surveillance): conduct charged ran 14 Aug 2024 to
+  16 Feb 2025, so the act straddles slices D and E; placed here on the foiled-plot rule (arrest date).
+  The lead coder should check slice D does not also carry it.
+- UK, Huddersfield 19 Mar 2025: Iran link is two steps (hirer -> Foxtrot -> "linked to ... Iranian
+  regime" per police; prosecutor called Foxtrot "used by the Iranian regime"). Coded official_suspected.
+  public_date left blank (first public report not found; trial opened by 3 Jun 2026).
+- Germany/Denmark: one row for the whole plot (Schuster, Beck, two grocers), two arrests (26 Jun 2025
+  Aarhus; second man Nov 2025, day not found). target_state Germany (targets and prosecution there).
+  Iran International (1 Jul 2025) gives the arrest day 26 June and the summons 1 July.
+- Cyprus/Akrotiri: tier D is borderline with pure espionage. Kept because the June 2025 detention was on
+  suspicion of terrorism as well as espionage and the 2026 UK charge is hostile surveillance of a base
+  for the IRGC. target_state = United Kingdom (Sovereign Base Area); Cyprus made the arrests. The 2026
+  sources stop short of confirming that the man held in June 2025 is the man charged in 2026.
+  First official attribution dated 2026-07-31 (date of NOS/Euronews reports of the Met statement; the
+  statement itself may be a day earlier).
+- Belgium/Safai: only the target's own account of a security-service warning; listed with low confidence
+  as official_suspected. Could equally be dropped as a threat warning; lead coder's call.
+- Mexico: attribution by unnamed US officials plus Israel's Foreign Ministry; Mexico itself said it had
+  no report (target_played_down = yes). Only "disrupted in 2025" is sourced; I recall reports saying the
+  plot ran until mid-2025 but did not open a source giving the month.
+
+BORDERLINE EXCLUSIONS / NOT LISTED (one line each)
+- Morocco, Jan 2025: foiled attacks on the Israeli liaison office tied to Polisario "as an Iranian proxy"
+  (Telegraph 1 Jul 2025 via Wikipedia; not opened, media only, proxy not state) - not listed.
+- Sweden, June 2025: SVT (22 Jun) reported Iran pressing the Foxtrot leader to hit Israeli and US
+  interests during the war; US embassy Stockholm alert 23 Jun (Levitt, CTC Sentinel Aug 2025). No act
+  or arrest identified - not listed.
+- Australia, Jan 2025 Sydney childcare-centre arson (and a Jewish school attack): Wikipedia's page on
+  Iranian operations in Australia says Iran "is also alleged" to have directed it, without naming who
+  alleges; ASIO on 26 Aug 2025 named only the two 2024 arsons and "likely" others. Not listed; worth
+  a search (ASIO/AFP statements, Burgess 24 Jun 2026).
+- Azerbaijan, Oct 2025: Conference of European Rabbis meeting in Baku cancelled for "security concerns"
+  (ToI 29 Oct 2025); no Iranian plot alleged - not listed.
+- France, 22 Jun 2025: Interior Minister Retailleau said Iran used drug traffickers for operations in
+  France (Reuters via Wikipedia, not opened); general statement, no dated act.
+- Belgium/Italy 2025 reports of embassy-run monitoring and intimidation of dissidents (Linkiesta, Welt):
+  harassment, out of scope.
+- US: May 2025 arrest of an alleged smuggler who brought in an Iranian with IRGC tasks (Levitt): no
+  plot; ICE arrests of Iranians June 2025: not acts. No 2025 US case with a concrete plot found.
+- UK, Dec 2025: two British-Lebanese men charged with Hezbollah membership/training: proxy, no act tied
+  to Iran.
+- Southern Syria, Dec 2025: IDF raid on an Iran-deployed cell (Mossad/IDF/Shin Bet statement 20 Apr
+  2026, ToI): militia-type activity against Israel from Syria, lead coder's scope; one line here only.
+- Not my scope (cyber): Handala hack of Iran International, July 2025.
+- Not my scope (oil infrastructure): drone attacks on Kurdistan Region oil fields after the June war.
+
+DATES NOTED FOR EARLIER SLICES (responses in 2025 to earlier acts; not rows here)
+- 20 Mar 2025: two men convicted in New York for the 2022 Alinejad murder-for-hire (Wikipedia, citing NY Post).
+- 12 Mar 2025 (US Treasury) and 14 Apr 2025 (UK, gov.uk opened): sanctions on Foxtrot and Rawa Majid
+  for attacks on Israeli and Jewish targets in Europe; gov.uk names no specific act.
+- April 2025: Dutch AIVD attributed the 2024 Haarlem attempt and the 2023 Vidal-Quadras shooting to
+  Iran and the ambassador was summoned (NL Times 16 May 2025 opened says "April 2025"; Reuters URLs in
+  Wikipedia are dated 24 and 25 April 2025 - not opened; Iran denied, per Al Jazeera 31 Jul 2025).
+- 16 May 2025: three suspects arrested (and released) over the 2017 Mola Nissi murder in The Hague (NL Times).
+- 15 Jul 2025: EU sanctions on the Zindashti network (Levitt footnote; not opened).
+- 31 Jul 2025: joint statement of 14 states (gov.uk opened: Albania, Austria, Belgium, Canada, Czechia,
+  Denmark, Finland, France, Germany, Netherlands, Spain, Sweden, UK, US); names no incident. Iran's
+  foreign ministry called it baseless on 1 Aug 2025 (Al Jazeera).
+- 26 Aug 2025: Australia expelled Iran's ambassador and three diplomats over the 2024 Sydney (Lewis
+  Continental Kitchen) and Melbourne (Adass Israel) arsons; Iran rejected it; IRGC listed 27 Nov 2025.
+- 26 Oct 2025: Mossad statement naming Quds Force commander "Sardar Ammar" (ToI opened): lists the
+  2024 Athens arsons, the 2024 Australian arsons and the 2025 Berlin scouting case (row here); no
+  other 2025 act named.
+- 7 Nov 2025: US/Israeli disclosure of the Mexico plot (row here).
+
+TALLIES (not rows)
+- UK: MI5 20+ Iran-backed plots since Jan 2022 (repeated in 2025 reports); ISC report July 2025: at
+  least 15 attempts to kill or kidnap in the UK since 2022 (Al Jazeera 31 Jul 2025).
+- Levitt (CTC Sentinel, Aug 2025): at least 17 disrupted plots in the US in five years; 157 cases
+  worldwide in five years in the Washington Institute dataset; 47 of 191 operations in ten years succeeded.
+
+SEEN FOR OTHER SLICES (2026)
+- UK 2026: arson attempt at Iran International (Apr), Greek man charged over plot on an Iran
+  International journalist (arrest 16 May 2026), Manchester synagogue reconnaissance/chlorine-bomb case
+  (Sept 2026), RAF Fairford vans (27 Sept 2026), London ambulance arsons; 2024 Zeraati stabbing
+  convictions (6 Jun 2026).
+- Azerbaijan March 2026 cell; Turkey Jan 2026 arrests (Incirlik, drones to Cyprus); drone on Akrotiri
+  2 Mar 2026 (lead coder); Rotterdam synagogue (Mar 2026); Belgium synagogue blast; Sweden expels
+  embassy employee (16 Sept 2026); North Macedonia/Greece plot (Nov 2026); Germany Iraqis/synagogue
+  plots (Nov-Dec 2026); Iraq Foxtrot arrests 13 Jan 2026; Denmark sentences for 2024 embassy attack (3 Feb 2026).
+
+NOT FOUND / NOT SEARCHED (no addressable page without search)
+- Greece/Crete June 2025 arrests near Souda Bay: no source opened; not listed.
+- Iran-recruited cells inside Israel announced by Shin Bet in 2025 (assassination and arson tasks,
+  outside 13-24 June): none opened. Probably the largest gap if Israel counts as a target state.
+- Turkey, Iraqi Kurdistan (killings of Kurdish exiles), Georgia, Armenia, Gulf states, East and West
+  Africa, Thailand, India, Sri Lanka, Nepal, Latin America other than Mexico, Canada, France, Sweden
+  (specific acts), attacks on Iran International staff in 2025: nothing found by the routes available.
+- Outcome of the 3 May 2025 UK terrorism arrests; Azerbaijani trial of the Segal plotters; Norwegian
+  conviction dates in the Huddersfield case; first public report date of that case.
+
+COMPLETENESS
+Perhaps 40-50% of listable 2025 acts outside Israel: the well-reported European cases, Azerbaijan and
+Mexico are in; anything in Asia, Africa, the Gulf, Turkey/Iraq and the US is missing because it could
+not be searched for. Well under half if Shin Bet cases inside Israel count.
+
+LEAST SURE
+1. Mexico row: date (year only) and the fact that the target state denies it.
+2. Cyprus/Akrotiri: tier D versus espionage, and identity of the June 2025 detainee with the man charged in 2026.
+3. Belgium/Safai and the UK "embassy" row: both lack a formal official attribution to the Iranian state.

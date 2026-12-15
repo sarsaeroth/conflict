@@ -1,0 +1,426 @@
+China: coder notes (compiled 2026-12-14)
+
+HOW THE FILE WAS BUILT
+china.csv merges three part files, sorted by incident_date and renumbered CHN-001 up:
+  - lead coder: maritime militia and fishing-fleet acts, pre-positioned cyber access, reconnaissance of
+    bases, the Prague plot, the Taiwan armed-group case, disruptive cyber (18 rows);
+  - helper 1: undersea cables and pipeline, balloons, drones over Taiwan's outlying islands (26 rows);
+  - helper 2: acts against persons abroad (abductions, assaults, plots, coercive surveillance) (18 rows).
+Total 62 rows, CHN-001 to CHN-062.
+The helpers' own notes are reproduced in full at the end (Appendix A and B); their TMP ids map to CHN ids
+in the table at the very end of this file (TMP-OW = lead coder, TMP-CB = cables/balloons/drones helper,
+TMP-TR = persons helper). One helper row was corrected by the lead coder (the Kinmen drone shoot-down,
+date added from a source the helper could not reach).
+
+ACCESS LIMITS (they shape the whole file)
+- The session's shared web-search budget was used up for most of the work. Rows were built mainly by
+  opening known URLs and by using Wikipedia articles as indexes to sources, which were then opened where
+  the site allowed it.
+- Not fetchable in this session: Reuters, AP, BBC, Guardian, CNN, Rappler, USNI News, Manila Bulletin,
+  ABS-CBN, Jakarta Post, The Hindu, Indian Express, CNA (Singapore), state.gov, justice.gov (empty page),
+  fbi.gov, Japan MOFA, EU Council. No archive or reader service was used to get round them.
+- So a number of rows rest on Wikipedia plus one secondary source, or on Wikipedia alone. Those rows are
+  marked confidence=low or medium and say so in `notes`.
+
+THE LINE DRAWN FOR MARITIME ACTS (coast guard out, militia in)
+- OUT: anything done by the China Coast Guard, the PLA Navy or other marked government vessels, which China
+  acknowledges and defends as law enforcement: water cannon and blocking by coast guard ships at Second
+  Thomas Shoal (Nov 2021, 5-6 Aug 2023, 10 Dec 2023, 5 and 23 March 2024), the 17 June 2024 boarding, the
+  Feb 2023 laser, all Scarborough Shoal coast guard actions and floating barriers (Sept 2023, 2024, 2026),
+  the Sabina Shoal rammings of Aug 2024, the 12 Oct 2025 ramming near Thitu, the 2011 cable-cutting of
+  Vietnamese survey ships by marine surveillance and fishery patrol vessels (Binh Minh 02, 26 May 2011;
+  Viking II, 9 June 2011), the 2 April 2020 sinking of a Vietnamese fishing boat by a coast guard ship,
+  the March 2016 Natuna ramming by a coast guard ship, the 2012 Scarborough stand-off.
+- IN: acts by fishing or militia vessels that China presents as private fishing boats or denies outright.
+  Where coast guard and militia acted together, the row covers only what officials of the target state
+  said the militia vessels did (CHN rows for 22 Oct 2023, 10 Nov 2023, 9 Dec 2023), and the notes say so.
+- Borderline and kept: the Dec 2019 Natuna fishing fleet (escorted by coast guard, and China openly
+  defended its "rights" there, so it is close to an acknowledged act); the 2010 Senkaku trawler collision
+  (no Japanese official body alleged state direction in the source opened: attribution_level = none);
+  the June 2019 Reed Bank sinking (the navy chief called it deliberate, the president called it a
+  maritime incident: target_played_down = yes); the June 2025 grounding off Thitu Island (no official
+  called the reef damage deliberate).
+
+OTHER JUDGEMENT CALLS (lead coder's rows)
+- Volt Typhoon is ONE row, dated to its public disclosure (24 May 2023), tier D. The agencies say footholds
+  lasted at least five years; the Feb 2024 advisory is where the pre-positioning purpose is first stated.
+  The FBI's removal of the group's router botnet (Dec 2023, announced 31 Jan 2024) is in other_response
+  with a blank date because the Justice Department page came back empty. sender_acknowledged = denied
+  (a Chinese state body called the group a US invention, July 2024). A reported private Chinese admission
+  at a 2024 meeting (press report of April 2025) was not opened and is not coded.
+- Prague, March 2024: tier A, foiled = yes (a staged collision with the car of Taiwan's vice-president-elect
+  was prepared but not carried out, per Czech military intelligence, June 2025). The tailing itself did
+  happen; a reader could code tier D or C. target_state = Czech Republic (its territory; it summoned the
+  ambassador). No diplomat was expelled.
+- Taiwan armed-group case (indicted 22 Jan 2025, convicted 23 Oct 2025): tier D, "means acquired": an
+  armed organisation funded by Chinese military intelligence. attribution_level = court.
+- Reconnaissance of bases in the Philippines (Jan 2025, two rows): tier D as the task brief directs. This
+  sits on the border with "espionage for information"; kept because officials described mapping of
+  military sites and watching of resupply runs. attribution_level = official_suspected.
+- CPC ransomware (Taiwan, May 2020): tier B, operational effect (card payment at fuel stations). The
+  Investigation Bureau pointed to the Winnti group, not to the Chinese state by name.
+- India power grid (RedEcho): attribution_level = media_only because only the private firm's report could
+  be opened; Indian ministry statements of March 2021 could not. Year precision.
+- Tamsui speedboat (9 June 2024): tier C, official_suspected (ministers said a test "could not be ruled
+  out"); the man said he was defecting. Weak case for state direction; kept and flagged.
+- 9 Dec 2023 acoustic device at Scarborough Shoal: tier A for the effect on crews (brief incapacitation),
+  could be C.
+- Month and year precision are written as the first day of the month or year, as in
+  sabotage/data/raw/handcoded/.
+- Hong Kong: two helper rows have target_state "Hong Kong (China SAR)" (the 2015 bookseller taken from
+  Hong Kong, the 2017 financier). Hong Kong is not another state; they are in because the task brief named
+  them. The states that could answer were the victims' states of citizenship (UK, Canada). An analysis
+  restricted to acts on another state's territory should drop them.
+- Balloon rows for Costa Rica and Colombia carry attribution_level = official_definite on the strength of
+  China's own statement that the balloon was Chinese; neither government attributed it. Treat with care.
+
+EXCLUDED BY THE LEAD CODER (one line each)
+- Coast guard and navy acts listed under "OUT" above: acknowledged by China.
+- Lasers and sonar used by PLA Navy ships or the Djibouti base against Australian, US and Philippine
+  crews (2018, 2022, 2023): acts of overt forces, denied only as to the harm; out under the same line.
+- Two Chinese students who filmed the Busan naval base and a US carrier with drones (2023-24, sentenced
+  10 June 2026): the court report alleges no direction by the Chinese state.
+- Five Chinese students at Camp Grayling, Michigan (charged Oct 2024): no state direction alleged in what
+  was opened.
+- Singapore's July 2025 statement on the group UNC3886 attacking critical infrastructure: the minister did
+  not name a state (source not opened; from the Wikipedia summary).
+- Australia: the security service's Nov 2025 statement that Chinese hackers probed critical
+  infrastructure: a general warning, no dated act; tally only.
+- Salt Typhoon and other telecom intrusions; Kazakhstan 2024; Kao-style espionage cases in Taiwan (64
+  prosecutions in 2024 per the National Security Bureau): espionage for information.
+- DDoS attacks and hacked display screens in Taiwan during the Aug 2022 visit of the US House speaker:
+  symbolic or website-only, no official attribution opened.
+- Sand dredgers around Matsu (2020-21): commercial activity, no opened official statement of direction.
+- 2016 hack of Vietnamese airports' display systems: no official attribution to the Chinese state opened.
+- Indonesia: underwater gliders found by fishermen (2019-2021) and the July 2022 arrests with naval-base
+  photos: no official attribution to China opened.
+- India: Chinese nationals detained near installations (2023, 2024, 2025): police suspicion only, no
+  allegation of a planned physical act.
+- May 2026 research vessel at Reed Bank with coast guard and militia escort: acknowledged by China as a
+  scientific mission.
+
+LEADS NOT VERIFIED, NO ROW WRITTEN (sources would not open or search was unavailable)
+- Second Thomas Shoal 5 Aug 2023 and March 2024 resupply runs: militia vessels were reported taking part;
+  no openable source stating the Philippine task force's wording was found.
+- Swarms reported by the Philippines at Iroquois Reef and Sabina Shoal (mid-2023), Whitsun Reef (about 135
+  vessels, Dec 2023), Thitu Island (several years), and coral damage at Rozul Reef and Sabina Shoal blamed
+  on militia (Sept 2023).
+- Vietnamese survey-ship cable cut by fishing boats (30 Nov 2012); other Vietnamese fishing boats sunk.
+- Aug 2016 fleet of 200-300 Chinese fishing boats with government ships off the Senkakus (Japan MOFA page
+  returned 403); Malaysia's Luconia Shoals fishing fleet (March 2016).
+- 2019 expulsion of Chinese embassy officials who drove onto a US base in Virginia; 2025 US charges against
+  alleged state-security agents who photographed a navy base; underwater drones recovered in Philippine
+  waters (2024-25); further Philippine arrests in Feb 2025 near the presidential palace and army camps.
+- India: the Oct 2020 Mumbai outage and the 2022 intrusions near Ladakh as official claims.
+
+TALLIES NOT BROKEN INTO ROWS (lead coder)
+- Militia vessels in the Spratlys: more than 100 a day in 2022, peaking near 400 in July 2022; 195 a day on
+  average in 2023 (figures quoted in Wikipedia's maritime militia article from satellite counts).
+- Philippines: 58 diplomatic protests in 2023 to 7 Nov (RFA, 10 Nov 2023); 100th protest of the then
+  administration by 28 May 2021 (Wikipedia, Whitsun Reef incident).
+- Whitsun Reef 2021 after the first sighting: 44 vessels on 31 March, 9 on 13 April, 236 across Union Banks
+  by mid-June (Wikipedia).
+- Taiwan: "18 similar cases in the past year or so" of small-boat arrivals (Ocean Affairs Council head,
+  June 2024, via Al Jazeera).
+- Volt Typhoon: victims in communications, energy, transport and water sectors, not enumerated.
+
+SAMPLE RE-CHECK OF HELPER ROWS (lead coder, against sources opened independently)
+- Hong Tai 58 (Feb 2025): captain charged 11 April 2025 by Tainan prosecutors, intentional damage alleged,
+  no state direction alleged: confirmed (Yahoo/wire). Day of the cut and conviction date not re-checked.
+- Yi Peng 3 (Nov 2024): cable dates 17 and 18 Nov 2024 confirmed (Al Jazeera, 19 Nov 2024); that article
+  does not mention the ship or China, consistent with the helper's "official_suspected" from 20 Nov.
+- Matsu (Feb 2023): 2 Feb and "six days later", regulator's "no indication of intent": confirmed (Foreign
+  Policy).
+- Balticconnector (Oct 2023): pressure drop 8 Oct, Finnish probe opened by 11 Oct: confirmed (RFE/RL);
+  the date police named the ship (20 Oct) was not re-checked.
+- Fox Hunt, New Jersey: eight charged, five arrested 28 Oct 2020, attributed to the Chinese government by
+  the Justice Department: confirmed (CNBC).
+- Kinmen drone shoot-down: the helper left the date blank; 1 Sept 2022 added from Al Jazeera.
+- Manchester consulate assault: "October 2022", six officials left by the 14 Dec 2022 deadline without a formal
+  expulsion: confirmed (Al Jazeera); the day (widely given as 16 Oct) is not in the source, so month
+  precision stands.
+No disagreement was found in the seven rows checked (7 of 44 helper rows). The other 37 helper rows were
+read for consistency with the rule but NOT re-opened against their sources.
+
+NOTE ON THE EXCLUSION LISTS
+Several items in the lead coder's exclusion and leads lists are described from the coder's general
+knowledge, because their sources could not be opened in this session. They are pointers for a later
+pass, not verified facts.
+
+COMPLETENESS (whole file, honest)
+- Roughly a third to a half of what a full pass with working search and wire-service access would list.
+- Best covered: cable and pipeline cases 2023-2025 (most of the officially vessel-linked ones), the
+  headline balloon episodes, the main abductions of 2015-2017, the main US and UK prosecutions.
+- Thin: maritime militia acts (9 rows against a daily presence of hundreds of vessels; most Philippine,
+  Vietnamese and Japanese episodes are missing), drones over the outlying islands after Sept 2022,
+  balloons over Taiwan after Jan 2024 (tallied, not rowed), reconnaissance of bases outside the
+  Philippines, US cases after 2023, anything in 2026 (no 2026 row at all, which reflects the search
+  limits, not an absence of events).
+- The expectation that China has few violent acts and many tier C and D acts is NOT cleanly borne out by
+  this file: tier A 15, B 15, C 22, D 10. But the tier A rows are mostly abductions, assaults on
+  protesters and foiled plots against individuals (nine of the fifteen are media_only or low
+  confidence), and the tier B rows are mostly cable cuts that no government pinned on the Chinese state.
+  Tier C is undercounted because swarms, balloons and drones were tallied rather than rowed.
+
+====================================================================================================
+APPENDIX A: helper notes, cables / balloons / drones (TMP-CB ids)
+====================================================================================================
+CHINA helper notes: cables/pipelines, balloons, drones over outlying islands (TMP-CB rows)
+Written 2026-12-14. 26 rows: 9 tier B (cable/pipeline), 17 tier C (10 balloon, 7 drone).
+
+ACCESS LIMITS THIS SESSION (shapes everything below)
+- Web search was exhausted after ONE successful query (session-wide ration). Everything else came from WebFetch on known or
+  guessed URLs and Wikipedia pages used as indexes.
+- Not fetchable (blocked for this tool or 403/451/402): Reuters, AP, BBC, Guardian, Politico, CNN, SCMP, DW, Straits Times,
+  Japan Times, The Diplomat, Washington Times, Taiwan News, Japan MoD, Taiwan Coast Guard, poliisi.fi, ISW, GlobalSecurity.
+  No archive or reader service was used to get round them.
+- Focus Taiwan shows only headline, timestamp and first paragraph (rest is subscriber-only).
+- So several rows rest on Wikipedia plus one secondary source rather than the official statement itself. Listed per row in `sources`.
+
+JUDGEMENT CALLS
+- attribution_level, as used here: official_definite = an official body said the object/act was Chinese state activity (US balloon;
+  Taiwan MND on the Jan 2024 balloons as gray-zone harassment; Latin America, where China itself confirmed ownership).
+  official_suspected = officials publicly treated the act as possibly deliberate AND tied it to a Chinese or Chinese-linked
+  vessel/craft, or said a gray-zone act "could not be ruled out". none = officials named a Chinese vessel but said accident / no
+  sign of intent (Matsu Feb 2023 x2; Minlianyu 60138 Oct 2025, court found negligence). For "none" rows
+  first_official_attribution_date is left blank.
+- NO government in any cable/pipeline row blamed the Chinese STATE outright. Balticconnector: Finnish police named the vessel
+  (20 Oct 2023) and investigated possible intent; Yi Peng 3: Swedish police spoke of a ship of interest, Germany's minister said
+  sabotage without naming anyone and suspicion pointed at Russia; Shunxing 39 and Hong Tai 58: Taiwan said a Chinese gray-zone
+  act could not be ruled out. Hong Tai 58's captain was convicted of INTENTIONAL damage but state direction was not alleged, so
+  the level stays official_suspected, not court.
+- sender_acknowledged = denied where China admitted the ship/balloon was Chinese but denied a state act or intent
+  (Newnew Polar Bear accident-in-a-storm statement Aug 2024; 2023 balloons "civilian airship"; TAO "common maritime accident").
+- target_played_down = yes where the target called it weather/accident/no threat and took no action (Matsu 2023; Taiwan balloons
+  Feb 2022, Feb 2023, Dec 2023; Colombia; Japan 2020/2021 at the time).
+- One row per cable per date: Matsu 2 Feb and 8 Feb 2023; Yi Peng 3 split into BCS (17 Nov, target Sweden) and C-Lion1 (18 Nov,
+  target Finland as owner; both breaks lie in the Swedish EEZ); Newnew Polar Bear split into the pipeline (Finland) and the two
+  Estonian telecom cables (Estonia). Analysts may prefer to collapse each pair to one act.
+- The 2023 balloon is two rows (United States, Canada) and the Latin America balloon two rows (Costa Rica, Colombia): one object,
+  several target states that could each answer. Collapse if one-row-per-object is wanted.
+- Balloons over Taiwan 1-9 Jan 2024 are ONE row (a wave), daily counts in notes.
+- Hong Kong's prosecution of the Newnew Polar Bear captain (remanded 8 May 2025; charges reported dropped Nov 2026) is recorded in
+  notes only: it is action on the sender's side, not a target response.
+- Kinmen/Matsu drones of 3-8 Aug 2022 overlap China's announced 4-7 Aug drills; kept because the island overflights were not
+  announced acts. conflict_context left as none.
+- Tier C drone rows: Taiwan described the 16 Aug-1 Sept craft as "civilian drones"; no official alleged state direction, only
+  gray-zone harassment. Coded official_suspected; a stricter reader would code none.
+
+EXCLUSIONS (one line each)
+- Taiwan-Matsu No. 2 cable, 16 Feb 2025: suspected Taiwan-flagged fishing vessel (MODA report), not Chinese.
+- Taiwan-Matsu No. 3, 15 Jan 2025, and No. 2/No. 3 outage 22 Jan 2025: MODA said natural degradation, no vessel.
+- FNAL and RNAL cables off NE Taiwan, Sept 2025: "suspected external-force damage", no vessel identified (MODA Table 5).
+- 25 international-cable faults beyond 24 nm in 2025 (MODA Table 6): no vessels named, month only.
+- Vasili Shukshin loitering off southern Taiwan Dec 2024-Jan 2025: Russian-operated, no damage.
+- Eagle S (25 Dec 2024) and Vezhen (Jan 2025) Baltic cases: not Chinese-linked.
+- Venezuela overflight Feb 2023: government sided with China; not a separate row.
+- Objects shot down over Alaska, Yukon, Lake Huron Feb 2023: never attributed to China.
+- Andaman and Nicobar balloon (India, Jan 2022): press only, detail not opened.
+- Dongyin drone overflight 28 July 2022 (mentioned in the ChinaPower tracker): no detail read; not a row.
+- Third Japanese balloon sighting (reported elsewhere as Kagoshima 2019) and a 2022 sighting: no opened source gives them.
+
+TALLIES NOT BROKEN INTO ROWS
+- Taiwan balloons Dec 2023: 17 Dec two balloons crossed the median line; 18 Dec one (Taipei Times 5 Jan 2024). 14 Jan 2024: one
+  balloon the day after the election (Wikipedia, 2024 presidential election article).
+- Taiwan balloons 1-9 Jan 2024 by day: 2, 4, 3, 1, 2, 1, 3, 4, 1 (criticalthreats.org weekly updates of 4 and 11 Jan 2024, from MND
+  posts); at least five over the island.
+- Taiwan MND daily bulletins 31 Aug 2024 - 1 Dec 2026 (copy on disk, comparison/taiwan_mnd_medianmonitor/bulletins.json, read
+  only): balloons mentioned on 50 bulletin-days: Dec 2024 5, Feb 2025 9, Mar 2025 5, Dec 2025 4, Jan 2026 15, Feb 2026 9,
+  Nov 2026 3. None singles out an overflight of the island in its wording. Not coded as rows. Nothing obtained for
+  Feb-Aug 2024.
+- Matsu cables: Chunghwa Telecom counted 5 breaks in 2021 and 4 in 2022 (Foreign Policy), 20 from 2018 to early 2023 (Jamestown),
+  12 severances in 2023 (Global Taiwan Institute). MODA: 34 faults 2022-2025 within 24 nm, 13 by anchor; 7 in 2025 (3 anchor,
+  2 of them flag-of-convenience vessels). Taiwan's coast guard keeps a blacklist of 96 flag-of-convenience vessels.
+
+SEARCHED FOR AND NOT FOUND / NOT VERIFIED
+- Date of the Kinmen drone shoot-down: the tasking brief says 1 Sept 2022; no opened page states it. Row kept with a BLANK date.
+- Day-level dates and places for the Japanese balloon sightings; the Japanese statement itself (mod.go.jp returned 403).
+- Date Canada summoned China's ambassador.
+- First public-report dates for the two Matsu 2023 cuts; names of those vessels.
+- Earliest Balticconnector public notice (operators shut the pipe on 8 Oct; 10 Oct is the government statement).
+- Whether the Swedish accident authority or prosecutors later closed the Yi Peng 3 case, and on what date.
+- Other 2025-2026 Taiwan cases of vessels detained, boarded or warned off near cables (e.g. vessels expelled in Jan 2025): none
+  could be opened. No 2026 cable case was found; the one search and Wikipedia's "2026 in Taiwan" show none.
+- Drone overflights of Kinmen/Matsu after Sept 2022 (leaflet drops and the like): nothing opened.
+- Arrest and charge dates in the Minlianyu 60138 case; outcome of the Shunxing 39 referral to prosecutors.
+- The MODA 2025 report PDF was read from the copy on disk; this session opened only its press release page.
+
+COMPLETENESS (honest)
+- Cables/pipelines with an officially named Chinese-linked vessel: probably most of the well-known cases 2023-2025 (8 of perhaps
+  10-12); pre-2023 Matsu breaks and any 2026 case are missing.
+- Balloons: the headline episodes only; maybe a third of the officially singled-out episodes. Taiwan's daily balloon reports
+  number in the hundreds of balloon-days and are tallied, not rowed.
+- Drones: Aug-Sept 2022 only, about half of the reported days; nothing later.
+
+[Lead coder: the shoot-down row now carries 2022-09-01 from an Al Jazeera report; see the merge note above.]
+
+====================================================================================================
+APPENDIX B: helper notes, acts against persons abroad (TMP-TR ids)
+====================================================================================================
+CHINA helper notes: physical acts against persons abroad (theme "repression"), 2010 to 2026-12-14
+Output: parts/repression.csv, 18 rows (TMP-TR-01..18). Writer script: parts/tr_scratch/write_rows.py (rows are hand-entered there).
+
+WORKING CONDITIONS (they shaped the list)
+- Web search was refused for all but two queries (session budget used up). Everything else was done by opening known URLs.
+- These sites refused or returned nothing through the fetch tool, so nothing from them was used: justice.gov (challenge page),
+  fbi.gov, state.gov, apnews.com, bbc.com, theguardian.com, cnn.com, politico.com, usatoday.com, latimes.com, lemonde.fr, smh.com.au,
+  dw.com, scmp.com, thediplomat.com, japantimes (paywall), artnet, taiwannews, globalsecurity; hongkongfp.com and pulsehknews.com
+  answered 429 every time; npr.org and courthousenews timed out. No archive or reader service was used.
+- Consequence: US cases rest on ProPublica, CNBC, VOA, TIME, ABC News and a Reuters copy, not on the DOJ releases themselves.
+  Several known cases could not be sourced at all and are listed under NOT VERIFIED rather than coded.
+
+JUDGEMENT CALLS
+- Hong Kong as target (TMP-TR-05, -07): coded as instructed with target_state "Hong Kong (China SAR)". It is not another state.
+- Fox Hunt New Jersey (TMP-TR-08): one row for the whole campaign, dated to the day the father was brought to the door (5 Apr 2017),
+  end date Sept 2018 (door-forcing and threatening note). The linked May-July 2017 attempt to hire an investigator to watch the
+  couple's daughter in California (the investigator was an FBI informant) is folded into this row, not coded separately. Tier D.
+- March 2022 EDNY cases: two rows. TMP-TR-13 = plot against the congressional candidate (Tier A, foiled, dated to the unsealing).
+  TMP-TR-12 = stalking of the sculptor and other dissidents (Tier D, dated to the arrests). The skater's-father surveillance belongs to
+  the same defendants and complaint and is folded into TMP-TR-12 because no source for it could be opened (AP, Guardian, LA Times,
+  DOJ all refused). The fourth March 2022 case (an academic informing on dissidents) is information gathering: excluded.
+- Manhattan police station (TMP-TR-11): Tier D, dated to the station's opening (15 Feb 2022). The coercion element is thin in the
+  sources opened (one defendant had helped locate a pro-democracy activist); kept because the assignment named it.
+- Manchester (TMP-TR-15): month precision only. Every source opened says "October", the first day of the Party congress; none
+  states 16 October. A CNBC photo caption dated 17 Oct refers to a later demonstration. Perpetrators were consular staff; coded
+  intelligence_officers because the scheme has no diplomat category. No formal expulsion: the six left before the waiver deadline.
+- Fiji (TMP-TR-09): assault by embassy staff on a Taiwanese official; target_state set to Taiwan (the state whose official was hit and
+  which protested), location Suva. target_played_down = yes because Taipei kept it quiet for ten days.
+- Buenos Aires and Prague 2014 (TMP-TR-01, -02): assaults on Falun Gong demonstrators by embassy personnel, each ending in a police
+  detention. Sources are Falun Gong-linked accounts cited by Freedom House; low confidence; open scuffles rather than covert acts.
+  Drop them if the main list wants only deniable operations.
+- Vietnam 2022 (TMP-TR-14): arrested by Vietnamese police, never acknowledged, man reappeared in a Chinese prison. Kept as an
+  abduction-style removal, media_only. Front Line Defenders gives 24 Aug 2022; the saved Wikipedia text says 22 Aug.
+- Myanmar 2015 (TMP-TR-03): month precision, low confidence; the source opened names the two activists' return, not the boy's.
+- France 2024 (TMP-TR-17): rests on Wikipedia's summary of a Le Monde report (3 July 2024) that could not be opened. Low confidence.
+- UK trade-office case (TMP-TR-18): act date and charges from RFA and VOA Cantonese; arrests count, summons date (14 May 2024) and
+  verdict date (7 May 2026) from Wikipedia only. Sender is the Hong Kong authorities. Wikipedia describes the 1 May 2024 entry as an
+  attempt by deception (fake leak), RFA as a forced entry.
+- Los Angeles 2023 (TMP-TR-16): the acts were done by people working for the FBI, so foiled = yes. The report opened does not say in
+  terms that the Chinese state directed the stalking; coded official_suspected. No plan to assault the artist appears in it.
+- Istanbul 2020 (TMP-TR-10): attribution is the victim's belief only.
+
+EXCLUDED (one line each)
+- Thailand, 28 Oct 2015 arrest and 13 Nov 2015 handover of a cartoonist and an activist with UN refugee status: carried out and acknowledged by Thai authorities (host's act), though Chinese police received them.
+- Thailand, July 2015 (about 109 Uyghurs) and Feb 2025 (40 Uyghurs): open deportations by Thailand.
+- Egypt July 2017, Kenya April 2016, Nepal Sept 2019, Turkey/Tajikistan Aug 2019, Afghanistan 2015, Malaysia March 2026 (US-based Uyghur activist held and deported): host-state acts.
+- Mexico, Sept 2015: fugitive arrested and deported by Mexican officers at the Chinese embassy's request (host's act).
+- Laos, 2023, detained rights lawyer handed to China: host-state deportation; also no source opened.
+- Thailand Oct 2016, Hong Kong activist refused entry and sent back: host's act, no physical harm.
+- Publisher re-seized on a train in January 2018: inside China.
+- France, March 2017: Chinese investigators covertly "persuaded" a fugitive to return; French intelligence chiefs complained. No physical act.
+- United States, May 2017: Chinese security officials on the wrong visas pressed an exiled tycoon at his Manhattan flat; FBI told them to back off. No physical act.
+- Melbourne, late 2014: undercover Chinese police approached a resident to persuade him to return; diplomatic row. No physical act.
+- Houston, July 2016: a fugitive's relative "returned" to China after harassment; details unknown.
+- Toronto/Ottawa, Dec 2017: a lawyer sent to a former judge's home at 2 a.m.; no official attribution, no physical act.
+- APEC San Francisco, 15-17 Nov 2023 assaults on protesters: no official body attributed them in the sources opened (a House committee chair asked for accountability; an NGO report and a newspaper investigation blame United Front groups). Excluded as instructed.
+- Taipei, 30 Sept 2019 (singer splashed with paint) and about 21 Apr 2020 (bookseller splashed with paint, three arrested 22 Apr): pro-unification attackers; no claim of state direction in sources opened.
+- Taiwan, Jan 2017 attempted assault on a Hong Kong activist: same.
+- Yermo, California, July 2021 arson of the anti-CCP statue: property (Tier B), no arrest, blamed on China only by the sculptor; mentioned in TMP-TR-12 notes.
+- Canberra, charged 4 Aug 2025 (Buddhist group): alleged covert information gathering only, no harassment or planned harm alleged in the ABC report; fails the Tier D rule.
+- Sweden, April 2025 arrest (Uyghur community) and 2010/2018 Swedish cases; Germany 2025 conviction of a purported dissident: information gathering.
+- New York academic (charged March 2022), Florida man (2024), dissident-informant sentenced Nov 2026, NYPD officer (2020, dropped): information gathering.
+- May 2023 Los Angeles IRS-bribery scheme against a Falun Gong entity; Dec 2024 California political-agent case; Arcadia mayor 2026: influence or bribery.
+- April 2023 "912 Special Project" (34 police officers) and the Zoom executive case: online only.
+- Hong Kong bounties (2023, 2025): openly announced.
+- Milan 2023 visits and enquiries about a dissident blogger; Italy's expulsion of eight Chinese nationals (early March 2026): no official attribution of acts against him.
+- Dubai 2021 and Netherlands claims by one self-described dissident: reported retracted by news organisations in Dec 2024 (the NPR piece timed out, not opened).
+- Prague March 2024 (Taiwan vice-president-elect): already coded elsewhere, not touched.
+
+TALLIES NOT BROKEN INTO ROWS
+- Freedom House (2021 special report): 214 direct physical incidents originating from China since 2014, in 18 host countries.
+- Freedom House (2026 report, per ICIJ 28 Apr 2026): 319 direct physical incidents linked to Beijing "in 2025" as ICIJ words it; the
+  Freedom House page itself gives 126 new incidents for all states in 2025 and 1,375 in its database 2014-2025. These do not agree;
+  not resolved.
+- Safeguard Defenders (2 May 2024): more than 10,000 claimed Sky Net/Fox Hunt returns from 120+ countries since 2014; 283 individual
+  accounts of extrajudicial returns from 56 countries (Sept 2024 report); "persuaded" returns about 64% of 2018 returns.
+- Chinese state figures quoted by TIME: 738 fugitives returned in the first 11 months of 2015, 41% "persuaded".
+- Foreign Policy (2018), former officials: coerced returns from Australia "significantly more than 10", some people reportedly beaten or
+  drugged and put on boats; fewer than two dozen cases around Vancouver; a Berkeley student and others in the US about 2013. Undated.
+- FBI director: "hundreds" of Fox Hunt targets in the United States.
+
+NOT VERIFIED (known cases with no source opened; no row written)
+- Oct 2022 EDNY case: seven charged over a forced-repatriation scheme against a US resident (one defendant sentenced March 2025).
+- 2022 SDNY case against a Fox Hunt operative and a federal agent; July 2022 indictment of two federal agents (mentioned in a note only).
+- Skater's-father surveillance, Nov 2021 (folded into TMP-TR-12).
+- Manhattan station: second defendant's trial conviction, May 2026.
+- Fox Hunt New Jersey sentences (2025) and any pardon.
+- Former Canadian federal police officer charged in 2023 over helping China identify and intimidate a person.
+- Mongolia, May 2023: Southern Mongolian writer reportedly seized in Ulaanbaatar by Chinese police.
+- Laos, mid-2023: online activist who vanished in Vientiane and surfaced in Chinese custody.
+- Paris, May 2024: reported attempt by men to intimidate or seize a Uyghur woman at her home.
+- Myanmar 2015: exact day and place of the seizure, and the boy's own return.
+- Uyghur renditions from the Gulf, Central Asia and Southeast Asia not carried out by host police: none found.
+- Germany, Netherlands, Sweden: no case found that goes beyond information gathering.
+- Any 2026 US case beyond those above: not searched (search refused).
+
+COMPLETENESS
+- Rough estimate: the list holds perhaps a third to a half of the qualifying, publicly documented acts in this theme. The best-known
+  abductions and the main US/UK prosecutions are in; at least seven known cases (above) are missing for want of a reachable source,
+  and the long tail of Fox Hunt coercion and protest assaults is represented only by tallies.
+- Date quality: 14 of 18 rows have a day; 4 are month only (Myanmar 2015, Manchester 2022, Los Angeles 2023, Paris 2024).
+
+====================================================================================================
+ID MAP (final id <- part file : working id)
+====================================================================================================
+CHN-001 <- own:TMP-OW-06
+CHN-002 <- own:TMP-OW-07
+CHN-003 <- repression:TMP-TR-01
+CHN-004 <- repression:TMP-TR-02
+CHN-005 <- repression:TMP-TR-03
+CHN-006 <- repression:TMP-TR-04
+CHN-007 <- repression:TMP-TR-05
+CHN-008 <- repression:TMP-TR-06
+CHN-009 <- repression:TMP-TR-07
+CHN-010 <- repression:TMP-TR-08
+CHN-011 <- own:TMP-OW-08
+CHN-012 <- own:TMP-OW-09
+CHN-013 <- cables_balloons:TMP-CB-01
+CHN-014 <- own:TMP-OW-02
+CHN-015 <- own:TMP-OW-01
+CHN-016 <- repression:TMP-TR-09
+CHN-017 <- repression:TMP-TR-10
+CHN-018 <- cables_balloons:TMP-CB-02
+CHN-019 <- own:TMP-OW-10
+CHN-020 <- own:TMP-OW-11
+CHN-021 <- cables_balloons:TMP-CB-03
+CHN-022 <- repression:TMP-TR-11
+CHN-023 <- repression:TMP-TR-12
+CHN-024 <- repression:TMP-TR-13
+CHN-025 <- cables_balloons:TMP-CB-04
+CHN-026 <- cables_balloons:TMP-CB-05
+CHN-027 <- cables_balloons:TMP-CB-06
+CHN-028 <- cables_balloons:TMP-CB-07
+CHN-029 <- cables_balloons:TMP-CB-08
+CHN-030 <- repression:TMP-TR-14
+CHN-031 <- cables_balloons:TMP-CB-09
+CHN-032 <- cables_balloons:TMP-CB-26
+CHN-033 <- repression:TMP-TR-15
+CHN-034 <- cables_balloons:TMP-CB-10
+CHN-035 <- cables_balloons:TMP-CB-11
+CHN-036 <- cables_balloons:TMP-CB-12
+CHN-037 <- cables_balloons:TMP-CB-13
+CHN-038 <- cables_balloons:TMP-CB-14
+CHN-039 <- cables_balloons:TMP-CB-15
+CHN-040 <- cables_balloons:TMP-CB-16
+CHN-041 <- own:TMP-OW-03
+CHN-042 <- repression:TMP-TR-16
+CHN-043 <- cables_balloons:TMP-CB-17
+CHN-044 <- cables_balloons:TMP-CB-18
+CHN-045 <- own:TMP-OW-13
+CHN-046 <- own:TMP-OW-14
+CHN-047 <- cables_balloons:TMP-CB-19
+CHN-048 <- own:TMP-OW-15
+CHN-049 <- cables_balloons:TMP-CB-20
+CHN-050 <- repression:TMP-TR-17
+CHN-051 <- own:TMP-OW-04
+CHN-052 <- repression:TMP-TR-18
+CHN-053 <- own:TMP-OW-18
+CHN-054 <- cables_balloons:TMP-CB-21
+CHN-055 <- cables_balloons:TMP-CB-22
+CHN-056 <- cables_balloons:TMP-CB-23
+CHN-057 <- own:TMP-OW-16
+CHN-058 <- own:TMP-OW-05
+CHN-059 <- own:TMP-OW-17
+CHN-060 <- cables_balloons:TMP-CB-24
+CHN-061 <- own:TMP-OW-12
+CHN-062 <- cables_balloons:TMP-CB-25

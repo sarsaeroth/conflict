@@ -1,0 +1,27 @@
+Deniable state acts abroad, by sender: an original hand compilation for this project.
+Compiled 14-19 December 2026 from public sources under the rule in BRIEF.md (this folder).
+Each row names the sources its coder opened; each <sender>_coder_notes.txt records judgement
+calls, exclusions, tallies that could not be broken into dated acts, and known gaps.
+
+STATUS: FIRST PASS. NOT YET FIT FOR COUNTS, RATES OR TESTS.
+The session's web-search limit ran out early, so coders worked mostly from lead lists and
+pages that could be opened directly; many rows rest on Wikipedia alone (the row's notes say
+so) and most major news and government sites refused automated access. Coders' own
+estimates of completeness:
+
+  file              rows   estimate        sample re-check by the lead coder
+  israel.csv          85   about half      8 of 48 helper rows, all matched
+  china.csv           62   a third-half    7 of 44 helper rows, all matched
+  pakistan.csv        45   30-40%          4 rows, matched
+  north_korea.csv     34   about half      about a third of helper rows, matched
+  india.csv           24   40-50%          none
+  belarus.csv         12   a third-half    none
+  iran.csv           100   not estimated   none (coder cut off; merged from its slices)
+
+Still to do before use: a second pass with search available; an independent blind re-check
+of a sample; a flags file (doubtful, duplicate, weak state direction); decisions on the
+open coding calls listed in the tracker (conflict-zdj.1.20).
+
+A blank cell means "not found in the pages opened", not "did not happen".
+Rows with month or year precision carry the first day of the period as a placeholder:
+never use them in a day-level test.

@@ -1,0 +1,156 @@
+PAKISTAN - coder notes for pakistan.csv (45 rows, PAK-001 to PAK-045, coded 2026-12-14)
+Built by .work/sab_senders/india_pakistan/build_pakistan.py (rows held as dicts; ids assigned in date order).
+
+HOW THE SOURCES WERE OPENED - READ THIS FIRST
+- The session's web-search budget was exhausted after one search, so cases could not be searched for.
+  Everything rests on pages fetched directly, and almost all of those are English Wikipedia articles.
+  Only one non-Wikipedia page was opened: Dawn's 22 Sept 2011 report of the Mullen testimony (rows
+  PAK-002 to PAK-004). Reuters, NPR, state.gov and satp.org refused or timed out.
+- So 42 of 45 rows rest on Wikipedia alone. No official statement, charge sheet or judgment was opened.
+- Several attribution dates are "date of the press report Wikipedia cites", not the date of the statement
+  itself. Where that is so the notes column says it (PAK-022, PAK-028, PAK-044). Where even that was not
+  available the date is blank (32 of 45 rows have no first_official_attribution_date).
+- Month-precision dates are written as the first of the month (PAK-003, PAK-029, PAK-043); PAK-038 is
+  week precision. The precision column is the truth, not the day.
+- casualties is free text ("18 killed; 36 injured"), attackers counted separately where the source does.
+
+WHERE THE LINE WAS DRAWN FOR INDIA
+Listed: an attack on Indian soil (or on Indian missions and staff abroad) where an Indian central body
+(Home or Defence Minister, foreign ministry, Army, NIA) or the Afghan or US government publicly placed
+direction in Pakistan. attribution_level is official_definite only where the Pakistani state, army or ISI
+was named; official_suspected where the named party is a Pakistan-based group (Lashkar-e-Taiba,
+Jaish-e-Mohammed, a Pakistan-based Khalistan network) with Pakistan held responsible or the ISI said to
+finance it. Not listed: attacks officials put down to a home-grown cell, attacks where only state police
+named a group, routine firing on the Line of Control, and the Kashmir insurgency generally.
+- Two Line of Control raids are listed (PAK-007, PAK-009: 8 Jan and 6 Aug 2013) because they were
+  discrete, denied raids onto Indian-held ground by what India said were Pakistani troops, not firing.
+  They are flagged armed_conflict_short_of_war / armed_forces. Other such raids (e.g. 1 May 2017
+  Krishna Ghati, several in 2016-2019) are known from memory but were not found in an opened page.
+- The 2016-17 killings of Hindu-organisation leaders in Indian Punjab are one row per act (PAK-014 to
+  PAK-017, PAK-020, PAK-021, PAK-023, PAK-024), eight rows with one shared attribution. The opened page
+  says only that India "allegedly" held the ISI responsible for financing; the NIA charge sheets were not
+  opened. Analyses may prefer to treat them as one campaign. Two killings the page says were not by the
+  same group (3 Apr 2016, 30 Oct 2017) are left out. conflict_context is "none" for these and for the
+  2026 Punjab and network rows, since they are outside the Kashmir proxy conflict.
+
+BORDERLINE EXCLUSIONS (one line each)
+- Pune German Bakery bombing, 13 Feb 2010: officials tied it to Indian Mujahideen / a Lashkar project; no attribution to the Pakistani state in the opened page.
+- Mumbai bombings, 13 July 2011: Home Minister spoke of a home-grown module; no state attribution.
+- Delhi High Court bombing 7 Sept 2011 and other Indian Mujahideen bombings 2010-2014: not checked individually; none known to carry a state attribution.
+- Udhampur convoy attack, 5 Aug 2015: a Pakistani attacker was captured, but the opened page records no dated official attribution to the state.
+- Amarnath pilgrims attack, 10 July 2017: police named Lashkar-e-Taiba and a Pakistani commander; no central-government attribution to Pakistan in the opened page.
+- Rajouri (Dhangri) attacks, 1-2 Jan 2023: only a party official named the ISI.
+- Reasi bus attack, 9 June 2024: police named Lashkar-e-Taiba; no government attribution to Pakistan in the opened page.
+- Delhi Red Fort car explosion, 10 Nov 2025: India called it a terrorist attack but, per the opened page, named no external state; a UN monitoring report put it on al-Qaida's regional branch.
+- Kabul Inter-Continental Hotel attack, 20 Jan 2018: only unnamed Afghan officials spoke of the Pakistan-based Haqqani network.
+- Kandahar guesthouse bombing, 10 Jan 2017 (UAE diplomats killed): Haqqani network only "suspected" in the opened page; the Kandahar police chief's ISI accusation is from memory.
+- American University of Afghanistan attack 24 Aug 2016, Kabul attacks 7 Aug 2015: Afghan presidential accusations of Pakistan are from memory; nothing in the opened pages.
+- Khash-Zahedan bombing in Iran, 13 Feb 2019: Iran's speaker said it was planned from inside Pakistan and others blamed Pakistan's failure to act; the opened page has no attribution to the Pakistani state.
+- Killing of a Pakistani journalist in Kenya, 23 Oct 2022: shot by Kenyan police; a Pakistani inquiry called it a planned assassination and a Kenyan court found the police acted unlawfully, but no government attributed it to the Pakistani state.
+- Threats to an exiled Pakistani journalist in France (US intelligence warning, 2019): a warning about what would happen if he returned to Pakistan; no physical act abroad.
+- Knife attack on a retired Indian general in London, 30 Sept 2012: Sikh militants convicted; no Pakistan attribution.
+- Bangladesh's expulsion of Pakistani diplomats (2015) over funding a militant group: financing, no dated physical act.
+- Pakistani shelling and rocket fire into Kunar, Nangarhar, Khost and Paktia (2011-2025, many episodes) and border clashes at Torkham, Chaman and Spin Boldak: treated as routine or open border fire, not listed. Afghanistan told the UN in Feb 2019 that such fire killed 82 and injured 183 in 2012-2017 (tally, not rows).
+- Pakistani ground incursions (12 Jan 2012; 24 June 2014 Kunar) and the 20 Dec 2014 and 31 May 2014 air raids: thin or uncited in the opened page, or acknowledged by Pakistani officials; not listed.
+- Pakistani strikes Pakistan acknowledged: 18 March 2024 (Khost/Paktika), 15 and 17 Oct 2025, 21 Feb 2026 onward. Not listed.
+- Everything after 26 Feb 2026 between Pakistan and Afghanistan: Pakistan's defence minister declared open war and the opened page lists the war as ongoing; excluded under rule 4.
+- India-Pakistan exchange 7-10 May 2025 and Pakistan's own announced strikes (Feb 2019, Jan 2024 in Iran): excluded as instructed.
+
+AIR STRIKES IN AFGHANISTAN THAT ARE LISTED
+PAK-027 (5 Apr 2018, Pakistan called it baseless), PAK-034 (16 Apr 2022, embassy denied, government
+silent), PAK-036 (25 Dec 2024, admitted only by unnamed sources), PAK-038 (late Aug 2025, no comment),
+PAK-039 (9 Oct 2025 Kabul, spokesman neither confirmed nor denied), PAK-040 (25 Nov 2025, no statement
+in the opened page). All armed_forces, armed_conflict_short_of_war. Tier A where people were killed
+(tier follows the worst effect), B for PAK-027. PAK-036 and PAK-039 are the weakest on rule 3: Pakistan
+half-admitted the first through its foreign ministry's wording, and confirmed strikes on Kabul six days
+after the second.
+
+TARGET STATE CHOICES
+- Attacks on Indian missions and staff in Afghanistan (PAK-001, PAK-008, PAK-011): target_state India,
+  location the Afghan city.
+- US embassy and US troops in Afghanistan (PAK-003, PAK-004): target_state United States, because the
+  US was the party that attributed and could answer.
+- The murder plot against the blogger in Rotterdam (PAK-032): target_state Netherlands, though the
+  arrest, trial and conviction were British.
+
+EXILES
+PAK-030 (Sweden) and PAK-031 (Canada) are deaths the police ruled non-criminal; they are listed because
+the brief named them, coded target_played_down = yes, and PAK-030 has no official or journalistic
+attribution at all (family and activists only). Drop both for any test that needs an established act.
+PAK-041 and PAK-042 (UK, 24 Dec 2025) are coded official_suspected because prosecutors charged a
+foreign-state element, later dropped, and never named the state in the opened page.
+
+TALLIES AND LEADS NOT TURNED INTO ROWS (known but no source could be opened)
+- Drone drops of arms into Indian Punjab (Sept 2019 Tarn Taran; an NIA charge sheet against nine was filed 17 Mar 2020 in a drone arms case) and the many later drone recoveries: no dated act with an ISI attribution in any opened page.
+- Tiffin-bomb and IED cases in Punjab (Aug-Sept 2021), Ludhiana court blast (23 Dec 2021), rocket-grenade attacks on the Mohali police intelligence office (9 May 2022) and a Tarn Taran police station (Dec 2022), Amritsar prayer-hall grenade attack (18 Nov 2018), the 2024-25 run of grenade attacks on Punjab police posts: all from memory, none verified. This is the largest gap.
+- Ban toll plaza (Nagrota) encounter of 19 Nov 2020, the tunnel found afterwards, and other border tunnels in Samba and Kathua (2020-2022): not verified.
+- Attack on the Indian consulate in Mazar-i-Sharif (3-4 Jan 2016) and Jalalabad (2 Mar 2016): not verified.
+- An alleged plot run by a Pakistani diplomat in Colombo to scout consulates in south India (arrests 2014): not verified.
+- Undated grenade attack on a Gurdaspur police station blamed on a Pakistan-based gangster's network; 2025 arrests in Delhi and Punjab linked to it; two arrests by Uttar Pradesh police reported 6 May 2026.
+- Tally in the opened page: 63,110 incidents in Jammu and Kashmir, 1988-2026, "allegedly sponsored by Pakistan".
+- Dutch police moved the Rotterdam blogger for his safety in Feb 2021 (protective step, not an act).
+
+WHAT WAS NOT VERIFIED
+- Any attribution against a primary document. No Indian foreign-ministry statement, NIA charge sheet,
+  UK sentencing remarks or Afghan statement was opened.
+- Pakistan's denial is recorded from the opened page where it has one; "no" means not claimed and no
+  denial found in the page, which is often a gap in the page rather than silence by Pakistan.
+- Responses aimed at Pakistan are certainly under-recorded (summonses after Pathankot, Nagrota, Sunjuwan
+  and Pulwama, trade measures, Afghan responses in 2017-18).
+- Casualty figures are as given by the opened page and often disagree between its infobox and text.
+
+COMPLETENESS (honest estimate)
+- Major attacks in India carrying a central-government attribution, 2010-2025: perhaps 70-80% of the
+  well-known ones.
+- Attacks in Afghanistan blamed on the ISI or the Haqqani network by Kabul or Washington: perhaps a
+  third; Afghan governments made such accusations after most large Kabul attacks in 2011-2020.
+- Punjab and Jammu low-level cases (drones, tiffin bombs, grenades, tunnels, foiled cells) and tier D
+  reconnaissance: under 10%. Only two tier D rows, both 2026 and both from one disputed Wikipedia page.
+- Acts against exiles: the convicted plot and the 2025 UK attacks are in; lesser threats are not.
+- Unacknowledged strikes in Afghanistan: most of the air strikes since 2022; earlier ones poorly.
+- Overall: maybe 30-40% of what a full search would find, and biased toward the famous cases.
+  The list should be redone with search available before it is used for anything but a first look.
+
+ADDED BY THE COMPILING AGENT (after the helper finished)
+- casualties column converted to one number: victims killed plus injured, attackers excluded, lower bound where a
+  range was given (PAK-022 is "150+ killed, 413+ injured" -> 563). Worded breakdown per row:
+    PAK-001: 18 killed; 36 injured -> 54
+    PAK-002: 12 killed plus 9 attackers; 20 injured -> 32
+    PAK-003: 5 killed; 77 injured -> 82
+    PAK-004: 7 killed plus up to 6 attackers; 15 injured -> 22
+    PAK-006: 1 injured -> 1
+    PAK-007: 2 killed; 2 injured -> 4
+    PAK-008: 9 killed; 24 injured -> 33
+    PAK-009: 5 killed -> 5
+    PAK-010: 9 killed; 2 injured -> 11
+    PAK-011: 0 killed besides 4 attackers -> 0
+    PAK-012: 7 killed plus 3 attackers; 15 injured -> 22
+    PAK-013: 8 killed plus 6 attackers; about 25 injured -> 33
+    PAK-014: 1 injured -> 1
+    PAK-016: 1 killed -> 1
+    PAK-017: 1 killed -> 1
+    PAK-018: 19 killed plus 4 attackers; 19 to 30 injured -> 38
+    PAK-019: 7 killed plus 3 attackers -> 7
+    PAK-020: 1 killed -> 1
+    PAK-021: 2 killed -> 2
+    PAK-022: 150+ killed; 413+ injured -> 563
+    PAK-023: 1 killed -> 1
+    PAK-024: 1 killed -> 1
+    PAK-025: 103 killed; 235 injured -> 338
+    PAK-026: 7 killed plus 3 attackers; 11 to 20 injured -> 18
+    PAK-028: 40 killed; 35 injured -> 75
+    PAK-029: 1 injured -> 1
+    PAK-030: 1 killed -> 1
+    PAK-031: 1 killed -> 1
+    PAK-033: 2 injured -> 2
+    PAK-034: 47 killed; 23 injured -> 70
+    PAK-035: 1 injured -> 1
+    PAK-036: 46 killed; 6 injured -> 52
+    PAK-037: 26 killed; about 20 injured -> 46
+    PAK-038: 2 killed; 6 injured -> 8
+    PAK-039: 2 killed (per a Pakistani Taliban official) -> 2
+    PAK-040: 10 killed; 4 injured -> 14
+    PAK-041: 1 injured -> 1
+- Sample re-check against the cited Wikipedia pages: PAK-001, PAK-018, PAK-032, PAK-037 re-opened; dates, counts and
+  attributions matched. For PAK-037 the 23 April 2025 date is the announcement of measures against Pakistan; an explicit
+  dated attribution statement was not seen. No other rows were re-checked.

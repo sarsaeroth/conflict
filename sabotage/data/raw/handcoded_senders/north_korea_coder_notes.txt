@@ -1,0 +1,129 @@
+North Korea: coder notes for north_korea.csv (34 rows, PRK-001 to PRK-034, acts 2010-01-01 to 2026-12-14)
+Compiled 2026-12-14. Built by .work/sab_senders/nk_parts/build_final.py from three part files (A military-type
+acts, B violence to persons, C cyber), two of them compiled by helper agents under the same brief.
+
+READ THIS FIRST: WORKING CONDITIONS
+- The web-search budget shared by the whole session was used up for almost all of this work. Across the lead
+  and both helpers only about ten searches went through. Nearly every row was reached by opening pages
+  directly: English and Korean Wikipedia as hubs, the references they cite, URLs in the CSIS and AAAD lead
+  lists, two ICAO Assembly papers, and government pages (US Treasury, White House archives, gov.uk).
+- Sites that refused the fetch and were not worked around: Reuters, BBC, NYT, AP, Guardian, Yonhap, JoongAng
+  (some hosts), Chosun, Hankyoreh, fbi.gov, state.gov, csis.org, un.org press pages, web.archive.org, others.
+- Result: the well-known cases are in and mostly well dated; the dull foiled plots, the 2023-2026 period, and
+  anything needing a Korean-language search are thin. Several rows rest on Wikipedia's summary of a source
+  that could not be opened (named below). A re-run with search available is needed before this list is used
+  for rates or counts.
+
+JUDGEMENT CALLS
+- conflict_context = armed_conflict_short_of_war only for kinetic military acts on the DMZ or sea border
+  (PRK-001 Cheonan, PRK-019 and PRK-034 mines, PRK-020 cross-border fire). Everything else is "none". The two
+  Koreas are under an armistice, not in open war, so rule 4 excludes nothing.
+- Drones found crashed after covert photography are tier D (reconnaissance); drones detected in flight are
+  tier C. PRK-013 (Samcheok) has an unknown flight date: 2013-10-04 is a civilian's first sighting, precision
+  "month"; it was recovered 6 Apr 2014.
+- GPS jamming: one row per episode, following the periods South Korea reported to ICAO (A42-WP/44, App. A).
+  Single days on 2 and 7 Apr 2024 have no rows. PRK-004 (Aug 2010) is month-only; the day 01 is a placeholder.
+  PRK-033 (from 2 Oct 2024) has no end date: ICAO had it ongoing on 13 June 2025; nothing found for 2026.
+- sender_acknowledged = denied on the 2011, 2016 and 2024 jamming rows rests on North Korea's own ICAO paper
+  A42-WP/557 (12 Sept 2025), not on a denial at the time. Only the 2012 episode has a denial at the time
+  (18 May 2012). Recode those to "no" if "denied" must mean denied at the time.
+- Cross-border gunfire: listed only where the North denied firing (PRK-020, 20 Aug 2015). The denial there
+  rests on a Yonhap headline quoted in Korean Wikipedia.
+- PRK-034 (21 Sept 2026 blast): listed as tier A, but it is not established that the mines were laid to hit
+  the patrol rather than strayed from the North's fortification work. The North calls it staged.
+- "Regret" in the 25 Aug 2015 agreement is not coded as an admission (PRK-019 stays "denied").
+- PRK-001: sanctions_date is South Korea's own 24 May 2010 measures; the US order of 30 Aug 2010 is in
+  other_response. Coded tier A (46 killed) rather than B.
+- PRK-023 (Kim Jong-nam): first_official_attribution_date is 19 Feb 2017, when Malaysian police named North
+  Korean suspects (official_suspected), because Malaysia is the target state. South Korea's intelligence
+  service blamed the North on 15 Feb 2017. charge date 1 Mar 2017 follows a report of 28 Feb saying charges
+  would be laid the next day; Wikipedia says 28 Feb. US sanctions day (early Mar 2018) not verified: blank.
+- PRK-002 and PRK-005: incident_date is the day the detention was announced; the day of capture in defector
+  screening is not public.
+- Cyber rows: tier B is used for attacks that destroyed systems or took services down. PRK-012 (25 June 2013,
+  defacement and outage) and PRK-006 (Mar 2011 denial of service) are at the weak end. PRK-018 (nuclear plant
+  operator, Dec 2014) is listed as a foiled attempt on the strength of the malware mails and the demand to shut
+  reactors; the sources opened report only data taken. From memory, prosecutors said the code was meant to wipe
+  disks and a handful of machines were hit, but I did not open a source for that. Drop PRK-018 if a stricter
+  reading is wanted.
+- PRK-025 (WannaCry) is one row with target_state "multiple"; kept as destructive although it asked for ransom.
+- PRK-006: start day (4 Mar 2011 from memory) and the first attribution (police, Apr 2011 from memory) were
+  not verified, so month precision and a blank attribution date.
+- PRK-031 (surveillance of five South Korean missions, announced 2 May 2024): tier D; the date is the
+  announcement, the surveillance itself is undated.
+- PRK-028 (Rome, Nov 2018): borderline. No Italian body alleged abduction; the claim is a defector
+  ex-diplomat's. Listed media_only with target_played_down = yes.
+- PRK-026 and PRK-027 are single-outlet or Wikipedia-relayed media reports (media_only, low confidence).
+- PRK-003 (2010 order to attack Kim Jong-nam in China) rests on English Wikipedia only.
+- PRK-016 (drone wreckage, 15 Sept 2014) rests on Wikipedia only.
+
+BORDERLINE EXCLUSIONS (one line each)
+- Trash balloons, 28 May to late Nov 2024: announced by the North (statements of 26 and 29 May 2024), so
+  excluded; no round found that it denied or left unclaimed, but rounds were not checked one by one.
+- Leaflet balloons 2012, 2016-2017: leaflets, out.
+- 29 Oct 2010 shots at a guard post near Hwacheon: overt fire, no official claim of a covert act found.
+- 3 May 2020 bullets hitting a guard post: Seoul judged it accidental.
+- Northern troops crossing the demarcation line 2024-2026 and merchant ships crossing the sea border
+  (2022, 2025): overt, mostly judged unintentional.
+- Wooden-box mines washed south in 2010-2011 floods: not directed as far as known; not researched.
+- Yeonpyeong shelling 2010, missile and nuclear tests, announced drills, 2020 liaison-office demolition, 2024
+  road demolitions, Sept 2020 killing of a fisheries official: openly claimed or acknowledged.
+- 2015 knife attack on the US ambassador in Seoul: a lone South Korean activist; no official allegation of
+  North Korean direction in the source opened.
+- IT officer seized near Vladivostok, Sept 2021: by search summary only (pages not opened), Russian police
+  arrested him and handed him to the North's consulate, so it is Russia's act, not an abduction by the North.
+- Television-personality defector who reappeared in the North in 2017: speculation about abduction only.
+- Squad reported sent to Europe after a defecting colonel, Apr 2018 (one outlet): no act, place or outcome.
+- Couple who re-defected in 2012: lured back by a relative working for State Security, not seized abroad.
+- Reported 2012 attempt on Kim Jong-nam (South Korea's intelligence chief, Feb 2017): year only, no place.
+- People the North announced it had arrested on its own soil (missionaries and others): acknowledged and
+  inside the North; not checked for South Korean claims that they were seized in China.
+- Ransomware against hospitals (2021-22), bank and cryptocurrency thefts, intrusions for data (defence
+  networks 2016, courts, nuclear research): theft or espionage, out.
+- AAAD "threatened", "family_threatened", "extradited" and "arrested/detained" rows: threats, or China's acts.
+
+CANDIDATES NOT VERIFIED, SO NOT ROWS (need a search; all are probably real)
+- Aug 2011: death of a South Korean missionary in Dandong and attack on an activist in Yanji (poison).
+- 2011 plot against a senior defector's aide; Aug 2011 reported team against the South's defence minister.
+- May 2015 indictments in Seoul over a 2009-2010 plot against Hwang Jang-yop and a defector-activist.
+- 30 Apr 2016 killing of an ethnic-Korean pastor in Changbai, China.
+- South Korean prosecutions of agents or brokers who lured or helped abduct defectors in China, 2010-2020.
+- Plots against Thae Yong-ho; anything against persons in 2019-2026 except PRK-031.
+- 9 June 2012 destructive attack on a Seoul newspaper's systems (police attribution Jan 2013, from memory).
+- Mar 2016 intelligence statement on hacked railway staff accounts as preparation for an attack on rail
+  control; June 2016 police statement on malware in about 140,000 computers for a planned mass attack (tier D).
+- 2023-2024 spy-ring cases (trade-union officials, Jeju, Changwon) where the North is said to have ordered
+  details of power plants, ports and bases: whether the official texts frame it as sabotage preparation.
+- Aug 2015 drone crossings during the crisis; any drone incursion after Dec 2022; other 2023-2026 acts.
+- Any destructive cyber attack after 2017.
+
+TALLIES NOT BROKEN INTO ROWS
+- Trash balloons: 32 launch rounds, 28 May to 28-29 Nov 2024 (Korea Herald 29 Nov 2024); Wikipedia gives
+  about 7,000 balloons and runway closures at Incheon and Gimpo on 20 days.
+- GPS interference: a commentary counts 39 incidents in 2023 and 578 in 2024. ICAO counts of aircraft
+  affected: 106 (2011), 1,016 (2012), 1,007 (2016), 530 (6 Mar-2 June 2024), 4,402 plus 800 vessels
+  (2 Oct 2024-14 Feb 2025).
+- Line crossings by Northern troops: about 40 in Oct-Nov 2026 (CSIS list), not deniable acts.
+- Abductions of resettled defectors travelling in China described as "not uncommon" (Daily NK, 2017); no count.
+- The Freedom House file on disk has no North Korea figure.
+
+DATES NOT VERIFIED (left blank or flagged in the row notes)
+- Jamming: public and first-attribution dates for 2012, 2016 and Mar 2024; everything but the month for
+  Aug 2010; first attribution for the run from Oct 2024 (9 Nov 2024 is the earliest opened, probably late).
+- 2014 drones: public date of the Paju drone; whether and when the North denied them (coded "no").
+- Cheonan: the 9 July 2010 Security Council statement is from Wikipedia.
+- Plots in Seoul: true arrest days (PRK-002, PRK-005, PRK-009); trial outcome of PRK-005.
+- Cyber: days of the North's denials for PRK-011, PRK-017, PRK-025; the 6 Sept 2018 US charge date is from
+  Wikipedia (the Justice Department page did not load).
+
+RE-CHECK OF HELPER ROWS
+- I re-opened sources for seven helper rows (PRK-005, 019, 021, 023, 034 and the jamming periods of PRK-007,
+  010, 022, 030, 032, 033 in the ICAO paper). All dates matched. The other helper rows were read for
+  consistency but their sources were not re-opened.
+
+COMPLETENESS (honest estimate)
+- Military-type acts on the peninsula: near complete for known cases, perhaps 60-70% overall.
+- Destructive cyber: the main cases to 2017 are in; three or four known candidates are missing for want of a
+  source, and nothing after 2017 was searched.
+- Violence to persons: about a third of what a proper search would find. This is the weakest part.
+- Overall: perhaps half. Counts by year after 2018 are not reliable evidence of a decline.

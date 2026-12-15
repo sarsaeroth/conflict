@@ -66,7 +66,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 |---|---|---|
 | **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `cyber/` (`scripts/`, `notebooks/cyber_conflict.ipynb`, `artifacts/`) | Analysis and notebook complete |
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
-| **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | First analysis and notebook complete (Russia in Europe); cross-sender comparison designed, not run |
+| **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison; other senders not run |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -167,8 +167,14 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   is a hand-coded source file: day-level dates and official responses per event. `06` merges
   it into `incidents.csv`; day-level tests use rows with `clean` and `discrete` set (43 acts).
   `07` tests how often and how fast acts are answered and whether fewer follow; `08` the
-  signal, brinkmanship and face-saving readings; `09` figures; `10` all headline tests
-  corrected together (a new headline test goes there). `notebooks/sabotage.ipynb` only reads
+  signal, brinkmanship and face-saving readings; `09` figures; `11` daily series of Chinese pressure (Senkaku vessels 2012 on; Taiwan
+  aircraft, whose two reporting eras, split at 5 Aug 2022, are never pooled, and whose dates
+  before Sept 2024 can be a day late); `12` whether that pressure rises after listed events
+  (`data/raw/triggers/`, a hand-compiled source file; rotation null); `13` China figures; `99` all
+  headline tests corrected together (a new headline test goes there; a new step takes the next
+  number below 99). Only open, redistributable data: `data/raw/comparison/*/` is git-ignored
+  until each licence is reviewed, and `data/raw/published_aggregates/` holds figures transcribed
+  from published work in place of closed datasets. `notebooks/sabotage.ipynb` only reads
   `artifacts/`; it is built by `.work/tools/nb_sabotage.py`. Scope rule and tiers A-D: see
   the notebook's section 4. `data/raw/comparison/countries.csv` is provisional, from memory.
 - `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and

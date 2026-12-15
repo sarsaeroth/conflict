@@ -1,16 +1,27 @@
 group,claim,p,p_adjusted,survives_5pct
-targeting,larger economies see more operations (count model),2.33391429786925e-08,3.500871446803875e-07,True
-targeting,border states see more operations (count model),0.00044594001365268573,0.003344550102395143,True
-answer,kind of act changes whether arrests follow,0.0030996900309969004,0.015498450154984501,True
-escalation,acts became more violent or destructive (2024-25 v 2022-23),0.009,0.033749999999999995,True
-answer,border states name Russia more often,0.02838782693695074,0.08516348081085223,False
-answer,kind of act changes whether Russia is named,0.04709529047095291,0.11773822617738226,False
-answer,kind of act changes whether a step is aimed at Russia,0.05929407059294071,0.12705872269915866,False
-signal,"operations follow aid announcements, by month",0.1252695197055847,0.2106,False
-answer,destructive acts are named more often,0.13979079729656166,0.2106,False
-signal,"acts follow aid announcements, by day (30 days)",0.1404,0.2106,False
-quiet,fewer acts follow an arrest within 30 days,0.1624,0.22145454545454546,False
-escalation,acts did more damage (2024-25 v 2022-23),0.266,0.3325,False
-targeting,states giving more military aid see more operations (count model),0.3387449971487344,0.39085961209469355,False
-quiet,fewer acts follow an official naming within 30 days,0.3729,0.39953571428571427,False
-answer,border states name Russia sooner after the public report,0.4807210934908597,0.4807210934908597,False
+targeting,larger economies see more operations (count model),2.33391429786925e-08,6.068177174460049e-07,True
+targeting,border states see more operations (count model),0.00044594001365268573,0.005797220177484914,True
+answer,kind of act changes whether arrests follow,0.0030996900309969004,0.0268639802686398,True
+escalation,acts became more violent or destructive (2024-25 v 2022-23),0.009,0.05849999999999999,False
+china signal,more Chinese aircraft around Taiwan after: Taiwan's president or vice-president transits the US,0.0203,0.10555999999999999,False
+answer,border states name Russia more often,0.02838782693695074,0.12301391672678653,False
+china signal,more Chinese aircraft around Taiwan after: foreign warship passes through the strait,0.0396,0.1470857142857143,False
+answer,kind of act changes whether Russia is named,0.04709529047095291,0.15305969403059694,False
+answer,kind of act changes whether a step is aimed at Russia,0.05929407059294071,0.17129398171293983,False
+china signal,more Chinese vessels near the Senkakus after: minister visits Yasukuni,0.104,0.2704,False
+signal,"operations follow aid announcements, by month",0.1252695197055847,0.2808,False
+answer,destructive acts are named more often,0.13979079729656166,0.2808,False
+signal,"acts follow aid announcements, by day (30 days)",0.1404,0.2808,False
+china signal,more Chinese aircraft around Taiwan after: leader of a diplomatic ally visits Taiwan,0.1534,0.2814933333333333,False
+quiet,fewer acts follow an arrest within 30 days,0.1624,0.2814933333333333,False
+china signal,"more Chinese aircraft around Taiwan after: election, inauguration or national address",0.1746,0.283725,False
+escalation,acts did more damage (2024-25 v 2022-23),0.266,0.4068235294117647,False
+china signal,more Chinese vessels near the Senkakus after: minister's statement that Taiwan concerns Japan (list incomplete),0.3353,0.46354578557195236,False
+targeting,states giving more military aid see more operations (count model),0.3387449971487344,0.46354578557195236,False
+quiet,fewer acts follow an official naming within 30 days,0.3729,0.48477,False
+answer,border states name Russia sooner after the public report,0.4807210934908597,0.5951784967029691,False
+china signal,more Chinese aircraft around Taiwan after: US congressional delegation visits Taiwan,0.521,0.6157272727272728,False
+china signal,more Chinese vessels near the Senkakus after: Japan-US statement naming the Senkakus or Taiwan,0.6555,0.741,False
+china signal,more Chinese vessels near the Senkakus after: prime minister's Yasukuni offering or visit,0.7561,0.801632,False
+china signal,more Chinese vessels near the Senkakus after: national act on the Senkakus or south-western defences,0.7708,0.801632,False
+china signal,more Chinese aircraft around Taiwan after: US arms sale notified to Congress,0.9006,0.9006,False

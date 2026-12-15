@@ -1,0 +1,31 @@
+date,date_precision,event,actor,detail,scheduled,source_url,read_from,notes
+2015-01-01,day,new_year_address,President Ma Ying-jeou,New Year's Day message,yes,https://english.president.gov.tw/NEWS/4558,opened_page,
+2015-10-10,day,national_day_address,President Ma Ying-jeou,2015 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/4747,opened_page,
+2016-01-01,day,new_year_address,President Ma Ying-jeou,New Year's Day message (his last),yes,https://english.president.gov.tw/NEWS/4821,opened_page,
+2016-01-16,day,presidential_election,Taiwan electorate,Tsai Ing-wen (DPP) elected; held with the legislative election,yes,https://en.wikipedia.org/wiki/2016_Taiwanese_presidential_election,opened_page,Election day fixed months ahead by the Central Election Commission.
+2016-05-20,day,presidential_inauguration,President Tsai Ing-wen,"Inaugural address, 14th-term president",yes,https://english.president.gov.tw/NEWS/4893,opened_page,20 May is the fixed inauguration date.
+2016-10-10,day,national_day_address,President Tsai Ing-wen,2016 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/4997,opened_page,
+2016-12-31,day,new_year_address,President Tsai Ing-wen,Year-end press conference remarks (given instead of a 1 January address for 2017),yes,https://english.president.gov.tw/NEWS/5052,opened_page,Not on 1 January: Tsai gave year-end remarks on 31 Dec 2016; no separate 1 Jan 2017 address was found.
+2017-10-10,day,national_day_address,President Tsai Ing-wen,2017 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/5231,opened_page,
+2017-12-29,day,new_year_address,President Tsai Ing-wen,2017 year-end press conference (given instead of a 1 January address for 2018),yes,https://english.president.gov.tw/NEWS/5313,opened_page,"Not on 1 January: held 29 Dec 2017; no separate 1 Jan 2018 address was found. The date was set by the Presidential Office days, not months, ahead."
+2018-10-10,day,national_day_address,President Tsai Ing-wen,2018 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/5548,opened_page,
+2019-01-01,day,new_year_address,President Tsai Ing-wen,New Year's talk for 2019,yes,https://english.president.gov.tw/NEWS/5618,opened_page,
+2019-10-10,day,national_day_address,President Tsai Ing-wen,2019 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/5869,opened_page,
+2020-01-01,day,new_year_address,President Tsai Ing-wen,2020 New Year's Address,yes,https://english.president.gov.tw/NEWS/5946,opened_page,
+2020-01-11,day,presidential_election,Taiwan electorate,Tsai Ing-wen (DPP) re-elected; held with the legislative election,yes,https://en.wikipedia.org/wiki/2020_Taiwanese_presidential_election,opened_page,Election day fixed months ahead by the Central Election Commission.
+2020-05-20,day,presidential_inauguration,President Tsai Ing-wen,"Inaugural address, 15th-term president",yes,https://english.president.gov.tw/NEWS/6004,opened_page,20 May is the fixed inauguration date.
+2020-10-10,day,national_day_address,President Tsai Ing-wen,2020 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/6051,opened_page,
+2021-01-01,day,new_year_address,President Tsai Ing-wen,2021 New Year's Address,yes,https://english.president.gov.tw/NEWS/6089,opened_page,
+2021-10-10,day,national_day_address,President Tsai Ing-wen,2021 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/6175,opened_page,
+2022-01-01,day,new_year_address,President Tsai Ing-wen,2022 New Year's Address,yes,https://english.president.gov.tw/NEWS/6209,opened_page,
+2022-10-10,day,national_day_address,President Tsai Ing-wen,2022 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/6348,opened_page,
+2023-01-01,day,new_year_address,President Tsai Ing-wen,2023 New Year's Address,yes,https://english.president.gov.tw/NEWS/6421,opened_page,
+2023-10-10,day,national_day_address,President Tsai Ing-wen,2023 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/6616,opened_page,
+2024-01-01,day,new_year_address,President Tsai Ing-wen,2024 New Year's Address,yes,https://english.president.gov.tw/NEWS/6662,opened_page,
+2024-01-13,day,presidential_election,Taiwan electorate,Lai Ching-te (DPP) elected; held with the legislative election,yes,https://en.wikipedia.org/wiki/2024_Taiwanese_presidential_election,opened_page,Election day fixed months ahead by the Central Election Commission.
+2024-05-20,day,presidential_inauguration,President Lai Ching-te,"Inaugural address, 16th-term president",yes,https://english.president.gov.tw/NEWS/6726,opened_page,20 May is the fixed inauguration date.
+2024-10-10,day,national_day_address,President Lai Ching-te,2024 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/6816,opened_page,
+2025-01-01,day,new_year_address,President Lai Ching-te,2025 New Year's Address,yes,https://english.president.gov.tw/NEWS/6893,opened_page,
+2025-10-10,day,national_day_address,President Lai Ching-te,2025 National Day (Double Tenth) address,yes,https://english.president.gov.tw/NEWS/7022,opened_page,
+2026-01-01,day,new_year_address,President Lai Ching-te,2026 New Year's Address,yes,https://english.president.gov.tw/NEWS/7067,opened_page,
+2026-10-10,day,national_day_address,President Lai Ching-te,2026 National Day (Double Tenth) address,yes,https://english.president.gov.tw/Page/35,search_summary,"Search summary of the Presidential Office site lists ""2026-10-10 President Lai delivers 2026 National Day Address""; the item page itself was not opened."

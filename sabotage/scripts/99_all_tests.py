@@ -1,7 +1,8 @@
-"""Sabotage step 10: one test per claim, corrected together (Benjamini-Hochberg).
+"""Sabotage step 99: one test per claim, corrected together (Benjamini-Hochberg).
 
-Collects the headline test for each claim made in the notebook from steps 03, 04, 07 and
-08 and reports which survive a 5% false-discovery rate. A new headline test goes here.
+Collects the headline test for each claim made in the notebook from steps 03, 04, 07, 08
+and 12 and reports which survive a 5% false-discovery rate. A new headline test goes here; it is numbered 99
+so that it runs after every analysis step.
 Writes artifacts/headline_tests_adjusted.csv.
 """
 from __future__ import annotations
@@ -43,6 +44,11 @@ def main() -> None:
     for col, claim in (("violent_or_destructive", "acts became more violent or destructive (2024-25 v 2022-23)"), ("heavy_damage", "acts did more damage (2024-25 v 2022-23)")):
         line = e[e.str.startswith(f"trend in {col}")].iloc[0]
         rows.append(("escalation", claim, float(line.split("Fisher p=")[1].rstrip(")"))))
+    c = pd.read_csv(ART / "china_trigger_tests.csv")
+    c = c[((c["series"] == "taiwan_aircraft") & (c["era"] == "all aircraft detected")) | (c["series"] == "senkaku_contiguous")]
+    for _, r in c.iterrows():       # one series per target, fixed in advance: all aircraft around Taiwan, vessels in the Senkakus' contiguous zone
+        where = "aircraft around Taiwan" if r["series"] == "taiwan_aircraft" else "vessels near the Senkakus"
+        rows.append(("china signal", f"more Chinese {where} after: {r['trigger']}", float(r["p_rise"])))
     t = pd.DataFrame(rows, columns=["group", "claim", "p"])
     t["p_adjusted"] = multipletests(t["p"], method="fdr_bh")[1]
     t["survives_5pct"] = t["p_adjusted"] < 0.05

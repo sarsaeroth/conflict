@@ -1,0 +1,299 @@
+Trigger lists: dated events China objects to, compiled 2026-12-14
+====================================================================
+
+Purpose: to test whether Chinese military and coast-guard activity rises in the days after
+such events. Each list is meant to be a whole class defined in advance, not a selection of
+events China reacted to. The lists were built without opening the outcome data (nothing under
+published_aggregates/, and none of the Senkaku or Taiwan activity files, was read).
+
+Files (all share the header
+date,date_precision,event,actor,detail,scheduled,source_url,read_from,notes):
+
+  t1_arms_sales.csv        75 rows   2015-12-16 to 2025-12-17
+  t2_visits.csv           305 rows   2016-01-20 to 2026-11-05
+  t3_transits_us.csv       20 rows   2016-06-24 to 2024-12-04
+  t4_scheduled.csv         30 rows   2015-01-01 to 2026-10-10
+  t5_strait_transits.csv   99 rows   2018-07-07 to 2026-09-18
+  j1_yasukuni.csv         144 rows   2012-10-18 to 2026-10-19
+  j2_statements.csv        14 rows   2014-04-25 to 2025-02-07
+  j3_senkaku_acts.csv     164 rows   2012-09-02 to 2026-10-29
+
+Columns: date_precision is day or month (month rows carry the first of the month: T2 3 rows,
+T5 3, J3 4). scheduled = yes when the date was fixed and public well in advance.
+read_from: opened_page = the page at source_url was opened and read; search_summary = seen
+only in a search-result summary, the page was not opened; existing_file = taken from a file
+already on disk or from a Wikipedia table used as a baseline, with the URL the file points to.
+Rows resting on search summaries only: T1 3, T2 2, T3 2, T4 1, T5 8, J1 3, J2 0, J3 21
+(40 of 851). Rows marked existing_file: T1 61 (Federal Register texts on disk), T5 12 (zh
+Wikipedia table only).
+
+How it was made: by Claude (AI), partly through helper agents working to the same rules; rows
+were hand-entered from pages read into builder scripts kept in .work/triggers/ (git-ignored).
+Many pages were read through a fetch tool that summarises the page, not as raw text. No row
+was checked by a human. Openly readable sources only. Sites that refused automated access and
+were therefore not used: dsca.mil and other .mil sites, www.ait.org.tw, news.usni.org,
+mofa.go.jp, mod.go.jp, state.gov, Japan Times (paywall), Taiwan News (partly). globalsecurity.org
+was not used because its robots.txt forbids AI use of its content. The Taiwan Security
+Monitor's transit-tracker table and the Presidential Office's site search could not be read by
+script and were not forced. Licence: facts (dates, names) only; no article text reproduced.
+
+Time zones: T1 and T3 are US local dates (Taipei is 12-13 hours ahead, so China may see the
+event on the next calendar day). T2, T4, J1-J3 are local dates at the place of the event.
+T5 uses the announcing navy's date; one-day US/Taipei disagreements are in notes.
+
+Before testing: several lists contain flagged rows that are outside the strict class or
+endogenous. Each section says how to filter them.
+
+--------------------------------------------------------------------
+T1  US arms sale notifications to Taiwan, 2015-01-01 to 2026-12-01
+--------------------------------------------------------------------
+Definition: one row per formal notification to Congress under Arms Export Control Act section
+36(b)(1) naming the Taipei Economic and Cultural Representative Office (event
+fms_notification_36b1, 65 rows on 33 distinct days). Date = "Date Report Delivered to Congress"
+as printed in the Federal Register notice, which is the day DSCA announced it.
+Also in the file, flagged, to be dropped for a test of announced sales:
+  enhancement_report_36b5C (7 rows): section 36(b)(5)(C) reports amending an earlier case; not
+    new sales, not press-released, printed in the Federal Register months later.
+  presidential_drawdown (3 rows: 2023-07-28, 2024-09-29, 2024-12-20): not sales and not 36(b)
+    notices; the neighbouring class. All three from search summaries.
+Sources: Federal Register notice texts already on disk
+(../comparison/us_arms_sales_taiwan_fedreg/, 54 notifications to 2024-12-20); US-Taiwan Business
+Council pages (opened) for 2024-11-29 and the eight notices of 2025-12-17; English Wikipedia
+"List of U.S. arms sales to Taiwan" (fresh copy) for 2025-11-13 and for two values and two
+dates the Federal Register text did not give (transmittals 16-05, 16-69: see notes); zh
+Wikipedia tables as a cross-check.
+Completeness check: the three sources agree event by event. The values sum to $39.8 billion;
+CRS In Focus IF12481 (updated 18 June 2026) says "more than $39 billion" notified since 2015,
+including the $11.1 billion of 17 Dec 2025. By year: 2015 8, 2016 0, 2017 7, 2018 1, 2019 4,
+2020 8, 2021 1, 2022 10, 2023 5, 2024 12, 2025 9, 2026 0.
+2026: no notification found. The USTBC listing (opened 2026-12-14) ends at 17 Dec 2025, and
+CRS and press describe a roughly $14 billion package cleared informally by Congress in January
+2026 and still not formally notified. A notification in the last weeks before 2026-12-01 that
+no source had picked up cannot be excluded.
+Believed complete for 36(b)(1) notifications.
+Not in the class and not listed: direct commercial sales (36(c)), e.g. the minesweeper item in
+Wikipedia's Dec 2015 package; contract awards (zh Wikipedia lists a 31 Dec 2025 IRST contract
+as a sale: it is not a notification); Foreign Military Financing grants; the informal
+congressional review stage, which has no public date.
+Known weak points: the 2025-11-13 date rests on Wikipedia plus a search-summary sight of the
+DSCA release title; the $320m/$65m split of the 2024-11-29 pair is from zh Wikipedia. The
+Wikipedia list misses the Nov and Dec 2024 notifications and dates the Oct 2020 trio a day late.
+Design note: notifications cluster (8 on one day twice), so the unit for a test is the day.
+
+--------------------------------------------------------------------
+T2  Visits to Taiwan, 2016-01-01 to 2026-12-01
+--------------------------------------------------------------------
+Definition, by event label:
+  us_congress_visit (82): each delegation of sitting members of Congress, or a solo visit.
+  us_executive_visit (50): serving cabinet or sub-cabinet officials (secretaries, under,
+    assistant and deputy assistant secretaries, ambassadors-at-large, agency heads).
+  ally_leader_visit (121): sitting heads of state/government and parliament speakers of
+    Taiwan's diplomatic partners at the time.
+  nonally_sitting_speaker_visit (5), nonally_former_leader_visit (44): from states without
+    ties; former speakers are filed under the second label.
+  ally_former_leader_visit (3): former leaders of partners (a label added because they fit
+    none of the others).
+Date = arrival in Taiwan (Taipei date) where the source gives it. 29 rows carry the day of the
+meeting, forum or inauguration instead (9 US, 20 foreign); each says so in notes.
+scheduled = yes only for visits tied to 20 May inaugurations or 10 October.
+Out of class, not listed: former US officials and envoys (Pompeo, Mullen, Dodd/Armitage,
+Esper), governors, AIT chairs, staff delegations, cancelled trips (Craft Jan 2021, Wheeler Dec
+2020); governors-general, presidents-elect, vice-presidents, deputy speakers, airport transits.
+Sources: Taiwan MOFA Foreign Relations Yearbooks 2016-2024 (visitor lists, yearly counts and a
+day-by-day chronicle); MOFA Chinese press releases (full title listing 2011 to 14 Dec 2026,
+about 130 releases opened); Presidential Office releases; CSIS datasheet of congressional
+delegations (1 Sept 2026); zh Wikipedia inauguration guest lists.
+Completeness, by part:
+  Congress 2016-2024: believed complete. Every member named in the yearbooks is in a row; the
+    yearbook counts for 2017 and 2018 match exactly; MOFA's "36 members" for 2022 matches.
+  Congress 20 May 2024 to 18 Mar 2026: matches MOFA's count of 12 delegations, 37 members.
+  Congress 19 Mar to 1 Dec 2026: probably complete; no official count. An unannounced visit
+    with no MOFA release would be missed (such visits happened in 2021 and 2023).
+  US executive: NOT complete in any year, and unevenly so. Best 2017-2019 (the yearbook
+    chronicle recorded sub-cabinet visitors then); thin from 2020; defence officials almost
+    unrecorded. The fall in rows after 2019 is partly a recording artefact, not a trend.
+    12 rows are flagged BORDERLINE RANK in notes.
+  Ally leaders 2016-2024: near-complete (chronicle, country lists and release titles
+    cross-checked). 2025-2026: complete as far as MOFA releases go.
+  Non-ally sitting speakers: believed complete (rare, always announced).
+  Non-ally former leaders: NOT complete. Fair for 2016-2019; from 2020 it depends on MOFA
+    releases and a few forum pages, so private and think-tank visits are missing.
+Left out for lack of a confirmed day:
+  US: DAS Matt Matthews (about 25 Sept 2018), DAS Scott Busby (about 16 Oct 2018); 2019: Maren
+  Kasper, Steven Kappes, Clay Hamilton, Elizabeth Urbanas, FBI's Paul Abbate (June), a May
+  visit by the North Korea envoy; 2020: Robert Kadlec; 2023: Kelly Kryc; 2024: Jane Nishida,
+  Allison Peters, Jane Rhee, Daniel Whitley, Thea Lee.
+  Foreign: Johnson Toribiong 2016; Nambaryn Enkhbayar 2018; Palau's Senate President and House
+  Speaker 2020; Marshall Islands President Kabua 2023; Tommy Remengesau 2024 and (as sitting
+  president) 2019; Akiko Santo Oct 2024; earlier visits by Lech Walesa; Avdullah Hoti 2023
+  (recalled, no source).
+Weak rows: Chase (Feb 2023, press leak, never confirmed), Klinck (Nov 2019) and Fitzpatrick
+(Dec 2023) are month-only; Ilves 2022, Tarmugi 2016, D'Souza 2024, de Klerk 2018 and Latorre
+2025 are noted in the file. Chronicle-only dates can be off by a day. About 40 congressional
+rows cite a MOFA release seen only as a title; their dates come from an opened yearbook or the
+CSIS sheet. 53 yearbook URLs were built from one filename pattern and not re-requested.
+Design note: ally leader visits (121 rows) are a very different class from US visits; test the
+labels separately.
+
+--------------------------------------------------------------------
+T3  Taiwan presidents' and vice-presidents' US transits, 2016 to 2026
+--------------------------------------------------------------------
+Definition: one row per stopover on US soil (arrival date, US local) by a sitting president
+(15 rows) or vice-president (5 rows).
+Sources: CRS In Focus IF12371 "Taiwan Presidents' U.S. Transit Visits" (updated 12 Aug 2026),
+Table 1, for presidents; Presidential Office, Taipei Times, Newtalk and search summaries for
+vice-presidents. Wikipedia's trip list was checked against CRS: it misses the Aug 2018 and Mar
+2019 stops and gives later dates for two return legs.
+Completeness: presidents complete (CRS says seven trips by Tsai, one by Lai; none 2020-2022;
+Lai's planned Aug 2025 transit did not happen and has no row). Vice-presidents NOT guaranteed
+complete: no systematic list was found.
+Left out or doubtful:
+  Chen Chien-jen's return transit through New York, Aug 2016 (after 17 Aug): day not found.
+  His outbound stop is dated 2016-08-13 by inference from the departure and arrival days.
+  Chen Chien-jen, Jan 2018 Honduras inauguration: no source showed that he went or transited.
+  Lai's Los Angeles (2022-01-25) and San Francisco (2023-08-16) stops rest on search summaries.
+Not in the class: Lai's Feb 2020 Washington visit as vice-president-elect and Hsiao Bi-khim's
+March 2024 visit as vice-president-elect. Hsiao has no US transit as vice-president (Palau June
+2026 and Italy Sept 2026 were direct).
+
+--------------------------------------------------------------------
+T4  Scheduled political dates, 2015 to 2026
+--------------------------------------------------------------------
+Definition: presidential elections (3), inaugurations (3), National Day addresses on 10 October
+(12, 2015-2026) and New Year presidential addresses (12). All scheduled = yes.
+Sources: Presidential Office release pages (opened, date read from each page); English
+Wikipedia for the three election days. The 2026 National Day row is from a search summary.
+Complete, with one wrinkle: Tsai gave no 1 January address for 2017 or 2018. The rows for those
+years are her year-end press conferences of 2016-12-31 and 2017-12-29; the second was set days,
+not months, ahead.
+Not included: local elections (Nov 2018, 2022, 2026), referendums, recall votes, 20 May
+anniversary addresses.
+
+--------------------------------------------------------------------
+T5  Announced warship transits of the Taiwan Strait, 2018 to 2026
+--------------------------------------------------------------------
+Definition: one row per publicly announced or officially confirmed transit. Events:
+us_ship_transit (54), us_allied_joint_transit (7), allied_ship_transit (27: Canada, UK, France,
+Australia, Japan, Germany, plus Netherlands, New Zealand, Turkey, Philippines, labelled),
+us_aircraft_transit (11: P-8A flights the 7th Fleet announced as Strait transits; drop for a
+ships-only test). All scheduled = no.
+Sources: zh Wikipedia tables of US Navy movements as the baseline, checked against the CNA
+articles they cite and other Taiwanese and English press; AEI/ISW table for 2025; Taiwan
+Security Monitor monthly posts for 2026; ASPI Pressure Points for allied transits; English
+Wikipedia ship articles.
+Completeness check: US ship events per year against press tallies (Collin Koh / 7th Fleet):
+2018 3/3, 2019 9/9, 2020 13/13 (one report says 15), 2021 12/12, 2022 9/9, 2025 3/3; 2023 has 6
+ship events (incl. a Coast Guard cutter) against "about 5"; 2024 has 5, consistent with a press
+remark that 22 Aug was the fourth of the year.
+Believed complete: US ships 2018-2022 and 2025-2026; 2023-2024 probably. 2026 allied: six
+transits, matching the Taiwan Security Monitor's count through November.
+NOT complete: allied transits 2018-2022 (several navies do not announce them); US aircraft.
+Left out for lack of a date: French Dupuy de Lome (2021, disclosed Oct 2021); HMCS Calgary
+(Oct 2018); a French transit and a Vietnamese warship in 2025 (both in Taiwan's National
+Security Bureau count of "eight countries, twelve transits"); at least one P-8A flight in 2025.
+Corrections to the zh Wikipedia baseline: 2018-10-23 is 2018-10-22; 2020-08-31 is 2020-08-30;
+the 2025-12-30 P-8A and the 2025-04-23 MQ-4C were not Strait transits (dropped); the 2020
+P-3C/EP-3E/P-8A rows were flights near Taiwan, not announced transits (dropped); added
+2020-12-31, 2023-06-20, 2023-07-13, 2024-11-26, 2026-08-21.
+Weak rows: 12 rows rest on the zh Wikipedia table only (2020-03-25, 04-23, 12-19; 2021-09-17;
+2022-02-26, 03-18, 05-10, 07-19; 2023-02-27, 04-17, 04-28, 09-09). Month-only: HMAS Melbourne
+Oct 2018, Prairial Apr 2023, TCG Kinaliada May 2024. Prairial 2024-10-28 and the two added
+P-8A rows are search summaries. 2022-03-18 may be 17 March in US time. Wording in `detail`
+about who announced a transit is less reliable than the date.
+Design note: some transits were not announced at the time (USS Chafee 2021-12-15, USS Dewey
+2022-01-22, USS Benfold 2022-11-05, Higgins with HMS Richmond 2025-09-12, P-8A 2026-03-11);
+flagged in `detail`. China tracks ships whether or not they are announced.
+
+--------------------------------------------------------------------
+J1  Yasukuni Shrine, 2012-09-01 to 2026-12-01
+--------------------------------------------------------------------
+Definition: visits in person by the sitting prime minister (pm_visit, 1: Abe 2013-12-26) or a
+sitting cabinet minister (minister_visit, 77), and offerings by the sitting prime minister
+(pm_offering, 44: masakaki tree, or tamagushi fee through a proxy). One row per person per day.
+diet_group_visit (22) is optional, incomplete, and outside the class: filter it out.
+Ministers' own offerings are in notes only. Excluded: vice-ministers, party officials, former
+prime ministers, Takaichi's fee of 2025-10-17 (party president, not yet prime minister).
+scheduled = yes when the date is a festival day (21-23 April, 17-20 October) or 15 August; 16
+visits just before an occasion or off-season are no.
+Method: occasion by occasion, 43 occasions from autumn 2012 to autumn 2026; each has the prime
+minister's action recorded (autumn 2012: confirmed none).
+Sources: Nikkei article pages (about 45), Shimbun Akahata archive (about 42; a party paper,
+used for who and when only), Kyodo via regional papers, NHK, and single pages from AFP, UPI,
+Korean and Chinese outlets.
+Completeness: prime minister rows complete. Minister visits complete for occasions where a
+source states who went or that nobody did; "none found" without such a statement for spring
+2020, 18 Oct 2020, spring 2021 and autumn 2025. Off-season visits are listed only where the
+press reported them. 2026-10-19 may lack ministers (the NHK page was cut off).
+Search-summary rows: Inada 2013-04-28 and 2014-04-28 (the second may be 27 April), Imamura
+2016-12-28.
+Design note: the prime minister's offering occurs at every occasion from 2013, so it has no
+variation to test; the variation is in minister visits (none from mid-2017 to autumn 2019).
+
+--------------------------------------------------------------------
+J2  Japan-US joint statements mentioning Senkaku or Taiwan, 2012-09 to 2026
+--------------------------------------------------------------------
+Definition: Japan-US 2+2 meetings and in-person leaders' meetings whose joint statement
+mentions the Senkaku Islands or Taiwan (7 + 7 rows; detail says which and whether Article 5
+is cited). Dates are local at the venue.
+Method: all 2+2 meetings and all leaders' meetings with a joint document were listed, and each
+text was opened and searched. In the class but mentioning neither, so not in the file: 2+2 of
+2013-10-03; leaders' documents of 2013-02-22, 2015-04-28 (two), 2018-09-26, 2019-09-25,
+2025-10-28.
+Sources: worldjpn.net ("The World and Japan" database), White House archives, AP via Military
+Times.
+Completeness: believed complete for 2012-2024. For 2025-2026 no 2+2 was found after July 2024,
+from searches only (the MOFA list could not be opened).
+Open points: the 2021-03-16 statement text was not opened (wording from AP and Japanese
+Wikipedia). 2026-03-19 Takaichi-Trump: no joint statement found; a White House fact sheet
+mentions the Taiwan Strait; left out as a one-sided document. Not counted: SCC statement of 19
+Dec 2014 and the anniversary statement of 17 Jan 2020 (no meeting; dates unverified),
+trilateral statements, the virtual meeting of 21 Jan 2022, sideline meetings without a joint
+statement. One-off US assurances outside joint statements were left out: they cannot be
+enumerated without selecting.
+scheduled: yes only where the date was public about a week ahead; verified for three rows,
+from general knowledge for four, and "no" for six 2+2 rows only because lead time was unchecked.
+
+--------------------------------------------------------------------
+J3  Japanese acts concerning the Senkaku Islands, and Taiwan-contingency statements
+--------------------------------------------------------------------
+This class has no natural boundary, so it was bounded by sub-class (event column):
+  gov_act (11): national legal or administrative acts naming Senkaku: the purchase (decision
+    2012-09-10, contract 2012-09-11), territory office, fisheries arrangement with Taiwan
+    (borderline), curriculum guidelines, islet naming, the Territory and Sovereignty museum.
+    Excluded: yearly textbook screening, statements and legal interpretations, publications.
+    Near-complete for these items; not checked: Coast Guard Act amendment (about 25 Sept
+    2012), Important Land Act designations, Kuba Island lease renewals.
+  landing_or_voyage (11): landings (only 2012-09-18 found) and multi-boat voyages organised by
+    Ganbare Nippon / Channel Sakura; single-boat fishing trips excluded. NOT complete.
+  survey (5): surveys that went there (Tokyo 2012-09-02; Ishigaki city 2022, 2023, 2024, the
+    last as two rows for two sorties). Probably complete.
+  local_gov_act (51): Ishigaki city and Okinawa acts: 14 January ceremonies, council votes,
+    the 2020 renaming, markers, landing applications and refusals. NOT complete: good for
+    2020-2026, partial 2018-2019, nearly empty 2012-2017.
+    ENDOGENOUS ROWS: ten rows whose notes begin REACTIVE are protests against Chinese ships or
+    statements, and three more note a reactive element. Drop them before testing.
+  deployment (66): garrison openings and unit formations in the south-western islands, the
+    amphibious brigade, cabinet strategy documents (2013-12-17, 2018-12-18, 2022-12-16),
+    missile deployments. Openings believed complete; missile announcements, equipment
+    movements and host requests probably not. 51 rows rest on Japanese Wikipedia. Seven are
+    flagged "boundary case".
+  taiwan_statement (11), white_paper (6), former_pm_statement (3, optional): statements by a
+    sitting prime minister, deputy prime minister or defence minister that a Taiwan
+    contingency concerns Japan's security, and the yearly defence white paper from 2021.
+    NOT complete and tilted to statements the foreign press noticed, which is the selection
+    this project is trying to avoid: treat with care. Left out as reactions to Chinese action:
+    the Aug 2022 statements on missiles landing in Japan's EEZ.
+Sources: Japanese and English Wikipedia, MEXT, Cabinet Office, Ryukyu Shimpo and Yaeyama Nippo
+listing pages, Tokai University survey reports, Taipei Times, nippon.com, wire copies.
+21 rows are search summaries; 17 of them take the date from a newspaper listing-page teaser
+without opening the article. 4 rows are month-only.
+Left out for lack of a confirmed date: Ganbare Nippon voyages 11, 12, 17, 18 and two blocked
+departures of June 2014; 14 January ceremonies of 2013, 2014, 2018, 2024; the March 2018
+high-school guideline day; Ishigaki mooring-buoy opinions of June 2024 and March 2025; Coast
+Guard strengthening policies (believed 2016-12-21, 2022-12-16); the request to Miyako city
+(about May 2015), the Miyako ceremony (probably 2019-04-07), missile deliveries to Miyako
+(2021) and Ishigaki (March 2023); Kishi's interviews of Aug-Sept 2021; Kishida's Jan 2023
+repeat of the Ukraine phrase.
+Open points: white-paper wording on Taiwan not confirmed for 2024, and the 2026 edition
+reportedly dropped it. Some statement dates are inferred from weekday wording (noted). The
+marker refusal dated 2021-09-28 became public only on 2021-10-04.

@@ -1,6 +1,6 @@
 # Gray-zone sabotage as a sequence
 
-**Status:** first analysis and notebook complete for Russia in Europe (`notebooks/sabotage.ipynb`); the comparison across senders is designed and its data are being collected. Tracked as `conflict-zdj.1` (`bd show conflict-zdj.1`).
+**Status:** first analysis and notebook complete for Russia in Europe (`notebooks/sabotage.ipynb`); China is a first comparison; other senders are not run. Tracked as `conflict-zdj.1` (`bd show conflict-zdj.1`).
 
 **General question.** How do states answer deniable coercion below the threshold of war, and does answering deter it? Russian sabotage in Europe is one case; cyber operations (cyber/) are another. Others: Chinese air and maritime pressure on Taiwan and in the South China Sea, Iranian plots abroad, North Korean provocations.
 
@@ -23,13 +23,19 @@ Every Leiden event was then coded by hand to the day, with the official response
 **Steps.** `01` load the list; `02` aid announcements; `03` who is targeted; `04` operations after aid, by month;
 `05` how the list changed between editions; `06` merge the hand-coding, flags and effect tiers into
 `data/processed/incidents.csv`; `07` how often and how fast acts are answered, and whether fewer follow;
-`08` timing against aid by day, escalation, and the answer by kind of act; `09` figures; `10` all headline
-tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
+`08` timing against aid by day, escalation, and the answer by kind of act; `09` figures; `11` daily series of
+Chinese pressure on Taiwan and Japan; `12` whether it rises after listed events (`data/raw/triggers/`);
+`13` China figures; `99` all headline tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
 
 **Findings so far** (tests and caveats in the notebook): a third of the list is doubtful or duplicated and its
 latest year is half complete; targets are large and front-line states, not states that have just announced
 aid; acts became more violent in 2024; the answer is arrests and statements, rarely a step against Russia;
-no evidence that answering reduces later acts. Four of 15 headline tests survive correction.
+no evidence that answering reduces later acts. China's aircraft near Taiwan rise after presidential transits of
+the US and foreign warship passages, not after arms sales; its coast guard near the Senkakus answers nothing.
+Three of 26 headline tests survive correction (none of the China ones).
+
+**Data rule.** Only openly downloadable, redistributable data. Where a dataset is closed, figures printed in
+published work are transcribed with their source (`data/raw/published_aggregates/`).
 
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),

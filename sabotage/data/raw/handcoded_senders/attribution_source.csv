@@ -1,0 +1,494 @@
+event_id,attributed_by_whom,target_named_sender_state,target_attribution_level,target_attribution_date,basis
+BLR-001,target_and_other,yes,official_definite,,"attributed_by: Lithuanian government, Interior Ministry; European Commission; date not found"
+BLR-002,target_and_other,yes,official_definite,,"EU leaders 24 May; Polish prosecutors' charges later, day not given"
+BLR-003,target,yes,official_definite,2021-08-06,attributed_by: Polish government (deputy interior minister)
+BLR-004,target,yes,official_definite,2021-08-13,attributed_by: Latvian Armed Forces video of Belarusian guards
+BLR-005,target,yes,official_definite,2021-08-17,attributed_by: Lithuanian border guard service and Interior Ministry
+BLR-006,target,yes,official_suspected,2021-11-02,Polish foreign ministry protest; men not identified in terms
+BLR-007,target,yes,official_definite,2021-11-09,attributed_by: Polish Border Guard and government spokesman
+BLR-008,target,yes,official_suspected,2021-11-12,Polish Border Guard took it as Belarusian services' attempt
+BLR-009,target,yes,official_definite,2021-11-16,Polish police chief: Belarusian security-service men were instigators
+BLR-010,target,yes,official_definite,2023-08-01,attributed_by: Polish Ministry of National Defence
+BLR-011,target,group_only,none,,Lithuanian officials blamed smugglers; aim to disrupt called unlikely
+BLR-012,target,yes,official_definite,2025-04-23,attributed_by: Lithuanian State Security Department
+BLR-013,target,yes,official_definite,2022-09-06,Lithuanian foreign ministry: Belarusian officials involved in fence damage
+BLR-014,target,yes,official_definite,2023-04-14,Lithuanian border guard service and foreign ministry protest note
+BLR-015,target,yes,official_suspected,2023-09-19,Latvian cabinet tied surge to possible Belarusian destabilisation
+BLR-016,target,yes,official_definite,2024-01-23,Lithuanian border guard service; protest note to Belarus
+BLR-017,target,unclear,none,,"Poland blames Belarus for border pressure, not for the stabbing"
+BLR-018,non_state_or_media,no,none,,only the target himself blames Belarus; prosecutors named no state
+BLR-019,target,unclear,none,,crisis centre head: coordinated operation; Belarusian state not named
+BLR-020,target,yes,official_suspected,2025-10-24,Lithuanian prime minister blamed Belarusian leader for not stopping smugglers
+BLR-021,target,yes,official_suspected,2025-10-24,Lithuanian government statement of 24 Oct on the closures
+BLR-022,target,yes,official_suspected,2025-10-24,"Lithuanian government statement of 24 Oct, carried"
+BLR-023,target,yes,official_definite,2025-11-23,Lithuanian government: hybrid attack allowed by Belarusian leader
+BLR-024,target,yes,official_definite,2025-11-23,Lithuanian government hybrid-attack attribution carried from 23 Nov
+BLR-025,target,yes,official_definite,2025-11-23,Lithuanian government: hybrid attack orchestrated by Minsk
+BLR-026,target,yes,official_definite,2025-11-23,Lithuanian government: hybrid operation directed by Minsk
+BLR-027,target,yes,official_definite,2025-11-23,"Lithuanian government (hybrid attack), carried from 23 Nov"
+BLR-028,target,yes,official_definite,2025-11-23,Lithuanian government: hybrid attack by Minsk
+BLR-029,target,yes,official_suspected,2025-11-23,earlier government attribution carried; this report quotes none on Belarus
+BLR-030,target,yes,official_suspected,,Polish deputy interior minister: Minsk brought tunnelling specialists; day not found
+BLR-031,target,unclear,none,,Latvian PM: hybrid threat; no official tied this group to Belarus
+BLR-032,non_state_or_media,no,none,,Lithuanian media only; border guard says no proof of Belarus
+BLR-033,target,yes,official_definite,2026-10-06,Latvian interior minister: sabotage orchestrated by Belarus
+CHN-001,none,no,none,,no Japanese official body alleged state direction
+CHN-002,target,yes,official_definite,2014-05-27,Vietnam foreign ministry; formal complaint to Beijing over Chinese boats
+CHN-003,non_state_or_media,no,none,,only a Falun Gong-linked account; no Argentine statement
+CHN-004,non_state_or_media,no,none,,practitioner's account only; no Czech official statement found
+CHN-005,non_state_or_media,no,none,,media only; who seized them not confirmed
+CHN-006,non_state_or_media,no,none,,media only; Thailand had no record of his exit
+CHN-007,target,yes,official_suspected,,Hong Kong government voiced concern about mainland officers; date not found
+CHN-008,non_state_or_media,no,none,,media only; who seized him not established
+CHN-009,non_state_or_media,no,none,,media only; police report withdrawn
+CHN-010,target,yes,official_definite,2020-10-28,attributed_by: US Department of Justice and FBI complaint
+CHN-011,target,yes,official_suspected,2019-06-15,Philippine Navy chief: deliberate ramming; protest lodged
+CHN-012,target,yes,official_definite,,"attributed_by: Indonesian government; protest to Beijing, date blank"
+CHN-013,target,yes,official_suspected,2023-02-14,Japan defence ministry strongly suspected Chinese surveillance balloons
+CHN-014,non_state_or_media,unclear,none,,only Recorded Future; Indian ministry statements could not be opened
+CHN-015,target,group_only,none,,"bureau pointed to Winnti group, not Chinese state by name"
+CHN-016,target,yes,official_definite,2020-10-19,Taiwan foreign ministry condemned Chinese embassy; Taiwan's official in Fiji
+CHN-017,non_state_or_media,no,none,,victim's own belief; Turkish police said only investigating
+CHN-018,target,yes,official_suspected,2023-02-14,Japan defence ministry statement on Chinese surveillance balloons
+CHN-019,target,yes,official_suspected,2021-03-20,Philippine task force: vessels believed crewed by maritime militia
+CHN-020,target,yes,official_definite,2021-05-05,Philippine task force and coast guard: Chinese maritime militia
+CHN-021,target,yes,official_suspected,2022-02-27,Taiwan defence ministry confirmed Chinese balloons; called them meteorological
+CHN-022,target,yes,court,2023-04-17,US Department of Justice; convictions as agents of China
+CHN-023,target,yes,official_definite,2022-03-16,attributed_by: US Department of Justice
+CHN-024,target,yes,official_definite,2022-03-16,US Justice complaint naming Chinese state-security officer
+CHN-025,target,yes,official_suspected,,attributed_by: Kinmen Defense Command; no attribution date in row
+CHN-026,target,yes,official_suspected,,attributed_by: Kinmen Defense Command; Chinese military drones
+CHN-027,target,yes,official_suspected,,attributed_by: Kinmen Defense Command; Chinese military drones
+CHN-028,target,yes,official_suspected,,"Matsu Defense Command presumed drones; origin presumed, not confirmed"
+CHN-029,target,yes,official_suspected,,Taiwan defence ministry: Chinese attempt at cognitive warfare; undated
+CHN-030,non_state_or_media,no,none,,rights groups only; Vietnam said it had no information
+CHN-031,target,unclear,none,,Kinmen command: Chinese civilian drones; state role not stated
+CHN-032,target,unclear,none,,military called it unidentified; did not tie this one to China
+CHN-033,target,yes,official_definite,,UK Foreign Secretary; consular officials asked to waive immunity; undated
+CHN-034,target,yes,official_definite,2023-02-02,attributed_by: US Department of Defense
+CHN-035,target,yes,official_definite,2023-02-02,Canada Department of National Defence with NORAD
+CHN-036,non_state_or_media,no,none,,ruling party accused China; regulator saw no indication of intent
+CHN-037,third_state,no,none,,"US Defense Department, not the target; no Costa Rican attribution"
+CHN-038,third_state,no,none,,US Defense Department; Colombia's air force did not attribute it
+CHN-039,none,no,none,,regulator and briefing named a PRC vessel; no intent indicated
+CHN-040,target,yes,official_suspected,2023-02-16,Taiwan military: suspected Chinese weather balloon
+CHN-041,target_and_other,yes,official_definite,2023-05-24,"NSA, CISA, FBI with four allied cyber agencies"
+CHN-042,target,unclear,none,,DOJ indictment; report does not say Chinese state directed it
+CHN-043,target,group_only,none,,Estonian PM linked it to the ship; state not blamed
+CHN-044,target,group_only,none,,Finnish NBI named the vessel; never blamed the Chinese state
+CHN-045,target,yes,official_definite,2023-10-22,Philippine task force identified Chinese maritime militia vessel
+CHN-046,target,yes,official_definite,2023-11-10,Philippine task force: Chinese maritime militia vessels blocked boats
+CHN-047,target,yes,official_suspected,2023-12-08,Taiwan defence ministry bulletin reported a Chinese balloon
+CHN-048,target,yes,official_suspected,,Philippine task force: suspected Chinese militia vessels; statement undated
+CHN-049,target,yes,official_definite,2024-01-06,Taiwan defence ministry: gray-zone harassment and cognitive warfare
+CHN-050,non_state_or_media,unclear,none,,off-record: French officials anonymously via Le Monde; no public statement
+CHN-051,target,yes,official_definite,2024-04-05,Czech Foreign Ministry summoned ambassador; military intelligence later definite
+CHN-052,target,yes,court,2024-05-13,Metropolitan Police and CPS charges; convictions for assisting foreign service
+CHN-053,target,yes,official_suspected,2024-06-11,Taiwan ministers: test of defences could not be ruled out
+CHN-054,target,group_only,none,,Swedish police: ship of interest; no official blamed Chinese state
+CHN-055,target_and_other,group_only,none,,"Swedish police, Finnish probe; no official blamed the Chinese state"
+CHN-056,target,yes,official_suspected,2025-01-09,Mainland Affairs Council deputy: could not rule out gray-zone tactic
+CHN-057,target,yes,official_suspected,2025-01-20,Philippine NBI and armed forces chief; PLA university affiliation
+CHN-058,target,yes,court,2025-01-22,Taiwan High Prosecutors Office; Chinese military-intelligence money; convictions
+CHN-059,target,yes,official_suspected,2025-01-30,Philippine NBI called them spies; Beijing's direction not stated outright
+CHN-060,target,yes,official_suspected,2025-02-25,Coast Guard: gray-zone incursion by China could not be ruled out
+CHN-061,target,unclear,none,,source does not say which official body called vessel militia
+CHN-062,none,no,none,,court found captain's negligence; no state link; treated as accident
+CHN-063,target,yes,official_suspected,2016-08-05,Japan foreign ministry protested to China; ambassador summoned
+CHN-064,target,yes,official_suspected,2023-03-04,Philippine Coast Guard: suspected maritime militia with navy ship
+CHN-065,target,yes,official_suspected,2023-07-07,AFP Western Command: boats believed to be maritime militia
+CHN-066,target,yes,official_definite,2023-08-07,Philippine foreign affairs department protest; militia vessels named
+CHN-067,target,yes,official_definite,2023-08-22,Philippine task force: coast guard and maritime militia vessels
+CHN-068,target,yes,official_suspected,2023-09-16,Western Command commander: the Chinese likely behind it
+CHN-069,target,yes,official_definite,2023-12-03,Philippine Coast Guard: Chinese maritime militia vessels massed
+CHN-070,target,yes,official_definite,2024-03-05,Philippine Coast Guard: Chinese maritime militia vessels blocked escorts
+CHN-071,target,yes,official_definite,2024-03-25,"Philippine foreign affairs department; formal protest, charge summoned"
+CHN-072,target,yes,official_definite,2025-10-13,Philippine Coast Guard: militia took direct orders from coast guard
+CHN-073,target,yes,official_definite,2026-07-24,Philippine Coast Guard: Chinese maritime militia vessels took part
+CHN-074,target,yes,official_suspected,2024-02-10,Taiwan defence ministry daily bulletin; called most meteorological
+CHN-075,target,yes,official_suspected,2024-12-04,Taiwan defence ministry bulletin names PRC balloons
+CHN-076,target,yes,official_suspected,2025-02-07,Taiwan defence ministry bulletin names PRC balloons
+CHN-077,target,yes,official_suspected,2025-03-07,Taiwan defence ministry bulletin names PRC balloons
+CHN-078,target,yes,official_suspected,2025-12-06,Taiwan defence ministry bulletin names PRC balloons
+CHN-079,target,yes,official_suspected,2026-01-02,Taiwan defence ministry bulletin names PRC balloons
+CHN-080,target,yes,official_suspected,2026-02-05,Taiwan defence ministry bulletin names PRC balloons
+CHN-081,target,yes,official_suspected,2026-11-20,Taiwan defence ministry bulletin names PRC balloons
+CHN-082,target,unclear,none,,gray-zone remark was about earlier filming; this drone not attributed
+CHN-083,none,no,none,,coast guard named vessel; treated as suspected work accident
+CHN-084,target,yes,court,2022-10-20,US Department of Justice indictment; guilty plea
+CHN-085,non_state_or_media,no,none,,one rights group only; no Mongolian statement found
+CHN-086,non_state_or_media,no,none,,fellow activists and rights groups; neither government commented
+CHN-087,non_state_or_media,unclear,none,,off-record: Le Monde citing French police; authorities declined comment
+CHN-088,target,group_only,none,,Taiwan called it civilian-operated and alleged no state direction
+CHN-089,target,yes,official_definite,2025-12-13,Philippine Coast Guard: militia ship posing as fishing boat
+CHN-090,target,yes,official_definite,2022-04-07,India's Minister of Power said China made the attacks
+CHN-091,target,yes,official_definite,2025-06-30,US Justice and FBI complaint: Ministry of State Security
+IND-001,target,yes,official_definite,2016-03-29,Pakistan Army spokesman and government joint press conference
+IND-002,non_state_or_media,unclear,none,,off-record: unnamed Australian figures via media; chief named no country
+IND-003,target,yes,official_definite,2020-06-29,Sindh Rangers head tied it to Indian intelligence
+IND-004,target,yes,official_definite,2021-07-04,Pakistan national security adviser: planner worked for Indian intelligence
+IND-005,target,yes,official_definite,2021-08-12,Pakistan foreign minister: Indian and Afghan intelligence planned it
+IND-006,non_state_or_media,unclear,none,,off-record: unnamed Pakistani officials via the Guardian
+IND-007,non_state_or_media,unclear,none,,off-record: Pakistani investigators via Guardian; no official attribution
+IND-008,non_state_or_media,no,none,,Indian media only; no official ties it to India
+IND-009,non_state_or_media,unclear,none,,off-record: Pakistani investigators via Guardian; no official blame
+IND-010,non_state_or_media,unclear,none,,off-record: Pakistani investigators via Guardian; no official blame
+IND-012,target,yes,official_definite,2023-09-18,Prime Minister of Canada in parliament; federal police later
+IND-013,target,yes,official_definite,2023-11-29,US Justice indictment: Indian government employee directed it
+IND-014,target,yes,official_definite,2024-01-25,Pakistan foreign secretary named two Indian agents
+IND-015,non_state_or_media,unclear,none,,press counts it in police statement that names no victim
+IND-016,target,yes,official_definite,2024-01-25,Pakistan foreign secretary: Indian agent ran it
+IND-017,target,yes,official_suspected,2024-04-15,Pakistan interior minister: evidence so far pointing to India
+IND-018,target,yes,official_definite,2025-03-14,Pakistan Army spokesman called India the main sponsor
+IND-019,non_state_or_media,no,none,,media only; no Pakistani official statement found
+IND-020,non_state_or_media,no,none,,Indian press accounts only; no Pakistani source
+IND-021,target,yes,official_definite,2025-05-23,Pakistan Army spokesman and interior secretary: Indian intelligence directed
+IND-022,target,yes,official_definite,2025-11-11,Pakistan prime minister called it Indian state terrorism
+IND-023,target,yes,official_definite,2025-11-11,"Pakistan prime minister, interior minister blamed Indian-backed elements"
+IND-024,non_state_or_media,no,none,,media only; no official statement recorded
+IND-025,target,yes,official_suspected,2023-09-13,Karachi police chief: first findings pointed to Indian intelligence
+IND-026,non_state_or_media,no,none,,Indian media only; Dawn gives no mention of India
+IND-027,non_state_or_media,no,none,,Indian media only; no official attribution
+IND-028,non_state_or_media,no,none,,Indian media only; no Pakistani source opened
+IND-029,non_state_or_media,no,none,,Indian media only; no Pakistani source found
+IND-030,non_state_or_media,no,none,,Indian press only; Pakistani authorities made no statement
+IND-031,non_state_or_media,no,none,,Indian media only; weak attribution
+IRN-001,non_state_or_media,group_only,none,,"Italian newspaper only; Turkey blamed Kurdish militants, denied the report"
+IRN-002,target,yes,court,2011-10-11,US Department of Justice and Treasury; guilty plea
+IRN-003,non_state_or_media,no,none,,Jerusalem Post and ProPublica only; no official confirmation
+IRN-004,target,yes,official_definite,,Azerbaijan security ministry tied organiser to Iranian intelligence; undated
+IRN-005,third_state,no,none,,"Israel, whose embassy staff were hit; no Georgian attribution found"
+IRN-006,target_and_other,yes,official_definite,2012-07-30,"Israel on the day; Delhi police named Guards, reported 30 July"
+IRN-007,third_state,group_only,none,,"Israel blamed Iran; Thai courts convicted two Iranians, no link"
+IRN-008,target,yes,official_definite,2012-03-14,attributed_by: Azerbaijan Ministry of National Security
+IRN-009,target,yes,official_suspected,2012-07-02,Kenyan officials: suspects believed to be Quds Force members
+IRN-010,third_state,group_only,none,,only Israel tied it to Iran; Bulgaria named only Hezbollah
+IRN-011,target,yes,official_suspected,2015-09-30,Bahrain ministries: suspects with links to Iran; envoy recalled
+IRN-012,target,yes,official_definite,2015-11-28,Kenyan interior ministry: recruited by Revolutionary Guards
+IRN-013,target,yes,official_suspected,2019-01-08,Dutch ministers' letter and AIVD: strong indications of Iran
+IRN-014,target,yes,official_definite,2016-01-06,Bahrain interior ministry: cell linked to Revolutionary Guards
+IRN-015,target,yes,official_definite,2016-07-12,Bahrain interior ministry accused Revolutionary Guards
+IRN-016,target,yes,court,,Berlin court conviction for working for Quds Force; day uncertain
+IRN-017,third_state,no,none,,only US Treasury; no Turkish official attribution found
+IRN-018,target,yes,official_suspected,2019-01-08,Dutch ministers' letter and AIVD: strong indications of Iran
+IRN-019,target_and_other,yes,official_definite,2019-10-23,Albanian police chief 23 Oct 2019; 2018 expulsion gave no reason
+IRN-020,target,yes,official_suspected,2018-01-16,German Federal Prosecutor: acting for entity associated with Iran
+IRN-021,target_and_other,yes,official_definite,2018-10-02,"French ministries' joint statement, asset freeze; Belgian court convicted"
+IRN-022,target,yes,court,2018-10-30,Danish intelligence service and foreign minister; Roskilde court
+IRN-023,third_state,no,none,,"US and UK only; UAE report said state actor, unnamed"
+IRN-024,third_state,no,none,,"US and UK only; Japan asked for proof, did not attribute"
+IRN-025,target,yes,official_definite,2019-07-11,UK government statement and Royal Navy: three Iranian vessels
+IRN-026,target_and_other,yes,official_definite,2019-09-16,Saudi-led coalition spokesman: weapons Iranian; E3 leaders later
+IRN-027,third_state,unclear,none,,US named Iran; off-record: Turkish officials spoke only anonymously
+IRN-028,third_state,no,none,,"US Treasury, German Foreign Office; no Emirati statement found"
+IRN-029,non_state_or_media,no,none,,unnamed US officials via Politico; South Africa: evidence insufficient
+IRN-030,target,unclear,none,,off-record: senior Turkish official and MIT via Turkish media
+IRN-031,target,yes,official_definite,2022-06-01,FBI Director: hackers sponsored by the Iranian government
+IRN-032,target_and_other,yes,official_definite,2024-01-29,"US Treasury and Justice, with the UK"
+IRN-033,non_state_or_media,no,none,,"US, Israeli officials via media; Ethiopia did not name Iran"
+IRN-034,target,yes,official_definite,2021-02-28,"IDF chief of staff; Israeli-owned ship, target_state Israel"
+IRN-035,non_state_or_media,unclear,none,,"off-record: unnamed Israeli security official via Reuters, Israeli media"
+IRN-036,non_state_or_media,no,none,,media reports only; no attribution recorded
+IRN-037,non_state_or_media,unclear,none,,off-record: Israeli officials quoted anonymously in Israeli media
+IRN-038,target,yes,official_definite,2021-07-13,US Justice indictment of four Iranian intelligence officials
+IRN-039,target_and_other,yes,official_definite,2021-08-01,Israeli prime minister; UK Foreign Secretary same day
+IRN-040,third_state,no,none,,US State Department; UAE coded as nearest coastal state only
+IRN-041,third_state,group_only,none,,Israeli PM's office; Cypriot official denied Iran ordered it
+IRN-042,target,yes,official_definite,2021-10-13,Turkish official announcement: MIT held alleged Iranian agents
+IRN-043,non_state_or_media,no,none,,"Israel's Channel 12, unsourced; no government confirmed"
+IRN-044,non_state_or_media,no,none,,police sources via newspaper; no link to Iranian state asserted
+IRN-045,non_state_or_media,no,none,,book reported by Washington Post; no official confirmation
+IRN-046,third_state,group_only,none,,Israeli foreign minister; Turkey's foreign minister did not name Iran
+IRN-047,target_and_other,yes,official_definite,2022-09-07,Albanian government; UK and US same day; ties severed
+IRN-048,target,yes,court,2023-01-27,US Justice: Iran ordered her murder; jury convictions
+IRN-049,target,yes,official_definite,2022-08-10,US Justice charged IRGC member
+IRN-050,third_state,unclear,none,,only FBI and CISA advisory; no Albanian statement on second wave
+IRN-052,target,yes,official_suspected,2022-11-11,UK Foreign Secretary; Iran's charge d'affaires summoned
+IRN-053,target,yes,official_definite,2022-11-15,"State Security Service of Georgia, as reported by Ynet"
+IRN-054,third_state,no,none,,US Central Command only; no Israeli statement recorded
+IRN-055,target,yes,court,2023-12-19,Duesseldorf court: Iranian state agencies; Foreign Office same day
+IRN-056,target,yes,official_definite,2023-02-14,"Australian Home Affairs Minister, citing ASIO"
+IRN-057,non_state_or_media,no,none,,BBC Persian citing unnamed US military official
+IRN-058,target,yes,official_suspected,,Metropolitan Police linked case to Iranian state threats; undated
+IRN-059,target,yes,official_suspected,2023-03-31,Azerbaijani Foreign Ministry: preliminary investigation pointing to Iran
+IRN-060,ally_acting_with_target,group_only,none,,"Israel, which helped the investigation; Greek police: foreign terrorist network"
+IRN-061,non_state_or_media,unclear,none,,NCRI and press; no French official statement opened
+IRN-062,non_state_or_media,unclear,none,,NCRI and press; no French official statement opened
+IRN-063,non_state_or_media,unclear,none,,NCRI and press; no French official statement opened
+IRN-064,non_state_or_media,unclear,none,,off-record: Cypriot press citing security sources
+IRN-065,third_state,group_only,none,,Israeli PM's Office; Brazilian police named neither Hezbollah nor Iran
+IRN-066,ally_acting_with_target,no,none,,"Dutch AIVD, not Spanish; Spanish court still investigating"
+IRN-067,target,yes,official_definite,2023-12-01,"CISA, FBI, NSA advisory: IRGC-affiliated hackers"
+IRN-068,non_state_or_media,unclear,none,,off-record: DGSI assessment only as reported by Der Spiegel
+IRN-069,non_state_or_media,no,none,,Cypriot newspaper report carried by Reuters
+IRN-070,third_state,no,none,,US Defense Department; India did not publicly name Iran
+IRN-071,third_state,unclear,none,,"US Treasury, an ally not Sweden; Swedish statement named no act"
+IRN-072,target,yes,official_definite,2024-03-09,Peru's Interior Ministry and police chief: Quds Force member
+IRN-073,target,yes,court,2026-05-18,Crown prosecutor at trial; judge: attack for the Iranian regime
+IRN-074,non_state_or_media,no,none,,Swedish television investigation; no Belgian statement found
+IRN-075,non_state_or_media,unclear,none,,media sources; Swedish service's general statement named no act
+IRN-076,target,unclear,none,,"off-record: DGSI wording from leaked report, not public statement"
+IRN-077,non_state_or_media,unclear,none,,television investigation; no act-specific Swedish statement naming Iran
+IRN-078,target,yes,official_suspected,2025-04-24,Dutch AIVD annual report: Iran probably behind it
+IRN-079,target,yes,court,2024-08-06,US Justice Department; jury conviction; sent by the IRGC
+IRN-080,non_state_or_media,unclear,none,,off-record: police warning relayed by target; ministers declined to confirm
+IRN-081,target,yes,official_suspected,2024-10-04,Swedish security service: targets and methods point towards Iran
+IRN-082,ally_acting_with_target,group_only,none,,Swedish service; Danish prosecutor: a Middle Eastern terrorist organisation
+IRN-083,non_state_or_media,unclear,none,,television investigation; no act-specific official statement naming Iran
+IRN-084,target,yes,official_definite,2025-08-26,"Prime Minister Albanese, citing ASIO"
+IRN-085,third_state,group_only,none,,US Justice complaint; Sri Lanka's government did not name Iran
+IRN-086,target,yes,court,2024-11-08,US Justice Department complaint; guilty pleas
+IRN-087,non_state_or_media,group_only,none,,unnamed Israeli officials; UAE court gave no motive
+IRN-088,target,yes,official_definite,2025-08-26,"Prime Minister Albanese, citing ASIO"
+IRN-089,non_state_or_media,unclear,none,,"off-record: officials briefing Washington Post, not a formal statement"
+IRN-090,third_state,no,none,,"US officials and Israel, not Mexico; Mexico had no report"
+IRN-091,target,yes,official_suspected,2026-07-29,UK counter-terrorism police: Foxtrot linked to Iranian regime
+IRN-092,non_state_or_media,unclear,none,,off-record: media citing security sources; police named no state
+IRN-093,target,yes,court,2025-05-17,Metropolitan Police charges naming Iran; Crown Court verdict
+IRN-094,target,yes,official_definite,2026-07-31,Metropolitan Police: passed information to IRGC; UK base
+IRN-095,target,yes,court,2025-07-01,German Federal Prosecutor and Foreign Ministry; Hamburg court
+IRN-096,non_state_or_media,unclear,none,,off-record: MP relays security-service warning; no official statement
+IRN-097,non_state_or_media,unclear,none,,Telegraph; minister's later remark only possibly about this attack
+IRN-098,target,yes,official_definite,2026-11-09,Paris prosecutors and ANSSI: IRGC-affiliated group
+IRN-099,target,yes,official_suspected,2026-11-12,Belgian interior minister: very likely Iran; one of four targets
+IRN-100,target,yes,court,2018-08-20,US Department of Justice; guilty pleas in federal court
+IRN-101,target,yes,official_definite,2026-03-06,Azerbaijan State Security Service: plots orchestrated by IRGC
+IRN-102,target,yes,official_definite,2026-03-06,UK Counter Terrorism Policing charges: assisting Iran's intelligence service
+IRN-103,third_state,no,none,,US Justice and UK; no Belgian statement naming Iran opened
+IRN-104,target_and_other,yes,official_suspected,2026-03-17,"Dutch justice minister: Iranian link explicitly investigated; US, UK later"
+IRN-105,third_state,no,none,,US Justice complaint and UK; no Dutch attribution recorded
+IRN-106,third_state,no,none,,US Justice complaint and UK; US firm on Dutch soil
+IRN-107,target_and_other,yes,official_definite,2026-07-13,UK Foreign Secretary and sanctions notice name this attack; US complaint
+IRN-108,third_state,no,none,,US Justice and UK; no Belgian statement naming Iran opened
+IRN-109,target_and_other,yes,official_suspected,2026-03-30,French interior minister probing link; Iranian services use proxies
+IRN-110,third_state,no,none,,US Justice and UK; no Dutch attribution found
+IRN-111,third_state,no,none,,US Justice and UK; no German attribution found
+IRN-112,third_state,group_only,none,,US complaint; North Macedonia linked the men to Islamic State
+IRN-113,target_and_other,yes,official_suspected,2026-07-13,UK notice covers group's attacks on Persian-language media
+IRN-114,target_and_other,unclear,none,,UK notice of 13 July does not name this attack
+IRN-115,target_and_other,unclear,none,,UK notice of 13 July does not name this attack
+IRN-116,target_and_other,unclear,none,,"UK notice of 13 July attributes group's attacks, not this one"
+IRN-117,third_state,no,none,,only US complaint; UK investigators doubted the group's claim
+IRN-118,target,yes,official_definite,2026-09-30,UK Prime Minister: strong indications; Home Secretary: IRGC directed
+IRN-119,target,unclear,none,,prosecutor: person believed in Iran; state order not stated
+IRN-120,target,yes,official_definite,2013-02-20,Nigeria State Security Service: paid by Iranian handlers
+IRN-121,target,group_only,none,,Dubai court: kidnap by Iranians; no finding state ordered it
+IRN-122,target,yes,court,,Kuwaiti courts: Iranian parties supported cell; first date not found
+IRN-123,target,unclear,none,,off-record: Jordanian security source; court did not uphold Quds link
+IRN-124,target,yes,official_definite,2017-11-11,Bahrain interior ministry: terrorist act on instructions from Iran
+IRN-125,non_state_or_media,unclear,none,,off-record: unnamed Indian officials; India never named Iran on record
+IRN-126,target,yes,official_suspected,2024-02-06,Swedish deputy chief prosecutor on the record: mission for Iran
+IRN-127,non_state_or_media,unclear,none,,off-record: intelligence account given to Sabah; no on-record official
+IRN-128,third_state,no,none,,French ministry condemned kidnapping; Iraq said nothing on record
+IRN-129,target,unclear,none,,Kenya charged the men; no statement that Iran sent them
+IRN-130,target,yes,official_suspected,2026-11-26,German Federal Prosecutor: pro-Iranian group; founder called IRGC operative
+IRN-131,non_state_or_media,group_only,none,,Azerbaijani statement named neither Iran nor the embassy
+IRN-132,target,yes,official_definite,2026-05-29,Metropolitan Police: foreign intelligence service was Iran's
+IRN-133,target,yes,official_definite,2026-01-28,Istanbul prosecutor and intelligence: espionage for Iran's intelligence service
+IRN-134,target_and_other,yes,official_definite,2026-11-17,North Macedonia's agency with Greek intelligence service
+IRN-135,non_state_or_media,no,none,,researchers and politicians; justice minister: no evidence yet
+ISR-001,target,yes,official_definite,2010-01-12,Iranian foreign ministry spokesman blamed Israel within hours
+ISR-002,target,yes,official_definite,2010-01-31,Dubai police chief: could be Mossad; later 99 percent sure
+ISR-003,target,yes,official_definite,2011-04-16,Iran's civil defence head named the US and Israel
+ISR-004,non_state_or_media,no,none,,press reports alone; Iranian agencies treated it as accident
+ISR-005,target,yes,official_definite,2010-11-29,President of Iran: Zionist regime and Western governments involved
+ISR-006,target,yes,official_definite,2010-11-29,President of Iran blamed Israel the same day
+ISR-007,none,no,none,,Ukrainian officials denied involvement; no Ukrainian protest found
+ISR-008,target,yes,official_definite,2011-04-06,attributed_by: Sudanese foreign minister
+ISR-009,target,yes,official_definite,2011-07-24,Speaker of Iran's parliament: American-Zionist terrorist act
+ISR-010,non_state_or_media,no,none,,"press reports; Guards called it accident, ruled out sabotage"
+ISR-011,target,yes,official_definite,2012-01-11,Tehran province governor same day; Iranian government
+ISR-012,target,yes,official_definite,2012-10-24,Sudanese information minister blamed Israel
+ISR-013,target,yes,official_definite,2013-01-30,Syrian army general command via state news agency
+ISR-014,third_state,no,none,,Iran's Guards wording alone; act in Syria; no Syrian statement
+ISR-015,target,yes,official_definite,2013-05-05,Syrian information minister and government statement blamed Israel
+ISR-016,non_state_or_media,no,none,,"blamed by Hezbollah, not by a Lebanese state body"
+ISR-017,target,unclear,none,,state agency reported air attacks; army investigating; Israel not named
+ISR-018,target,yes,official_definite,2014-08-24,Iran's Revolutionary Guards: shot down an Israeli drone
+ISR-019,target,yes,official_definite,2014-09-05,Lebanese army: the Israeli enemy blew the device up
+ISR-086,target,yes,official_definite,2014-12-07,attributed_by: Syrian army general command
+ISR-020,third_state,no,none,,attribution is Iran's; no Syrian government statement found
+ISR-021,non_state_or_media,group_only,none,,Hezbollah blamed Israel; Syrian government blamed terrorist groups
+ISR-022,non_state_or_media,unclear,none,,Hamas blamed Israel; report does not say court named Israel
+ISR-092,target,yes,official_definite,2017-01-13,Syrian army command via the state news agency
+ISR-093,target,yes,official_definite,2017-09-07,attributed_by: Syrian army command
+ISR-087,target,yes,official_definite,2018-01-26,Lebanese interior minister's office: confessed working for Israeli intelligence
+ISR-023,target_and_other,yes,official_definite,2018-04-09,Russian defence ministry; Syrian state agency citing military source
+ISR-024,target,no,none,,"deputy PM: foreign intelligence agency, no country named"
+ISR-025,non_state_or_media,unclear,none,,"press; headline says Syria blamed Israel, body not read"
+ISR-026,target,yes,official_suspected,2019-09-30,PMF deputy earlier; prime minister 30 Sept: indications Israel behind some
+ISR-027,target,yes,official_suspected,2019-09-30,PMF deputy earlier; prime minister 30 Sept: indications Israel behind some
+ISR-028,target,yes,official_suspected,2019-09-30,PMF deputy earlier; prime minister 30 Sept: indications Israel behind some
+ISR-029,target,yes,official_suspected,2019-09-30,PMF deputy earlier; prime minister 30 Sept: indications Israel behind some
+ISR-030,target,yes,official_suspected,2019-09-30,PMF blamed Israeli drones; prime minister 30 Sept: indications
+ISR-031,target,yes,official_definite,2019-08-25,attributed_by: Lebanese prime minister and president
+ISR-032,target,yes,official_suspected,2019-08-26,Lebanon's state news agency; president's declaration-of-war statement
+ISR-088,none,no,none,,no government attributed it; Iran named nobody
+ISR-033,third_state,unclear,none,,Russian ministry named Israel; Syrian report opened did not
+ISR-034,non_state_or_media,no,none,,Washington Post; Iran's ports chief named nobody
+ISR-035,non_state_or_media,no,none,,Iran confirmed sabotage without naming anyone; New York Times source
+ISR-036,non_state_or_media,no,none,,New York Times; Iran denied any such killing happened
+ISR-037,target,yes,official_definite,2020-11-27,Iranian foreign minister: serious indications of Israeli role; president
+ISR-038,none,unclear,none,,shipping line named no culprit; investigator's remark not opened
+ISR-039,non_state_or_media,no,none,,US official via New York Times; Iran's ministry named nobody
+ISR-040,target,yes,official_definite,2021-04-12,Iran foreign minister; atomic agency called it nuclear terrorism
+ISR-041,non_state_or_media,no,none,,Syrian oil ministry named no state; pro-Damascus television only
+ISR-042,target,yes,official_definite,2021-07-06,Iranian government spokesman blamed Israel on 6 July
+ISR-043,non_state_or_media,unclear,none,,press link; civil defence chief's reported blame not opened
+ISR-044,target,yes,official_definite,2021-07-27,Iran intelligence ministry official via state media
+ISR-045,target,unclear,none,,"off-record: MIT via pro-government press, not a press statement"
+ISR-089,target,yes,official_definite,2021-10-16,Syrian cabinet via state news agency: Israeli fire
+ISR-046,target,yes,official_suspected,2021-10-30,Iran's civil defence head: US and Israel likely behind it
+ISR-047,non_state_or_media,unclear,none,,"off-record: Tehran officials blamed Israel, no named official or date"
+ISR-048,target_and_other,yes,official_definite,,IRGC statement; Syrian state media said Israeli missiles; Syrian date absent
+ISR-049,target,yes,official_definite,2022-03-14,IRGC via Iranian state television: network working for Israel
+ISR-050,target,yes,official_definite,2022-05-24,Supreme Leader's representative to IRGC named the Zionist regime
+ISR-090,non_state_or_media,no,none,,New York Times; no Iranian official named Israel
+ISR-051,target,yes,official_definite,2022-06-11,Syrian transport ministry and state news agency
+ISR-052,target,yes,official_definite,2022-06-21,Sistan-Baluchestan prosecutor general: agents working for Mossad
+ISR-053,non_state_or_media,no,none,,"hackers' claim, press hints; no Iranian statement naming Israel"
+ISR-054,target,yes,official_definite,2022-07-23,Iran intelligence ministry: Mossad-directed team
+ISR-055,target,yes,official_suspected,2022-10-19,Kuala Lumpur police chief investigating the Mossad element
+ISR-091,non_state_or_media,no,none,,press and sender hint; no government attributed it
+ISR-056,third_state,no,none,,IRGC statement only; act in Syria; no Syrian statement recorded
+ISR-057,target,unclear,none,,off-record: Istanbul police and MIT via pro-government press
+ISR-058,target,yes,official_definite,2022-12-19,Iran intelligence ministry: Mossad network
+ISR-094,target,yes,official_definite,2023-01-10,Iran intelligence ministry via state news agency
+ISR-059,target,yes,official_definite,2023-02-02,Iran's UN ambassador letter: investigation shows Israel responsible
+ISR-060,non_state_or_media,no,none,,Islamic Jihad blamed Israel; no Syrian government statement found
+ISR-061,third_state,no,none,,IRGC named Israel; Syrian agency reported only hostile missiles
+ISR-062,target,yes,official_definite,2023-05-23,MIT with Istanbul chief prosecutor's office: Mossad cell
+ISR-063,target,unclear,none,,off-record: MIT and police via pro-government press
+ISR-064,target,yes,official_definite,2023-07-24,Iran intelligence ministry: network with Israeli backing
+ISR-065,target,yes,official_definite,2023-08-31,Iran defence ministry intelligence unit: Mossad plot
+ISR-066,target_and_other,yes,official_definite,,IRGC statement; Syria's defence ministry said Israel attacked; date unstated
+ISR-067,non_state_or_media,unclear,none,,oil minister named no state in reports opened; research note differs
+ISR-068,third_state,unclear,none,,Iran's Guards and president; Syrian foreign minister only condemned it
+ISR-069,target,yes,official_definite,2024-01-02,attributed_by: Lebanese caretaker prime minister
+ISR-070,target,yes,official_definite,2024-01-02,Turkish interior minister; Istanbul prosecutor's office
+ISR-071,third_state,no,none,,Iran's foreign ministry and speaker; no Syrian statement recorded
+ISR-072,target,yes,official_definite,2024-02-21,Iran's oil minister named Israel after a cabinet meeting
+ISR-073,third_state,no,none,,"Iran's ambassador, Supreme Leader; target_state Syria, no Syrian statement"
+ISR-074,target,yes,official_suspected,2024-04-17,Lebanese interior minister: security agencies suspect Mossad
+ISR-075,non_state_or_media,no,none,,"media only; Iran reported no damage, announced no retaliation"
+ISR-076,target,yes,official_definite,2024-08-03,Iran's Revolutionary Guards formal statement
+ISR-077,target,yes,official_definite,2024-09-09,Syrian health minister: Israeli strikes
+ISR-078,target,yes,official_definite,2024-09-17,"Lebanese information minister, for the government"
+ISR-079,target,yes,official_definite,2024-09-18,"Lebanese government, as reported by Al Jazeera"
+ISR-080,non_state_or_media,no,none,,flotilla organisers and a Maltese party only; Malta denied breach
+ISR-081,non_state_or_media,no,none,,CBS citing US officials; Tunisia said fire began on board
+ISR-082,none,no,none,,no government attributed it; organisers named no perpetrator
+ISR-083,target,yes,official_definite,2025-10-03,Turkish National Intelligence Organization: Israeli intelligence handler
+ISR-084,non_state_or_media,unclear,none,,off-record: unnamed senior judicial source; no formal government statement
+ISR-085,target,unclear,none,,off-record: Turkish security sources via the state news agency
+ISR-095,target,yes,official_definite,2026-05-10,Iran intelligence ministry via state news agency: paid by Mossad
+PRK-001,target_and_other,yes,official_definite,2010-05-20,South Korean-led joint investigation group with foreign experts
+PRK-002,target,yes,court,2010-04-20,South Korean prosecutors and intelligence service; Seoul court
+PRK-003,third_state,no,none,,South Korean prosecutors and court; China said nothing
+PRK-004,target,yes,official_suspected,2010-10-04,South Korean defence minister: partly caused by the North
+PRK-005,target,yes,official_definite,2010-10-20,attributed_by: South Korean prosecutors
+PRK-006,target,yes,official_definite,2011-04-05,National Police Agency; prosecutors tied it to the RGB
+PRK-007,target,yes,official_definite,2011-03-07,Korea Communications Commission and defence ministry
+PRK-008,target,yes,official_definite,2011-05-03,Seoul Central District Prosecutors' Office
+PRK-009,target,yes,court,,courts later linked it; at first officials avoided linking
+PRK-010,target,yes,official_definite,2012-05-02,Korea Communications Commission: signals came from the North
+PRK-011,target,yes,official_definite,2013-04-10,South Korean government joint investigation blamed the RGB
+PRK-012,target,yes,official_definite,2013-07-16,Science ministry: attackers identified as from North Korea
+PRK-013,target,yes,official_definite,2014-04-11,South Korean defence ministry: drones sent by the North
+PRK-014,target,yes,official_definite,2014-04-01,South Korean military and intelligence officials; defence ministry later
+PRK-015,target,yes,official_definite,2014-04-01,South Korean military and intelligence officials; defence ministry later
+PRK-016,target,yes,official_suspected,2014-09-15,defence ministry spokesman: resembles the earlier drones
+PRK-017,target,yes,official_definite,2014-12-19,"FBI statement, first on the record"
+PRK-018,target,yes,official_definite,2014-12-24,Justice minister: possibility not ruled out; prosecutors later definite
+PRK-019,target_and_other,yes,official_definite,2015-08-10,South Korean defence ministry with UN Command investigation
+PRK-020,target,yes,official_definite,2015-08-20,attributed_by: South Korean defence ministry
+PRK-021,target,yes,official_suspected,2016-01-13,Joint Chiefs of Staff: drone presumed North Korean
+PRK-022,target,yes,official_definite,2016-04-01,defence ministry with presidential office warned the North
+PRK-023,target_and_other,yes,official_suspected,2017-02-19,Malaysian police named North Korean suspects; ambassador summoned; Seoul earlier
+PRK-024,target,yes,official_definite,2017-06-13,South Korean military (suspected); defence ministry spokesman later
+PRK-025,target,yes,official_definite,2017-12-18,"United States, joined next day by United Kingdom and others"
+PRK-026,non_state_or_media,no,none,,single outlet with anonymous sources; no official statement
+PRK-027,non_state_or_media,no,none,,one newspaper's anonymous source; no Chinese statement
+PRK-028,non_state_or_media,no,none,,defector's allegation; no Italian body alleged abduction
+PRK-029,target,yes,official_definite,2022-12-26,attributed_by: South Korean Joint Chiefs of Staff
+PRK-030,target,yes,official_definite,2024-03-08,"South Korean Joint Chiefs of Staff, 8 Mar 2024"
+PRK-031,target,yes,official_definite,2024-05-02,South Korean intelligence service and Foreign Ministry; own missions abroad
+PRK-032,target,yes,official_definite,2024-05-30,attributed_by: South Korean Joint Chiefs of Staff
+PRK-033,target,yes,official_definite,2024-11-09,attributed_by: South Korean Joint Chiefs of Staff
+PRK-034,target_and_other,yes,official_definite,2026-09-28,South Korean Joint Chiefs; UN Command found armistice violation
+PRK-035,third_state,no,none,,"Seoul court, the victim's state; China recorded a suicide"
+PRK-036,non_state_or_media,no,none,,press and victim's circle; no official body named the North
+PRK-037,target,yes,official_definite,2013-01-16,"Cyber Terror Response Center, National Police Agency"
+PRK-038,non_state_or_media,no,none,,press and anonymous source; no French official on the record
+PRK-039,non_state_or_media,no,none,,the victim and a US rights group; no Danish body
+PRK-040,target,yes,official_definite,2015-05-17,Seoul Central District Prosecutors' Office
+PRK-041,target,yes,official_definite,2015-09-02,South Korean military statement reported by Yonhap
+PRK-042,target,yes,official_definite,2016-03-08,attributed_by: National Intelligence Service
+PRK-043,non_state_or_media,no,none,,activists and press; Chinese police announced no finding
+PRK-044,target,yes,official_definite,2016-06-13,National Police Agency: hackers from a Pyongyang address
+PRK-045,target,yes,official_definite,,US Justice indictment; first attribution date left blank
+PAK-001,ally_acting_with_target,no,none,,Afghan intelligence (host state) blamed Lashkar-e-Taiba; no Indian statement recorded
+PAK-002,ally_acting_with_target,no,none,,only US Senate testimony; US called Afghanistan's ally in field
+PAK-003,target,yes,official_definite,2011-09-22,US Joint Chiefs chairman: Haqqani with ISI support; US outpost
+PAK-004,target,yes,official_definite,2011-09-22,"US Joint Chiefs chairman, Senate testimony; US embassy hit"
+PAK-005,target,yes,official_definite,2011-10-02,Afghan presidential palace; Afghan officials blamed the ISI
+PAK-006,target,group_only,none,,President: bomber came from Pakistan; stopped short of blaming state
+PAK-007,target,yes,official_definite,2013-01-08,Indian Army: Pakistani army border action team
+PAK-008,target,unclear,none,,Indian spokesman in veiled terms; no official named Pakistan
+PAK-009,target,yes,official_definite,2013-08-06,Government of India; persons in Pakistani army uniform; protest
+PAK-010,target,yes,official_definite,2014-03-24,Afghan National Directorate of Security named Pakistani intelligence
+PAK-011,ally_acting_with_target,no,none,,Afghan president (host state) blamed Lashkar-e-Taiba; no Indian statement
+PAK-012,target,yes,official_suspected,2015-07-30,Indian Home Minister held Pakistan responsible; infiltrated from Pakistan
+PAK-013,target,group_only,none,,"India named Jaish-e-Mohammed handlers in Pakistan, not the state"
+PAK-014,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-015,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-016,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-017,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-018,target,yes,official_definite,2016-09-18,Indian Home Minister called Pakistan a terrorist state
+PAK-019,target,group_only,none,,NIA named Jaish deputy chief; no statement blaming Pakistani state
+PAK-020,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-021,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-022,target,yes,official_definite,2017-05-31,Afghan intelligence: Haqqani network with support from Pakistan
+PAK-023,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-024,target,yes,official_suspected,2018-05-04,NIA charge sheet: Pakistan-based leader backed by the ISI
+PAK-025,target,yes,official_suspected,,Afghan government accused Pakistan of supporting attackers; day not given
+PAK-026,target,yes,official_definite,2018-02-12,Indian Defence Minister: handlers across border; Pakistan would pay
+PAK-027,target,yes,official_definite,,Afghan officials said Pakistani jets bombed; date uncertain
+PAK-028,target,yes,official_definite,2019-02-14,Indian Ministry of External Affairs: Pakistan's support for Jaish
+PAK-029,non_state_or_media,no,none,,victim and press; no official attribution found
+PAK-032,non_state_or_media,no,none,,victim and press-freedom groups; no Dutch attribution recorded
+PAK-033,target,yes,official_suspected,2021-07-20,J&K police chief: likely support from Pakistan Army or ISI
+PAK-034,target,yes,official_definite,2022-04-16,Afghan (Taliban) government foreign ministry; ambassador summoned
+PAK-035,non_state_or_media,no,none,,victim sued Pakistan; no UK official attribution
+PAK-036,target,yes,official_definite,2024-12-24,Afghan (Taliban) defence ministry on the day
+PAK-037,target,yes,official_definite,2025-04-23,"Government of India, Foreign Secretary; NIA: ISI operatives directed"
+PAK-038,target,yes,official_definite,2025-08-28,Afghan (Taliban) foreign and defence ministries; ambassador summoned
+PAK-039,target,yes,official_definite,2025-10-10,Afghan (Taliban) defence ministry blamed Pakistan on 10 Oct
+PAK-040,target,yes,official_definite,2025-11-25,Afghan (Taliban) government spokesman
+PAK-041,target,no,none,,"CPS charged acts for a foreign state, not named; dropped"
+PAK-042,target,no,none,,"CPS charged acts for a foreign state, not named; dropped"
+PAK-044,target,yes,official_suspected,2026-05-06,Punjab police chief: looked like a design of Pakistan's ISI
+PAK-045,target,yes,official_definite,2026-08-17,Indian Home Minister and government statement: ISI-backed network
+PAK-046,target,unclear,none,,police: Pakistan-backed group; pages name neither ISI nor state
+PAK-047,target,group_only,none,,NIA: Pakistan-based handler and smuggler; ISI not named
+PAK-048,target,yes,official_definite,2022-05-13,Punjab police chief: at the behest of Pakistan's ISI
+PAK-049,target,yes,official_definite,2022-12-16,Punjab Police: on the directions of Pakistan's ISI
+PAK-050,target,yes,official_suspected,2020-11-21,Indian foreign ministry: Pakistan must stop supporting such groups; summons
+PAK-051,ally_acting_with_target,no,none,,Balkh police chief (host state); India had blamed no one
+PAK-052,target,no,none,,"foreign-state element charged, state not named, later dropped"
+PAK-053,target,yes,official_suspected,2018-11-19,Chief Minister of Punjab hinted at Pakistani backing
+PAK-054,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-055,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-056,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-057,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-058,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-059,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-060,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-061,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-062,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-063,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-064,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-065,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-066,target,yes,official_suspected,,government later tied it to network it calls ISI-backed; undated
+PAK-067,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+PAK-068,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers

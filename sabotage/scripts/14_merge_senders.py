@@ -10,7 +10,13 @@ Adds, per act:
   `not_another_state`, and `campaign` (acts sharing one attribution);
 - `targets_claim_only`: the row rests on the target state's own announcement (notes begin
   "Target's claim only");
-- `usable`: not weak, not a non-state target, attributed by more than media reports;
+- `usable`: not weak, not a non-state target, attributed by some official body or court
+  (of any state) and not by media alone;
+- `named_by_target`: the state that was hit itself linked the act to the sender STATE, as
+  fact or suspicion (handcoded_senders/attribution_source.csv, coded row by row from the
+  lists' own text). A third state's accusation, or the target blaming only a group, a
+  vessel or individuals, does not count. `named_by` keeps the detail. Being named by the
+  target is an outcome, not a condition for being in the sample;
 - `unit`: the campaign id for clustered acts, else the event id. Tests of answering count
   each unit once;
 - `official`, `arrests`, `outward_response` (an expulsion, sanctions or another dated step
@@ -63,19 +69,29 @@ def main() -> None:
     for c in DATES:
         d[c] = pd.to_datetime(d[c], format="%Y-%m-%d", errors="coerce")
     d["dated_to_day"] = d["incident_date_precision"].eq("day") & d["incident_date"].notna()
+    a = pd.read_csv(RAW / "attribution_source.csv", dtype=str).set_index("event_id")
+    d["named_by"] = d["event_id"].map(a["attributed_by_whom"])
+    d["target_position"] = d["event_id"].map(a["target_named_sender_state"])
+    d["target_attribution_date"] = pd.to_datetime(d["event_id"].map(a["target_attribution_date"]), format="%Y-%m-%d", errors="coerce")
     d["official"] = d["attribution_level"].isin(["official_definite", "official_suspected", "court"])
     d["usable"] = ~d["weak_link"] & ~d["not_another_state"] & d["official"] & ~d["targets_claim_only"]
     d["arrests"] = d["arrest_date"].notna() | (pd.to_numeric(d["arrests_n"], errors="coerce") > 0)
     d["outward_response"] = d[["expulsion_date", "sanctions_date", "other_response_date"]].notna().any(axis=1) | d["other_response"].fillna("").str.strip().ne("")
     d["played_down"] = d["target_played_down"].eq("yes")
-    d["days_to_attribution"] = (d["first_official_attribution_date"] - d["incident_date"]).dt.days.where(d["dated_to_day"])
+    rus = d["sender"] == "Russia"                             # the Russian coding recorded attribution by a European state, i.e. the target side
+    d.loc[rus, "target_position"] = d.loc[rus, "official"].map({True: "yes", False: "no"})
+    d.loc[rus, "named_by"] = d.loc[rus, "official"].map({True: "target", False: "none"})
+    d.loc[rus, "target_attribution_date"] = d.loc[rus, "first_official_attribution_date"]
+    d["named_by_target"] = d["target_position"].eq("yes")
+    d["days_to_attribution"] = (d["target_attribution_date"] - d["incident_date"]).dt.days.where(d["dated_to_day"])
     d["year"] = d["incident_date"].dt.year
     d = d.sort_values(["sender", "incident_date", "event_id"]).reset_index(drop=True)
     d.drop(columns=["notes"]).to_csv(PROC / "acts_all_senders.csv", index=False)
 
     u = d[d["usable"]].drop_duplicates("unit")
     s = d.groupby("sender").agg(rows=("event_id", "size"), usable_rows=("usable", "sum"), first_year=("year", "min"), last_year=("year", "max")).join(
-        u.groupby("sender").agg(units=("unit", "size"), dated_to_day=("dated_to_day", "mean"), arrests=("arrests", "mean"), outward_response=("outward_response", "mean"),
+        u.groupby("sender").agg(units=("unit", "size"), named_by_target=("named_by_target", "mean"),
+                                third_state_only=("named_by", lambda x: (x == "third_state").mean()), dated_to_day=("dated_to_day", "mean"), arrests=("arrests", "mean"), outward_response=("outward_response", "mean"),
                                 played_down=("played_down", "mean"), later_admitted=("sender_acknowledged", lambda x: (x == "later_admitted").mean()),
                                 in_armed_conflict=("conflict_context", lambda x: (x != "none").mean()), median_days_to_attribution=("days_to_attribution", "median")))
     s.reset_index().to_csv(ART / "senders_summary.csv", index=False)

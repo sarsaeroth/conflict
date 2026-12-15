@@ -86,15 +86,25 @@ answered, and does answering buy quiet? Russia in Europe, 2022-2025, from the Le
 A third of the list is doubtful or duplicated; targets are large and front-line states, not states that have just
 announced aid; the acts became more violent in 2024; the answer is arrests and statements, rarely a step against
 Russia; nothing shows that answering reduces later acts. China, tested the same way, raises its air activity near
-Taiwan after presidential transits of the US but not after arms sales. 3 of 26 headline tests survive correction.
+Taiwan after presidential transits of the US but not after arms sales. A provisional comparison across eight senders
+(lists of acts by Iran, Israel, China, Pakistan, North Korea, Belarus and India compiled for this project, 382 usable
+acts) finds the same rule everywhere: the kind of act decides the answer, and whether the target is a democracy does
+not. 9 of 37 headline tests survive correction.
 
-Seven further projects have a folder and a statement of their question, and little or no analysis yet:
+**Trade** (`trade/`, scripts and results, no notebook yet): how great powers reshape regional markets, and whether
+economic presence becomes political alignment. The Goldstein, Rivers and Tomz (2007) GATT/WTO result is replicated
+(27 of 27 coefficients) and extended to 2025; joining is followed by more trade only after five years (+17%,
+p<0.001), with a lead-up that warns against reading it as an effect. Chinese finance does not predict a later shift
+in trade shares or UN voting. Restricting Huawei follows security alignment with the US (UN voting distance,
+p<0.001; a US security tie, p=0.047), not trade dependence on China (p=0.66), on a list of 300 decisions by 104
+states compiled for this project.
+
+Six further projects have a folder and a statement of their question, and little or no analysis yet:
 `markets/` (do bond and
 prediction markets know who will win), `climate/` (climate shocks, food scarcity and
 political change), `drafting/` (who bears Russia's war deaths), `chokepoints/` (closed
 straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),
-`training/` (military training as influence) and `trade/` (great-power influence over
-regional markets: the WTO, the Belt and Road, Huawei).
+and `training/` (military training as influence).
 
 ## Running it
 

@@ -66,7 +66,8 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 |---|---|---|
 | **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `cyber/` (`scripts/`, `notebooks/cyber_conflict.ipynb`, `artifacts/`) | Analysis and notebook complete |
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
-| **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison; other senders not run |
+| **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison and a provisional comparison across eight senders |
+| **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `artifacts/`) | Nine analysis steps run; no notebook yet |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -86,12 +87,16 @@ for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 # P2 pipeline
 for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 
+# Sabotage and trade pipelines
+for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
+for s in trade/scripts/0*.py; do .venv/bin/python "$s"; done
+
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
 ```
 
 There is no test suite. The check is reproducibility: re-running a pipeline must
-leave `artifacts/`, `data/processed/`, `extension/catalog/` and `extension/artifacts/` (under `cyber/`), and `economy/artifacts/` and `economy/data/processed/`,
+leave `artifacts/`, `data/processed/`, `extension/catalog/` and `extension/artifacts/` (under `cyber/`), and `economy/artifacts/` and `economy/data/processed/`, and the same two folders under `sabotage/` and `trade/`,
 unchanged apart from float noise (~1e-16) and the timestamp in `mnlogit_summary.txt`.
 Snapshot outputs into `.work/` before a run and diff afterwards.
 
@@ -103,8 +108,8 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight newer project folders (`sabotage/` and `markets/` started, the rest not: `climate/`, `drafting/`,
-`chokepoints/`, `fishing/`, `training/`, `trade/`; each has a README with its question and
+eight newer project folders (`sabotage/`, `markets/` and `trade/` started, the rest not: `climate/`, `drafting/`,
+`chokepoints/`, `fishing/`, `training/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
 start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/pgclark/conflict`.
@@ -170,13 +175,28 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   signal, brinkmanship and face-saving readings; `09` figures; `11` daily series of Chinese pressure (Senkaku vessels 2012 on; Taiwan
   aircraft, whose two reporting eras, split at 5 Aug 2022, are never pooled, and whose dates
   before Sept 2024 can be a day late); `12` whether that pressure rises after listed events
-  (`data/raw/triggers/`, a hand-compiled source file; rotation null); `13` China figures; `99` all
+  (`data/raw/triggers/`, a hand-compiled source file; rotation null); `13` China figures; `14` merges
+  the lists for seven other senders (`sabotage/data/raw/handcoded_senders/`, a hand-compiled source: per-sender CSVs,
+  `flags.csv`, `attribution_source.csv`, blind re-check files) with the Russian acts into `acts_all_senders.csv`;
+  `15` tests naming and answering by kind of act, target regime (V-Dem via Our World in Data) and setting, shuffling
+  labels within sender; `16` its figures. In `acts_all_senders.csv` use rows with `usable` set, one per `unit`
+  (382 acts); `named_by_target` is an outcome, and a third state's accusation is never the target's attribution.
+  The sender lists are half to two thirds complete: counts are floors, results provisional. `99` all
   headline tests corrected together (a new headline test goes there; a new step takes the next
   number below 99). Only open, redistributable data: `data/raw/comparison/*/` is git-ignored
   until each licence is reviewed, and `data/raw/published_aggregates/` holds figures transcribed
   from published work in place of closed datasets. `notebooks/sabotage.ipynb` only reads
   `artifacts/`; it is built by `.work/tools/nb_sabotage.py`. Scope rule and tiers A-D: see
   the notebook's section 4. `data/raw/comparison/countries.csv` is provisional, from memory.
+- `trade/` — started; no notebook. `scripts/01` replicates Goldstein, Rivers and Tomz (2007) from the tracked zip in
+  `trade/data/raw/grt_io2007/`; `02` builds `data/processed/influence_panel.csv` (country-year presence and UN
+  alignment; China, the US and Russia are not rows); `03` presence against later alignment (Chinese finance is
+  capped at the 99th percentile: the Marshall Islands' ship finance otherwise drives the result); `04` and `06`
+  Huawei stance and timing (`US_TIE` in `04` is a hand list, because COW alliances end in 2012); `05` Belt and Road
+  event studies; `07`-`08` the WTO result extended to 2025 and around accession (`wto_panel.parquet` is git-ignored
+  and rebuilt by `07`); `09` Xinjiang statements. `trade/data/raw/handcoded_huawei/` is a hand-compiled source file
+  (300 decisions; `country_status.csv` is derived from it by `.work/trade_huawei/pass2/derive.py`). Other raw
+  downloads are git-ignored with a tracked `SOURCE.txt` each. Fit `PHReg` with `method="bfgs"`: the default fails here.
 - `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and
   Manifold; their snapshots in `markets/data/raw/` are source files and a re-run changes them, so
   the reproducibility check covers only `03` (contracts coded by kind) and `05` (calibration).

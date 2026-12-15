@@ -40,3 +40,6 @@ trade/data/raw/*/*
 !trade/data/raw/handcoded_huawei/*
 trade/data/processed/wto_panel.parquet
 !trade/data/raw/grt_io2007/grt_io2007.zip
+# Opinion: anyone can fetch it, but its terms do not allow republishing (markets/scripts/11)
+markets/data/raw/opinion/*
+!markets/data/raw/opinion/SOURCE.txt

@@ -1,0 +1,15 @@
+Opinion (opinion.trade), prediction exchange on BNB Chain: markets under its 'Politics' label
+and their daily prices.
+
+Retrieved by markets/scripts/11_download_opinion.py (first run 2026-12-15).
+Interface:     https://openapi.opinion.trade/openapi (documentation: https://docs.opinion.trade/developer-guide/opinion-open-api)
+Access:        public data endpoints need no account or key.
+Terms:         https://docs.opinion.trade/legal/terms-of-use (read 2026-12-15). Section 8 gives a personal,
+               non-transferable licence and no right to republish. The terms also bar people in a list of
+               countries (the United States, the United Kingdom and the EU among them) from its platform
+               features; they do not say clearly whether reading public data counts.
+
+NOT IN THE REPOSITORY. The files are git-ignored and must stay so; re-run the script to get them.
+Only results computed from them (tables of scores, figures) are committed.
+
+Volume is as listed by the exchange; trading to inflate it has not been checked for.

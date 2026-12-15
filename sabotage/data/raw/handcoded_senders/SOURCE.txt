@@ -1,5 +1,5 @@
 Deniable state acts abroad, by sender: an original hand compilation for this project.
-Compiled 14-19 December 2026 from public sources under the rule in BRIEF.md (this folder).
+Compiled from 14 December 2026 from public sources under the rule in BRIEF.md (this folder).
 Each row names the sources its coder opened; each <sender>_coder_notes.txt records judgement
 calls, exclusions, tallies that could not be broken into dated acts, and known gaps.
 
@@ -10,13 +10,13 @@ so) and most major news and government sites refused automated access. Coders' o
 estimates of completeness:
 
   file              rows   estimate        sample re-check by the lead coder
-  israel.csv          95   55-65%          second pass 19 Dec 2026 with search (see notes file)
+  israel.csv          95   55-65%          second pass with search (see notes file)
   china.csv           62   a third-half    7 of 44 helper rows, all matched
-  pakistan.csv        65   45-55%          second pass 19 Dec 2026 with search (see notes file)
+  pakistan.csv        65   45-55%          second pass with search (see notes file)
   north_korea.csv     34   about half      about a third of helper rows, matched
-  india.csv           30   50-60%          second pass 19 Dec 2026 with search (see notes file)
+  india.csv           30   50-60%          second pass with search (see notes file)
   belarus.csv         12   a third-half    none
-  iran.csv           134   55-65%          second pass 19 Dec 2026 with search (see notes file)
+  iran.csv           134   55-65%          second pass with search (see notes file)
 
 Still to do before use: a second pass with search available; an independent blind re-check
 of a sample; a flags file (doubtful, duplicate, weak state direction); decisions on the

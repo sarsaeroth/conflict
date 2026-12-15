@@ -1,0 +1,52 @@
+# Flags on the sender lists, built from the coders' reports and notes (2026-12-14). A source file, not a generated one.
+# campaign: rows that share one attribution and count once in any test of answering. weak_link: state direction doubtful; left out of tests.
+event_id,flag,campaign,detail
+PAK-054,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-055,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-056,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-057,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-058,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-059,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-060,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-061,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-062,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-063,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-064,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-065,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-066,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-067,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+PAK-068,campaign,punjab_grenades_2024_25,one attribution to the series as a whole
+IRN-103,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-104,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-105,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-106,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-107,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-108,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-109,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-110,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-111,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-112,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-113,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-114,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-115,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-116,campaign,europe_2026,claimed by one group; one campaign-level attribution
+IRN-117,campaign,europe_2026,claimed by one group; one campaign-level attribution
+PAK-015,campaign,punjab_killings_2016_17,separate rows sharing one attribution (coder lists eight; six identified by id)
+PAK-016,campaign,punjab_killings_2016_17,separate rows sharing one attribution (coder lists eight; six identified by id)
+PAK-017,campaign,punjab_killings_2016_17,separate rows sharing one attribution (coder lists eight; six identified by id)
+PAK-020,campaign,punjab_killings_2016_17,separate rows sharing one attribution (coder lists eight; six identified by id)
+PAK-021,campaign,punjab_killings_2016_17,separate rows sharing one attribution (coder lists eight; six identified by id)
+PAK-023,campaign,punjab_killings_2016_17,separate rows sharing one attribution (coder lists eight; six identified by id)
+IRN-117,weak_link,,London stabbing: weak state link
+IRN-112,weak_link,,Skopje: weak state link
+IRN-135,weak_link,,Schoonhoven: weak state link
+IRN-131,weak_link,,Baku 2023: weak state link
+IRN-123,weak_link,,Jordan 2015: weak state link
+PAK-008,weak_link,,no official attribution; weakest row
+CHN-001,weak_link,,2010 trawler: state direction weak
+CHN-012,weak_link,,Natuna fishing fleet: state direction weak
+CHN-053,weak_link,,Tamsui speedboat: state direction weak
+CHN-061,weak_link,,Thitu grounding: state direction weak
+ISR-088,weak_link,,Sabiti tanker: no government or newspaper tied it to Israel individually
+CHN-007,not_another_state,,"target is Hong Kong, not another state"
+CHN-009,not_another_state,,"target is Hong Kong, not another state"

@@ -1,0 +1,22 @@
+question,test,share_if_yes,share_if_no,difference,p,acts
+1 kind of act,"named: interference (C) against violence or destruction (A, B)",0.8831168831168831,0.7489878542510121,0.13412902886587097,0.10268973102689731,324
+1 kind of act,"named: means not used (D) against violence or destruction (A, B)",0.8793103448275862,0.7489878542510121,0.13032249057657408,0.04709529047095291,305
+1 kind of act,"answered: interference (C) against violence or destruction (A, B)",0.5974025974025974,0.44534412955465585,0.15205846784794153,0.1633836616338366,324
+1 kind of act,"answered: means not used (D) against violence or destruction (A, B)",0.15517241379310345,0.44534412955465585,-0.29017171576155243,9.999000099990002e-05,305
+1 kind of act,"arrests: interference (C) against violence or destruction (A, B)",0.012987012987012988,0.3724696356275304,-0.3594826226405174,9.999000099990002e-05,324
+1 kind of act,"arrests: means not used (D) against violence or destruction (A, B)",0.7241379310344828,0.3724696356275304,0.3516682954069524,9.999000099990002e-05,305
+2 kind of target,named: democratic against autocratic target,0.8149779735682819,0.7567567567567568,0.058221216811525145,0.6725327467253275,375
+2 kind of target,answered: democratic against autocratic target,0.41409691629955947,0.44594594594594594,-0.03184902964638647,0.47185281471852814,375
+2 kind of target,arrests: democratic against autocratic target,0.3656387665198238,0.34459459459459457,0.021044171925229227,0.7547245275472453,375
+2 kind of target,played down: democratic against autocratic target,0.08241758241758242,0.12162162162162163,-0.03920403920403921,0.14208579142085792,330
+2 kind of target,named within a week (of those named with dates): democratic against autocratic target,0.5413533834586466,0.78,-0.23864661654135344,0.003999600039996,233
+3 setting,answered: inside an armed conflict against outside one,0.5538461538461539,0.43283582089552236,0.12101033295063152,0.11178882111788821,333
+3 setting,named: inside an armed conflict against outside one,0.7384615384615385,0.7723880597014925,-0.03392652123995399,0.5453454654534546,333
+3 setting,played down: inside an armed conflict against outside one,0.015384615384615385,0.11940298507462686,-0.10401836969001148,0.012098790120987902,333
+4 senders,"answered: do senders differ, among acts of the same tier",,,0.01022270728016467,0.064993500649935,382
+4 senders,"named: do senders differ, among acts of the same tier",,,0.015269215323600246,0.0004999500049995,382
+summary logit of answered (sender effects in; clustered by sender and target),tier_C,,,0.07665217626442185,0.911372180024223,330
+summary logit of answered (sender effects in; clustered by sender and target),tier_D,,,-1.7497795040266366,0.0002559567358037466,330
+summary logit of answered (sender effects in; clustered by sender and target),democracy,,,-0.18989969498316325,0.5161078344703414,330
+summary logit of answered (sender effects in; clustered by sender and target),in_conflict,,,1.1340351378081615,0.052998936430926645,330
+summary logit of answered (sender effects in; clustered by sender and target),named,,,0.8451991108011633,0.018069769395644593,330

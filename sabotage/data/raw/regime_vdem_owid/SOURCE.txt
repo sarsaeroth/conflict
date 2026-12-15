@@ -1,0 +1,9 @@
+Electoral democracy index (V-Dem), country-year, 1789-2025.
+Downloaded 2026-12-15 from Our World in Data:
+  https://ourworldindata.org/grapher/electoral-democracy-index.csv?v=1&csvType=full&useColumnShortNames=true
+  (metadata: same address with .metadata.json)
+Files: electoral-democracy-index.csv (34,414 rows: entity, code, year, electdem_vdem__estimate_best, owid_region),
+       electoral-democracy-index.metadata.json.
+Source data: V-Dem (2026), processed by Our World in Data. Our World in Data publishes its charts and data under CC BY 4.0;
+V-Dem asks to be cited. Credit: V-Dem (2026), via Our World in Data.
+Used in sabotage step 15 to class a target state as a democracy (index of 0.5 or more in the year of the act).

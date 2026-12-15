@@ -1,7 +1,7 @@
 """Sabotage step 99: one test per claim, corrected together (Benjamini-Hochberg).
 
-Collects the headline test for each claim made in the notebook from steps 03, 04, 07, 08
-and 12 and reports which survive a 5% false-discovery rate. A new headline test goes here; it is numbered 99
+Collects the headline test for each claim made in the notebook from steps 03, 04, 07, 08,
+12 and 15 and reports which survive a 5% false-discovery rate. A new headline test goes here; it is numbered 99
 so that it runs after every analysis step.
 Writes artifacts/headline_tests_adjusted.csv.
 """
@@ -49,6 +49,19 @@ def main() -> None:
     for _, r in c.iterrows():       # one series per target, fixed in advance: all aircraft around Taiwan, vessels in the Senkakus' contiguous zone
         where = "aircraft around Taiwan" if r["series"] == "taiwan_aircraft" else "vessels near the Senkakus"
         rows.append(("china signal", f"more Chinese {where} after: {r['trigger']}", float(r["p_rise"])))
+    for test, claim in (       # step 15: eight senders, provisional lists
+            ("answered: means not used (D) against violence or destruction (A, B)", "preparatory acts are answered less often than violent or destructive ones"),
+            ("arrests: means not used (D) against violence or destruction (A, B)", "preparatory acts bring arrests more often"),
+            ("arrests: interference (C) against violence or destruction (A, B)", "interference brings arrests less often"),
+            ("answered: interference (C) against violence or destruction (A, B)", "interference is answered more often"),
+            ("named: democratic against autocratic target", "democratic targets name the sender more often"),
+            ("answered: democratic against autocratic target", "democratic targets answer more often"),
+            ("played down: democratic against autocratic target", "autocratic targets play acts down more often"),
+            ("named within a week (of those named with dates): democratic against autocratic target", "democratic targets are slower to name the sender"),
+            ("answered: inside an armed conflict against outside one", "acts inside an armed conflict are answered more often"),
+            ("played down: inside an armed conflict against outside one", "acts inside an armed conflict are played down less often"),
+            ("answered: do senders differ, among acts of the same tier", "senders differ in how often they are answered, for the same kind of act")):
+        rows.append(("across senders", claim, pick("across_senders_tests.csv", {"test": test}, "p")))
     t = pd.DataFrame(rows, columns=["group", "claim", "p"])
     t["p_adjusted"] = multipletests(t["p"], method="fdr_bh")[1]
     t["survives_5pct"] = t["p_adjusted"] < 0.05

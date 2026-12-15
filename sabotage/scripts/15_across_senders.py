@@ -1,8 +1,9 @@
 """Sabotage step 15: across senders, which deniable acts are named and answered?
 
 PROVISIONAL. The sender lists (step 14) are about half to two thirds complete by their
-coders' estimates, and the independent blind re-check has covered 14 of 49 sampled acts
-(the day of the act agreed in all 14). Read every result here as a first look.
+coders' estimates. An independent blind re-check of 49 sampled acts agreed on the day of
+the act in 48 and on arrests in 37 of 38 (data/raw/handcoded_senders/recheck_notes.txt),
+so the coding of what is listed is sound; what is missing from the lists is the limit.
 
 Sample: usable acts from step 14 (attributed by an official body or court of some state,
 not flagged weak, each campaign counted once), eight senders.

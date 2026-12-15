@@ -1,0 +1,42 @@
+Blind re-check of the sender lists, 14-15 December 2026.
+
+Sample: 49 acts, seven per sender, drawn with a fixed seed from the usable acts with a
+day-precision date (one per campaign). An independent coder was given only the sender,
+target state, place, month, kind of act and a one-line description, and had to establish
+the facts from public sources without seeing the first coding. recheck_blind_sample.csv is
+its output; recheck_comparison.csv sets it beside the merged table (step 14).
+The first 14 rows rest on Wikipedia alone (search was unavailable); the other 35 used
+about 41 searches.
+
+Agreement (first coding against blind coding):
+- act identified: 48 of 49 fully, 1 partly (CHN-079, a month of balloon bulletins);
+- day of the act: 48 of 49 (BLR-033 differs by one day; its sources give no exact day);
+- date of the target state's first attribution, where both coders have one (34): same day
+  24, within two days 30, within a week 32. The two large gaps are PRK-018 (first coder
+  used the December 2014 statement, blind coder the March 2015 investigation result) and
+  ISR-029 (blind coder dated a militia's statement, which is not the Iraqi government's);
+- arrests, where the blind coder gave yes or no (38): 37 agree;
+- a response aimed at the sender, where the blind coder gave yes or no (18): 14 agree; the
+  blind coder answered 'unknown' for 31 acts, so this field is the least checked;
+- target played the act down (43 with yes or no): 40 agree.
+
+Whether the target named the sender STATE: the blind coder's attribution level and the
+row-by-row coding in attribution_source.csv agree on 42 of 49 when compared mechanically.
+Five of the seven differences are Pakistan rows where the blind coder recorded an official
+attribution but said in its notes that it named a militant group or handlers, or came from
+Afghan officials, not the Pakistani state named by India: the same reading as
+attribution_source.csv. A sixth is IRN-071, where both coders say in their notes that Sweden's statement
+was general and named no act. The one real disagreement is ISR-087: the first coder
+cites the Lebanese interior minister's office (26 January 2018, a detained man confessed
+to working for Israeli intelligence); the blind coder did not find that statement. The
+first coding is kept. Read by hand, the two codings agree on 48 of 49.
+
+No row of the lists was changed as a result of the re-check: each doubt the blind coder
+raised was already recorded in the first coding's notes or in flags.csv, and the
+third-state problem it exposed in the first 14 rows is handled by attribution_source.csv.
+
+Doubts the blind coder raised about acts as described: IND-025 (police later called it a
+robbery), IND-003 and IND-018 (claimed by a separatist group; India's role is Pakistan's
+assertion), CHN-070 and CHN-071 (coast guard water cannon involved, more than militia
+blocking), CHN-059 (the armed forces chief said state sponsorship could not be concluded),
+IRN-020 (targets come from a magazine), BLR-011 (treated as smugglers' balloons on the day).

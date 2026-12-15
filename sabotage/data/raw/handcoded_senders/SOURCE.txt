@@ -3,10 +3,11 @@ Compiled from 14 December 2026 from public sources under the rule in BRIEF.md (t
 Each row names the sources its coder opened; each <sender>_coder_notes.txt records judgement
 calls, exclusions, tallies that could not be broken into dated acts, and known gaps.
 
-STATUS: FIRST PASS. NOT YET FIT FOR COUNTS, RATES OR TESTS.
-The session's web-search limit ran out early, so coders worked mostly from lead lists and
-pages that could be opened directly; many rows rest on Wikipedia alone (the row's notes say
-so) and most major news and government sites refused automated access. Coders' own
+STATUS: SECOND PASS DONE, BLIND RE-CHECK DONE. PROVISIONAL: INCOMPLETE BY CONSTRUCTION.
+Every list has had a second pass with web search; many rows still rest on one source, and
+most major news and government sites refused automated access. What is listed has been
+checked (recheck_notes.txt: day of the act agreed in 48 of 49 sampled acts); what is
+missing is the limit, so counts are floors and rates describe reported acts. Coders' own
 estimates of completeness:
 
   file              rows   estimate        sample re-check by the lead coder
@@ -18,9 +19,10 @@ estimates of completeness:
   belarus.csv         33   half-two thirds second pass with search (see notes file)
   iran.csv           134   55-65%          second pass with search (see notes file)
 
-Still to do before use: a second pass with search available; an independent blind re-check
-of a sample; a flags file (doubtful, duplicate, weak state direction); decisions on the
-open coding calls listed in the tracker (conflict-zdj.1.20).
+Companion files: flags.csv (campaigns, weak state direction, non-state targets);
+attribution_source.csv (who made each attribution: the target state, an ally, a third
+state or media); recheck_blind_sample.csv, recheck_comparison.csv and recheck_notes.txt
+(the independent blind re-check). Open coding calls are in the tracker (conflict-zdj.1.20).
 
 A blank cell means "not found in the pages opened", not "did not happen".
 Rows with month or year precision carry the first day of the period as a placeholder:

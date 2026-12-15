@@ -1,0 +1,12 @@
+Good Judgment Project, "GJP Data", Harvard Dataverse, https://doi.org/10.7910/DVN/BPCDH5
+Licence: CC0 1.0 (public domain). Open download, no account. Downloaded 2026-12-15 by markets/scripts/12_download_goodjudgment.py,
+which checks each file against a recorded checksum.
+
+ifps.csv            617 forecasting questions, 2011-2015 (498 closed, 119 voided)
+pm_transactions.*   trades in the project's prediction markets, seasons 2 to 4 (2012-2015); git-ignored for size
+survey_fcasts.*     individual and team probability forecasts, seasons 1 to 4; git-ignored for size
+readme_*.txt        the project's own notes on the fields
+
+Participants appear only as numbers, as published. Batch-auction order files and the file of participants' personal
+characteristics were not downloaded: not needed.
+Trap: ifps.csv uses bare carriage returns as line ends and is not UTF-8.

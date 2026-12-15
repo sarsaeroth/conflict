@@ -25,7 +25,7 @@ Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited)
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),
 `notebooks/` (the write-up, which only reads `artifacts/`).
 
-## State on 2026-12-14
+## State on 2026-12-15
 
 Steps 01, 02, 04 and 06 are downloads: their snapshots in `data/raw/` are the source files, and re-running them changes counts. Steps 03 and 05 read only the snapshots.
 
@@ -36,6 +36,18 @@ Steps 01, 02, 04 and 06 are downloads: their snapshots in `data/raw/` are the so
 | `03_code_contracts.py` | One table of contracts, coded by kind of event from the wording |
 | `04_download_prices.py` | Price paths for the 4,047 contracts tested |
 | `05_calibration.py` | Calibration, bias and skill against a base rate |
-| `06_download_manifold.py` | 8,501 resolved Manifold questions (play money, from 2022); not yet coded |
+| `06_download_manifold.py` | 8,501 resolved Manifold questions (play money, from 2022) |
+| `07_street_rial.py`, `08_download_crypto.py`, `10_iran_cross_market.py` | Tehran street rate, round-the-clock oil, gold and bitcoin, and how they moved with the prediction exchange in the 2026 Iran war |
+| `09_manifold_contracts.py` | Manifold questions coded by kind, with price paths |
+| `11_download_opinion.py` | 125 politics markets from Opinion; not yet joined to the rest |
+| `12_download_goodjudgment.py` | The Good Judgment Project archive, 2011-2015 (public domain) |
+| `13_goodjudgment_forecasts.py` | Market price and poll on 303 of its questions at the times step 05 uses; conflict questions coded by hand |
+| `14_market_against_poll.py` | Market against poll on the same questions |
 
 First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, conflict contracts were priced at 0.285 on average and 27.9% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.139 against 0.196).
+
+Second result (`artifacts/gjp_market_against_poll.csv`, `fig_gjp_market_against_poll.png`): on 193 questions from 2012-2015, a week after opening, play-money markets forecast better than the plain average of a poll (Brier 0.146 against 0.164, p = 0.011). The lead disappears once the poll's average is pushed away from 50% by a factor fixed in advance (0.135, p = 0.061 in the poll's favour), and superforecasters beat the market (0.106, p < 0.001). On the 41 conflict questions the order is the same, but market against poll is not significant (p = 0.26) and the market does not beat a base rate (0.137 against 0.149, p = 0.77). Only 7 of the 41 resolved yes.
+
+## What is not in the repository
+
+The terms of Polymarket, Kalshi, Manifold and Opinion give no permission to republish their data (read 2026-12-15; quoted in each folder's `SOURCE.txt`). Their files, and tables here with one row per contract, are git-ignored. Run steps 01, 02, 04, 06, 09 and 11 to fetch a current copy; counts will differ from the results above, which come from the copies of 14-15 December 2026. Kalshi's terms go further and object to storing its data for anything but trading there. The Good Judgment Project's larger files are ignored only for size; step 12 fetches identical copies.

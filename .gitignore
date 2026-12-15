@@ -53,3 +53,6 @@ markets/data/processed/contracts_manifold.csv
 markets/data/processed/forecasts.csv
 markets/artifacts/audit_sample.csv
 markets/artifacts/audit_sample_manifold.csv
+# Good Judgment Project (CC0): ignored for size only; step 12 fetches and checks them
+markets/data/raw/goodjudgment/pm_transactions.*
+markets/data/raw/goodjudgment/survey_fcasts.*

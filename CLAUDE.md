@@ -198,10 +198,16 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   headline test goes there; a new step takes the next number below 99). `trade/data/raw/handcoded_huawei/` is a hand-compiled source file
   (300 decisions; `country_status.csv` is derived from it by `.work/trade_huawei/pass2/derive.py`). Other raw
   downloads are git-ignored with a tracked `SOURCE.txt` each. Fit `PHReg` with `method="bfgs"`: the default fails here.
-- `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and
-  Manifold; their snapshots in `markets/data/raw/` are source files and a re-run changes them, so
-  the reproducibility check covers only `03` (contracts coded by kind) and `05` (calibration).
-  Contracts in one event are not independent: bootstrap or cluster on `event`.
+- `markets/` — started. `scripts/01`, `02`, `04`, `06`, `11` download from Polymarket, Kalshi,
+  Manifold and Opinion. Their terms do not allow republishing, so the data and every table with one row per
+  contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
+  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` and `14`.
+  Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a
+  market resolves: cut at `resolved`. `12` fetches the Good Judgment Project archive (CC0, checksummed; large files
+  ignored for size); `13` reads its markets and polls on the same questions (`KIND` is a hand coding; market prices always
+  refer to option (a), yes); `14` tests market against poll.
+- Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
+  stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.
 - In `war_sides.csv` use the `*_init_logratio` columns (initiator over target). A side's
   total is kept when members with data hold 90% of its CINC.
 - `economy/data/raw/wars_extension_2004_2026.csv` is a hand-coded source file (wars since

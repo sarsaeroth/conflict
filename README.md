@@ -1,14 +1,19 @@
 # Conflict
 
-Two quantitative analyses of interstate conflict. Both recreate term projects from
-PolS 357 (International Security Policy, Iowa State University, Fall 2019) whose original
-code was lost, and then go further than the originals did. This is a hobby project, not a
-publication.
+Four quantitative analyses of interstate conflict and influence. The first two recreate term
+projects from PolS 357 (International Security Policy, Iowa State University, Fall 2019) whose
+original code was lost, and then go further than the originals did. The other two are new. This
+is a hobby project, not a publication.
 
 | Folder | Question | Read this |
 |---|---|---|
 | [`cyber/`](cyber/) | When one state conducts a cyber operation against another, what does the target do next? | [`cyber/notebooks/cyber_conflict.ipynb`](cyber/notebooks/cyber_conflict.ipynb) |
 | [`economy/`](economy/) | Does the materially stronger side win interstate wars? | [`economy/notebooks/war_economy.ipynb`](economy/notebooks/war_economy.ipynb) |
+| [`sabotage/`](sabotage/) | Are deniable operations below the threshold of war signals, are they answered, and does answering buy quiet? | [`sabotage/notebooks/sabotage.ipynb`](sabotage/notebooks/sabotage.ipynb) |
+| [`trade/`](trade/) | How do great powers reshape other states' markets, and does economic presence become political alignment? | [`trade/notebooks/trade_influence.ipynb`](trade/notebooks/trade_influence.ipynb) |
+
+Only openly downloadable data is used. Where no dataset existed, one was compiled from public
+sources with a source on every row.
 
 ## Cyber conflict
 
@@ -79,26 +84,51 @@ Maddison Project Database 2023, Correlates of War Formal Alliances 4.1, and the 
 Protégé Dataset 1.1 (McManus and Nieman 2019). Wars since 2003 are hand-coded and provisional
 (`economy/data/raw/wars_extension_2004_2026.csv`, with a source note on every row).
 
+## Sabotage
+
+Russia's deniable operations in Europe, 2022-2025, from the Leiden list re-coded by hand to the day
+with the official response to each; China's daily pressure on Taiwan and Japan as a first comparison;
+and lists of acts by seven other senders (Iran, Israel, China, Pakistan, North Korea, Belarus, India)
+compiled for this project.
+
+- **The best public list is weaker than it looks.** A third of its rows are doubtful or duplicated,
+  and its latest year is about half complete.
+- **Targets look chosen for size and position, not for what they just did.** Operations rise with
+  the size of a state's economy and are three times as frequent in states bordering Russia or
+  Belarus. They do not follow a state's announcements of military aid to Ukraine.
+- **The answer is policing, not statecraft.** Arrests followed a third of events; a step aimed at
+  Russia itself followed one in six. Nothing shows that answering reduces later acts.
+- **China is selective.** Its aircraft near Taiwan increase after a Taiwanese president transits
+  the United States and after foreign warships pass through the strait, not after arms sales.
+- **Across eight senders the kind of act decides the answer, and the kind of target does not**
+  (382 acts, provisional lists). Preparation caught before use brings arrests and seldom a step
+  against the sender; interference brings almost no arrests. Democratic and autocratic targets name,
+  arrest and answer at the same rates, and democracies are slower to name the sender.
+
+9 of 37 headline tests survive correction for multiple testing. The sender lists are half to two
+thirds complete by their coders' estimates, so counts are floors.
+
+## Trade
+
+Two instruments of influence over other states' markets, rules (the GATT and WTO) and money (Chinese
+finance, the Belt and Road, Huawei), and the question behind both: does presence buy alignment?
+
+- **The classic result on rules replicates exactly, and it fades.** All 27 published coefficients of
+  Goldstein, Rivers and Tomz (2007) are reproduced; in their own estimates the gain from taking part
+  in the GATT falls from 136% in its first years to 10% in 1994-2004.
+- **Since 1995, joining the WTO is followed by more trade only after five years** (+17%, p<0.001),
+  and trade was already moving before accession, which warns against reading it as an effect.
+- **Chinese finance does not redirect trade or votes.** Joining the Belt and Road is followed by a
+  small rise in imports from China and no change in UN voting.
+- **Presence does not buy alignment.** States that signed for China on Xinjiang were those already
+  voting with it, and poorer ones; finance and trade add nothing once those are known.
+- **Security alignment decides the Huawei question; trade with China does not.** On a list of 300
+  dated decisions by 104 states compiled for this project, restriction follows UN voting distance
+  from the United States (p<0.001) and income, not China's share of a state's trade (p=0.66).
+
+10 of 28 headline tests survive correction; none is a test of money or trade buying alignment.
+
 ## Planned
-
-**Sabotage** (`sabotage/notebooks/sabotage.ipynb`): are deniable operations below the threshold of war signals, are they
-answered, and does answering buy quiet? Russia in Europe, 2022-2025, from the Leiden list re-coded by hand to the day.
-A third of the list is doubtful or duplicated; targets are large and front-line states, not states that have just
-announced aid; the acts became more violent in 2024; the answer is arrests and statements, rarely a step against
-Russia; nothing shows that answering reduces later acts. China, tested the same way, raises its air activity near
-Taiwan after presidential transits of the US but not after arms sales. A provisional comparison across eight senders
-(lists of acts by Iran, Israel, China, Pakistan, North Korea, Belarus and India compiled for this project, 382 usable
-acts) finds the same rule everywhere: the kind of act decides the answer, and whether the target is a democracy does
-not. 9 of 37 headline tests survive correction.
-
-**Trade** (`trade/notebooks/trade_influence.ipynb`): how great powers reshape regional markets, and whether
-economic presence becomes political alignment. The Goldstein, Rivers and Tomz (2007) GATT/WTO result is replicated
-(27 of 27 coefficients) and extended to 2025; joining is followed by more trade only after five years (+17%,
-p<0.001), with a lead-up that warns against reading it as an effect. Chinese finance does not predict a later shift
-in trade shares or UN voting. Restricting Huawei follows security alignment with the US (UN voting distance,
-p<0.001; a US security tie, p=0.047), not trade dependence on China (p=0.66), on a list of 300 decisions by 104
-states compiled for this project. 10 of 28 headline tests survive correction; none is a test of money or trade
-buying alignment.
 
 Six further projects have a folder and a statement of their question, and little or no analysis yet:
 `markets/` (do bond and
@@ -114,12 +144,18 @@ python3 -m venv .venv && .venv/bin/pip install -r requirements.txt
 
 for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done   # about nine minutes
 for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
+for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
+for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 ```
 
 Each folder has the same layout: `data/raw/` (source files, never edited), `scripts/`
 (numbered, run in order), `data/processed/` and `artifacts/` (generated tables and
 figures), and `notebooks/` (the write-up, which reads the generated files). Re-running the
 scripts reproduces every table and figure.
+
+Some steps need files that are not in the repository. `trade/` downloads are git-ignored: each
+folder under `trade/data/raw/` has a `SOURCE.txt` with the address to fetch from. The same holds
+for the Kiel aid tracker used by `sabotage/`.
 
 `cyber/notebooks/working_log.ipynb` is the step-by-step record of how the cyber analysis
 developed, including the original headline and the tests that overturned it.
@@ -139,3 +175,20 @@ developed, including the original headline and the tests that overturned it.
 - **World Bank**: Individuals using the Internet (% of population), indicator
   IT.NET.USER.ZS, licensed CC BY 4.0.
 - **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.
+- **Sabotage**: Schuurman, *Russian Operations Against Europe Dataset* (Harvard Dataverse,
+  doi:10.7910/DVN/TQ0FMQ, CC BY 4.0); Kiel Institute, Ukraine Support Tracker; Japan Coast Guard
+  monthly reports; Taiwan Ministry of National Defense daily reports via Chen (Harvard Dataverse,
+  doi:10.7910/DVN/3HNOBO, CC0) and Median Monitor (Taiwan Open Government Data Licence); V-Dem
+  electoral democracy index via Our World in Data (CC BY 4.0).
+- **Trade**: Goldstein, Rivers and Tomz (2007) replication archive; CEPII Gravity database (Conte,
+  Cotterlaz and Mayer 2022, Etalab Open Licence 2.0); IMF trade statistics via Our World in Data;
+  Harvard Growth Lab, Atlas of Economic Complexity (CC0); AidData, China's Global Loans and Grants
+  1.0 (ODC-By 1.0); UN General Assembly ideal points (Bailey, Strezhnev and Voeten; CC0); Nedopil
+  (2025), Countries of the Belt and Road Initiative; Christie, Jakobsen and Jakobsen (2024, CC BY
+  4.0); World Bank (CC BY 4.0).
+- **Compiled for this project** from public sources, with a source on every row: the day-level
+  coding of the Leiden list (`sabotage/data/raw/handcoded/`), lists of deniable acts by seven other
+  senders (`sabotage/data/raw/handcoded_senders/`), events that might trigger Chinese pressure
+  (`sabotage/data/raw/triggers/`), and decisions on Huawei and ZTE (`trade/data/raw/handcoded_huawei/`).
+
+Each data folder has a `SOURCE.txt` giving where its files came from and under what terms.

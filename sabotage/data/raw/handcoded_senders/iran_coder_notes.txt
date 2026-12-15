@@ -428,3 +428,279 @@ LEAST SURE
 1. Mexico row: date (year only) and the fact that the target state denies it.
 2. Cyprus/Akrotiri: tier D versus espionage, and identity of the June 2025 detainee with the man charged in 2026.
 3. Belgium/Safai and the UK "embassy" row: both lack a formal official attribution to the Iranian state.
+
+===== SECOND PASS 2026-12-19 =====
+One coder, no helpers. 68 web searches used (limit 80); pages were also opened directly where the site allowed.
+iran.csv now has 134 rows (first pass 100): 1 removed, 35 added (IRN-101 to IRN-135), 40 rows changed.
+Kept rows keep their ids; new rows are numbered in the order they were written, NOT in date order.
+Working files: .work/sab_senders/second_pass/iran_edits*.py, iran_apply.py (rebuilds iran.csv from the first pass),
+iran_changelog.txt (every field change with old and new text).
+
+HOW SOURCES WERE READ (matters for every row touched here)
+- Search results arrive as a summary with the page addresses. Where the page itself could then be opened it was
+  (AIVD, gov.uk, justice.gov release on al-Saadi, Al Jazeera, Euronews, RFE/RL, NL Times, DutchNews, ADL, Times of
+  Israel, The National, ANSA, Wikipedia). Where it was not opened, the fact was read from the search-result text and
+  the row's notes end "Facts read from search-result text of the pages listed" (all of IRN-120 to IRN-134, and the
+  added sources of many changed rows). Treat those as one step weaker than a page read in full.
+- Pages are read through a summarising model, so a date can be mis-read. Example met here: one summary gave the
+  2017 Berlin verdict as 28 March, others 27 March; the field was left blank.
+- Reuters, AP, BBC, Guardian and most justice.gov pages were still not opened directly; nothing was worked around.
+
+DATE CONVENTION CHANGE
+- No date column now holds a partial date. incident_date with month or year precision carries the first day of the
+  period as a placeholder (the precision column says so); any other date known only to the month was blanked and
+  the month kept in the row's notes. Never use month/year rows in a day-level test.
+
+OPEN WAR (rule 4): WHAT WAS FOUND AND HOW IT WAS APPLIED
+- One search (Wikipedia "2026 Iran war" and Dawn's running coverage): the United States and Israel struck Iran on
+  28 February 2026; a two-week ceasefire began on 8 April 2026, was extended, and a US-Iran memorandum was signed in
+  mid-June 2026; later reports still speak of violations. So the first coder's date of 28 February 2026 is right,
+  and the United States was a belligerent as well as Israel.
+- Applied as: no row for acts against Israel or the United States (their territory, forces, missions) between
+  28 Feb and 8 Apr 2026, nor in 13-24 June 2025. No existing row fell in either window. Not listed for this reason:
+  the plot of early April 2026 against a New York synagogue and Jewish centres in California and Arizona (US
+  complaint against al-Saadi, conduct dated 3 April 2026); the shooting at the US consulate in Toronto, 10 March
+  2026, and the blast at the US embassy in Oslo, 8 March 2026 (US missions; the Oslo link to Iran is only a
+  former official's opinion). A second Toronto consulate shooting (27 July 2026, after the ceasefire, "gun for
+  hire") was not checked for an Iran link and is NOT listed: a lead.
+- Acts on the soil of states that were not belligerents (Belgium, Netherlands, France, UK, Germany, North
+  Macedonia, Azerbaijan, Turkey) are listed even inside the window, including two against US banks' offices in
+  Amsterdam and Paris (private firms, target_state = host state). Their notes say "During the 2026 Iran war".
+  conflict_context is left "none" for them; if the project wants a flag for "sender at open war with a third
+  party", it can be built from the dates 2026-02-28 to 2026-04-08.
+- Iran's open missile and drone fire at Gulf states, Azerbaijan (Nakhchivan, 5 March 2026) and the drone that hit
+  RAF Akrotiri on the night of 1-2 March 2026 (Cypriot officials: probably Hezbollah from Lebanon; no UK statement
+  naming the launcher found) are open acts of war or militia acts, not listed.
+
+STEP 1: CONSISTENCY CHECK WITHOUT SEARCH
+- Duplicate removed: IRN-051 (the television account, Dec 2023, of a Quds Force plot to kill two Iran International
+  presenters in London in autumn 2022) and IRN-052 (police warning to two Iran International journalists and the
+  summons of 11 Nov 2022) are the same plot, as the slice coder suspected. IRN-051 removed; its facts and sources
+  are folded into IRN-052.
+- No other duplicate found. Checked and kept as separate acts: Baku January and March 2012; Alinejad 2021 kidnap
+  plot, 2022 gunman and 2024 Shakeri case; Stockholm embassy January, May and October 2024; Copenhagen 2 Oct 2024;
+  the three attacks on the same office near Paris (2023); southern France arsons and the "Marco Polo" killing plot;
+  UK 3 May 2025 (two separate operations); Cyprus 2021, June 2023, Dec 2023.
+- Rule breaks: none removed. Kept with a flag in the row: Burgas 2012 and Sao Paulo 2023 (Hezbollah acts tied to
+  Iran only by Israel); Bahrain 2015-2017 (Bahraini claims against local militants during a diplomatic break);
+  Germany January 2018 and Akrotiri 2025 (tier D against plain espionage); South Africa 2020 and Paris 2022
+  (press reports of plots with no act or arrest). No acknowledged act, no June 2025 act, no act inside Iraq, Syria,
+  Yemen or Lebanon is in the file.
+- RULE-3 CALL the project owner should make: in three abductions (Zam, Baghdad 2019, new row IRN-128; Sharmahd,
+  Dubai 2020, IRN-028; Chaab, Istanbul 2020, IRN-030) Iran announced the capture itself but hid that the man was
+  taken on foreign soil. All three are listed with sender_acknowledged = no and the point stated in notes. If
+  "announced the capture" counts as acknowledgement, drop all three together. Zam is the weakest: an Iraqi
+  source says Iraq detained him and handed him over under an extradition agreement.
+- Enumerations: IRN-074 foiled was blank, now "no". All enumerated columns now hold only allowed values.
+- Date order: public_date earlier than incident_date in IRN-046 and IRN-085 is right (Israel's travel warnings
+  came before the arrests); arrest before incident in IRN-038 is right (helper arrested 1 July 2021, charges
+  unsealed 13 July, which is the incident date used).
+
+ROWS ADDED (35)
+2026 (the first pass had only three cyber rows for 2026):
+- IRN-101 Azerbaijan 6 Mar 2026 (pipeline, embassy, synagogue plots); IRN-102 UK 6 Mar 2026 (surveillance of
+  Jewish sites); IRN-103 to IRN-116 the attacks claimed by "Harakat Ashab al-Yamin al-Islamia" (Liege 9 Mar,
+  Rotterdam 13 Mar, Amsterdam school 14 Mar, Amsterdam bank 15 Mar, London ambulances 23 Mar, Antwerp 24 Mar,
+  Paris bank 28 Mar, Nijkerk 4 Apr, Munich 10 Apr, Skopje 12 Apr, London Iran International and Finchley 15 Apr,
+  Hendon 17 Apr, Kenton 18 Apr); IRN-117 London stabbing 29 Apr; IRN-118 RAF Fairford 27 Sept; IRN-119 Manchester
+  synagogue plot (arrests 20 Sept); IRN-130 Cologne synagogue plot (arrests 26 Nov); IRN-132 UK surveillance of a
+  journalist (arrest 16 May); IRN-133 Turkey, Incirlik (28 Jan); IRN-134 Greece/North Macedonia (12 Nov);
+  IRN-135 Schoonhoven shooting (19 Mar).
+Earlier gaps:
+- IRN-120 Nigeria Feb 2013; IRN-121 Dubai abduction June 2013; IRN-122 Kuwait Abdali cache Aug 2015; IRN-123
+  Jordan July 2015; IRN-129 Kenya Nov 2016; IRN-124 Bahrain pipeline Nov 2017; IRN-128 Zam Oct 2019; IRN-125
+  New Delhi Jan 2021; IRN-126 Sweden April 2021; IRN-127 Istanbul Feb 2022; IRN-131 Baku July 2023.
+
+JUDGEMENT CALLS ON THE NEW ROWS
+- The "Harakat Ashab al-Yamin" campaign (IRN-103 to IRN-117): no target state except the UK has said on the
+  record that Iran ordered a named attack. The attribution used is (a) the US Justice Department complaint of
+  15 May 2026 against an Iraqi Kata'ib Hezbollah commander described as an IRGC operative, tied to at least 18
+  attacks in Europe and two in Canada (the release names only Amsterdam 15 March, Skopje 12 April, London 29 April;
+  the press adds Liege and Paris); and (b) the UK Foreign Secretary's statement of 13 July 2026 that Quds Force
+  members "almost certainly directed" the group's attacks across Europe (the notice names only the Golders Green
+  ambulances). Coding: official_definite only for the ambulances (IRN-107); official_suspected for the rest, with
+  the first-attribution date the earliest of a target-state statement (Rotterdam 17 Mar, Paris 30 Mar), the US
+  complaint (15 May) or, for the other UK attacks, 13 July. These dates are campaign-level, not act-level:
+  a response test on these rows would count one statement many times. Treat IRN-103 to IRN-117 as ONE cluster.
+- Which attacks belong: only those a compiled list (ADL, 23 April 2026), RFE/RL (17 April 2026) or Wikipedia says
+  the group claimed. NOT listed: other London incidents of April-June 2026 with no claim found (Watford shop,
+  Finchley flats, memorial wall 28 April, former East London synagogue 5 May, pram fire 2 June); the Kensington
+  Gardens threat of 17 April (no attack); the Bank of New York Mellon and Bank of America rows are in.
+- IRN-117 (stabbing, 29 April): British investigators thought the group's claim opportunistic; only the US
+  complaint ties it in. IRN-112 (Skopje): North Macedonia linked the men it arrested to Islamic State. Both are
+  flagged in the row and are the first to drop.
+- IRN-135 (Schoonhoven) and IRN-131 (Baku 2023): no authority has blamed Iran; media_only, flagged.
+- IRN-123 (Jordan 2015): the security court cleared the man of belonging to the Quds Force. Flagged.
+- IRN-133 (Incirlik) and IRN-132 (Greek national): tier D on the reading that they are preparation for harm;
+  both could be read as espionage only.
+- IRN-121 (Dubai 2013): the Dubai court called it a political kidnap by Iranians who took him to Iran; no finding
+  that the state ordered it was seen. official_suspected.
+
+ROWS REMOVED (1)
+- IRN-051: duplicate of IRN-052 (see step 1).
+
+ROWS CHANGED (id: field old to new; long text fields are marked "rewritten", full text in iran_changelog.txt)
+- IRN-001: incident_date 2011-05 to 2011-05-26; incident_date_precision month to day; public_date blank to
+  2011-05-26; casualties 6 to 8; target_played_down unknown to yes; confidence low to medium; notes
+  rewritten; sources added
+- IRN-003: incident_date 2012 to 2012-01-01
+- IRN-004: incident_date 2012-01 to 2012-01-01; public_date 2012-01 to blank;
+  first_official_attribution_date 2012-01 to blank; arrest_date 2012-01 to blank; arrests_n 3 to 2;
+  attribution_level official_suspected to official_definite; attributed_by rewritten; what rewritten; notes
+  rewritten; sources added
+- IRN-013: first_official_attribution_date 2019-01 to 2019-01-08; attributed_by rewritten; expulsion_date
+  2018-06 to 2018-06-07; sanctions_date 2019-01 to 2019-01-08; arrests_n 2 to 3; other_response rewritten;
+  confidence medium to high; notes rewritten; sources added
+- IRN-015: location rewritten; public_date blank to 2016-06-30; confidence low to medium; notes rewritten;
+  sources added
+- IRN-016: incident_date 2016-07 to 2016-07-01; arrest_date 2016-07 to blank;
+  first_official_attribution_date 2017-03 to blank; conviction_date 2017-03 to blank; other_response_date
+  2017-12 to 2017-12-22; other_response rewritten; notes rewritten; sources added
+- IRN-017: arrest_date 2017-05 to blank
+- IRN-018: first_official_attribution_date 2019-01 to 2019-01-08; attributed_by rewritten; expulsion_date
+  2018-06 to 2018-06-07; sanctions_date 2019-01 to 2019-01-08; arrest_date 2025-05 to blank; notes
+  rewritten; sources added
+- IRN-019: incident_date 2018 to 2018-03-01; incident_date_precision year to month; notes rewritten; sources
+  added
+- IRN-022: sanctions_date 2019-01 to 2019-01-08; notes rewritten; sources added
+- IRN-025: public_date blank to 2019-07-11; first_official_attribution_date blank to 2019-07-11;
+  attributed_by rewritten; sender_acknowledged no to denied; notes rewritten; sources added
+- IRN-027: first_official_attribution_date 2019-11 to 2019-11-26; attributed_by rewritten; notes rewritten;
+  sources added
+- IRN-028: notes rewritten; sources added
+- IRN-030: incident_date 2020-10-01 to 2020-10-09; incident_date_precision month to day; notes rewritten;
+  sources added
+- IRN-031: public_date blank to 2022-06-01; first_official_attribution_date blank to 2022-06-01;
+  attributed_by rewritten; notes rewritten; sources added
+- IRN-035: incident_date 2021-03-01 to 2021-03-25; incident_date_precision month to day; public_date blank
+  to 2021-03-25; sender_acknowledged no to denied; attributed_by rewritten; confidence low to medium; what
+  rewritten; notes rewritten; sources added
+- IRN-038: arrest_date blank to 2021-07-01; notes rewritten; sources added
+- IRN-040: first_official_attribution_date blank to 2021-08-04; attributed_by rewritten; attribution_level
+  media_only to official_suspected; sender_acknowledged no to denied; notes rewritten; sources added
+- IRN-041: incident_date 2021-10-01 to 2021-09-27; incident_date_precision month to day; arrest_date blank
+  to 2021-09-27; arrests_n 1 to 6; target_played_down unknown to yes; confidence low to medium; notes
+  rewritten; sources added
+- IRN-046: incident_date 2022-06-22 to 2022-06-17; arrests_n blank to 8; notes rewritten; sources added
+- IRN-048: notes rewritten; sources added
+- IRN-052: what rewritten; perpetrator_type unknown to criminal_proxies; notes rewritten; sources added
+- IRN-055: attribution_level media_only to court; first_official_attribution_date blank to 2023-12-19;
+  attributed_by rewritten; conviction_date blank to 2023-12-19; other_response rewritten;
+  other_response_date blank to 2023-12-19; target_played_down unknown to no; confidence low to medium; notes
+  rewritten; sources added
+- IRN-056: incident_date 2023-01-01 to 2022-01-01; public_date blank to 2023-02-14;
+  first_official_attribution_date blank to 2023-02-14; confidence low to medium; notes rewritten; sources
+  added
+- IRN-058: conviction_date blank to 2023-12-20; notes rewritten; sources added
+- IRN-066: first_official_attribution_date blank to 2025-04-24; attributed_by rewritten; notes rewritten;
+  sources added
+- IRN-070: first_official_attribution_date blank to 2023-12-23; attributed_by rewritten; notes rewritten;
+  sources added
+- IRN-073: arrest_date 2024-12 to blank; conviction_date 2026-06 to 2026-06-05; confidence medium to high;
+  notes rewritten; sources added
+- IRN-074: foiled blank to no
+- IRN-075: arrest_date 2024-05 to blank; incident_date 2024-05-01 to 2024-05-17; incident_date_precision
+  month to day; public_date blank to 2024-05-17; confidence low to medium; notes rewritten; sources added
+- IRN-078: first_official_attribution_date blank to 2025-04-24; arrests_n blank to 2; attributed_by
+  rewritten; other_response rewritten; notes rewritten; sources added
+- IRN-079: confidence medium to high; notes rewritten; sources added
+- IRN-080: incident_date 2024-10-01 to 2024-10-26; incident_date_precision month to week; attributed_by
+  rewritten; notes rewritten; sources added
+- IRN-081: notes rewritten; sources added
+- IRN-083: conviction_date 2025-04 to blank
+- IRN-084: notes rewritten; sources added
+- IRN-086: arrest_date 2024-11 to 2024-11-07; conviction_date 2026-01 to blank; notes rewritten; sources
+  added
+- IRN-088: notes rewritten; sources added
+- IRN-092: notes rewritten; sources added
+- IRN-100: incident_date blank to 2018-08-09; incident_date_precision unknown to day; arrest_date blank to
+  2018-08-09; public_date blank to 2018-08-20; first_official_attribution_date blank to 2018-08-20;
+  charge_or_trial_date blank to 2018-08-20; conviction_date 2019-11 to blank; location rewritten; confidence
+  low to high; what rewritten; notes rewritten; sources added
+
+WHAT THE CHECKS CONFIRMED OR CORRECTED (the ones that matter)
+- Confirmed to the day: Almere killing 15 Dec 2015; Dutch attribution and EU listing 8 Jan 2019; Denmark arrest
+  21 Oct 2018 and verdict 26 June 2020; Duesseldorf verdict and summons 19 Dec 2023 (IRN-055 raised from
+  media_only to court); US agents' arrest 9 Aug 2018 (IRN-100 had no date); Chaab 9 Oct 2020; Zeraati 29 March
+  2024 and conviction 5 June 2026; Merchant arrest 12 July 2024 and conviction 6 March 2026; Alinejad indictment
+  13 July 2021; Bolton and Zindashti dates stand on the Treasury texts already cited; Boston hospital disclosure
+  1 June 2022; Australian minister's speech 14 Feb 2023; AIVD on Haarlem and Madrid 24 April 2025; British
+  Heritage UK statement 11 July 2019; Molavi first US statement 26 Nov 2019; Chem Pluto Pentagon statement
+  23 Dec 2023; Cyprus arrest 27 Sept 2021; Istanbul bomb 26 May 2011; Lori 25 March 2021; Dovtaev verdict
+  20 Dec 2023; Stockholm shots 17 May 2024.
+- Corrected: IRN-004 arrests 3 to 2 and its month-only dates blanked; IRN-019 Albania dated to March 2018
+  (was year only); IRN-056 Australia moved from 2023 to 2022 (operation stopped late 2022, disclosed Feb 2023);
+  IRN-046 Istanbul week moved from 22 to 17 June 2022 with eight arrests; IRN-041 Cyprus given its day and marked
+  played down (terrorism charge dropped, Cypriot official denied an Iranian order); IRN-040 Asphalt Princess
+  raised to official_suspected (US State Department, 4 Aug 2021).
+- Expected cases, all present once: Washington 2011 (002); Tbilisi, Delhi, Bangkok, Baku, Nairobi 2012 (004-009);
+  Almere 2015 (013) and The Hague 2017 (018); Villepinte (021) and Denmark (022) 2018; tankers May and June 2019
+  (023, 024) and Abqaiq (026); abductions Dubai (028), Istanbul (030) and Baghdad (128, added); New York kidnap
+  plot 2021 (038); 2022 murder-for-hire cases (048 Alinejad, 049 Bolton); London stabbing 2024 (073); UK 2025
+  (091-094) and 2026 (102, 107, 113-119, 132); Australia 2024 arsons (084, 088) with the 26 Aug 2025 expulsion of
+  the ambassador entered on both.
+
+STILL UNVERIFIED
+- Rows resting on Wikipedia alone: NONE now (first pass: IRN-015, 025, 040, 079, 080). But some single dates
+  still rest on Wikipedia only: IRN-015 the accusation against the Revolutionary Guards (12 July 2016);
+  IRN-022 the 28 Sept 2018 manhunt day; IRN-048 the 28 July 2022 arrest day; IRN-079 the 6 Aug 2024 unsealing;
+  IRN-084 and IRN-088 arrest counts and dates; IRN-104 the Dutch minister's 17 March 2026 statement; IRN-105 and
+  IRN-116 day conflicts of one day; IRN-112 the Islamic State link.
+- official_definite or court rows that still rest on ONE non-Wikipedia page, not re-checked: IRN-008, 010, 012,
+  014, 024, 032, 042, 049, 050, 053, 060, 072, 089, 090, and the new IRN-102.
+- Not checked at all in this pass (59 rows; first-pass text stands; IRN-003, 017, 074 and 083, counted
+  as changed, had only a format fix): IRN-002, 005-012, 014, 020, 021, 023, 024, 026, 029, 032-034, 036, 037, 039, 042-045, 047, 049,
+  050, 053, 054, 057, 059-065, 067-069, 071, 072, 076, 077, 082, 085, 087, 089-091, 093-099.
+- Dates looked for and not found (left blank): first US, German or Emirati statement on Sharmahd; Berlin verdict
+  day March 2017; Kuwait's first naming of Iran in the Abdali case and the first-instance verdict; verdict days in
+  the Almere, Jordan, Dubai 2013 and Shakeri cases; the UK Home Secretary's statement on Fairford; outcome of the
+  UK arrests of 3 May 2025 ("specific premises") beyond a police notice that four were released; Dutch summons day
+  April 2025 (24 or 25); Treasury designation of Sept 2021 in the Alinejad case; arrest days for Nigeria 2013,
+  Jordan 2015, Istanbul Feb 2022, Azerbaijan March 2026.
+- Iranian denials were not looked up row by row: "no" in sender_acknowledged often means none appeared in the
+  pages read.
+
+TALLIES AND LEADS NOT TURNED INTO ROWS
+- Gulf states, March-April 2026: nine cells announced between 3 and 30 March 2026 (Qatar 3 March, ten arrests,
+  IRGC cells for spying and sabotage; Kuwait three cells in March; Bahrain; UAE), 74 suspects in one tally, and a
+  further UAE cell on 20 April 2026. Announced while Iran was openly firing on these states; mostly espionage and
+  "sabotage" without a dated act. Not rows; a real gap if the project wants them.
+- UK: 1 December 2026, two arrested in Hertfordshire on suspicion of assisting Iran's intelligence service (no
+  act described); 6 March 2026 arrests are IRN-102; over 30 arrests and 12 charged across the 2026 arson cases
+  (police, Dec 2026).
+- US: an indictment of November 2026 names al-Saadi and two others over Fairford and the European attacks; a plot
+  reported in May 2026 against a member of the US president's family is part of the same man's case (undated).
+- Canada: two attacks claimed by the same group (the complaint names the Toronto consulate shooting of
+  10 March 2026; the second was not identified).
+- Sweden: expulsion of an Iranian embassy employee and summons of the ambassador on 16 Sept 2026 for threats to
+  Jewish and Israeli interests through criminal networks; Iran expelled a Swedish diplomat on 17 Sept. Not tied
+  by Sweden to one act, so not entered as a response on any row; the May 2025 shots outside the Israeli embassy
+  in Stockholm (mentioned in that report) have no row and no attribution found.
+- Australia: the security service said on 24 June 2026 that Iran was behind arson attacks on Jewish businesses
+  beyond the two listed; none named. The January 2025 Sydney childcare-centre arson was searched for and no
+  official attribution found.
+- Still open from the first pass and not searched: Iran-run cells inside Israel announced by the Israeli security
+  service (2024-2026; probably the largest single gap if Israel counts as a target state outside the two war
+  windows); Uruguay 2015; Bosnia 2013 expulsions; Karachi 2011; Colombia 2021; Paris 2022 (Levy); Kenya 2012
+  conviction dates; Crete June 2025; Israel Sept 2013 (US embassy photographer); the Times report of June 2014
+  on an "Iranian agent admits kidnap of Briton" (now very probably the Dubai 2013 case, IRN-121).
+
+COUNTS AFTER THE SECOND PASS (134 rows)
+- Tier: A 59, B 50, C 2, D 23.
+- Attribution: court 13, official_definite 54, official_suspected 39, media_only 28.
+- By year: 2011 2, 2012 8, 2013 2, 2014 0, 2015 5, 2016 4, 2017 3, 2018 5, 2019 6, 2020 3, 2021 16, 2022 12,
+  2023 15, 2024 18, 2025 8, 2026 27.
+- Day-precision incident date 108 (week 9, month 11, year 6); official attribution date 96; arrests 80;
+  a response aimed at Iran (expulsion, sanctions or other) 38, of which 34 dated.
+- conflict_context: proxy_conflict 1 (Abqaiq), none 133; armed_conflict_short_of_war 0.
+
+COMPLETENESS (honest guess)
+- 2010-2019: about 60% of listable acts (35 rows; Gulf cases and the dull 2013-2016 plots remain thin, 2014 empty).
+- 2020-2023: about 65-70%.
+- 2024-2025: about 55-60% outside Israel.
+- 2026: perhaps half. The European campaign of March-May is fairly well covered (15 rows against the "at least 18"
+  attacks in the US complaint, which could not be matched one by one because its list was not read); the Gulf, Turkey, Iraq and anything
+  outside Europe is barely covered, and the year is not over.
+- Whole file: roughly 55-65% outside Israel, well under half if Iran-run cells inside Israel count.
+- Not yet fit for rates: (1) the 2026 cluster shares one attribution and must not be counted as 15 independent
+  acts; (2) 59 of the 99 kept first-pass rows have not had a second look; (3) no independent blind re-check has been done.

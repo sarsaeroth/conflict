@@ -16,7 +16,7 @@ estimates of completeness:
   north_korea.csv     34   about half      about a third of helper rows, matched
   india.csv           30   50-60%          second pass 19 Dec 2026 with search (see notes file)
   belarus.csv         12   a third-half    none
-  iran.csv           100   not estimated   none (coder cut off; merged from its slices)
+  iran.csv           134   55-65%          second pass 19 Dec 2026 with search (see notes file)
 
 Still to do before use: a second pass with search available; an independent blind re-check
 of a sample; a flags file (doubtful, duplicate, weak state direction); decisions on the

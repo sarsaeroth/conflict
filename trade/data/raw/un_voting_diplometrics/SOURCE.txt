@@ -1,0 +1,40 @@
+United Nations Voting Incidence and Coincidence (Diplometrics, Pardee Institute, University of
+Denver). 2025 edition.
+Harvard Dataverse, doi:10.7910/DVN/B7XXRZ, version 3 (released 2026-11-02). Retrieved 2026-12-14,
+no account (files not restricted). All ten files of the entry were taken.
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/B7XXRZ
+File URLs: https://dataverse.harvard.edu/api/access/datafile/<id>?format=original
+  11561833 codebook pdf; 14400065 issue_codes_dict_2025 (original csv);
+  14400060 UNGA_coincidence_yearly_data_2025.xlsx; 14400062 UNGA_Country-Vote-Counts_1946-2025.xlsx;
+  14400064 UNGAVotester_2025.xlsx; 14400067 UNHRC_coincidence_yearly_data_2025.xlsx;
+  14400061 UNHRCVotester_2025.xlsx; 14400066 UNSC_coincidence_yearly_data_2025.xlsx;
+  14400059 UNSC_Country-Vote-Counts_1946-2025.xlsx; 14400063 UNSCVotester_2025.xlsx
+Licence: CC0 1.0 (Dataverse metadata "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0).
+
+Files (opened with pandas 2026-12-14; first and last yearly sheets read, not every sheet):
+- UNGAVotester_2025.xlsx: RAW ROLL-CALL VOTES. One sheet per year 1946-2025 (plus an empty
+  "Sheet1"). In a sheet, columns are resolutions (e.g. A/RES/80/199), the first rows are metadata
+  (SESSION, RESOLUTION, Issue-Primary, Issue-Secondary, Issue-Third, MONTH, ...) and the rows
+  below are countries with their vote. 2025 sheet: 205 x 199. Wide layout: needs reshaping.
+- UNGA_coincidence_yearly_data_2025.xlsx: one sheet per year 1946-2025. Row = country pair
+  (each pair once). Columns: countryA, countryB, unga_coincidence (0-1), and the same by issue:
+  HR (human rights), NU (nuclear), DI (disarmament), CO (colonialism), ME (Middle East),
+  EC (economic), Year. 1946 sheet 1,431 x 10; 2025 sheet 18,528 x 10.
+- UNGA_Country-Vote-Counts_1946-2025.xlsx: 11,723 x 30. Row = country-year; Y/N/A counts in
+  total and by issue.
+- UNHRCVotester_2025.xlsx / UNHRC_coincidence_yearly_data_2025.xlsx: the same for the Human
+  Rights Council, yearly sheets 2006-2025 (members only, 47 a year; 2025 coincidence sheet
+  1,128 x 8). Council votes include the country resolutions on which China and Western states
+  split.
+- UNSC*: the same for the Security Council, 1946-2025 (UNSC_Country-Vote-Counts 1,117 x 86).
+- issue_codes_dict_2025.csv: search term -> issue code, the keyword rule used to tag issues.
+- Diplometrics_UNVoting-codebook_20250512.pdf: not opened.
+
+Doubtful / to keep in mind:
+- Country names are upper-case strings, no ISO or COW codes.
+- Issue tags come from keyword matching on titles (see issue_codes_dict), not hand coding.
+- How abstentions and absences enter "coincidence" was not checked in the codebook; the Voeten
+  "agree" score in ../unga_voting/ has its own rule. Do not mix the two series.
+- The October 2022 Human Rights Council vote on holding a debate on Xinjiang was a decision, not a
+  resolution: not checked whether it is in UNHRCVotester.

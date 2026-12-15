@@ -1,0 +1,29 @@
+Diplometrics Diplomatic Representation, Frederick S. Pardee Institute for International Futures,
+University of Denver. Version 20260924.
+Harvard Dataverse, doi:10.7910/DVN/YM3UOO, version 3 (released 2026-11-02). Retrieved 2026-12-14,
+no account (files not restricted).
+Dataset page: https://dataverse.harvard.edu/dataset.xhtml?persistentId=doi:10.7910/DVN/YM3UOO
+File URLs: https://dataverse.harvard.edu/api/access/datafile/14399998?format=original (xlsx);
+           https://dataverse.harvard.edu/api/access/datafile/10756861?format=original (codebook
+           pdf, V20230829; renamed here: spaces replaced by underscores)
+Licence: CC0 1.0 (Dataverse metadata "license": "CC0 1.0",
+http://creativecommons.org/publicdomain/zero/1.0). Related article: Moyer, Turner and Meisel,
+Journal of Peace Research, 2020 (per the replication file names; citation not checked).
+
+File Diplometrics_Diplomatic-Representation_1960-2025_20260924.xlsx (opened with pandas):
+one sheet, 464,054 rows x 12 columns. Row = sending country - destination country - year in which
+the sender has some representation to the destination. 1960-2025 (2,762 rows in 1960; 10,281 in
+2025); 206 senders, 204 destinations.
+Columns: Destination, DestinationRegion, DestinationSubregion, SendingCountry, SendingRegion,
+SendingSubregion, Year, Location (country where the mission sits), Embassy (codebook: 6
+ambassador/nuncio, 5 minister/envoy, 4 charge d'affaires, 3 interest desk, 2 interests served by,
+1 unknown; 88% of rows are 6), Focus, EmbassyFocus, LOR (level of representation, 0-1: 1 = resident
+ambassador with a single focus, 0.5 = ambassador accredited to several countries).
+Check: China has representation rows for 7 African destinations in 1961, 43 in 1981 and 2001, 53 in 2025.
+
+Not taken: annual.dta (446 MB, over the 200 MB limit), embassy.tab, final_5_yr_blocks.tab and the
+replication logs/do-file (older article replication set).
+Doubtful: the codebook is version 2023 while the data are version 2026; country names are
+strings, no ISO codes; no row means no representation recorded (absence is not coded).
+Use: a yearly, dated signal that complements Taiwan recognition (an embassy opening or downgrade)
+and a "presence" input for every great power.

@@ -40,3 +40,5 @@ Doubtful / to keep in mind:
 - The ideal point is one dimension (US-led order vs. not). Agreement with China specifically
   should be taken from AgreementScores (ccode 710), which is high for most of the Global South
   regardless of Chinese presence: compare changes, not levels.
+- Raw General Assembly roll calls to 2025 (and Human Rights Council votes) are in
+  ../un_voting_diplometrics/ (UNGAVotester_2025.xlsx), from a different team.

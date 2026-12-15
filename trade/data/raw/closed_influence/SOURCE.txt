@@ -1,0 +1,71 @@
+Sources looked at on 2026-12-14 for the great-power presence and alignment panel and NOT
+downloaded, with the reason. Nothing from these sources is in the repository except where a
+published_* folder is named. "Not read" means the terms page could not be fetched.
+
+CHINESE FINANCE
+- Boston University GDP Center, Chinese Loans to Africa Database
+  https://www.bu.edu/gdp/chinese-loans-to-africa-database/
+  Download link is a Microsoft Forms page ("To download the data, please click here"). Form = closed.
+  Printed figures: ../published_bu_cla/
+- Boston University GDP Center, China's Overseas Development Finance Database
+  https://www.bu.edu/gdp/chinas-overseas-development-finance/
+  Same: download through a Microsoft Forms page; project map needs "a signed data use agreement".
+- SAIS China Africa Research Initiative: Chinese contract revenues in Africa 1998-2024, Chinese FDI
+  in Africa 2003-2024, Chinese workers in Africa 2011-2024, China-Africa trade, Chinese foreign aid
+  https://www.sais-cari.org/data (files /s/ContractData_Nov2025.xlsx, /s/FDIData_Nov2025.xlsx,
+  /s/LaborData_Nov2025-9kw8.xlsx, /s/TradeData_Nov2025.xlsx, /s/ForeignAid_May2025.xlsx)
+  Direct xlsx links, no account. But the pages state no licence or reuse terms, only
+  "(c) 2025 China Africa Research Initiative at Johns Hopkins University's School of Advanced
+  International Studies". No stated right to redistribute, so not downloaded. The figures are
+  compiled from Chinese official yearbooks; the owner may judge this differently.
+- AEI China Global Investment Tracker https://www.aei.org/china-global-investment-tracker/
+  HTTP 403 challenge page to a script; terms not read.
+
+HUAWEI / 5G
+- ASPI Mapping China's Tech Giants https://chinatechmap.aspi.org.au/  HTTP 403; terms not read.
+- CSIS Reconnecting Asia deal lists https://reconasia.csis.org/  "All rights reserved"; printed
+  aggregates only: ../published_huawei_csis/
+- US Clean Network archive https://2017-2021.state.gov/the-clean-network/  HTTP 403 (public-domain
+  content, but the server refused the script).
+- Strand Consult reports: not requested.
+
+TRADE
+- UN Comtrade bulk https://comtradeplus.un.org/  subscription key for bulk; via the WITS FAQ:
+  "made available for internal use only and may not be re-disseminated in any form".
+- World Bank WITS https://wits.worldbank.org/  "Registration is mandatory in order to use WITS."
+  (both quotations as relayed by a page-summarising tool from https://wits.worldbank.org/faqs.html;
+  not read in the raw page)
+- CEPII BACI https://www.cepii.fr/CEPII/en/bdd_modele/bdd_modele_item.asp?id=37  OPEN ("Licence:
+  Etalab 2.0", no account) but every file is over the 200 MB limit: BACI_HS92_V202601.zip
+  2,417,732,497 bytes (1995-2024); HS96 2.38 GB; HS02 2.05 GB; HS07 1.68 GB; HS12 1.27 GB;
+  HS17 0.79 GB; HS22 301,386,611 bytes. URL pattern
+  https://www.cepii.fr/DATA_DOWNLOAD/baci/data/BACI_<HSxx>_V202601.zip
+- Harvard Growth Lab product-level trade files (CC0) e.g.
+  hs92_country_country_product_year_6_2020_2024.csv 2.86 GB: open, over the limit. Pair totals are
+  in ../atlas_trade/.
+- IMF data portal https://data.imf.org/  Reuse terms are open ("Users may download, extract,
+  copy, create derivative works, publish, distribute ...") but "The IMF prohibits bulk download of
+  information by automated technology without explicit permission"
+  (https://www.imf.org/en/about/copyright-and-terms). Not scripted. Applies to Direction of
+  Trade/IMTS, CDIS (FDI by partner), and lending data. (A copy of IMTS republished by Our World in
+  Data is in ../imf_imts_owid/, fetched by the agent doing the WTO work.)
+
+ARMS, AID, OTHER
+- SIPRI Arms Transfers Database https://armstransfers.sipri.org/  "Any reproduction ... of the
+  data requires authorization" beyond fair use (https://www.sipri.org/about/terms-and-conditions).
+  Printed tables: ../published_sipri_arms/
+- ForeignAssistance.gov complete file us_foreign_aid_complete.csv: public domain, 3.75 GB, over
+  the limit. Country-year summary is in ../us_foreign_aid/.
+- ACLED (for Wagner deployments): registration required (from memory; not checked today).
+- openICPSR replication packages (e.g. Dreher, Fuchs, Parks, Strange, Tierney, "Aid, China, and
+  Growth", AEJ: Economic Policy 2021): openICPSR needs a login to download (from memory; not
+  checked today).
+
+INFLUENCE INDICES
+- FBIC full file (sub-indices and inputs): https://korbel.du.edu/pardee/content/formal-bilateral-influence-capacity
+  and a Google Drive folder named in ../fbic/README.txt. Not fetched: size unknown and expected
+  to be over the limit; terms on those pages not read. The CC0 excerpt is in ../fbic/.
+- Diplometrics annual.dta (446 MB, CC0, doi:10.7910/DVN/YM3UOO): over the limit.
+- Voeten raw votes UNVotes.RData (MIT, GitHub evoeten/United-Nations-General-Assembly-Votes-and-Ideal-Points):
+  open, 8.6 MB, not taken because it could not be opened here (no R); raw votes are in
+  ../un_voting_diplometrics/ instead.

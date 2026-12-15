@@ -1,0 +1,46 @@
+AidData: China's Global Loans and Grants Dataset, Version 1.0 (CLG-Global 1.0)
+Retrieved 2026-12-14, no account or form. Published 2025-11-18.
+
+Landing page: https://www.aiddata.org/data/chinas-global-loans-and-grants-dataset-1-0
+File URL:     https://docs.aiddata.org/ad4/datasets/AidDatas_CLG_Global_Dataset_v1.0.zip
+File here:    AidDatas_CLG_Global_Dataset_v1.0.zip (43,766,051 bytes; kept zipped, as downloaded)
+
+Licence: Open Data Commons Attribution License (ODC-By) 1.0. The workbook's own "License" sheet:
+"The original dataset produced by AidData is licensed using the Open Data Commons Attribution
+License (ODC-By)." Full licence: https://opendatacommons.org/licenses/by/1-0/ . The landing page
+prints no licence. Attribution required. Citation asked for: Parks, B.C., Escobar, B., Walsh, K.,
+Zhang, S., et al. 2025. Tracking Loans and Grants from China to Low-, Middle-, and High-Income
+Countries: An Application of AidData's TUFF 4.0 Methodology. Williamsburg, VA: AidData at William
+& Mary; and Dreher, Fuchs, Parks, Strange, Tierney 2022, Banking on Beijing (CUP).
+
+Inside the zip: AidDatas_CLG_Global_Dataset_v1.0.xlsx (40.6 MB; sheets Contents, Overview, Guide,
+CountryList, CLG-Global 1.0_Records, Definitions_Records, Borrower Ownership,
+Definitions_Borrower Ownership, License); Field Definitions_CLG-Global 1.0.pdf;
+Tracking_Chinese_Loans_and_Grants_TUFF_4_Methodology.pdf (pdfs not opened).
+
+Sheet "CLG-Global 1.0_Records" (opened with pandas 2026-12-14): 33,580 rows x 175 columns.
+A row is one loan or grant commitment (or other record) from a Chinese official-sector institution.
+Coverage: Commitment_Year 2000-2023; 200 distinct Country_of_Activity_ISO3 (page says 217 low-,
+middle- AND high-income countries). Rows by region: Africa 10,609; Asia 7,918; America 6,318;
+Europe 4,368; Oceania 3,193; Middle East 1,073; Multi-Region 101. Africa has 81 records
+recommended for aggregates in 2000, rising to 823 in 2018, and 493 in 2023.
+Key variables: AidData_Record_ID; Recommended_for_Aggregates (Yes 30,133 / No 3,447: filter on
+Yes before summing); Country_of_Activity, Country_of_Activity_ISO3, Region_of_Activity;
+Commitment_Year, Commitment_Date; Status; Flow_Type; Flow_Class (ODA 16,462; OFIC 9,764 =
+official finance to high-income countries; OOF 5,992; Vague 1,362); Sector_Name;
+Funding_Agencies; Implementing_Agencies; Amount_Constant_USD_2023; Amount_Nominal_USD;
+Adjusted_Amount_*; Collateralized; OECD_Income_Status_Host_Country; WB_Income_Group_Host_Country.
+Sheet "Borrower Ownership": 26,851 x 33 (who the direct receiving agency is and where incorporated).
+
+Relation to ../aiddata_gcdf_v3/: this is the successor (two more years, high-income countries
+added, new column names). Prefer this one; keep v3 for comparison with papers that used it.
+
+Doubtful / to keep in mind:
+- Summing Amount_Constant_USD_2023 over Recommended_for_Aggregates == Yes gives 2.41 trillion, not
+  the "nearly $2.2 trillion" on the landing page. The page figure probably uses the Adjusted
+  amounts or excludes some record types; not resolved. Read the Guide sheet before totalling.
+- Largest "recipients" by that sum are the United States, Russia, Argentina, Australia: much of
+  the high-income lending is commercial (acquisition finance, syndicated loans), a different
+  thing from Belt and Road lending in Africa. Split by Flow_Class.
+- Commitments, not disbursements.
+- "Country of activity" can differ from where the borrower is incorporated (DRA_Country_of_Inc).

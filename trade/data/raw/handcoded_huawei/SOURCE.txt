@@ -7,10 +7,11 @@ What this is
   It is a source file, not a generated one: do not regenerate it from scripts.
 
 Files
-  decisions.csv        285 events, 104 states plus the European Union (iso3 EUU). Per-row sources are in the file.
+  decisions.csv        300 events, 104 states plus the European Union (iso3 EUU). Per-row sources are in the file.
+                       (285 from the first pass, 15 added in the second pass of the same day.)
   country_status.csv   104 states: date of first restriction and status at end 2019, 2021, 2023, 2025, derived
                        mechanically from decisions.csv (rule below). The European Union has no status row.
-  unverified_leads.csv 202 claims that could not be verified from an opened source. Not facts. Not for analysis.
+  unverified_leads.csv 214 claims that could not be verified from an opened source. Not facts. Not for analysis.
   coder_notes.txt      judgement calls, gaps, conflicts between sources, the checks made.
 
 How it was compiled
@@ -65,16 +66,25 @@ Rule for country_status.csv
   clean_network_join and operator rows never set a status; they are listed in `basis`.
   Carrying forward is an assumption: for most states 2023-2026 was searched thinly (see gaps).
 
+Second pass (2026-12-14)
+  A second session the same day ran 49 further searches aimed at states with a US security tie and no recorded
+  restriction, states not reached, the 2023-2026 period, and whether anyone has been designated under the
+  enabling laws. It added 15 rows, corrected the Denmark 2021 row from the statute, and appended findings to the
+  notes of 31 rows. Norway, Slovakia and Albania moved to restrict; Turkey to allow; the Netherlands' first
+  restriction moved back to December 2019. Details, and what is still unverified, are in coder_notes.txt under
+  "SECOND PASS 2026-12-14". Its search allowance also ran out before the end.
+
 Known gaps
   - The web-search allowance for the session ran out part-way through every group. Coverage of 2023-2026 is
     patchy, and for many states only one or two searches were run. Absence of a row is not evidence that nothing
     happened. unverified_leads.csv lists what was left unchecked.
-  - No row: Croatia, Malta (EU); Cuba, Iran, Morocco, Pakistan (in the Christie file); Bosnia and Herzegovina,
+  - No row (searched again in the second pass, nothing codable): Croatia, Malta (EU); Cuba, Iran, Morocco,
+    Pakistan (in the Christie file). No row, not searched again: Bosnia and Herzegovina,
     Armenia, Belarus, Bolivia, Venezuela, Honduras, El Salvador, Jamaica, Laos, Brunei, Mongolia, Fiji, Tanzania,
     Cote d'Ivoire, Rwanda. See coder_notes.txt for what was searched.
   - The US State Department archive (2017-2021.state.gov) refused automated access, so no Clean Network row
     rests on the US primary text. Twelve clean_network_join rows rest on Wikipedia alone (confidence low).
-  - 49 of 104 states have no counted state decision and so status "unknown"; most are states where only operator
+  - 46 of 104 states have no counted state decision and so status "unknown"; most are states where only operator
     contracts or cloud and data-centre agreements were found.
   - Operator rows are a sample, not a census of vendor contracts.
   - Not double-coded; no second reader.

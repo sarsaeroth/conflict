@@ -695,3 +695,150 @@ SOURCE CONFLICTS
 - CITRA-Huawei MoU: CITRA page dated 13 Jul 2026; Kuwait Times snippet says signed on a Sunday (12 Jul 2026).
 - MTN Nigeria trial length: three months in most reports, six in one.
 
+
+====================================================================================================
+SECOND PASS 2026-12-14
+====================================================================================================
+Done by Claude (an AI coding agent) in one session, after the first pass, to close the gaps listed in
+SOURCE.txt. Same rules: every source_url was opened and read in this session; nothing was reached through
+an archive or proxy; a site that refused (403, reset, 404) was left alone. 49 web searches were run; two more
+were refused when the session's shared search allowance ran out, and searching stopped there. Pages were
+again read through a fetch tool that returns a digest, except these documents, read directly from the
+downloaded file: Albania's Law 54/2024 (.docx, English) and decisions VKM 570 and VKM 316 (PDF, Albanian),
+Slovakia's Act 287/2021 (PDF, Slovak), Denmark's lov nr 1156 (PDF, Danish), Bundestag Drucksache 21/4960
+(PDF, German), Croatia's Cybersecurity Act NN 14/24 (PDF, English) and the CEIAS/AMO briefing paper of
+January 2021 (PDF). Rows added carry "Added in the second pass (2026-12-14)" at the start of notes.
+The edits are reproducible from .work/trade_huawei/pass2/ (additions.py, derive.py; not in the repository);
+country_status.csv was re-derived by the same rule as before, and with no additions the script reproduces
+the first-pass table exactly.
+
+A. Rows added (15; decisions.csv 285 -> 300)
+  Albania 2024-05-30    legislature restrict, all 5G      Law 54/2024, art. 55: risk assessment of 5G suppliers (high)
+  Albania 2025-10-08    government restrict, all 5G       VKM 570: list of critical 5G parts (high)
+  Albania 2026-05-06    government restrict, all 5G       VKM 316: methodology; AKEP can order removal, bar supply (high)
+  Norway 2019-12-13     government restrict, 5G RAN       minister: suppliers from states without security cooperation
+                                                          capped at 50% of base stations, two suppliers required (medium)
+  Slovakia 2021-06-29   legislature restrict, all telecom Act 287/2021, s. 27a: power to ban or restrict a supplier (high)
+  Netherlands 2019-12-05 government restrict, all telecom the decree behind the 2021 orders, date from a law-firm guide (medium)
+  Belgium 2023-04-16    government restrict, all 5G       royal decrees; restrictions apply from 2028 or 2031 (medium)
+  Italy 2022            government restrict, all 5G       decree-law 21/2022; annual-plan vetting applied to five operators (medium)
+  Spain 2023-06-12      government restrict, 5G RAN       subsidy programme closed to Huawei and ZTE equipment (medium)
+  Spain 2024-04-30      government restrict, all 5G       Royal Decree 443/2024, classification power, unused (medium)
+  Czech Republic 2025   legislature restrict, all telecom Cybersecurity Act 264/2025, in force 1 Nov 2025 (low)
+  Turkey 2022           government allow, all 5G          ministry praise of Huawei after the Turk Telekom MoU (low)
+  Nigeria 2026-08-05    government allow, other           minister of state urges Huawei to expand (high; sets no status)
+  Ethiopia 2022-03      operator selects Huawei           Safaricom Ethiopia: Nokia core and capital, Huawei elsewhere (medium)
+  Bangladesh 2023-11-19 operator selects Huawei           state-owned BTCL 5G Readiness Project contract (medium)
+
+B. Rows changed
+  Denmark, row formerly dated 2021 (legislature, restrict), corrected from the statute:
+    date             2021 -> 2021-06-08
+    date_precision   year -> day
+    legal_form       "law (act on supplier security in critical telecom infrastructure)" -> "law (No. 1156 of 8 June
+                     2021 on supplier security in the critical telecom infrastructure)"
+    summary          rewritten from the statute text
+    source_url       silicon.co.uk article -> https://www.retsinformation.dk/eli/lta/2021/1156/pdf
+    source_name      Silicon UK -> Retsinformation (Lovtidende A, 9 June 2021)
+    source_date      2026-06-25 -> 2021-06-09
+    confidence       low -> high
+    notes            rewritten (in force 1 July 2021)
+  Notes only, text appended (field notes; nothing else in the row changed), 31 rows:
+    what was and was not found for a priority state: Norway 2019-09; South Korea 2020-10-14; Hungary 2023-05;
+      Greece 2020-06-25; Bulgaria 2020-10-23; Slovakia 2020-10-22; Iceland 2019-02-26; Luxembourg 2020-10-08;
+      Montenegro 2025-11-19; Thailand 2019-02-08; Philippines 2019-03-29; Mexico 2026-11.
+    designation check on enabling laws (decision coding unchanged): Spain 2022-03-29; Austria 2021-10-28;
+      Ireland 2023-02; Poland 2026-02-19; Germany 2021-04-23; Finland 2020-12-07; Canada 2026-06-15.
+    2023-2026 check: Japan 2019-04-10; Taiwan 2019-03-06; New Zealand 2018-11-28; France 2020-07; Italy 2021-03-11;
+      Netherlands 2021-05; Belgium 2022-02-17; United Kingdom 2022-10-13; Sweden 2022-06-22; Portugal 2023-05-23;
+      Czech Republic 2022-02.
+    a second US-side source for a Clean Network row: Belgium 2020-10-09 (and Luxembourg above).
+  No row was deleted and no decision code was changed.
+
+C. Status changes that result (country_status.csv; end 2019 / 2021 / 2023 / 2025)
+  Norway       allow / allow / allow / allow          -> restrict / restrict / restrict / restrict; first restriction 2019-12-13
+  Slovakia     unknown x4                             -> none / restrict / restrict / restrict;     first restriction 2021-06-29
+  Albania      unknown x4                             -> none / none / none / restrict;             first restriction 2024-05-30
+  Turkey       unknown x4                             -> none / none / allow / allow                (one low-confidence row)
+  Netherlands  none / restrict / restrict / restrict  -> restrict x4;                               first restriction 2021-05 -> 2019-12-05
+  Denmark      statuses unchanged;                                                                  first restriction 2021 -> 2021-06-08
+  Unknown falls from 49 to 46 states. No other state's status moved.
+  Caution on the three new restrict states: Slovakia and Albania are enabling laws under which nobody is known to
+  have been designated (same caveat as Austria, Ireland, Spain, Poland); Norway is a cap, known from one news
+  report of the minister's words, with the legal instrument and its present validity not established.
+
+D. Priority 1, state by state
+  Norway        RESTRICT found (row). Earlier "no bans" statement stands as an allow row before it.
+  Slovakia      RESTRICT found (enabling law, 2021; row). No use of it found.
+  Albania       RESTRICT found (2024 law, 2025 and 2026 decisions; rows). No designation found.
+  Turkey        No rule on Chinese vendors (Turkiye Today Aug 2025; US Commerce guide Jan 2026; CMS Mar 2025). One low
+                allow row; a 60% domestic-content target is not a rule on Chinese vendors and has no row.
+  South Korea   No change found; LG Uplus still the only carrier with Huawei 5G radio (2021 report). One search.
+  Hungary       No restriction; government close to Huawei through 2023. Nothing found on the post-2026 government.
+  Greece        Nothing found in two searches (English, Greek); Cullen: no framework.
+  Bulgaria      No explicit ban (CMS Mar 2025); Cullen: no framework. Nothing after 2020.
+  Croatia       No decision. The 2024 Cybersecurity Act has no high-risk-supplier power; Cullen: framework only proposed.
+                Still no row, so Croatia is not in country_status.csv.
+  Iceland       Probably an enabling provision since 2022 (article 87 of Act 70/2022) but the act could not be opened;
+                kept as a lead, status unknown. See notes on the Iceland row.
+  Luxembourg    No official stance against Chinese technology (CMS Mar 2025); no state decision found in two searches.
+  Montenegro    No legislative restriction (CMS Mar 2025); adoption of the Nov 2025 proposal not found.
+  Thailand      No restriction (ASPI May 2025); allow carried forward.
+  Philippines   Nothing after 2019 in two searches; allow carried forward.
+
+E. Priority 2
+  Pakistan      One search; regulator-Huawei MoU seen only in search text (Business Recorder 403). No row. Lead.
+  Morocco       No Moroccan decision; ANRT consulted Huawei and ZTE among vendors in 2024; an EU programme of July 2026
+                will not finance high-risk suppliers' equipment but Morocco does not ban them. No row. Lead.
+  Malta         2018 Huawei 5G MoU seen only in search text (both Maltese papers 403). No row. Lead.
+  Iran, Cuba    One search each; nothing in the study period. No row.
+  Mexico        No state rule (Expansion Apr 2026; CMS Mar 2025). Notes on the existing operator row.
+  Nigeria       One government row (2026, scope other). No vendor rule found.
+  Ethiopia      One operator row (Safaricom Ethiopia 2022). The reported US financing condition against Chinese
+                equipment was not opened: lead.
+  Bangladesh    One operator row (BTCL 2023). A Sept 2026 report says the state has taken no decision on Huawei or ZTE.
+  Morocco, Pakistan, Malta, Iran, Cuba and Croatia therefore still have no row and no status line.
+
+F. Priority 3: 2023-2026 check
+  Changed or added: Belgium (2023 decrees, deadlines 2028/2031), Italy (2022 annual-plan vetting), Netherlands
+  (decree dated), Portugal (ban standing; Huawei and Meo lawsuits; a reassessment finished Sept 2026 with a
+  classified result), Czech Republic (2025 act).
+  Searched once, nothing new found: Japan, Taiwan, New Zealand, France, United Kingdom. "Nothing found" means the
+  one search returned only older coverage: the search tool surfaced very little dated after 2023 for any state.
+  Not searched in this pass: Australia, India, Israel, United States, Estonia, Latvia, Romania, Sweden (law-firm
+  guide only), and every state outside Europe not named above. Their statuses are still simply carried forward.
+
+G. Priority 4: enabling laws, has anyone been designated?
+  Spain    No. Power unused, no list planned; only a subsidy condition has bitten (CMS, Mar 2025).
+  Poland   No. No proceeding opened, no list exists (ministry, 6 Aug 2026).
+  Germany  No prohibition order; three s. 9b(4) proceedings closed by contract in July 2024 naming Huawei and ZTE
+           (Bundestag Drucksache 21/4960, 24 Mar 2026).
+  Canada   No order found; orders "subject to further consultation" (Public Safety Canada binder, spring 2026).
+  Austria  None found; no source says so outright.
+  Ireland  None found; measures can be confidential, so this cannot be settled from public sources.
+  Finland  Not established.
+  A stricter reading (count a state as restricted only once a named vendor is actually excluded) would therefore
+  drop Spain, Poland, Austria, Ireland, Finland, Slovakia, Albania and, before July 2024, Germany; and Canada's
+  2022 "ban" would be a statement only.
+
+H. Priority 5
+  The twelve Wikipedia-only clean_network_join rows keep their source and low confidence: the Krach Institute
+  timeline that repeats the 25 June 2020 list was seen in search text but its page returned 404. Krach's own
+  interview of 9 October 2020 (opened) is added to the notes of the Belgium and Luxembourg rows.
+  Leads promoted to rows: Netherlands decree date; Denmark act; Spain 2024 framework; Slovakia rule; Czech 2025
+  act (low); Norway requirement; Albania law. Lithuania's 25 May 2021 vote could not be opened (row stays low).
+  unverified_leads.csv: 202 -> 214 (9 removed or rewritten, 21 added).
+
+I. Sites that refused in this pass (not retried, not worked around)
+  403: regjeringen.no, althingi.is, computerweekly.com, secnews.gr, independent.com.mt, maltatoday.com.mt,
+  pressreader.com, brecorder.com, futurezone.at, zakonypreludi.sk, huaweicentral.com, new.mina.news,
+  cm.twobirds.com. Connection reset: gov.me. 404: techdiplomacy.org pages, three CMS guide pages (Ireland, Finland,
+  Greece). Page did not load: freemalaysiatoday.com.
+
+J. Still unverified after this pass
+  - Norway: the instrument, start date and present validity of the 50% cap.
+  - Iceland: the text of article 87 and any use of it.
+  - Whether any state with an enabling law has quietly designated a supplier (Ireland especially).
+  - Hungary after the 2026 election; South Korea 2025-2026 (second searches refused).
+  - Luxembourg and Malta: Cullen's benchmark implies each has some framework; none was found.
+  - Greece, Bulgaria: only absence of evidence, plus Cullen's statement that neither has a framework.
+  - Everything in unverified_leads.csv. Not double-coded; the fifteen new rows were not re-opened by a second reader.

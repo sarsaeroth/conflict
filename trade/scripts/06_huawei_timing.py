@@ -13,6 +13,11 @@ state would be coded as none (see caveats).
 Predictors (2017): US security tie (hand list, as step 04), UN voting distance from the
 United States, China's share of the state's trade, log GDP per head.
 
+A stricter reading is run as well: six states whose only restriction is a law giving the
+government the power to exclude a supplier, with no supplier designated as far as public
+sources show (Spain, Poland, Austria, Ireland, Slovakia, Albania), are counted as not
+having restricted.
+
 Tests: Cox proportional-hazards model (hazard ratios), and the share restricting by the
 end of 2019, 2021, 2023 and 2026 in the four groups of tie by high or low China trade.
 
@@ -34,6 +39,7 @@ RAW, PROC, ART = ROOT / "data" / "raw", ROOT / "data" / "processed", ROOT / "art
 PRED = ["us_pact_core", "vote_distance_us", "trade_share_china", "log_gdp_pc"]
 END = pd.Timestamp("2026-12-01")
 START = pd.Timestamp("2018-01-01")
+POWER_UNUSED = {"ESP", "POL", "AUT", "IRL", "SVK", "ALB"}       # from the second-pass notes in data/raw/handcoded_huawei/coder_notes.txt
 
 
 def build() -> pd.DataFrame:
@@ -70,6 +76,11 @@ def main() -> None:
     d = build()
     rows = (cox(d, "all states") + cox(d[d["in_compilation"] == 1], "states in the compilation only")
             + cox(d[d["us_pact_core"] == 1], "states with a US tie only", PRED[1:]))
+    strict = d.copy()
+    unused = strict["iso3"].isin(POWER_UNUSED)
+    strict.loc[unused, "restricted"] = 0
+    strict.loc[unused, "months"] = ((END - START).days / 30.44)
+    rows += cox(strict, "all states, strict reading (unused powers do not count)")
     t = pd.DataFrame(rows)
     t.to_csv(ART / "huawei_timing_tests.csv", index=False)
     print(t.round(3).to_string(index=False))

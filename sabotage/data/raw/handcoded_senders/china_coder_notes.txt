@@ -424,3 +424,220 @@ CHN-059 <- own:TMP-OW-17
 CHN-060 <- cables_balloons:TMP-CB-24
 CHN-061 <- own:TMP-OW-12
 CHN-062 <- cables_balloons:TMP-CB-25
+
+====================================================================================================
+SECOND PASS 2026-12-14
+====================================================================================================
+One coder, no helpers. Web search worked this time but was rationed: 42 searches were spent on China. Pages
+were opened with the fetch tool; a row's `sources` lists only pages opened in this pass or the first.
+Refused or empty this time (not worked round): USNI News, Japan MOFA, justice.gov, PEN America,
+globalsecurity.org, Manila Bulletin, Washington Times, Pravda (UA), CBC lite, NPR (timed out), Jiji.
+Edits were applied by script from the first-pass file (.work/sab_senders/pass2/china_edits.py); the first
+pass is in git. 62 rows became 91: 29 added, 18 changed, none removed. New rows are numbered CHN-063 to
+CHN-091 in the order they were written, NOT in date order; sort on incident_date if order matters.
+
+ROWS ADDED (id | date | tier | target | act | attribution level)
+  CHN-063 | 2016-08-05 | tier C | Japan | fishing fleet swarm with coast guard escort | official_suspected
+  CHN-064 | 2023-03-04 | tier C | Philippines | vessel swarm | official_suspected
+  CHN-065 | 2023-06-30 | tier C | Philippines | vessel swarm | official_suspected
+  CHN-066 | 2023-08-05 | tier C | Philippines | blockade of resupply by militia and coast guard vessels | official_definite
+  CHN-067 | 2023-08-22 | tier C | Philippines | blockade of resupply by militia and coast guard vessels | official_definite
+  CHN-068 | no date | tier B | Philippines | coral destruction by suspected militia vessels | official_suspected
+  CHN-069 | 2023-11-13 | tier C | Philippines | vessel swarm | official_definite
+  CHN-070 | 2024-03-05 | tier C | Philippines | blockade of resupply by militia and coast guard vessels | official_definite
+  CHN-071 | 2024-03-23 | tier C | Philippines | blockade of resupply by militia and coast guard vessels | official_definite
+  CHN-072 | 2025-10-12 | tier C | Philippines | vessel swarm and harassment of fisheries vessels | official_definite
+  CHN-073 | 2026-07-23 | tier C | Philippines | blocking of fisheries vessels by militia and coast guard vessels | official_definite
+  CHN-074 | 2024-02-09 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-075 | 2024-12-03 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-076 | 2025-02-06 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-077 | 2025-03-06 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-078 | 2025-12-05 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-079 | 2026-01-01 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-080 | 2026-02-04 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-081 | 2026-11-19 | tier C | Taiwan | balloon incursions (wave) | official_suspected
+  CHN-082 | 2024-04-08 | tier C | Taiwan | drone overflight | official_suspected
+  CHN-083 | 2026-03-30 | tier B | Taiwan | cable damage | none
+  CHN-084 | 2022-10-20 | tier D | United States | coerced-return campaign | court
+  CHN-085 | 2023-05-03 | tier A | Mongolia | abduction | media_only
+  CHN-086 | 2023-05-31 | tier A | Laos | abduction | media_only
+  CHN-087 | 2024-05-08 | tier A | France | attempted abduction or intimidation | media_only
+  CHN-088 | 2022-08-27 | tier C | Taiwan | drone overflight | official_suspected
+  CHN-089 | 2025-12-12 | tier B | Philippines | water cannon used on fishing boats by a militia vessel | official_definite
+  CHN-090 | 2021-12-01 | tier D | India | probing of power-grid control centres | official_definite
+  CHN-091 | 2025-06-30 | tier D | United States | reconnaissance of naval facilities and recruitment | official_definite
+
+What the additions are:
+- Maritime militia (13 rows): Senkaku fishing fleet Aug 2016; Thitu March 2023; Iroquois Reef June 2023 and
+  its coral damage (no date); Second Thomas Shoal 5 and 22 Aug 2023, 5 and 23 March 2024; Whitsun Reef
+  Nov-Dec 2023; Thitu 12 Oct 2025; Sabina Shoal 12 Dec 2025 (militia water cannon on a fishing boat, tier
+  B); Scarborough 23-24 July 2026. Where coast guard ships acted alongside, the row is for the militia's part
+  only and damage and casualties caused by the coast guard are NOT counted in the row.
+- Balloons over or around Taiwan (8 wave rows): Lunar New Year 2024 from press reports; Dec 2024, Feb 2025,
+  March 2025, Dec 2025, Jan 2026, Feb 2026 and Nov 2026 from the defence ministry's daily bulletins (the
+  copy on disk, comparison/taiwan_mnd_medianmonitor/bulletins.json, with one bulletin per wave re-opened on
+  air.mnd.gov.tw). One row per calendar month in which the ministry reported balloons. The bulletins do
+  not say whether a balloon crossed the island, so these rows sit at the edge of "on another state's
+  territory"; attribution is official_suspected (origin stated, purpose not).
+- Drones over Kinmen (2 rows): 27 Aug 2022 (Lieyu), 8 April 2024 (Erdan and Menghu).
+- Cables (1 row): Taiwan-Matsu No. 3, 30 March 2026, Chinese salvage barge, treated as a work accident
+  (attribution none).
+- Persons (4 rows): the October 2022 forced-return case in New York (tier D: no physical act alleged);
+  Ulaanbaatar 3 May 2023 and Vientiane about 31 May 2023 (abductions, rights-group accounts only); Paris
+  8 May 2024 (men outside a camp survivor's home, press only).
+- Tier D (2 rows): Ladakh grid probing Dec 2021-Feb 2022 (named by India's power minister); two men
+  charged on 30 June 2025 with reconnoitring US Navy sites for the Ministry of State Security (borderline
+  with espionage for information).
+
+ROWS CHANGED (id | field | old -> new; long text fields are shown as "rewritten")
+  CHN-002 | what | rewritten
+  CHN-002 | public_date | (blank) -> 2014-05-27
+  CHN-002 | first_official_attribution_date | (blank) -> 2014-05-27
+  CHN-002 | attributed_by | Vietnam (released video about a week later) -> Vietnam Ministry of Foreign Affairs spokesman
+  CHN-002 | other_response | (blank) -> Formal complaint to Beijing; demand for punishment and compensation
+  CHN-002 | other_response_date | (blank) -> 2014-05-27
+  CHN-002 | casualties | (blank) -> 0
+  CHN-002 | confidence | medium -> high
+  CHN-002 | sources | rewritten
+  CHN-002 | notes | rewritten
+  CHN-011 | sources | rewritten
+  CHN-011 | notes | rewritten
+  CHN-013 | other_response_date | (blank) -> 2023-02-14
+  CHN-013 | sources | rewritten
+  CHN-013 | notes | rewritten
+  CHN-018 | other_response_date | (blank) -> 2023-02-14
+  CHN-018 | sources | rewritten
+  CHN-018 | notes | rewritten
+  CHN-029 | attributed_by | Taiwan Army / Kinmen Defense Command -> Taiwan Ministry of National Defense (called it a Chinese attempt at co...
+  CHN-029 | other_response | Taiwan announced it would deploy drone defence systems on the outlying... -> Ministry said it had drafted plans for drone defence systems on the ou...
+  CHN-029 | other_response_date | (blank) -> 2022-08-24
+  CHN-029 | sources | rewritten
+  CHN-029 | notes | rewritten
+  CHN-033 | incident_date | 2022-10-01 -> 2022-10-16
+  CHN-033 | incident_date_precision | month -> day
+  CHN-033 | public_date | (blank) -> 2022-10-16
+  CHN-033 | sources | rewritten
+  CHN-033 | notes | rewritten
+  CHN-034 | sources | rewritten
+  CHN-034 | notes | rewritten
+  CHN-035 | sources | rewritten
+  CHN-044 | sources | rewritten
+  CHN-044 | notes | rewritten
+  CHN-050 | incident_date | 2024-03-01 -> 2024-03-22
+  CHN-050 | incident_date_precision | month -> day
+  CHN-050 | public_date | 2024-07-03 -> (blank)
+  CHN-050 | sender_acknowledged | no -> denied
+  CHN-050 | what | rewritten
+  CHN-050 | attributed_by | French authorities, as reported by Le Monde -> French domestic intelligence and foreign ministry, as reported by Le M...
+  CHN-050 | other_response | France asked two Chinese intelligence officers to leave (date not foun... -> France asked the Chinese state-security station chief and his deputy t...
+  CHN-050 | confidence | low -> medium
+  CHN-050 | target_played_down | unknown -> yes
+  CHN-050 | sources | rewritten
+  CHN-050 | notes | rewritten
+  CHN-052 | sources | rewritten
+  CHN-052 | notes | rewritten
+  CHN-054 | attributed_by | Swedish police (a ship of interest, unnamed; press named Yi Peng 3); n... -> Swedish police (a ship of interest, unnamed; press named Yi Peng 3); S...
+  CHN-054 | sources | rewritten
+  CHN-055 | attributed_by | Swedish police (a ship of interest, unnamed); Finnish NBI opened a cri... -> Swedish police (a ship of interest, unnamed); Finnish NBI opened a cri...
+  CHN-055 | sources | rewritten
+  CHN-056 | attributed_by | Mainland Affairs Council deputy minister (could not rule out a gray-zo... -> Mainland Affairs Council deputy minister (could not rule out a gray-zo...
+  CHN-056 | sources | rewritten
+  CHN-060 | attributed_by | Coast Guard Administration (gray-zone incursion by China could not be ... -> Coast Guard Administration (gray-zone incursion by China could not be ...
+  CHN-060 | sources | rewritten
+  CHN-060 | notes | rewritten
+  CHN-022 | sources | rewritten
+  CHN-022 | attribution_level | official_definite -> court
+  CHN-022 | notes | rewritten
+  CHN-037 | sources | rewritten
+  CHN-037 | notes | rewritten
+  CHN-038 | sources | rewritten
+  CHN-038 | public_date | (blank) -> 2023-02-04
+  CHN-038 | notes | rewritten
+
+In words: CHN-002 now rests on RFA and Al Jazeera (Vietnam's foreign ministry statement of 27 May 2014; the
+attackers were described as Chinese fishing boats). CHN-033 Manchester is now 16 Oct 2022 at day precision.
+CHN-050 Paris airport is now 22 March 2024 at day precision, sender_acknowledged denied, played down yes
+(officials spoke only off the record), and public_date was blanked because the 3 July 2024 date was not the
+first report. CHN-022 is raised to court (jury conviction of the second defendant, 13 May 2026). CHN-052:
+verdict 7 May 2026 and sentences 18 June 2026 confirmed; the jury did NOT reach a verdict on the count
+covering the 1 May 2024 entry. Cable rows: the Swedish accident authority's finding of 15 April 2025 (no
+evidence of intent, could not determine) added to CHN-054/055; Hong Tai 58 (CHN-060) wording made exact:
+prosecutors and court found the captain acted intentionally, neither alleged state direction, appeal
+rejected (date not found), civil damages reported 1 April 2026; CHN-044: Hong Kong dropped the criminal-
+damage charge on 18 Nov 2026.
+
+ROWS REMOVED
+None. CHN-001, 012, 053, 061 and the two Hong Kong rows (CHN-007, 009) were left untouched as instructed.
+
+OFFICIAL STATEMENTS ON STATE DIRECTION IN THE CABLE AND PIPELINE ROWS (as verified in this pass)
+- No official body of any target state said in terms that the Chinese state ordered a cable or pipeline
+  cut. Strongest wording found: Taiwan's coast guard on Hong Tai 58 ("could not rule out" a gray-zone act,
+  vessel "believed controlled by Chinese interests"); an unnamed Taiwanese security official on Shunxing 39
+  ("sabotage", to the press). Courts: intent by the captain in Hong Tai 58; negligence in Minlianyu 60138.
+- Sweden's accident authority (15 April 2025) could not determine intent for Yi Peng 3; the Swedish
+  prosecutor's separate inquiry was still open then and its outcome was not found.
+- Not found: the outcome of the Shunxing 39 referral; arrest and charge dates for Minlianyu 60138; any
+  charge in the March 2026 barge case; the date of the Hong Tai 58 appeal ruling.
+
+EXCLUDED OR NOT ROWED IN THIS PASS (one line each)
+- Scarborough Shoal 12 Dec 2025 (ten militia vessels with six coast guard ships): the count is an outside
+  analyst's, not an official's.
+- Scarborough and Sabina, late Feb 2026 (militia and coast guard blocking fishermen): the only report found
+  (Manila Bulletin, 1 March 2026) refused the fetch.
+- Sabina Shoal 2024 militia counts (55 vessels reported after the September ramming) and the AFP's weekly
+  vessel tallies of 2026: seen in search summaries only.
+- Vilnius-style one-row-per-day treatment of the Taiwan balloons was not used: one row per month.
+- Canada: former federal police officer charged July 2023 with helping China "identify and intimidate" a
+  person, acquitted 2026 (appeal filed): no physical act, and acquitted.
+- Australia: Canberra cases (Aug 2025, Feb 2026) and Sydney (Dec 2026): information gathering only.
+- Busan drone filming (2024-25): no state direction alleged. Vandenberg drone (Dec 2024): same.
+- Taiwan espionage indictments of 2026 (April, October): information gathering.
+- Amsterdam, Feb 2026, activist's own account of an assault: advocacy source only, no official body.
+- Italy's March 2026 expulsions: surveillance of dissidents, no physical act.
+
+TALLIES (not rows)
+- Whitsun Reef: 111 vessels on 13 Nov 2023, 125 by a later armed-forces count, over 135 by 3 Dec.
+- Iroquois Reef: 48 boats on 30 June 2023; 23 on 6-7 Sept 2023 (5 more at Sabina, 2 at Nares Bank).
+- Taiwan balloons from the ministry's bulletins, balloons and bulletin-days by month: Dec 2024 10/5;
+  Feb 2025 19/9; Mar 2025 25/5; Dec 2025 6/4; Jan 2026 27/15; Feb 2026 12/9; Nov 2026 10/3.
+- Lithuania-style totals are not available for Taiwan; nothing was obtained for 14 Jan-8 Feb and
+  March-Nov 2024.
+- Volt Typhoon: a joint advisory of April 2026 and a US "CI Fortify" notice of May 2026 again describe
+  pre-positioning (search summaries only; pages refused), so CHN-041 was not changed.
+
+WHAT REMAINS UNVERIFIED
+- All 29 new rows rest on one or two opened pages, most of them news reports of official statements, not
+  the statements themselves. Several dates are inferred from a weekday in a dated report (said in notes).
+- Senkaku 2016: Japan's own releases (403) not opened; the end of the episode and the 9 Aug summons.
+- Second Thomas Shoal rows: the task force's own wording on what militia vessels did, as distinct from the
+  coast guard, is thin in every source; these rows are the weakest of the militia set.
+- Paris 22 March 2024 and 8 May 2024: Le Monde itself was not opened; dates of the requests to leave.
+- US Navy reconnaissance case (2025): arrest day, outcome. October 2022 case: day of the guilty plea.
+- First-pass rows not re-opened in this pass and still as the first pass left them: CHN-003 to 006, 008,
+  010, 014 to 017, 019 to 021, 023 to 028, 030 to 032, 036, 039 to 043, 045 to 049, 051, 057 to 059, 062.
+  The tier A rows among them that were media_only stay media_only: no official statement, indictment or
+  verdict was found for Buenos Aires, Prague 2014, Myanmar 2015, Pattaya 2015, Nong Khai 2016, Istanbul
+  2020 or Hanoi 2022, but only Manchester, Paris and the US and UK cases were actually searched.
+- No drone episode over Kinmen or Matsu after April 2024 and no Dongsha episode was found in two searches;
+  that is weak evidence of absence.
+
+WIKIPEDIA
+- Rows resting on Wikipedia alone: 2 (CHN-001, CHN-012, both left as instructed). The other nine of the
+  eleven now have a non-Wikipedia source: CHN-002, 029, 050 fully replaced; CHN-011, 013, 018, 034, 037,
+  038 have a news source for the official statements but still cite Wikipedia for one fact each (the navy
+  chief's remark; place and year of the two Japanese sightings; the 10 Feb 2023 Entity List date and
+  China's 3 Feb statement; the Costa Rican sighting). 26 rows cite Wikipedia among other sources.
+
+COUNTS AFTER THE SECOND PASS (91 rows)
+- Tier: A 18, B 18, C 42, D 13.
+- Attribution level: official_definite 27, official_suspected 43, court 4, media_only 12, none 5.
+- Day-precision dates 80; an official attribution date 58; arrests 15; a response aimed at the sender 40
+  (28 with a date).
+
+COMPLETENESS
+Perhaps half to two thirds of what is publicly documented, unevenly. Cables and pipelines: nearly all the
+officially vessel-linked cases to March 2026. Balloons over Taiwan: complete for Sept 2024 on at monthly
+grain, thin before. Maritime militia: the episodes Philippine officials singled out in 2023-2026 are mostly
+in; Vietnam, Malaysia, Indonesia and Japan after 2016 are nearly absent, and 2024 is thin. Persons abroad:
+the prosecuted US and UK cases and the best-known abductions are in; the long tail is not. Tier D outside
+the United States and the Philippines is still nearly empty.

@@ -86,3 +86,180 @@ NOT VERIFIED
 - Any date resting on Wikipedia alone (BLR-002, 005, 006, 007, 009, 010, the army-video date in BLR-004 and
   the closure date in BLR-011) was not checked against the underlying source.
 - No sample re-check by a second coder was done for Belarus.
+
+====================================================================================================
+SECOND PASS 2026-12-14
+====================================================================================================
+One coder. 19 web searches were spent on Belarus. Edits were applied by script from the first-pass file
+(.work/sab_senders/pass2/belarus_edits.py). 12 rows became 33: 21 added, 10 changed, none removed. New rows
+are BLR-013 to BLR-033 in the order written, not in date order.
+Refused or empty: justice.gov, PAP (empty page), NPR (timed out), Pravda (UA), nv.ua.
+
+ROWS ADDED (id | date | tier | target | act | attribution level)
+  BLR-013 | no date | tier B | Lithuania | damage to border barrier | official_definite
+  BLR-014 | 2023-04-12 | tier C | Lithuania | border incursion by uniformed officer | official_definite
+  BLR-015 | 2023-09-01 | tier C | Latvia | engineered border crossings (renewed surge) | official_suspected
+  BLR-016 | 2024-01-22 | tier C | Lithuania | border incursion by armed guards | official_definite
+  BLR-017 | 2024-05-28 | tier A | Poland | killing of a soldier at the border barrier | official_suspected
+  BLR-018 | 2024-01-01 | tier A | Poland | plot to kill an exile | media_only
+  BLR-019 | 2025-10-21 | tier C | Lithuania | balloons closing an airport | official_suspected
+  BLR-020 | 2025-10-24 | tier C | Lithuania | balloons closing an airport | official_suspected
+  BLR-021 | 2025-10-25 | tier C | Lithuania | balloons closing an airport | official_suspected
+  BLR-022 | 2025-10-26 | tier C | Lithuania | balloons closing an airport | official_suspected
+  BLR-023 | 2025-11-23 | tier C | Lithuania | balloons closing an airport | official_definite
+  BLR-024 | 2025-11-28 | tier C | Lithuania | balloons closing an airport | official_definite
+  BLR-025 | 2025-11-30 | tier C | Lithuania | balloons closing an airport | official_definite
+  BLR-026 | 2025-12-03 | tier C | Lithuania | balloons closing an airport | official_definite
+  BLR-027 | 2026-01-27 | tier C | Lithuania | balloons closing an airport | official_definite
+  BLR-028 | 2026-02-17 | tier C | Lithuania | balloons closing an airport | official_definite
+  BLR-029 | 2026-11-10 | tier C | Lithuania | balloons closing an airport | official_suspected
+  BLR-030 | 2025-12-01 | tier C | Poland | engineered border crossing by tunnel | official_suspected
+  BLR-031 | 2026-07-21 | tier C | Latvia | violent border crossing attempt | official_suspected
+  BLR-032 | 2026-07-27 | tier A | Lithuania | assault on a border guard | media_only
+  BLR-033 | 2026-10-05 | tier B | Latvia | sabotage of border equipment by masked armed men | official_definite
+
+- Border episodes 2022-2026: Lithuania's protest over fence damage (6 Sept 2022, no incident date),
+  incursions of 12 April 2023 and 22 Jan 2024 (each answered with a protest note), Latvia's Sept 2023 surge
+  (Silene crossing suspended 19 Sept 2023), the fatal stabbing of a Polish soldier on 28 May 2024, the
+  Dec 2025 tunnel near Narewka, and three 2026 episodes (Latvia about 21 July and 5 Oct, Lithuania 27 July).
+- Vilnius airport closures, one row each: 21, 24, 25, 26 Oct, 23, 28, 30 Nov and 3 Dec 2025; 27 Jan,
+  17 Feb and 10 Nov 2026. With BLR-011 (4 Oct 2025) that is twelve closure rows.
+- One plot against an exile (Poland, 2024, year only, media_only).
+
+ROWS CHANGED (id | field | old -> new)
+  BLR-001 | sanctions_date | (blank) -> 2021-12-02
+  BLR-001 | sources | rewritten
+  BLR-001 | notes | rewritten
+  BLR-003 | sanctions_date | (blank) -> 2021-12-02
+  BLR-003 | sources | rewritten
+  BLR-003 | notes | rewritten
+  BLR-004 | sanctions_date | (blank) -> 2021-12-02
+  BLR-004 | sources | rewritten
+  BLR-002 | sources | rewritten
+  BLR-002 | notes | rewritten
+  BLR-005 | incident_date | 2021-08-18 -> 2021-08-17
+  BLR-005 | incident_date_precision | week -> day
+  BLR-005 | public_date | 2021-08-18 -> 2021-08-17
+  BLR-005 | first_official_attribution_date | 2021-08-18 -> 2021-08-17
+  BLR-005 | attributed_by | Lithuanian government (border guard video) -> Lithuanian State Border Guard Service and Interior Ministry
+  BLR-005 | other_response | (blank) -> Diplomatic note of protest handed to Minsk
+  BLR-005 | other_response_date | (blank) -> 2021-08-18
+  BLR-005 | what | rewritten
+  BLR-005 | confidence | low -> high
+  BLR-005 | sources | rewritten
+  BLR-005 | notes | rewritten
+  BLR-006 | incident_date_precision | week -> day
+  BLR-006 | incident_end_date | (blank) -> 2021-11-02
+  BLR-006 | sender_acknowledged | no -> denied
+  BLR-006 | what | rewritten
+  BLR-006 | public_date | (blank) -> 2021-11-03
+  BLR-006 | first_official_attribution_date | (blank) -> 2021-11-02
+  BLR-006 | attributed_by | Polish government -> Polish Ministry of Foreign Affairs; security services spokesman
+  BLR-006 | other_response | Belarusian charge d'affaires summoned -> Belarusian charge d'affaires summoned and a protest note sent
+  BLR-006 | other_response_date | (blank) -> 2021-11-02
+  BLR-006 | confidence | low -> high
+  BLR-006 | sources | rewritten
+  BLR-006 | notes | rewritten
+  BLR-007 | first_official_attribution_date | (blank) -> 2021-11-09
+  BLR-007 | attributed_by | Polish government -> Polish Border Guard and government spokesman
+  BLR-007 | what | rewritten
+  BLR-007 | other_response | Kuznica border crossing closed -> Kuznica border crossing closed to road traffic from 07:00
+  BLR-007 | other_response_date | (blank) -> 2021-11-09
+  BLR-007 | sources | rewritten
+  BLR-007 | notes | rewritten
+  BLR-009 | first_official_attribution_date | (blank) -> 2021-11-16
+  BLR-009 | attributed_by | Polish government -> Polish Border Guard (gathering supervised by Belarusian forces); polic...
+  BLR-009 | what | rewritten
+  BLR-009 | casualties | 1 -> 12
+  BLR-009 | other_response | (blank) -> Prosecutors in Sokolka opened an investigation into the attack
+  BLR-009 | confidence | medium -> high
+  BLR-009 | sources | rewritten
+  BLR-009 | notes | rewritten
+  BLR-010 | first_official_attribution_date | (blank) -> 2023-08-01
+  BLR-010 | other_response | (blank) -> Belarusian charge d'affaires summoned; more troops and helicopters ord...
+  BLR-010 | other_response_date | (blank) -> 2023-08-01
+  BLR-010 | sources | rewritten
+  BLR-010 | notes | rewritten
+  BLR-011 | incident_date | 2025-10-01 -> 2025-10-04
+  BLR-011 | incident_date_precision | month -> day
+  BLR-011 | incident_end_date | (blank) -> 2025-10-05
+  BLR-011 | what | rewritten
+  BLR-011 | public_date | (blank) -> 2025-10-05
+  BLR-011 | attributed_by | Lithuanian government -> Lithuanian National Crisis Management Centre and State Border Guard Se...
+  BLR-011 | other_response | All border checkpoints with Belarus closed (reopened 20 Nov 2025) -> (blank)
+  BLR-011 | other_response_date | 2025-10-28 -> (blank)
+  BLR-011 | target_played_down | no -> yes
+  BLR-011 | confidence | low -> high
+  BLR-011 | sources | rewritten
+  BLR-011 | notes | rewritten
+
+BLR-011 used to stand for the whole October 2025 balloon wave; it is now the first closure only (4-5 Oct
+2025) and its border-closure response has moved to the rows for 21, 24 and 26 Oct. sanctions_date
+2021-12-02 (EU fifth package, which cites the organised crossings) was added to the three onset rows.
+
+ROWS REMOVED
+None.
+
+JUDGEMENT CALLS
+- The stabbing (BLR-017): Poland attributes the pressure on the border to Belarus and Russia, not this
+  act to Belarusian services; the attacker was never identified. Coded official_suspected because the task
+  named it; a stricter reader would code none or drop it.
+- Balloon rows: perpetrator_type criminal_proxies throughout. Attribution moves from official_suspected
+  (October: smugglers, "most likely a coordinated operation") to official_definite once the government
+  called it a hybrid attack by Minsk (in the sources opened, from the 23 Nov 2025 report on). The
+  attribution date on the later rows is carried from that report, not the day of each closure.
+- Lithuania's border closure: shut overnight 21-22 Oct; shut 24 Oct to midday 26 Oct; shut again on the
+  evening of 26 Oct and kept shut by government decision until 20 Nov 2025. Sources differ on the day of
+  the formal month-long decision (27, 29 or 30 Oct); the row carries 26 Oct, the day the gates closed.
+- Poland's border closures: Kuznica closed 9 Nov 2021 (response to BLR-007); Bobrowniki closed Feb 2023
+  over the jailing of a Polish-minority journalist, and the full closure of 12-25 Sept 2025 over the Zapad
+  exercise: neither answers a deniable act, so neither is coded. Both old crossings reopened 17 Nov 2025
+  (search summary).
+- Tunnels, the 2026 Latvian episodes and the Lithuanian guard's injury are weakly attributed: officials
+  speak of suspected support from the Belarusian side and Lithuania's border service says it has no proof.
+
+EXCLUDED OR NOT ROWED
+- Vilnius closures seen only in search summaries or on pages that refused: 30 Oct 2025, about 20 Nov 2025,
+  15 March, 9-10 April and 13 May 2026, and a 20 May 2026 drone alert. Not rows.
+- Blank rounds fired at a Polish patrol, Oct 2021 (charge d'affaires summoned about 8 Oct 2021): found
+  late, outside the 2022-2026 task, not rowed; a candidate.
+- Spy cases (Poland 2025-26, the Czech/Hungarian/Romanian network): information and intimidation, no
+  physical act alleged in what was seen.
+- Lithuanian plot to kill two activists (April 2026): no directing state named.
+
+TALLIES
+- Lithuania: 501 smuggling balloons detected in 2025 to 5 Oct against 226 in all of 2024; by 9 Dec 2025
+  the airport had been shut for over 60 hours (350 flights, 51,000 passengers); by 18 Feb 2026 at least 16
+  airspace violations since October, 370 flights, 53,000 passengers, losses over 2.3 million euros.
+- Latvia: 1,615 crossings prevented in Aug 2023, 1,773 in the first weeks of Sept 2023; about 12,000
+  violations in Sept-Oct 2026 (an analyst's figure).
+- Tunnels: 12 attempts into Lithuania in 2026; Poland's first in Sept 2025; Latvia's first 10 Aug 2026.
+
+WHAT REMAINS UNVERIFIED
+- BLR-002: the US indictment date, ICAO's finding, the 24 May 2021 leaders' decision and Poland's 2024
+  charges still rest on Wikipedia (the EU listing of 21 June 2021 is confirmed).
+- BLR-010: Poland's initial denial and Belarus's denial. BLR-004, BLR-008: not re-opened.
+- BLR-017: the summons of the charge d'affaires after the soldier's death, and the date the exclusion zone
+  took effect.
+- BLR-018 (plot against an exile): nothing beyond the existence of a Polish investigation; the 2021 threats
+  against the same man and the 2025 disappearance of an activist in Poland were not opened.
+- Dates inferred from weekdays: BLR-014, 020 to 022, 031, 033 (said in each row's notes).
+- No second coder re-checked any row.
+
+WIKIPEDIA
+- Rows resting on Wikipedia alone: 0 (was 7). BLR-005, 006, 007, 009, 011 are now on official or news
+  sources only; BLR-002 and BLR-010 keep Wikipedia beside a second source for the facts listed above.
+  Six rows cite Wikipedia among other sources (BLR-001, 002, 003, 004, 008, 010).
+
+COUNTS AFTER THE SECOND PASS (33 rows)
+- Tier: A 6, B 2, C 25, D 0.
+- Attribution level: official_definite 19, official_suspected 12, media_only 2.
+- Day-precision dates 23; an official attribution date 28; arrests 0; a response aimed at the sender 21
+  (19 with a date).
+
+COMPLETENESS
+Perhaps half to two thirds. The 2021 campaign's main dated episodes, the forced landing and most airport
+closures to Feb 2026 are in. Still missing: most Polish-border episodes of 2022-2025 (hundreds of logged
+attacks on patrols, none rowed apart from the stabbing), Lithuanian protest notes other than the three
+found, Latvian episodes before 2026, several airport closures of spring 2026, balloons into Poland and
+Latvia, and acts against exiles, where only one weak row exists.

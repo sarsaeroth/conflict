@@ -11,11 +11,11 @@ estimates of completeness:
 
   file              rows   estimate        sample re-check by the lead coder
   israel.csv          95   55-65%          second pass with search (see notes file)
-  china.csv           62   a third-half    7 of 44 helper rows, all matched
+  china.csv           91   half-two thirds second pass with search (see notes file)
   pakistan.csv        65   45-55%          second pass with search (see notes file)
   north_korea.csv     45   about two thirds  second pass with search (see notes file)
   india.csv           30   50-60%          second pass with search (see notes file)
-  belarus.csv         12   a third-half    none
+  belarus.csv         33   half-two thirds second pass with search (see notes file)
   iran.csv           134   55-65%          second pass with search (see notes file)
 
 Still to do before use: a second pass with search available; an independent blind re-check

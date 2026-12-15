@@ -37,3 +37,4 @@ sabotage/data/raw/published_aggregates/taiwan_pla_csis_charts/daily.csv
 # Trade project downloads: data ignored until each licence is reviewed; source notes tracked
 trade/data/raw/*/*
 !trade/data/raw/*/SOURCE.txt
+!trade/data/raw/handcoded_huawei/*

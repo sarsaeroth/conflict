@@ -1,0 +1,697 @@
+Coder notes: handcoded_huawei, compiled 2026-12-14
+===================================================
+
+1. Checks made after merging
+  Twenty rows were re-opened and compared with the row (date, actor, decision, content). All were supported:
+  Australia 2018-08-23; Canada 2022-05-19 and 2026-06-15; India 2020-12-16; European Union 2026-05-04;
+  Germany 2024-07-11; Poland 2026-02-19; Finland 2025-12-19; Denmark 2026-06-24; Sweden 2020-10-20;
+  Romania 2024-02-21; Serbia 2026-07; Paraguay 2026-06; Argentina 2026-11-06; Costa Rica 2026-04-28;
+  Malaysia 2025-04-15; Vietnam 2025-04; South Africa 2019-07-05; Bahrain 2019-03-26; Kuwait 2026-07.
+  Corrections from the check: Kuwait regulator MoU moved from 13 to 12 July 2026 (page dated Monday 13th says
+  "on Sunday"); Vietnam April 2025 summary no longer calls the unnamed buyer state-owned.
+  Points the check raised but left as coded: Germany 2024 (the news report describes the 2029 stage as antennas
+  and towers, a Bundestag notice limits it to network-management functions; the row follows the latter);
+  Denmark 2026-06-24 (day inferred from "Wednesday" in an article of 25 June); Romania (the prime minister's
+  confirming decision is dated only "Thursday"); Costa Rica 2026 (the article does not say Huawei bid).
+  The other 265 rows were not re-opened by the merging coder.
+
+2. Changes made at the merge
+  - Dropped: Philippines 2020-09-09 (towers of a China Telecom-backed operator in army camps: not Huawei or ZTE
+    equipment); United Arab Emirates 2021-12-14 (F-35 talks suspended: the official did not name Huawei).
+  - Egypt 2019-02-25 recoded from allow to operator_selects_huawei (the actor is an operator).
+  - Added ten low-confidence clean_network_join rows from Wikipedia's "The Clean Network" for states with no
+    such row of their own: the 25 June 2020 US listing (Australia, Denmark, Greece, Japan, New Zealand, Norway)
+    and October 2020 US announcements (Portugal, Spain, Luxembourg, Belgium). These repeat what the project's
+    Wikipedia file already holds and are US claims, not national decisions. Cyprus and Ecuador (Nov 2020) rest
+    on the same page.
+  - Nine state rows are kept as events but marked "Not counted in country_status.csv": Canada 2022-06-14 (bill
+    lapsed), European Union 2026-01-20 (proposal), Switzerland 2026-05-27 (consultation draft), Slovenia 2022-02
+    (bill rejected), Montenegro 2025-11-19 (minister's proposal), Moldova 2026-11 (draft law), Denmark 2020-12-10
+    (bill; the act has its own row), Russia 2022-12 (import substitution against all foreign vendors),
+    Vietnam 2020-01 (low-confidence report of practice; without it Vietnam would be carried forward as restrict
+    through 2025, when its operators were buying from Huawei and ZTE).
+
+3. Judgement calls that affect analysis
+  - clean_network_join is a pledge to the US, not a rule. It never sets a status. Serbia and Kosovo 2020-09-04
+    are the Washington agreement's 5G clause, forced into this category; a July 2026 report says Serbia never
+    joined the Clean Network.
+  - Enabling laws that name no vendor and under which nobody has been designated (Austria 2021, Ireland 2023,
+    Spain 2022, Poland 2026, Germany 2021 and 2025, Finland 2020, Canada 2026) are coded restrict, as a
+    high-risk-vendor regime. A stricter reading would leave these states unrestricted in practice. Spain is the
+    clearest case: the law exists on paper and Huawei reportedly still supplies an operator's consumer 5G core.
+  - Portugal 2023-05-23 and Costa Rica 2023-08-31 are rules that name no company. Portugal is coded ban,
+    Costa Rica restrict; either could take the other code.
+  - Germany 2025-11-13 chancellor's 6G statement is coded ban with scope other: a statement of intent.
+  - Italy 2021-05-20 (conditional approval of Huawei RAN for one operator) is coded allow; it does not lift
+    Italy's restrict status.
+  - New Zealand 2020-07-15 ("no ban") is allow but does not lift the 2018 de facto exclusion in the status.
+  - Japan: the December 2018 guideline covers government procurement and names no company; status restrict
+    comes from the April 2019 licence conditions. Christie's "full ban" is not supported.
+  - Taiwan's network ban dates from 2013; rows record its 2018 restatement and 2019 extension.
+  - Government-Huawei agreements on cloud, data centres, smart cities and training are allow with scope other
+    and do not set a status. This is why many Gulf, African and Central Asian states are "unknown" even though
+    their operators run Huawei 5G.
+  - Three Ooredoo Group announcements (March 2020, March 2023, March 2024) produce seven rows across Kuwait,
+    Oman, Tunisia, Iraq, Qatar and Algeria. They are one parent company's decisions: cluster on them.
+  - Sweden's court rulings that upheld the ban are coded ban (actor court); they are confirmations, not new bans.
+  - Malaysia 2021-07-02 (state-owned DNB picks Ericsson) is operator_excludes; de_facto_exclude is defensible.
+  - Nepal 2026-01-16 is de_facto_exclude by an operator on procurement grounds, not security.
+  - Year-only and month-only dates are placed at the end of their period when ordering.
+
+4. Against the two existing files
+  Wikipedia file (61 rows): every country in it is covered. By event type and date: 36 rows have a row here with
+  the same date (12 of these are circular, since the row here rests on the same Wikipedia article), 12 the same
+  year with a different date, 8 a different year, 5 are undated there and dated here. Differences worth knowing:
+    Australia: undated there; 23 Aug 2018 here (minister's release).
+    Canada: "May 2023" there; the policy statement is dated 19 May 2022 on the government page.
+    United Kingdom: BT core removal Oct 2018 there; the report opened is 5 Dec 2018.
+    Georgia 15 Jan 2021 there, 14 Jan here; Ukraine 23 Dec 2020 there, 22 Dec here (report date against event).
+    Slovakia 23 Oct 2020 there, 22 Oct here (signed late on the 22nd in Washington per Slovak radio).
+    Singapore 29 June 2020 there; vendor announcements 24 June here.
+    Czech Republic, Poland, Estonia, Romania, Latvia: the 25 June 2020 US listing there; here the states' own
+      declarations with the US (6 May 2020, 2 Sept 2019, 1 Nov 2019, 20 Aug 2019, 27 Feb 2020).
+    France: "June 2020" there; 5 July (regulator interview) and a 22 July Reuters report here.
+    Not found here: Germany Sept 2023 proposal and 4 Oct 2020 draft; Romania 1 Nov 2020 statement and Feb 2021
+      memorandum; Japan 1 Aug 2019 investment rule; Vietnam May 2020 Viettel-Qualcomm.
+  Christie stance file (70 states at 15 Oct 2021) against status_end_2021 here (4 = ban, 3 = restrict,
+  1 or 2 = allow): 66 states covered.
+    26 agree on state decisions.
+    24 agree only once operator choices or US pledges are counted (Christie's 3 includes "operators are
+      rejective"; this file keeps operator rows apart): e.g. Canada, Portugal, Spain, Norway, Singapore, Malaysia,
+      Greece, Luxembourg, Czech Republic, Vietnam, and Huawei-using states with only operator rows.
+    11 cannot be compared (no counted state row here).
+    5 conflict: Poland (4 there; no law until Feb 2026 here); Romania (4 there; an authorisation law naming no
+      company in June 2021, the refusal of Huawei only in Feb 2024); Japan (4 there; restrict here); Austria and
+      Ireland (2 there; restrict here only because of enabling laws passed after or around Oct 2021, with no
+      designation).
+    Not covered here: Cuba, Iran, Morocco, Pakistan.
+    Christie events not found in any opened source: Colombia March 2020 statement, Switzerland March 2020 deal,
+      Qatar March 2020 (the Ooredoo deal of that month does not cover Qatar), Morocco Jan 2020, Ethiopia April 2021,
+      Czech "failed security clearance". Hungary's "major 5G deal" of Oct 2021 appears to be an education and
+      innovation agreement. Luxembourg's "biggest operator" is Proximus's local arm. Denmark's cited
+      investment-screening law is not the relevant statute (the telecom supplier-security act is).
+    Changed since 2021: Vietnam and Malaysia (operators chose Huawei and ZTE in 2025), Kazakhstan (state-controlled
+      operator chose Ericsson in 2023), Portugal (2023 exclusion), Romania (2024 refusal), Canada (2022 ban).
+
+5. States searched with nothing codable, or not searched
+  Croatia (a March 2026 benchmark says a framework is only proposed), Malta (search refused), Bosnia and
+  Herzegovina, Armenia (no US 5G MoU found), Belarus (2025 decree on a single 5G network; no vendor named),
+  Cuba, Honduras, El Salvador, Jamaica, Laos, Brunei, Pakistan, Mongolia, Fiji, Iran, Morocco, Tanzania,
+  Cote d'Ivoire, Rwanda: searched once or twice, nothing usable. Bolivia, Venezuela: never searched.
+  A March 2026 benchmark (Cullen International, opened) lists Bulgaria, Greece, Hungary and Switzerland as the
+  European states without a national high-risk-supplier framework.
+
+6. Notes written by each country group during compilation
+  Kept verbatim. "The lead" is the merging coder; group_X_* files and evidence_phrase are scratch that is not
+  kept in the repository; "search budget" is the session's web-search allowance.
+
+----------------------------------------------------------------------------------------------------
+GROUP A NOTES (United States, United Kingdom, Canada, Australia, New Zealand, Japan, South Korea, Taiwan, India, Israel)
+Compiled 2026-12-14. 44 decision rows, 36 leads.
+
+LIMITS OF THIS RUN
+- The session's web-search budget ran out part-way (shared limit). The 2023-2026 checks were done by search for the
+  US, UK (to Jan 2024 only), Canada, Australia, South Korea, India and Israel; NOT done for Japan, Taiwan and New Zealand,
+  and only partly for the UK (nothing after Jan 2024). "No later change found" in a row means the one search returned
+  nothing, not that nothing happened.
+- Sites that refused automated fetches and were not retried or worked around: fcc.gov (docs.fcc.gov .txt files did open),
+  congress.gov, federalregister.gov, commerce.gov archive, state.gov archive (so NO Clean Network page was opened),
+  pib.gov.in, dot.gov.in, cisc.gov.au, homeaffairs.gov.au, bbc.com, theguardian.com, scmp.com, mobileworldlive.com,
+  telecoms.com, nokia.com, deccanherald.com, business-standard.com, taiwannews.com.tw, fdd.org, axios.com,
+  ispreview.co.uk, sdxcentral.com, japantimes.co.jp (402).
+- Every source_url was opened with WebFetch in this session. WebFetch answers through a small summarising model, so
+  the evidence_phrase is the phrase that model quoted from the page; the lead should spot-check phrases against pages.
+  URLs given inside `notes` were also opened unless the note says "search snippet".
+
+JUDGEMENT CALLS
+- US EO 13873 (2019-05-15) coded restrict / high-risk vendors: it names no company. The Entity List rule (effective
+  2019-05-16) is kept as a row with scope "other" because it is an export control on Huawei, not a network rule; drop it
+  if the dataset is to hold network-equipment decisions only.
+- US funding rows: the Dec 2024 NDAA top-up is coded restrict (funds an existing removal programme). The Nov 2019 FCC
+  USF order and the June 2020 designation are two rows (initial and final designation).
+- US 2026-10-13 row is an effective date of an FCC component rule; adoption date (22 July 2026) only in a snippet.
+- UK: Jan 2020 = restrict; Jul 2020, Nov 2020 roadmap and Oct 2022 direction = ban (Huawei, 5G). The 2021 Act = restrict
+  (enabling law, names nobody).
+- Canada: the May 2022 statement is coded ban although it was a statement of intent whose legal basis arrived only with
+  Bill C-8 (royal assent 15 June 2026 per LEGISinfo; the government news release is dated 16 June and says "today").
+  Bill C-26 is a row marked "proposal, not adopted". I found no order naming Huawei/ZTE made after C-8.
+- Australia Aug 2018 coded ban / high-risk vendors: guidance names no company, but Huawei said it was told it was banned.
+- New Zealand Nov 2018 coded de_facto_exclude (a case-by-case regulator refusal the minister said was "not a ban");
+  July 2020 "we ban no vendor" coded allow. The two coexist: formally open, practically closed.
+- Japan Dec 2018 coded ban with scope government networks (procurement only, no company named); April 2019 spectrum
+  conditions coded de_facto_exclude (could be restrict). The Dec 2018 carriers row is low confidence: reported plans,
+  not announcements.
+- South Korea LG Uplus row is dated "2019" (year) because no opened news source gave the selection date; Wikipedia
+  says 31 Aug 2018.
+- Taiwan: the telecom-network ban dates from 2013, before the study period. Rows record the Dec 2018 restatement and the
+  March 2019 extension to seven more regulations. Coded ban / high-risk vendors (rule is by origin, China, not by company).
+- India: Dec 2020 directive coded restrict (trusted-source regime, names nobody); May 2021 trial approvals coded
+  de_facto_exclude; June 2020 instruction to BSNL/MTNL coded restrict with actor government (the operators are
+  state-owned). Month precision: the report says "nearly a fortnight" before 1 July 2020.
+- Israel: no formal decision exists in any source opened. Row dated to the 26 May 2020 Channel 12 report of
+  security-establishment advice; the tender facts are in summary/notes. Clean Network row is low confidence (think-tank
+  wording, year only).
+
+CONFLICTS BETWEEN SOURCES
+- Canada Bill C-8 royal assent: 15 June 2026 (LEGISinfo, quoted) vs 16 June 2026 (Public Safety Canada release).
+- Korea-US Senior Economic Dialogue: 14 Oct 2020 (Korean press) vs 13 Oct 2020 (US readout, snippet only).
+- BT core removal: Wikipedia says Oct 2018; opened report is 5 Dec 2018.
+- Canada policy statement: Wikipedia row says May 2023; the government page is dated 19 May 2022.
+- Japan carriers Dec 2018: Korea Times/Kyodo say the three carriers would stop using Chinese gear; Light Reading of
+  the same day says no operator had publicly said so.
+- Rip-and-replace Dec 2024 amount: "3 billion" (headline) vs 3.08 billion (body, RCR Wireless).
+
+AGREEMENT WITH THE WIKIPEDIA ROWS AND CHRISTIE (AS OF 15 OCT 2021), ONE LINE PER COUNTRY
+- United States: agrees with Wikipedia (EO 13873 on 2019-05-15; NDAA FY2019, signing date now found: 2018-08-13). Not in Christie.
+- United Kingdom: agrees on 14 July 2020 ban and 2027 removal (Christie 4); BT date differs (Dec 2018 found, Wikipedia Oct 2018).
+- Canada: agrees with Christie 3 for Oct 2021 (operators excluded in June 2020, ban came May 2022); Wikipedia's "May 2023" should be 19 May 2022.
+- Australia: agrees (Christie 4, Aug 2018); Wikipedia's undated ban is 23 Aug 2018. Clean Network 2020-06-25 listing not verified.
+- New Zealand: agrees with Christie 3 and Wikipedia (no-ban statement dated 15 July 2020; operators moved to Nokia, Samsung, Ericsson). Clean Network listing not verified.
+- Japan: Dec 2018 date agrees (10 Dec), but Christie's "full ban" (4) overstates: it is a government-procurement rule naming no company, plus licence conditions (Apr 2019) and carrier choices. Wikipedia's Aug 2019 investment rule and Clean Network listing not verified.
+- South Korea: agrees with Christie 2 and Wikipedia (choice left to carriers, stated 14 Oct 2020; LG Uplus uses Huawei).
+- Taiwan: agrees with Wikipedia that a ban exists; dates found: telecom-network rule from 2013, restated 8 Dec 2018, extended 6 Mar 2019; agency ban Dec 2020 (low). Not in Christie.
+- India: agrees with Christie 3 (state operators told to drop Chinese gear June 2020; trusted-source directive Dec 2020; trials without Chinese vendors May 2021). Not in Wikipedia rows.
+- Israel: agrees with Christie 3 (left out of the 5G tender, June 2020; no formal ban). Clean Network 2020-06-25 listing not verified.
+
+COUNTRIES WITH NOTHING FOUND: none. Thinnest: Israel (no primary source), Australia (2 rows), South Korea (no primary source).
+
+----------------------------------------------------------------------------------------------------
+GROUP B NOTES (Germany, France, Italy, Spain, Portugal, Netherlands, Belgium, Luxembourg, Ireland, Austria,
+Switzerland, Malta, Cyprus, Greece, European Union). Written 2026-12-14/15.
+
+STATE OF THE WORK
+- 41 rows in group_B_decisions.csv, 40 leads in group_B_leads.csv.
+- The session's shared WebSearch budget ran out about a third of the way through and searches were refused
+  repeatedly afterwards. From then on only URLs already known (from earlier search results or from reference lists
+  on opened pages) were opened. Coverage of 2024-2026 is therefore uneven: checked for the EU, Germany, Spain,
+  Portugal and Switzerland; NOT checked for France, Italy, Netherlands, Belgium, Luxembourg, Ireland, Austria,
+  Greece, Cyprus, Malta. Absence of late rows for those is not evidence that nothing happened.
+- Every source_url in the decisions file was opened with WebFetch in this session. The EU 2020 press release was a
+  PDF that WebFetch could not parse; it was read from the saved copy.
+
+NOTHING FOUND
+- Malta: no row. The one search attempted (government position, Melita/GO/Epic vendors, Huawei safe-city MoU,
+  Clean Network) was refused for budget; no Malta URL was known to open. Wikipedia's two articles have no Malta
+  entry. Memory-only claims are in leads.
+- Cyprus: one LOW row only (Wikipedia's statement of the 20 Oct 2020 MoU). The US embassy page it cites and
+  2017-2021.state.gov both returned 403. No Cypriot source and no operator decision found.
+
+SITES THAT REFUSED (not retried, no workaround used)
+- 403: 2017-2021.state.gov, cy.usembassy.gov, gov.ie, oireachtas.ie, irishstatutebook.ie, mobileworldlive.com,
+  scmp.com, datacenterdynamics.com, ifri.org (PDF).  Captcha: heise.de.  Paywall-style redirect: theregister.com.
+  Timeout then HTTP 400: bmi.bund.de (the July 2024 press release).  404: BNetzA 2019 press release, abcnews
+  wire pages, capacity article, seco.admin.ch news page.
+
+JUDGEMENT CALLS
+- Portugal 2023-05-23 coded `ban` (one criterion is enough for exclusion and Huawei meets it) although no company is
+  named and enforcement runs through ANACOM; `restrict` is defensible.
+- Italy 2021-05-20 (Vodafone, Huawei RAN with conditions) coded `allow`; could be `restrict`.
+- Switzerland 2019-03 coded `allow`: it is a "we have no legal power to intervene" statement, not a positive permit.
+- Germany 2025-11-13 has two rows on the same day: the Bundestag vote on the NIS-2 act (restrict) and Merz's 6G
+  statement (coded `ban`, scope other = 6G; a statement of intent, not a legal act).
+- Germany 2019-03 dated to the month because sources disagree on the day (7 vs 8 March).
+- France: the 5 July 2020 ANSSI interview and the Reuters report of 22 July 2020 are kept as two rows; they describe
+  one policy and could be merged. The Feb 2021 Constitutional Council row confirms the regime rather than adding to it.
+- Netherlands 2019-04-26 is split into two rows (core exclusion; preliminary Huawei RAN deal) from one announcement.
+- Netherlands 2021-05 is dated to the public confirmation of secret orders; the orders themselves are undated.
+- Spain 2025-08-29 (RedIRIS contract cancelled) coded `de_facto_exclude`, scope government networks; it is a single
+  procurement reversal and the government said at the time that Huawei is not prohibited.
+- Proposals not adopted are flagged in notes: EU 2026-01-20 (Cybersecurity Act revision), Switzerland 2026-05-27.
+- EU rows use actor = government (Commission); the 2020 toolbox was adopted by member states in the NIS
+  Cooperation Group and endorsed by the Commission.
+- Clean Network: no row except Cyprus (low). state.gov was unreachable, and for Belgium, Luxembourg, Spain, Portugal
+  and Greece the only evidence seen was Wikipedia, in two cases citing a mismatched article. These are in leads.
+
+CONFLICTS BETWEEN SOURCES
+- Spain, Telefonica 5G core: Euronews ES (13 Jul 2025) says Telefonica gave the last part of its core to Nokia,
+  completing Huawei's exit from critical networks; El Pais via Xataka Movil (22 Aug 2025) says Telefonica renewed
+  Huawei for the residential 5G core until 2030 in Dec 2024; Light Reading (9 Sep 2026) and TNW (27 May 2026)
+  also say Huawei still supplies the consumer core. The later reports are followed.
+- Spain, RedIRIS contract value: EUR 10 million (The Record) vs US$11.7 million (La Republica); same contract.
+  Eunews (25 Sep 2025) describes "Spain chose Huawei for fibre" via the Interior Ministry, which appears to mix the
+  wiretap-storage contracts with the cancelled RedIRIS contract; not used for a row.
+- Germany, July 2024 deal: Reuters describes the 2029 stage as covering antennas, lines and towers; the Bundestag
+  notice (1 Apr 2026) and search-result text of the BMI release say only the critical functions of the network
+  management systems in access and transport networks. The Bundestag wording is followed; antennas may stay.
+- Germany, BNetzA key elements: 7 March 2019 (press-release URL stamp) vs 8 March 2019 (Simmons & Simmons).
+- Germany, NIS-2 act: pv magazine says Bundesrat still due on 21 Nov 2025; a snippet dates the act 2 Dec 2025.
+- France: Wikipedia's Huawei article dates the "no renewal after 2028" message to June 2020; Reuters and the
+  Clean Network article date it 22 July 2020; ANSSI's public statement was 5 July 2020.
+- Italy 2019: Reuters (5 Sep 2019) refers to a law passed in July; the golden-power extension to 5G is usually dated
+  to a March 2019 decree-law (not opened). The July 2019 urgent decree reportedly lapsed.
+- EU proposal timeline: 36 months from publication of the high-risk list (TNW, search results) vs "up to three
+  years" (The Record) vs "several years" (Euronews).
+- Belgium June 2020: official details were not published; the 35% cap is per press sources, described either as a
+  share of 5G sites per supplier or as a share of the non-core network.
+
+AGREEMENT / CONFLICT WITH THE WIKIPEDIA ROWS AND CHRISTIE'S 15 OCT 2021 STANCE (one line per country)
+- European Union: not in either file. Rows: 2020 toolbox, 2023 communication, 2026 proposal, 2026 recommendation.
+- Germany: Wikipedia 2019-03 BNetzA row agrees (no vendor named). Wikipedia 2023-09 proposal and 2020-10-04 draft
+  not sourced here (leads). Christie 3 (IT Security Act, May 2021) agrees: Bundestag vote 23 Apr 2021, in force end
+  of May 2021; note it was an enabling power, with the first vendor-specific step only in July 2024.
+- France: Wikipedia rows (2020-06 and 2020-07-22) are one event; sources here support July 2020 (5 July ANSSI,
+  22 July Reuters). Christie 3 (July 2020, no renewal after 2028, de facto ban) agrees.
+- Italy: no Wikipedia row. Christie 3 agrees on both events: Fastweb-Huawei core veto 22 Oct 2020 and Vodafone
+  conditional approval 20 May 2021 (reported 1 June). Added: Sept 2019 conditions, July 2019 decree, Mar 2021 ZTE veto.
+- Spain: Wikipedia 2020-10-02 Clean Network row not verified (lead). Christie 3 (June 2021 Telefonica deals with
+  Ericsson and Nokia) not sourced here. Later evidence cuts the other way: no high-risk designation under the
+  2022 law, Telefonica core renewal with Huawei to 2030, Spain opposing an EU-level ban in 2026.
+- Portugal: Wikipedia 2023-05 row agrees (deliberation dated 23 May 2023). Wikipedia 2020-10-01 Clean Network row
+  not verified. Christie 3 (three operators exclude Huawei without a government ban) agrees but only for the CORE
+  (Reuters, 30 Jul 2020); the government then said it had no a priori objection to any vendor.
+- Netherlands: Wikipedia rows 2019-04 and 2020-10-15 (KPN) agree. Christie 3 agrees on the outcome (Huawei out of
+  5G core, confirmed May 2021) but its causal story (barred after the April 2021 eavesdropping scandal) is not
+  what the sources say: the orders rest on the 2019 decree and KPN had excluded Huawei from the core since 2019.
+- Belgium: Wikipedia 2020-10-09 operator row agrees. Wikipedia Clean Network row not verified. Christie 3 agrees
+  (June 2020 core restriction: National Security Council, 22 June 2020; October 2020 Nokia), except that the Nokia
+  contracts were the operators', not the state's.
+- Luxembourg: Wikipedia 2020-10-08 Clean Network row not verified (its citation is about Belgium). Christie 3
+  (biggest operator picked Nokia, Dec 2020) partly agrees: the Dec 2020 Nokia deal was Proximus's Luxembourg arm
+  (Tango), which is probably not the biggest operator; the government had not banned Huawei.
+- Ireland: no Wikipedia row. Christie 2 (open; biggest operator has Huawei 5G contract, Ericsson core) consistent
+  with sources (Eir uses Huawei RAN, not core) though no contract date was found. After Christie's date: Nov 2021
+  decision to legislate and the 2023 Act; no designation found.
+- Austria: no Wikipedia row. Christie 2 (hesitant to pick sides) consistent: the only event found is the s. 45
+  enabling power in the TKG 2021, promulgated 28 Oct 2021, i.e. just after Christie's cut-off, with no designation.
+- Switzerland: no Wikipedia row. Christie 1 (full use) consistent in substance (Sunrise built 5G with Huawei, the
+  government said it had no power to intervene), but its "March 2020 major 5G deal" was not found; the Sunrise
+  contract predates Oct 2019. New: May 2026 consultation on a power to ban suppliers.
+- Malta: in neither file; nothing found.
+- Cyprus: Wikipedia 2020-10-20 MoU row repeated here as a LOW row (same Wikipedia source); not in Christie.
+- Greece: Wikipedia 2020-06-25 Clean Network row not verified (lead). Christie 3 partly agrees: Cosmote chose
+  Ericsson as sole 5G RAN vendor on 24 Mar 2020 (Ericsson release), but Vodafone Greece said in Sept 2020 it would
+  keep Huawei for 5G radio, and "Athens is considering banning Huawei" was not found.
+
+----------------------------------------------------------------------------------------------------
+GROUP C NOTES (Sweden, Denmark, Norway, Finland, Iceland, Estonia, Latvia, Lithuania, Poland, Czech Republic,
+Slovakia, Hungary, Slovenia, Croatia). Written 2026-12-14.
+
+LIMITS OF THIS RUN
+- The session's shared WebSearch budget ran out part-way through (after roughly 35 of my searches). From then on I could
+  only open URLs already returned by earlier searches. Not searched at all as a result: Iceland law (Icelandic-language),
+  Croatia (Croatian-language), Slovakia statutes, Norway's security regulation, Poland's January 2019 arrest, Czech 2025
+  act, Sweden after 2022, Hungary after the 2026 election. These are in group_C_leads.csv.
+- Many sites returned 403 to the fetch tool and were not retried or worked around: 2017-2021.state.gov, mobileworldlive,
+  scmp, techrepublic, telecoms.com, computerweekly, sloveniatimes, sta.si / english.sta.si, intellinews, jurist, bloomberg,
+  kam.lt, lrv.lt, 15min.lt, ft.dk, italaw, hungarytoday, icelandmonitor, valtioneuvosto.fi, dig.watch. Lovguiden 429,
+  emerging-europe 523, retsinformation.dk rendered empty.
+- Pages were read through the WebFetch tool, which returns a model-written digest of the page. evidence_phrase values are
+  the phrases that digest presented as quotations; a few may be near-verbatim rather than exact (flagged in notes where I
+  doubt it, e.g. Hungary 2020-04). The lead should spot-check phrases against the live page.
+- One PDF was read directly: CJEU press release 42/26 (Estonia, C-354/24).
+
+JUDGEMENT CALLS
+- US joint declarations / MoUs (POL, EST, LVA, LTU, CZE, SVK, SVN) are coded clean_network_join, scope "all 5G", vendor
+  "high-risk vendors": none of the texts names a company or excludes anyone. Christie reads several of them as
+  "effectively shutting Huawei out"; that is an interpretation, not what the documents say.
+- Estonia declaration: date is the White House release date (1 Nov 2019); the page gives no separate signing date.
+- Slovakia declaration: 22 Oct 2020 (signed "late on Thursday" in Washington per STVR/TASR) versus 23 Oct in the
+  Wikipedia file. I used 22 Oct and noted the conflict.
+- Lithuania MoU: 16 or 17 Sept 2020 (tweet on the 16th Washington time; Baltic Times says "agreed on September 17"). Used 17.
+- Sweden: the Nov 2020 interim suspension is coded reverse (court) and the 16 Dec 2020 appeal ruling restoring the
+  conditions is coded ban (court). Both are interim steps; the lead may prefer to fold them into notes. Court rows carry
+  vendor = Huawei because Huawei was the litigant; the PTS conditions cover both vendors.
+- Sweden PTS decision coded ban (the conditions name Huawei and ZTE and cover new installs plus removal from central
+  functions by 1 Jan 2025). Source is Telecompaper/Al Jazeera, not PTS's own page.
+- Finland Dec 2020 law coded restrict, scope "5G core" (law covers "critical parts" of networks; no vendor named).
+  The 19 Dec 2025 Traficom regulation (in force 19 Dec 2026) extends critical parts to some 5G base stations; coded
+  restrict / 5G RAN. Neither is a named-vendor ban.
+- Denmark: three steps kept apart: bill (10 Dec 2020, actor government), act in force (2021, low confidence, year only),
+  first use against Huawei (TDC NET DWDM order, public 30 May 2023; coded ban, scope "other" because it is the optical
+  transmission network, not 5G). The June 2026 High Court ruling is coded restrict (ban upheld as lawful, compensation
+  added); it is not a reversal.
+- Estonia 2022 row is a government decision on one operator's (Elisa) authorisation applications; it is the clearest
+  dated evidence of Huawei being treated as high-risk, with removal dates 31 Dec 2025 (5G) and 31 Dec 2029 (2G-4G).
+- Estonia 24 Nov 2021: day inferred from "Wednesday" plus page timestamp; +/- 1 day.
+- Latvia 2023 Cabinet Regulation No. 94: coded restrict (case-by-case Bureau opinion, not an origin ban). It lapsed
+  2 July 2025 when Regulation No. 397 replaced it; I could not check whether the clause carried over.
+- Lithuania May 2021 law coded ban at low confidence: only a passing reference was opened.
+- Czech Republic: Dec 2018 NUKIB warning coded restrict (binding duty to assess risk, not a ban; scope "other" since it
+  covers all critical information infrastructure). Feb 2022 recommendation coded restrict although explicitly
+  non-binding: could be de_facto_exclude or dropped. Evidence against de facto exclusion: Vodafone and T-Mobile CZ were
+  still building 5G RAN on Huawei in June 2023 (Lupa.cz).
+- Hungary: several rows are government-backing markers rather than network decisions (2018 MoU, 2020 R&D centre, 2021
+  education agreement, 2023 statement); the last three rest on one-line mentions in a CMS law-firm guide (low).
+  The Telenor Hungary/ZTE row is a 2019 pilot only.
+- Slovenia Feb 2022 rejected bill is coded restrict with "PROPOSAL, NOT ADOPTED" in notes, per the brief.
+- Slovenia 28 Sept 2022 act: page NOT opened (403); row is from the search snippet only, confidence low.
+- Poland: the January 2019 arrest and the 2020-2025 drafts have no rows (not decisions / not verified). The enacted law
+  is dated by the presidential signature, 19 Feb 2026; it was referred to the Constitutional Tribunal but is in force.
+- Not given rows: Huawei v Sweden ICSID case; Huawei's Oct 2025 letter threatening treaty arbitration against Poland
+  (WBJ 2025-10-21, opened); the 25 June 2020 US Clean Network announcement (no source could be opened).
+
+NOTHING FOUND
+- Croatia: no national decision found. Searched "Croatia Huawei 5G stance government ban no ban decision Plenkovic" and
+  "Croatia 5G security Huawei high-risk vendors cybersecurity act 2024 HAKOM operators ...". Opened: Total Croatia News
+  2020-01-25 (US official Strayer urging caution in Zagreb; no Croatian position), HAKOM 2020-01-29 (EU toolbox only),
+  Cullen International 2026-03-23 ("a framework has been proposed" in Croatia). The 2024 Cybersecurity Act (NN 14/24)
+  appeared in search but I could not confirm any vendor clause. No row.
+- Iceland: no state decision verified. Searched "Iceland law telecommunications security 5G equipment suppliers Althingi
+  Huawei restriction"; a second search failed on budget. Only the Nova-Huawei trial MoU (2019) has a row.
+- Slovakia: nothing beyond the Oct 2020 declaration. CMS guide (2025) says the memorandum is not binding and mentions no
+  vendor rule; Cullen (2026) says Slovakia has a high-risk-supplier framework for all NIS2 sectors, undated.
+- Norway: no law or Clean Network statement verified; only the 2019 "no bans" statement and two operator choices.
+- Sweden 2023-2026, Finland beyond the 2025 regulation, Denmark beyond the 2026 ruling: nothing further found.
+
+AGREEMENT / CONFLICT WITH THE STARTING FILES (one line per country)
+- Sweden: agrees with Wikipedia (Oct 2020 PTS, June 2021 court; exact days now 20 Oct 2020 and 22 June 2021) and with
+  Christie 4; adds the Nov/Dec 2020 interim rulings and the 22 June 2022 appeal ruling.
+- Denmark: Wikipedia's 25 June 2020 Clean Network listing not verifiable. Christie 3 fits, but its justification cites a
+  May 2021 investment-screening law; the relevant statute is the 2021 telecom supplier-security act, first used against
+  Huawei in 2023.
+- Norway: Christie's Dec 2019 Telenor event confirmed (13 Dec 2019); "no official restrictions" consistent with the
+  Sept 2019 minister statement. Wikipedia Clean Network listing not verifiable.
+- Finland: agrees with Christie (law passed 7 Dec 2020); new 2025 regulation post-dates Christie.
+- Iceland: in neither file; nothing verified beyond an operator trial.
+- Estonia: Wikipedia Clean Network listing not verifiable; own declaration is 1 Nov 2019. Not in Christie. By 2022 this
+  is a 3-4 on Christie's scale (Huawei refused authorisation, removal deadlines).
+- Latvia: Wikipedia listing not verifiable; own declaration 27 Feb 2020. Not in Christie.
+- Lithuania: in neither file; MoU Sept 2020, law May 2021.
+- Poland: Christie's Sept 2019 declaration confirmed (2 Sept 2019), but Christie's 4 "full ban" overstates 2021: the
+  high-risk-vendor law was only enacted in Feb 2026 and no supplier had been designated at last report. I could not
+  identify the "list with stringent security criteria" Christie mentions.
+- Czech Republic: Christie's May 2020 declaration confirmed (6 May 2020). "Failed to gain security clearance" not found;
+  Huawei was still in Vodafone/T-Mobile 5G RAN in 2023, so 3 looks generous to the restriction side.
+- Slovakia: agrees on the declaration; date 22 Oct (my source) vs 23 Oct (Wikipedia). Christie 3 rests on the declaration
+  alone; no binding rule found.
+- Hungary: agrees with Christie 1. Christie's "major 5G deal in October 2021" appears to be an education/innovation
+  cooperation agreement, not a 5G contract; and two of three operators moved away from Huawei by their own choice
+  (Magyar Telekom to Ericsson April 2020; Vodafone group core decision Feb 2020).
+- Slovenia: fills Wikipedia's undated declaration (13 Aug 2020). Not in Christie. Restrictive bill rejected Feb 2022;
+  softened act passed 28 Sept 2022 (low confidence).
+- Croatia: in neither file; nothing found.
+
+----------------------------------------------------------------------------------------------------
+GROUP D NOTES (written 2026-12-14)
+==================================
+Countries: Romania, Bulgaria, Albania, North Macedonia, Montenegro, Kosovo, Serbia, Bosnia and Herzegovina, Turkey,
+Ukraine, Georgia, Moldova, Armenia, Azerbaijan, Russia, Belarus, Kazakhstan, Uzbekistan, Kyrgyzstan.
+36 decision rows for 16 countries; no row for Bosnia and Herzegovina, Armenia, Belarus (see below).
+
+LIMITS OF THIS RUN
+- The shared WebSearch budget for the session ran out about two-thirds of the way through. After that I could only
+  open URLs already returned by earlier searches. Not searched at all: Bulgaria, North Macedonia, Georgia and
+  Belarus developments after 2021 (the queries were refused); Romania's Nov 2020 PM statement and Feb 2021
+  memorandum; Turkcell's Feb 2020 statement; MTS's 2021 Moscow launch. These are in the leads file.
+- 2017-2021.state.gov (all pages tried) returned 403, so no Clean Network MoU row rests on the primary text.
+  Those rows are 'medium' on RFE/RL and other news reports. Also 403/429/401: bta.bg, intellinews.com (one of two
+  pages), romania-insider.com, globalsecurity.org, 1tv.ge, thediplomat.com, telecoms.com, datacenterdynamics.com,
+  3dnews.ru, daryo.uz, mina.news; gov.me reset the connection twice. None were retried through other routes.
+- The GMF paper (Haxhixhemajli, Jan 2025) was fetched with WebFetch as a PDF; WebFetch could not parse it, so I
+  read the saved copy with pdftotext. Rows citing it (Kosovo 2024-01, North Macedonia 2021) rest on that reading.
+
+JUDGEMENT CALLS
+- Washington agreement of 4 Sept 2020 (Serbia, Kosovo): coded clean_network_join as the closest category (a 5G
+  pledge made to the US). For Serbia this is debatable: RFE/RL (July 2026) and GMF both say Serbia never joined
+  the Clean Network, and the pledge was not implemented. The lead may prefer 'restrict' with a note, or to drop it.
+- Albania June 2021 MoU with Blinken: coded clean_network_join although the Clean Network brand had been dropped.
+- Albania Oct 2020: date rests on an ambiguous '10.06.2020' on keithkrach.com plus RFE/RL of 20 Oct 2020 saying
+  Albania had already joined. Month precision, low confidence.
+- Ukraine 22 Dec 2020: a statement that Ukraine 'supports the principles' of the Clean Network, coded
+  clean_network_join; no signed document found.
+- Romania: the June 2021 law is coded restrict (authorisation regime, names no company); the Feb 2024 refusal of
+  Huawei's authorisation is coded ban, vendor Huawei. No ZTE decision found.
+- Russia Dec 2022: 'only Russian base stations from 2028' is import substitution against every foreign vendor,
+  including Huawei. Coded restrict / high-risk vendors for want of a better fit; it is not comparable with a
+  Western security ban and the lead may want to exclude it.
+- Operator rows coded operator_excludes (Telekom Srbija, Yettel/A1 Serbia, Crnogorski Telekom, Vala, Kcell) are
+  choices of Ericsson/Nokia; only A1 Serbia and Vala are described as deliberately avoiding Chinese kit.
+- Operator rows coded operator_selects_huawei include cooperation MoUs (Turk Telekom 2022, Turkcell 2025 and 2026),
+  a trial (Vodafone Ukraine 2025) and a CEO statement (Kyivstar 2023); only Turkcell 2019 and Uzbektelecom 2022
+  are supply contracts.
+- Proposals recorded as rows with 'proposal, not adopted' in notes: Montenegro 2025-11-19 (minister), Moldova
+  2026-11 (draft law). Proposals kept only in notes: Romania Dec 2024 Senate amendment, Russia Aug 2026 5G
+  phase-in, Uzbekistan July 2019 draft decree.
+- Turkey's 5G tender (Oct 2025; 60% localisation target, 30% domestically owned products; service from 1 April
+  2026) is not a decision about Chinese vendors, so it has no row; it is in the notes of the Turkey 2025 row.
+  The BTK page's own date read as 17 Nov 2026, which looks wrong for a tender of Oct 2025; the exact tender day
+  was not confirmed (Daily Sabah snippet suggests 16 Oct 2025).
+- Rows outside telecom networks proper, scope 'other': Ukraine SSSCIP-Huawei memorandum 2020, Serbia Huawei centre
+  2020, Azerbaijan R&D MoU 2021, Kyrgyzstan smart city 2018.
+
+NOTHING FOUND
+- Bosnia and Herzegovina: searched '5G Huawei BH Telecom Mtel HT Eronet vendor decision 2025 2026'. No state
+  decision. GMF: did not join the Clean Network; HT Eronet uses Ericsson, Telekom Srpske close to Huawei (undated).
+  US embassy urged BiH in Oct 2020 to join (RFE/RL Balkan 2020-10-20). 5G licence tender expected 2026 (trade.gov).
+- Armenia: searched 'Armenia United States memorandum of understanding 5G security'. No 5G MoU found; the 2019-2021
+  MoU in the brief looks like a false lead. Only the Aug 2025 US-Armenia memoranda (AI/semiconductors, energy,
+  Crossroads of Peace) came up. No Huawei decision found.
+- Belarus: searched 'Belarus Huawei 5G agreement beCloud A1 MTS government memorandum'. Decree No. 139 of 1 April
+  2025 creates a single 5G network under beCloud (ministry page opened); MTS launched 5G on it in April 2026
+  (onliner, myfin opened). No opened source names the vendor, so no row.
+- Kyrgyzstan: no 5G vendor decision; only the 2018 smart-city agreement.
+
+CONFLICTS BETWEEN SOURCES
+- Romania-US MoU: foreign ministry (via ACTmedia) 20 Aug 2019; RFE/RL 21 Aug 2019. Used 20 Aug.
+- Bulgaria/Kosovo/North Macedonia: 23 Oct 2020 (RFE/RL, state.gov snippets) against 28 Oct 2020 in person
+  (State Magazine snippet). Used 23 Oct.
+- Georgia: MoU dated 14 Jan 2021; Wikipedia row says 15 Jan (report date).
+- Romania 2024: CSAT decision 21 Feb; PM decision about 29 Feb (not stated exactly). One Europa Libera headline
+  reportedly misprints the year.
+
+AGAINST THE WIKIPEDIA ROWS AND CHRISTIE (one line per country)
+- Romania: Wikipedia 2020-11-01 and 2021-02 rows not checked (leads); 2020-06-25 US welcome not verified. Christie
+  'full ban, May 2021 bill': the law was promulgated 11 June 2021 and is an authorisation regime; the explicit
+  Huawei refusal came Feb 2024. Stance 4 at Oct 2021 overstates the legal position but matches the effect.
+- Bulgaria: agrees with Wikipedia (2020-10-23) and Christie (declaration Oct 2020); nothing later found.
+- Albania: Wikipedia undated commitment; I place the US announcement in Oct 2020 (low) and add the June 2021 MoU.
+- North Macedonia: agrees with Wikipedia (2020-10-23); adds 2021 law amendment (GMF). Not in Christie.
+- Montenegro: not in either; no policy until the Nov 2025 minister proposal.
+- Kosovo: agrees with Wikipedia (2020-10-23); adds Washington pledge and Vala-Ericsson 2024. Not in Christie.
+- Serbia: not in either; pledge of Sept 2020 not carried out, yet all three operators built 5G without Huawei in 2025.
+- Bosnia and Herzegovina: not in either; nothing found.
+- Turkey: agrees with Wikipedia (Turk Telekom MoU, 2 March 2022). Christie's Feb 2020 Turkcell statement not
+  verified, but Turkcell-Huawei ties in 2019, 2025 and 2026 fit stance 2 or 1.
+- Ukraine: Wikipedia 2020-12-23 'intent' is the report date of a 22 Dec statement of support. Christie's Oct 2020
+  Huawei memorandum confirmed (signed 15 Oct, announcement deleted 16 Oct); Oct 2021 Huawei tests not verified.
+- Georgia: Wikipedia 2021-01-15 against 14 Jan in my sources. Not in Christie.
+- Moldova, Armenia, Azerbaijan, Belarus, Uzbekistan, Kyrgyzstan: not in either file.
+- Russia: Christie 'full use' fits 2019-2021; the April 2021 MTS launch was not verified. Since Dec 2022 the rule
+  is domestic-only base stations from 2028, which cuts against Huawei too.
+- Kazakhstan: Christie's March 2021 'Huawei set to launch 5G' traced to Novastan/Tengrinews (low). By 2023 the
+  state-controlled Kcell chose Ericsson for 5G RAN, so 'full use' did not last.
+
+----------------------------------------------------------------------------------------------------
+GROUP E NOTES (Latin America and Caribbean), written 2026-12-14
+
+LIMITS OF THIS PASS
+- The session's shared WebSearch budget ran out part-way through. After that only pages whose URLs were already
+  known could be opened. Not searched at all, or searched only in one combined query: Venezuela, Bolivia, Cuba.
+  Not followed up for 2024-2026: Mexico, Panama (beyond June 2025), Jamaica, Honduras, El Salvador, Guatemala,
+  Peru, Colombia, Chile, Uruguay, Dominican Republic, Trinidad and Tobago.
+- Sites that returned 403 and were not retried: 2017-2021.state.gov, csis.org, usip.org, scmp.com, bnamericas.com,
+  nokia.com, fierce-network.com, courthousenews.com, cldp.doc.gov, telecoms.com. No primary Clean Network page
+  could be opened, so every clean_network_join row rests on press or Wikipedia.
+- Two American University PDFs ("5G connectivity in LA / in Caribbean") were fetched but contain only a map
+  legend as text; not used.
+
+JUDGEMENT CALLS
+- Costa Rica decree 44196 coded `restrict` (text bars high-risk suppliers from critical elements; home state not
+  bound by the Budapest Convention counts as a risk). Press and courts describe its effect as full exclusion of
+  Chinese vendors from 5G; `ban` is defensible. Court rulings that leave the decree standing are coded `restrict`
+  with actor court; the Feb 2024 provisional suspension is coded `reverse` (temporary, lifted Feb 2025).
+- Costa Rica ICE award coded operator_excludes although it is decree-driven, because the actor is the operator.
+- Paraguay tender clause coded `restrict` (formal tender condition naming no company, effect is exclusion).
+- Brazil 10 Nov 2020 coded clean_network_join although it was support for "principles", not accession.
+- Brazil 9 Mar 2021 row is dated to the minister's statement; the underlying ordinance date is unverified (lead).
+- Ecuador 14 Jan 2021 DFC row coded clean_network_join on the FT report relayed by CGD; officials denied it.
+- Panama 11 Jun 2025 coded de_facto_exclude, actor government, though announced by the US embassy.
+- Chile cable route (Jul 2020) and Guatemala IGSS contract (Feb 2025) are scope `other`; drop them if the
+  dataset is to hold only telecom-network decisions.
+- Uruguay Antel/Nokia 2019 coded operator_excludes though no exclusion policy was stated.
+- Dates inferred from weekday wording: Brazil 2021-02-25 ("Thursday", article Fri 26 Feb); Brazil 2020-11-10
+  ("Tuesday"); Argentina 2026-11-06 ("began on November 6").
+
+SOURCE CONFLICTS
+- Dominican Republic Clean Network: 17 Nov 2020 (elDinero, national communique) v 22 Nov 2020 (Wikipedia from
+  the State Department listing). Row uses 17 Nov.
+- Costa Rica ICE award: La Nacion says the board awarded on Tue 28 Apr 2026; Semanario Universidad says ICE
+  announced it Wed 29 Apr. La Nacion does not say Huawei was excluded from the round; Semanario does.
+- Costa Rica Feb 2024: one search summary said the union's measure was rejected, but La Nacion 2024-02-07 and
+  2025-09-12 both say it was granted in Feb 2024 and rejected in Feb 2025.
+- Argentina Personal 5G: Feb 2021 (El Economista) v April 2021 (Christie).
+- Ecuador: FT/CGD say a telecom commitment was a DFC condition; Economy Minister Pozo denied it (Expreso).
+- Brazil: a Polish outlet headline said Huawei was "admitted" to build networks after the auction, which is
+  consistent with no ban, not a conflict.
+
+COUNTRY BY COUNTRY (agreement with Wikipedia rows / Christie 2021 stance)
+Brazil: agrees with both Wikipedia rows (10 Nov 2020; Nov 2021 no ban) and Christie 2 (open). Adds the Feb 2021 rules and the government-network exclusion.
+Mexico: consistent with Christie 2 (Huawei in south/centre with restrictions near the border); the restriction is operator practice, no state rule found. 2025-26 not resolved.
+Argentina: Christie 1 (full use) fits 2021, date differs (Feb not April). New: Nov 2026 CNC directive restricting government procurement.
+Chile: agrees with Christie 2 (vendor-neutral statement sourced, Mar 2021). Cable route decision added.
+Colombia: Christie 2; the March 2020 "no ban" statement not found; May 2020 Huawei pilot permit sourced.
+Peru: Christie 2; 2019 trials confirmed (Entel March, article May 2019); operators still use Huawei 2024-25; no restriction found.
+Ecuador: agrees with Christie 3 (CNT picked Nokia after DFC deal); announcement was late Feb 2021, Christie says March.
+Uruguay: not in Christie or Wikipedia rows. Huawei MoU Aug 2019 sourced; no US 5G MoU of 2019 found (only a 2024 critical-technology MoU).
+Paraguay: not in either file. 2025 and 2026 tenders exclude Chinese vendors in effect.
+Bolivia: NOTHING FOUND; not searched (budget).
+Venezuela: NOTHING FOUND; not searched (budget).
+Costa Rica: not in either file (decree is after 2021). Five rows, 2023-2026 (the Sept 2025 appeal ruling is in the notes of the Feb 2025 row).
+Panama: not in either file. Only the June 2025 US-funded replacement sourced.
+Dominican Republic: agrees with Christie 2 (Feb 2021 no exclusion) after the Nov 2020 Clean Network joining.
+Guatemala: Christie 2; no 5G vendor rule found; one 2025 annulled Huawei IT contract.
+Honduras: NOTHING FOUND as a decision. Searched "Honduras Hondutel Huawei agreement", "Honduras Huawei Hondutel 2023 2024"; only a 2019 Huawei interview and an undated Americas Quarterly sentence.
+El Salvador: NOTHING FOUND. Searched "El Salvador Huawei 5G 2025", "El Salvador Huawei 2025 Bukele 5G".
+Cuba: NOTHING FOUND. Searched "Cuba ETECSA Huawei 5G"; Christie 2 unverified.
+Jamaica: NOTHING FOUND as a national decision. Searched "Jamaica Huawei 5G government minister statement"; Jamaica Observer 2020-10-25 and 2021-01-30 report a US warning and Huawei's own comments only.
+Trinidad and Tobago: not in either file. July 2019 minister statement on TSTT-Huawei 5G sourced.
+
+----------------------------------------------------------------------------------------------------
+GROUP F NOTES (South-East Asia, South Asia, Mongolia, Pacific) -- written 2026-12-14
+
+GENERAL
+- 40 rows in group_F_decisions.csv, 20 leads in group_F_leads.csv.
+- The session's shared WebSearch budget ran out about two-thirds of the way through. After that I could only open
+  URLs already surfaced by earlier searches. Coverage of Laos, Brunei, Pakistan, Mongolia, Fiji and of 2024-2026
+  developments in Indonesia, Philippines, Thailand, Cambodia, Sri Lanka is therefore thin: see leads.
+- Many sites refused automated fetches (403/401/toll redirect) and were not retried: Bloomberg-syndicating Jakarta Post,
+  SCMP, The Diplomat, Inquirer, ABS-CBN, Mobile World Live, Bangkok Post, The Register, DFAT, AIFFP, nec.com,
+  2017-2021.state.gov, Hanoi Times, Phnom Penh Post, Irrawaddy, Tempo, telecoms.com, DataCenterDynamics.
+- evidence_phrase: WebFetch returns a small model's reading of the page, not the raw page. Phrases are what it reported
+  as quotations; a few (marked in notes, or obviously descriptive, e.g. 'contracted CCSI and ZTE', 'Huawei is a supplier
+  to TPG', 'picked Finland's Nokia as its preferred technology partner', 'joined the U.S. Clean Network initiative',
+  'has signed a contract') may be near-verbatim rather than exact. Three low rows rest on search-result text only
+  (Indonesia 2020-10 and 2026-08; Vietnam 2020-01 partly) and say so.
+
+JUDGEMENT CALLS
+- Submarine cables (PNG 2018, Solomon Islands 2018, East Micronesia 2021/2023) are coded scope = other, vendor = Huawei
+  (Huawei Marine / HMN Technologies). The East Micronesia event is entered once for Micronesia and once for Nauru in
+  2021 (same event, two states on my list); the 2023 NEC contract is entered once (Micronesia) with Nauru in notes.
+- Malaysia 2021-07-02 (DNB picks Ericsson): coded actor = operator, operator_excludes, although DNB is a government-owned
+  vehicle; could be de_facto_exclude. Flagged in notes.
+- State-owned operators (Teletalk, Viettel, Nepal Telecom, DNB, Mytel part) are coded operator, with ownership in notes.
+- BSSN/BPPT MoUs (Indonesia) and the Sri Lanka school-digitisation agreement are government-backed agreements with
+  Huawei that are not about network equipment: coded allow, scope = other.
+- Philippines 2020-09-09 (DITO towers in military camps) is about a China Telecom-backed operator, not Huawei/ZTE gear;
+  vendor = high-risk vendors is a stand-in. Drop it if out of scope.
+- Nepal 2026-01-16 (billing tender cancelled, Huawei sole qualified bidder): coded de_facto_exclude because the ministry
+  halted the process, but the stated reason was procurement defects. Weak.
+- Vietnam 2020 clean_network_join: only a one-line reference in a 2026 Reuters piece; I doubt Hanoi signed anything.
+- Trials and R&D MoUs (Mytel 2019, AIS 2019, Thailand test bed) are coded as selections/allow with 'trial only' in notes.
+- Dates given as month/year where the source did not give the day; nothing was interpolated except weekday arithmetic
+  ('yesterday', 'Friday', 'Thursday'), which is stated in notes each time.
+
+SOURCE CONFLICTS
+- Mytel 5G test: Yicai Global implies 29 July 2019; Mytel statement in search results says 31 July 2019.
+- Solomon Islands 2022 loan: US$66m (AFP, RNZ) vs about US$100m in some Australian coverage (CNY 449m); lender described
+  as China Exim Bank (most) or 'Bank of China' (RNZ summary).
+- Singapore minister's words: 'we did not specifically exclude any vendor' (CNBC) vs 'We never explicitly excluded any
+  vendor' (Bloomberg/Light Reading). Wikipedia's Clean Network timeline dates the operator choice 29 June 2020; CNBC and
+  Light Reading put the final award and vendor announcements on 24 June 2020.
+- Cambodia April 2019: government press unit says 'cooperation agreement' signed 28 April; others say MoU, signatory
+  given variously as the telecom ministry or Telecom Cambodia; some reports say 29 April.
+- Viettel 2025: Reuters Nov 2025 describes a June 2025 Huawei-Viettel technology-transfer agreement; Reuters March 2026
+  says Viettel and VNPT signed 5G supply contracts with ZTE and Huawei in 2025.
+- Bangladesh: Daily Star (2025) dates Teletalk's six-site experimental launch to 12 December 2018; Huawei's release and
+  2021 coverage date it 12 December 2021. I used 2021.
+- Palau: joining announced by the US ambassador with President Remengesau's statement (Island Times, 15 Jan 2021), i.e.
+  before President Whipps took office on 21 Jan 2021.
+
+COUNTRY BY COUNTRY (vs Wikipedia rows and Christie et al. stance at 15 Oct 2021)
+Indonesia: 4 rows (BSSN MoUs 2021, 2023, 2026; BPPT 2020). No restriction found. Agrees with Christie = 1. Christie's 'December 2020 5G deal' not sourced (lead). No Wikipedia row.
+Vietnam: 7 rows. 2019-2024 operators avoid Huawei (agrees with Wikipedia rows and Christie = 3); 2025 awards to Huawei and ZTE are a clear change after Christie's date. Christie's 'January 2020 own 5G network' matches RCR's January 2020 report in spirit.
+Philippines: 4 rows (2019 DICT and trade secretary statements of no ban, Globe-Huawei 5G, 2020 DITO camps). Agrees with Christie = 1. No Wikipedia row. Nothing found for 2023-2026 (search budget).
+Malaysia: 4 rows. 2019 Mahathir, 2021 DNB-Ericsson (Christie = 3 rests on this), 2023 Anwar statement and 2025 U Mobile choosing Huawei and ZTE mean Christie's 3 no longer describes Malaysia. No Wikipedia row.
+Thailand: 4 rows (2019 test bed, AIS and True deals with Huawei/ZTE). Agrees with Christie = 1. No Wikipedia row.
+Singapore: 3 rows. Agrees with Wikipedia (operators chose Ericsson/Nokia; date 24 not 29 June 2020) and Christie = 3 (operators rejective, Huawei with smaller firms). Government said no vendor was excluded.
+Cambodia: 1 row (April 2019 agreement). Not in Christie or Wikipedia rows.
+Laos: nothing codable found. Searched 'Laos 5G Huawei Lao Telecom Unitel launch Huawei ZTE government agreement'; opened VietNamNet (Viettel/Unitel 5G plan, no vendor). See leads.
+Myanmar: 1 row (Mytel-Huawei test July 2019). Agrees with Christie = 2 (cites the same test). Nothing found after the 2021 coup on network equipment (only surveillance-camera reporting).
+Brunei: nothing codable. Searched 'Brunei 5G Unified National Networks UNN vendor Huawei Ericsson Nokia 5G launch 2023'; opened AITI release (launch 22 June 2023), UNN page, RCR, The Star: none names a vendor. See leads.
+Pakistan: nothing codable. Searched 'Pakistan Huawei 5G government MoU IT ministry 2023 2024 2025 5G launch ZTE trial PTA' and 'Pakistan Jazz Zong Ufone 5G vendor Huawei ZTE Nokia contract 2025 2026'; opened TelecomTV (licences 19 March 2026, no vendor). Christie = 2 unverified by me. See leads.
+Bangladesh: 1 row (Teletalk-Huawei 5G, 12 Dec 2021). Christie = 1 ('official launch reportedly near' in Oct 2021) is consistent. Commercial 5G by Robi and Grameenphone on 1 Sept 2025, vendors not named.
+Sri Lanka: 1 row (2023 Huawei school agreement; 'cautious approach' on 5G). Consistent with Christie = 2. No vendor decision found; 5G auction planned for Dec 2025 per search results.
+Nepal: 2 rows (2019 ZTE/CCSI contract; Jan 2026 tender cancelled). Dec 2025 plan for standalone 5G by open bidding would end Huawei's incumbent role; no award seen. Not in Christie or Wikipedia rows.
+Mongolia: nothing codable. Searched 'Mongolia 5G Huawei Unitel Mobicom Nokia Ericsson vendor 5G launch government Huawei agreement'; opened Inside Mongolia (nationwide 5G May 2025, five licensees, no vendor). See leads.
+Papua New Guinea: 1 row (Nov 2018 keeps Huawei cable deal). Dec 2025 Google/Australia cables noted in leads.
+Solomon Islands: 2 rows (2018 Coral Sea cable displaces Huawei; Aug 2022 Huawei towers loan). Malaita's refusal in leads.
+Fiji: nothing codable. Searched 'Fiji Huawei 5G Vodafone Fiji Digicel Telecom Fiji vendor government Huawei security Clean Network Fiji'; opened Telecom Fiji statement (May 2019, limited Huawei use). No government position found.
+Nauru: 2 rows (Clean Network 12 Jan 2021, agrees with Wikipedia; East Micronesia tender 2021).
+Palau: 1 row (Clean Network, Jan 2021; Wikipedia says 14 Jan, my source supports 'by 15 Jan').
+Micronesia: 2 rows (East Micronesia tender closed without award June 2021; NEC contract June 2023). No FSM government statement found.
+
+----------------------------------------------------------------------------------------------------
+GROUP G NOTES (Gulf, Middle East, North and sub-Saharan Africa) -- written 2026-12-14
+46 decision rows, 22 of 27 countries. No ban / restrict / de_facto_exclude / clean_network_join / reverse found for any country.
+
+LIMITS OF THIS PASS
+- The session's shared WebSearch budget ran out after about 45 of my searches. Each country got at least one search, but the
+  planned second round (2023-2026 government statements for South Africa, Kenya, Nigeria, UAE, Bahrain; Safaricom Ethiopia/DFC;
+  Tanzania MoU; MTN/Vodacom vendors) was refused. After that I could only open URLs already surfaced. So 2023-2026 coverage is
+  thin outside Kuwait, Qatar/Ooredoo, Egypt, Iraq, Zambia, Ghana, Uganda, Jordan, and absence of a row is NOT evidence of no event.
+- Sites that refused the fetch and were not retried: telecoms.com, mobileworldlive.com, scmp.com, datacenterdynamics.com (403);
+  saudigazette.com.sa (402); alfa.com.lb (request rejected); orange.com (cookie wall); moc.gov.gh, businessdailyafrica (404).
+- No clean_network_join found for any country in the group, but I did not search state.gov specifically for each one.
+
+JUDGEMENT CALLS
+- Almost all rows are operator rows or cooperation MoUs. Explicit government "we will not ban" statements with an opened source:
+  Bahrain (26 Mar 2019), South Africa (5 Jul 2019), Kenya (Jul 2019, Aug 2020), Oman (Feb 2020, officials' remarks).
+- UAE 2021-12-14 (F-35 talks suspended) is coded allow, but the official did not name Huawei; the link is Reuters' framing.
+  Treat as context; drop it if the dataset wants only explicit Huawei decisions.
+- Government-Huawei MoUs outside 5G (cloud, data centres, smart villages, training) are coded allow with scope `other` or
+  `government networks`: Saudi Arabia 2022, Egypt 2019 and 2024, Kenya 2019 (Konza), Senegal 2021, Zambia 2024, Angola 2022,
+  Iraq 2026, Kuwait 2026 (CITRA). They show the state's stance, not a telecom-network rule. Filter on scope if only 5G is wanted.
+- Egypt 2019-02-25: actor is the state-owned operator (Telecom Egypt) but decision is `allow` because the ministry announced it
+  and it is a cloud MoU, not a 5G vendor selection.
+- Kuwait 2025-08 (nationwide 5G-A by Huawei and a ministry contractor) coded government/allow; could be read as operator-level.
+- One Ooredoo Group announcement produces several country rows (Mar 2020: Kuwait, Oman, Tunisia; Mar 2023: Oman, Iraq;
+  Mar 2024 core: Qatar, Algeria). These are decisions of the Qatari state-controlled parent, not independent national events:
+  cluster them or keep one per event in any count. The 2023 agreement also covers Kuwait and Tunisia, and the 2024 core deal also
+  covers Kuwait, Oman, Iraq and Tunisia; I did not write those extra rows.
+- Trials are coded operator_selects_huawei with "trial" in legal_form (Nigeria 2019, Lebanon 2018, Senegal 2020); they are weaker
+  than supply contracts. Several "selects" rows are multi-vendor (Safaricom Huawei+Nokia; STC and Zain KSA also Nokia/Ericsson;
+  Etisalat also Ericsson; Nigeria three vendors; Econet Zimbabwe Ericsson+ZTE). Noted per row.
+- Zimbabwe row is ZTE, not Huawei; scope `5G RAN` there is my assumption.
+- Dates: where the source gave only an article date or "this week / last month", I used month precision, except where a weekday
+  in the text pins the day (Ethiopia 9 May 2022, Egypt 25 Feb 2019, Bahrain 26 Mar 2019), which is said in notes.
+- Jordan: operators chose Nokia/Ericsson in 2023 (operator_excludes). Claims of a secret government instruction rest on anonymous
+  pieces I did not open and would not trust; if confirmed, the right code is de_facto_exclude. This is the only hint of a
+  restriction anywhere in the group.
+
+COUNTRIES WITH NO ROW (searched, nothing usable)
+- Iran: searched "Iran 5G Huawei MCI Irancell 5G equipment vendor; Huawei Iran withdrawal sanctions 2020". Only analysis that
+  Huawei stood to gain after Ericsson left; MCI/Irancell 5G from 2021 with no vendor named in the page opened.
+- Morocco: searched 5G licences/launch and vendors (English and French). Licences July 2025, launch 7 Nov 2025, no vendor
+  conditions mentioned; Le360 (opened) says Huawei has partnerships with all three operators but gives no dated contract.
+- Tanzania: searched Vodacom/Airtel/TTCL. Vodacom launched 5G on 1 Sept 2022 (Vodafone release names no vendor; Nokia per
+  snippets). A ministry-Huawei MoU appeared in a snippet with no date or URL.
+- Cote d'Ivoire: searched 5G Orange/MTN/Huawei (French). MTN launched 5G in 19 cities on 11 Dec 2026 (AIP), vendor not named.
+- Rwanda: searched 5G launch and Huawei MoU. MTN Rwanda 5G June 2025 on an Ericsson-modernised network; nothing on Huawei/ZTE.
+
+AGREEMENT WITH WIKIPEDIA ROWS AND CHRISTIE (as of 15 Oct 2021)
+The Wikipedia file has no rows for any Group G country (its "Oman" grep hits are Romania).
+- Saudi Arabia: Christie 1, agrees. Its Oct 2019 event = Zain KSA launch on Huawei network, 15 Oct 2019 (sourced, Huawei release).
+- United Arab Emirates: Christie 1, agrees. Event = Etisalat-Huawei partnership, 25 Feb 2019 (sourced).
+- Qatar: Christie 1, direction agrees, but its "March 2020" event looks like the Ooredoo Group deal, which does NOT include
+  Qatar. Sourced Qatar events are Vodafone Qatar 29 Apr 2019 and the Ooredoo core deal of 11 Mar 2024.
+- Kuwait: Christie 1, agrees. March 2020 = Ooredoo Group deal covering Kuwait (sourced, article 8 Mar 2020).
+- Oman: Christie 1, agrees. Feb 2020 "green light" = Developing Telecoms report of 26 Feb 2020 quoting officials (sourced);
+  it is remarks by a TRA official and a Shura member, not a formal decision.
+- Bahrain: not in Christie. Minister's "no concern" statement 26 Mar 2019; stc Bahrain with Huawei, Batelco with Ericsson.
+- Iran: Christie 2. Nothing sourced; cannot confirm or contradict.
+- Iraq: Christie 2, consistent. Later Huawei rows (Ooredoo/Asiacell 2023, state company MoU Oct 2026).
+- Jordan: not in Christie. 2023 operator choices went against Huawei.
+- Lebanon: not in Christie. Only a 2018 state-operator trial with Huawei.
+- Egypt: Christie 2, agrees (government/state-operator MoUs with Huawei 2019, 2024; Telecom Egypt 5G with Huawei 2025).
+- Morocco: Christie 1. Could not find the Jan 2020 Huawei statement or any dated decision; neither confirmed nor contradicted.
+- Algeria: Christie 2, consistent; only the Ooredoo core deal (2024) sourced.
+- Tunisia: not in Christie. Ooredoo-Huawei 2020; Tunisie Telecom launched 5G with Ericsson in Feb 2025 (not coded).
+- South Africa: Christie 1, agrees. Ramaphosa 5 Jul 2019; Rain-Huawei Feb 2019 and standalone 5G July 2020 (Christie's event).
+- Nigeria: Christie 2, agrees. Event = MTN trial 25 Nov 2019, Huawei in Abuja only (ZTE Calabar, Ericsson Lagos).
+- Kenya: Christie 1, agrees. Event = Safaricom launch 26 Mar 2021 (Telecompaper says launch on 26 March; Huawei and Nokia).
+- Ethiopia: Christie 1, agrees in direction. Its April 2021 plan not sourced; the 5G launch itself was 9 May 2022 (Huawei; RCR adds ZTE).
+- Ghana: Christie 2, consistent. Only Telecel-Huawei MoU (Nov 2025) sourced; the state-backed 5G wholesaler uses non-Chinese vendors (lead).
+- Angola: Christie 2, agrees. Its event = Huawei's USD 60m technology park, announced Aug 2020, opened Nov 2022 with a ministry MoU.
+- Uganda, Zambia, Zimbabwe, Senegal: not in Christie; rows are pro-Huawei/ZTE. Tanzania, Cote d'Ivoire, Rwanda: not in Christie; no rows.
+
+SOURCE CONFLICTS
+- Safaricom launch: Telecompaper (25 Mar 2021) says launch on 26 March; one search snippet said the Nairobi event was 25 March.
+- Ethio Telecom vendors: Anadolu names Huawei only; RCR Wireless says Huawei and ZTE.
+- Econet Zimbabwe: TechAfrica News / The Herald say Ericsson and ZTE; Ericsson's release presents an Ericsson launch.
+- Rain: TechCentral names Huawei as partner at MWC 2019; a Nokia release from the same week also claims Rain's first 5G network.
+- Zain KSA: Huawei release says "Huawei-powered 5G network" (Oct 2019); Nokia announced the main 5G contract in June 2019.
+- Konza (Kenya): amounts differ (KES 17.5bn / USD 172-175m); signing day not confirmed.
+- Senegal data centre cost: 46bn CFA (given as USD 18.2m, which does not convert) versus USD 150m Eximbank loan in snippets.
+- CITRA-Huawei MoU: CITRA page dated 13 Jul 2026; Kuwait Times snippet says signed on a Sunday (12 Jul 2026).
+- MTN Nigeria trial length: three months in most reports, six in one.
+

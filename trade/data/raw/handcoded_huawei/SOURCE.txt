@@ -1,0 +1,84 @@
+Huawei / ZTE national decisions, hand-compiled (handcoded_huawei)
+================================================================
+
+What this is
+  An original hand-compilation, made for this project, of national decisions on Huawei and ZTE equipment in
+  telecom networks (mainly 5G), 2018 to 2026: one row per decision event. No open dataset of this exists.
+  It is a source file, not a generated one: do not regenerate it from scripts.
+
+Files
+  decisions.csv        285 events, 104 states plus the European Union (iso3 EUU). Per-row sources are in the file.
+  country_status.csv   104 states: date of first restriction and status at end 2019, 2021, 2023, 2025, derived
+                       mechanically from decisions.csv (rule below). The European Union has no status row.
+  unverified_leads.csv 202 claims that could not be verified from an opened source. Not facts. Not for analysis.
+  coder_notes.txt      judgement calls, gaps, conflicts between sources, the checks made.
+
+How it was compiled
+  Compiled on 2026-12-14 by Claude (an AI coding agent) for the project owner, from public web pages found by web
+  search and opened and read in that session. Countries were split into seven groups, each researched separately;
+  the rows were then merged, validated and a sample of 20 rows was re-opened and checked against its source
+  (all 20 supported the row; one date was corrected by a day). Summaries are in the compiler's own words.
+  Every row's source_url was opened in that session. Where only a secondary mention could be opened (a passing
+  reference, a search-result snippet, or a Wikipedia page), confidence is low and notes says so.
+  Pages were read through a fetch tool that returns a digest of the page, not its raw text: a detail in a summary
+  can be wrong even where the source supports the event. Check the source before quoting a row.
+  Sites that refused automated access (403, bot challenge, paywall, login) were not retried or reached through
+  any archive or proxy; another source was used or the claim went to unverified_leads.csv.
+
+Columns of decisions.csv
+  country, iso3        common English name; ISO 3166-1 alpha-3 (Kosovo XKX, European Union EUU).
+  date, date_precision date of the decision or announcement itself, only as precise as the source supports
+                       (day / month / year). Effective dates and deadlines are in summary or notes.
+  actor                government / regulator / legislature / court / operator. Operator rows are kept but are
+                       not state decisions; a state-owned operator is still "operator".
+  decision             ban                     Chinese vendors legally or formally excluded
+                       restrict                excluded from core, capped share, high-risk-vendor regime, licence or
+                                               authorisation conditions, phase-out deadline, security-review law
+                       de_facto_exclude        no formal rule but a government-steered outcome
+                       clean_network_join      joined the US Clean Network, or signed a 5G security MoU or joint
+                                               declaration with the US (notes says when the only evidence is a US
+                                               announcement)
+                       allow                   explicit decision or statement to permit, or a government-backed
+                                               contract, MoU or launch with Huawei or ZTE
+                       reverse                 a prior restriction lifted, suspended or softened
+                       operator_excludes       operator picks non-Chinese vendors or removes Chinese equipment
+                       operator_selects_huawei operator contracts Huawei or ZTE
+  scope                5G core / 5G RAN / all 5G / all telecom / government networks / other
+                       ("other" = not a public-network rule: cables, cloud and data-centre deals, export controls, 6G).
+  vendor               Huawei / ZTE / both / high-risk vendors (the rule names no company).
+  legal_form           free text: law, decree, regulator decision, statement, MoU, court ruling, contract...
+  reversed_or_superseded_by  a later row that replaces or undoes this one.
+  summary              one or two sentences in the compiler's words.
+  source_url, source_name, source_date   the page opened; its publisher; its publication date if shown.
+  confidence           high = primary source (law, regulator or government page, official release; for operator
+                       rows the operator's or vendor's release); medium = news report, law-firm or think-tank note
+                       read directly; low = secondary mention only.
+  notes                caveats, other sources, conflicts. Rows whose notes begin "Not counted in country_status.csv"
+                       are proposals, failed bills or rules not aimed at Chinese vendors.
+
+Rule for country_status.csv
+  Counted: rows by a state actor (not operator), scope other than "other" and "government networks", decision
+  ban / restrict / de_facto_exclude / allow / reverse, and not marked as not counted. Read in date order:
+  ban sets ban; restrict or de_facto_exclude sets restrict unless a ban already stands; reverse clears the
+  restriction; allow sets allow only while no restriction stands. A status is carried forward to later years.
+  none = the state has a counted row later, but none by that date. unknown = no counted state row at all.
+  clean_network_join and operator rows never set a status; they are listed in `basis`.
+  Carrying forward is an assumption: for most states 2023-2026 was searched thinly (see gaps).
+
+Known gaps
+  - The web-search allowance for the session ran out part-way through every group. Coverage of 2023-2026 is
+    patchy, and for many states only one or two searches were run. Absence of a row is not evidence that nothing
+    happened. unverified_leads.csv lists what was left unchecked.
+  - No row: Croatia, Malta (EU); Cuba, Iran, Morocco, Pakistan (in the Christie file); Bosnia and Herzegovina,
+    Armenia, Belarus, Bolivia, Venezuela, Honduras, El Salvador, Jamaica, Laos, Brunei, Mongolia, Fiji, Tanzania,
+    Cote d'Ivoire, Rwanda. See coder_notes.txt for what was searched.
+  - The US State Department archive (2017-2021.state.gov) refused automated access, so no Clean Network row
+    rests on the US primary text. Twelve clean_network_join rows rest on Wikipedia alone (confidence low).
+  - 49 of 104 states have no counted state decision and so status "unknown"; most are states where only operator
+    contracts or cloud and data-centre agreements were found.
+  - Operator rows are a sample, not a census of vendor contracts.
+  - Not double-coded; no second reader.
+
+Licence and credit
+  Original compilation for this project; facts with per-row citations to the pages read. The pages cited keep
+  their own copyright; no text is reproduced beyond a short phrase.

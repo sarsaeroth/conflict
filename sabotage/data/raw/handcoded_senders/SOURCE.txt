@@ -13,7 +13,7 @@ estimates of completeness:
   israel.csv          95   55-65%          second pass with search (see notes file)
   china.csv           62   a third-half    7 of 44 helper rows, all matched
   pakistan.csv        65   45-55%          second pass with search (see notes file)
-  north_korea.csv     34   about half      about a third of helper rows, matched
+  north_korea.csv     45   about two thirds  second pass with search (see notes file)
   india.csv           30   50-60%          second pass with search (see notes file)
   belarus.csv         12   a third-half    none
   iran.csv           134   55-65%          second pass with search (see notes file)

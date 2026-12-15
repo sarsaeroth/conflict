@@ -127,3 +127,122 @@ COMPLETENESS (honest estimate)
   source, and nothing after 2017 was searched.
 - Violence to persons: about a third of what a proper search would find. This is the weakest part.
 - Overall: perhaps half. Counts by year after 2018 are not reliable evidence of a decline.
+
+SECOND PASS 2026-12-19
+Made with web search working (49 searches used of an allowance of 80; no helper agents). Built by
+.work/sab_senders/nk_pass2/build.py from a snapshot of the first-pass file. 45 rows, PRK-001 to PRK-045.
+New rows take the next free numbers, so ids are no longer in date order after PRK-034.
+
+ROWS ADDED (11)
+- PRK-035 Dandong, 21 Aug 2011: South Korean missionary killed (poison). Tier A, level "court": a Seoul
+  judgment of 5 Dec 2012 records the poisoning. target_state is China, which recorded a suicide
+  (target_played_down = yes); the attribution date is the victim's state's, not China's.
+- PRK-036 Yanji, 22 Aug 2011: poison-needle attack on a second South Korean, survived. media_only.
+- PRK-037 Seoul, 9 June 2012: newspaper's databases and editing system destroyed. Police attribution 16 Jan 2013.
+- PRK-038 Paris, first week of Nov 2014: reported attempt to abduct a student linked to a purged official.
+  media_only, low confidence.
+- PRK-039 Hanstholm, Denmark, from 10 Nov 2014: asylum seeker followed, threatened, assaulted. media_only and
+  the weakest row in the file (the victim's belief, relayed by a rights group to one outlet).
+- PRK-040 Seoul, announced 17 May 2015: drug traffickers charged over a 2009-2010 paid plot to kill Hwang
+  Jang-yop. In the period only by the date it was uncovered; month precision.
+- PRK-041 central DMZ, 22-24 Aug 2015: drone crossings during the crisis talks, disclosed 2 Sept 2015. Tier C.
+- PRK-042 two railway operators, statement of 8 Mar 2016: attempts on staff mail accounts as preparation
+  against rail control. Tier D, borderline (access sought, not obtained); year precision.
+- PRK-043 Changbai, 30 Apr 2016: ethnic-Korean Chinese pastor killed. media_only; North denied 5 May 2016.
+- PRK-044 about 160 firms and agencies, detected Feb 2016, announced 13 June 2016: access to some 140,000
+  computers said to be held for a later attack. Tier D, borderline (mostly data theft).
+- PRK-045 Kansas hospital, May 2021: ransomware that cut access to records and equipment computers; US
+  indictment 25 July 2024. Tier B, borderline (extortion; kept on the same reasoning as WannaCry). Drop it
+  if ransomware is to be read as theft.
+
+ROWS CHANGED (id, field, old -> new; sources and notes were rewritten on every row named)
+- PRK-001: sources only (press reports for the 24 May measures and the 9 July 2010 Council statement).
+- PRK-003: public_date '' -> 2012-10-09; first_official_attribution_date '' -> 2012-10-09; attribution_level
+  official_definite -> court; charge_or_trial_date '' -> 2012-10-09; conviction_date '' -> 2012-12-05;
+  confidence low -> medium; "what" now says the plan was a staged traffic accident to injure, paid for in
+  July 2010. No longer rests on Wikipedia.
+- PRK-004: incident_date 2010-08-01 (month) -> 2010-08-23 (day); incident_end_date '' -> 2010-08-25;
+  first_official_attribution_date '' -> 2010-10-04; confidence low -> medium.
+- PRK-005: incident_date 2010-10-20 (month) -> 2010-10-19 (day, the formal detention); arrest_date '' -> 2010-10-19.
+- PRK-006: incident_date 2011-03-01 (month) -> 2011-03-04 (day); public_date '' -> 2011-03-04;
+  first_official_attribution_date '' -> 2011-04-05 (police); confidence low -> medium.
+- PRK-009: public_date '' -> 2011-09-16. Attribution date left blank on purpose: officials at first avoided
+  linking the arrest to the North.
+- PRK-010: public_date '' -> 2012-05-02; first_official_attribution_date '' -> 2012-05-02.
+- PRK-011: sources (Wikipedia no longer the only one); denial dated 12 Apr 2013; machine count given as a range.
+- PRK-012: sources replaced (no Wikipedia).
+- PRK-013, PRK-014, PRK-015: sender_acknowledged no -> denied (statements of 14 Apr 2014).
+- PRK-016: incident_date_precision day -> week (the report opened does not give the day of the find);
+  public_date '' -> 2014-09-15; first_official_attribution_date '' -> 2014-09-15 (suspected). No longer
+  rests on Wikipedia.
+- PRK-017: sources; the 6 Sept 2018 charge date now rests on a press report of that day; first denial 3 Dec 2014.
+- PRK-018: KEPT. foiled yes -> partly; damage none -> minor; act_type and "what" now mention the disk-wiping
+  attachments. Two sources opened (a security firm, 22 Dec 2014; a 2024 review) say a boot-record wiper was
+  delivered and destroyed some office computers; neither gives a count, and the prosecutors' own text of
+  17 Mar 2015 was not opened.
+- PRK-020: the denial is now sourced to a press report of 21 Aug 2015 (deputy UN ambassador, foreign
+  ministry); other_response reworded because counts of the return fire differ.
+- PRK-022: public_date '' -> 2016-03-31; first_official_attribution_date '' -> 2016-04-01.
+- PRK-023: sanctions_date '' -> 2018-03-06. This is the United States' announcement of chemical-weapons
+  sanctions, not a Malaysian measure; blank it if sanctions must be the target state's. Expulsion of the
+  ambassador (4 Mar 2017) now has its own source.
+- PRK-025: sources; denials dated 19 May and 21 Dec 2017.
+- PRK-027: incident_date 2017-10-01 (month) -> 2017-10-23 (week); now sourced to the newspaper's own English
+  edition and a wire report. Still media_only and one anonymous source.
+- PRK-030: public_date '' -> 2024-03-08; first_official_attribution_date '' -> 2024-03-08.
+
+ROWS REMOVED
+- None.
+
+LOOKED FOR AND NOT LISTED (one line each)
+- Trade-union spy ring (indicted 10 May 2023, verdict 6 Nov 2024): directives asked for material to paralyse
+  the power supply of state bodies and for plans of Pyeongtaek LNG tanks and bases; the court found base
+  information collected in 2021. Directives and espionage, no means acquired for sabotage shown: not a row.
+  The Jeju and Changwon cases were not found to allege more.
+- Seoul Metro intrusion, Mar-Aug 2014 (disclosed Oct 2015): office computers, information only, by search
+  summary; pages not opened.
+- South Korean foreign-ministry warnings of 2 May and late July 2016 that teams had been sent to China and
+  South-East Asia to abduct or harm South Koreans: no act, place or outcome.
+- Defector with South Korean citizenship held by the North from 27 May 2016: the North announced the arrest
+  on its own soil; a second case (a church deacon said to have been seized in China, 2016) rests on one
+  advocacy group and was not opened.
+- Former State Security agent indicted 15 July 2013 for luring five people to the Tumen river: the act was
+  in Dec 2004. Man arrested Apr 2010 for abductions in China: the acts were in 2006. Both outside the period.
+- Defector convicted (appeal May 2022) for pressing another defector to return, on State Security orders in
+  2016: persuasion, not abduction.
+- South Korean man given five years (Sept 2026) for collecting information on defectors for a Northern
+  agent: espionage; no plot to harm alleged in the report seen.
+- Hacker working in China, flown to Pyongyang in Aug 2023 (rights-group report, Sept 2026): arrested by
+  Chinese authorities and handed over, so China's act.
+- Plots against Thae Yong-ho, a 2011 team against the defence minister, a 2011 plot against a defector's
+  aide: nothing found in two searches.
+- Drone incursions after Dec 2022 and destructive cyber attacks after 2017 attributed by a government:
+  one search each, nothing found apart from PRK-045.
+
+TALLIES
+- Yonhap, July 2016 (anonymous): at least ten teams of agents sent to China and South-East Asia.
+- US indictment of July 2024: five health-care providers hit with the same ransomware in 2021-22; one row.
+
+STILL UNVERIFIED
+- PRK-001: the day of the investigation result (20 May 2010) and of the North's first denial rest on Wikipedia.
+- PRK-002: true arrest day. PRK-005: trial outcome. PRK-009: arrest day (3 Sept 2011 by search summary only).
+- PRK-016: day of the find. PRK-018: number of machines wiped. PRK-023: effective day of the US sanctions.
+- PRK-033: first attribution and end date of the jamming run from 2 Oct 2024 (one Korean search, nothing).
+- PRK-035 to PRK-037, PRK-045: first public report; PRK-045 also the first US attribution (July 2022).
+- PRK-040: arrest days and verdict. PRK-041: one source. PRK-043: any Chinese finding.
+- Rows not touched in this pass (PRK-002, 007, 008, 019, 021, 024, 026, 028, 029, 031-034) were not re-opened.
+- Searches for 2019, 2020, 2023 and 2025 found no qualifying act; three Korean-language searches on persons
+  cases after 2018 found none. Absence here is weak evidence: prosecutions are reported mainly in Korean.
+
+WIKIPEDIA
+- Rows resting on Wikipedia alone: 0 (first pass: PRK-003, PRK-016, and in effect PRK-011, PRK-012, PRK-027).
+- 17 rows still list a Wikipedia page among other sources. Single fields that still depend on it: PRK-001
+  (two dates above), PRK-002 (detention day, denial), PRK-017 (attack day, FBI statement day), PRK-025
+  (attack day).
+
+COMPLETENESS AFTER THE SECOND PASS
+- Military-type acts on the peninsula: about 75-80%. Short jamming spells in 2023 and single days are missing.
+- Destructive cyber: about 80% of government-attributed cases with an operational effect.
+- Violence to persons: about half. Abductions and lurings in China are the main gap and are mostly not
+  reported case by case; 2019-2023 remains empty for this type.
+- Overall: about two thirds. The empty years (2019, 2020, 2023, 2025) should still not be read as a decline.

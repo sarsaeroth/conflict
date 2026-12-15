@@ -67,7 +67,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 | **P1** — cyber conflict: do states answer cyber operations? (DCID 2.0, EuRepoC 1.3, COW MID 5.0) | `cyber/` (`scripts/`, `notebooks/cyber_conflict.ipynb`, `artifacts/`) | Analysis and notebook complete |
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
 | **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison and a provisional comparison across eight senders |
-| **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `artifacts/`) | Nine analysis steps run; no notebook yet |
+| **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `notebooks/trade_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -89,7 +89,7 @@ for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 
 # Sabotage and trade pipelines
 for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
-for s in trade/scripts/0*.py; do .venv/bin/python "$s"; done
+for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -188,13 +188,14 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   from published work in place of closed datasets. `notebooks/sabotage.ipynb` only reads
   `artifacts/`; it is built by `.work/tools/nb_sabotage.py`. Scope rule and tiers A-D: see
   the notebook's section 4. `data/raw/comparison/countries.csv` is provisional, from memory.
-- `trade/` — started; no notebook. `scripts/01` replicates Goldstein, Rivers and Tomz (2007) from the tracked zip in
+- `trade/` — `notebooks/trade_influence.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_trade.py`. `scripts/01` replicates Goldstein, Rivers and Tomz (2007) from the tracked zip in
   `trade/data/raw/grt_io2007/`; `02` builds `data/processed/influence_panel.csv` (country-year presence and UN
   alignment; China, the US and Russia are not rows); `03` presence against later alignment (Chinese finance is
   capped at the 99th percentile: the Marshall Islands' ship finance otherwise drives the result); `04` and `06`
   Huawei stance and timing (`US_TIE` in `04` is a hand list, because COW alliances end in 2012); `05` Belt and Road
   event studies; `07`-`08` the WTO result extended to 2025 and around accession (`wto_panel.parquet` is git-ignored
-  and rebuilt by `07`); `09` Xinjiang statements. `trade/data/raw/handcoded_huawei/` is a hand-compiled source file
+  and rebuilt by `07`); `09` Xinjiang statements; `10` figures; `99` headline tests corrected together (a new
+  headline test goes there; a new step takes the next number below 99). `trade/data/raw/handcoded_huawei/` is a hand-compiled source file
   (300 decisions; `country_status.csv` is derived from it by `.work/trade_huawei/pass2/derive.py`). Other raw
   downloads are git-ignored with a tracked `SOURCE.txt` each. Fit `PHReg` with `method="bfgs"`: the default fails here.
 - `markets/` — started. `scripts/01`, `02`, `04`, `06` download from Polymarket, Kalshi and

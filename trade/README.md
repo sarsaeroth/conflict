@@ -1,6 +1,6 @@
 # Great-power influence over regional markets (WTO, Belt and Road, Huawei)
 
-**Status:** started: nine analysis steps with results in `artifacts/`; no notebook yet. Research questions and data tasks are child issues. Tracked as `conflict-zdj.10` (`bd show conflict-zdj.10`).
+**Status:** analysis and notebook complete (`notebooks/trade_influence.ipynb`); follow-up questions are open. Research questions and data tasks are child issues. Tracked as `conflict-zdj.10` (`bd show conflict-zdj.10`).
 
 **General question.** How do great powers reshape the markets of a region, and does economic presence turn into political alignment? The WTO is one instrument (rules and membership, led by the United States); Chinese lending and construction under the Belt and Road, and telecom contracts such as Huawei's, are others. The WTO questions already filed are the baseline case.
 
@@ -14,8 +14,8 @@ index) and alignment (UN voting); `03` does presence predict later alignment, an
 Huawei by 2021; `05` what changes after a state joins the Belt and Road (pooled and stacked event studies);
 `06` how soon states restrict Huawei (Cox model, with a strict reading that ignores unused powers); `07` the
 WTO result extended to 2025 on CEPII gravity data and IMF trade data; `08` trade before and after a pair of
-states both become members; `09` who signed the statements for and against China on Xinjiang.
-Run them in order: `for s in trade/scripts/0*.py; do .venv/bin/python "$s"; done`.
+states both become members; `09` who signed the statements for and against China on Xinjiang; `10` figures; `99` all headline tests corrected
+together (10 of 28 survive). Run them in order: `for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done`.
 
 **Data.** Every source has a folder under `data/raw/` with a `SOURCE.txt`; most downloads are git-ignored and
 re-fetched from the address given there. `data/raw/handcoded_huawei/` is our own compilation (300 dated decisions

@@ -91,13 +91,14 @@ Taiwan after presidential transits of the US but not after arms sales. A provisi
 acts) finds the same rule everywhere: the kind of act decides the answer, and whether the target is a democracy does
 not. 9 of 37 headline tests survive correction.
 
-**Trade** (`trade/`, scripts and results, no notebook yet): how great powers reshape regional markets, and whether
+**Trade** (`trade/notebooks/trade_influence.ipynb`): how great powers reshape regional markets, and whether
 economic presence becomes political alignment. The Goldstein, Rivers and Tomz (2007) GATT/WTO result is replicated
 (27 of 27 coefficients) and extended to 2025; joining is followed by more trade only after five years (+17%,
 p<0.001), with a lead-up that warns against reading it as an effect. Chinese finance does not predict a later shift
 in trade shares or UN voting. Restricting Huawei follows security alignment with the US (UN voting distance,
 p<0.001; a US security tie, p=0.047), not trade dependence on China (p=0.66), on a list of 300 decisions by 104
-states compiled for this project.
+states compiled for this project. 10 of 28 headline tests survive correction; none is a test of money or trade
+buying alignment.
 
 Six further projects have a folder and a statement of their question, and little or no analysis yet:
 `markets/` (do bond and

@@ -1,0 +1,13 @@
+Polymarket listings and price histories, from its public interface (gamma-api.polymarket.com, clob.polymarket.com).
+No account or key is needed. Fetched by markets/scripts/01_download_polymarket.py and 04_download_prices.py.
+
+Terms read 2026-12-15: https://polymarket.com/tos ("Effective as of August 11, 2026").
+- Licence: "a personal, limited, revocable, non-exclusive, non-sublicensable, non-transferable license to use, copy, and
+  distribute in connection with such use the Site, any other Interface, and Features".
+- Users may not "Sublicense, sell, or otherwise distribute the Interfaces or Features, or any portion thereof", nor use
+  "data mining tools, robots, crawlers ... to scrape or otherwise remove data".
+- A separate clause bars professional trading firms and data distributors from the data altogether.
+- The terms give no clear permission to republish the data, and do not say how the scraping clause sits with the documented
+  public interface. Treated as not redistributable.
+
+The data files are git-ignored. Run the scripts to fetch a current copy (counts will differ from the snapshot).

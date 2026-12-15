@@ -1,0 +1,9 @@
+Manifold questions and price histories, from its public interface (api.manifold.markets/v0).
+No account or key is needed. Fetched by markets/scripts/06_download_manifold.py and 09_manifold_contracts.py.
+
+Terms read 2026-12-15: https://docs.manifold.markets/terms (last updated 31 January 2026), /api and /data.
+- "Academic research, personal projects, and non-commercial use are permitted" (said of model training on the data).
+- The general licence covers a copy "solely for your personal, non-commercial use", with all other rights reserved.
+- Using the public interface for automated access is allowed. Nothing permits republishing the data.
+
+The data files are git-ignored. Manifold's own bulk files (to July 2024) are at https://docs.manifold.markets/data

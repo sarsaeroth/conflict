@@ -1,0 +1,12 @@
+manifold_polymarket.csv: our own hand-made list of conflict questions that ran on both Manifold and Polymarket. One row per Manifold question.
+It holds identifiers only, so it can be shared; the questions and prices come from the two sites' downloads (git-ignored).
+
+Made 2026-12-15 by reading every Manifold question (steps 03 and 09: resolved, 20 or more bettors, coded as conflict or leader exit)
+beside its closest Polymarket contracts by shared words, among contracts with 10,000 or more in volume that ran on at least some of the
+same days. Outcomes and prices were not shown while pairing.
+
+match  A: same actor, action and deadline. B: same actor and deadline, but the wording of the action differs in a way that could change the
+       answer ("full-scale invasion" against "invade", "formal ceasefire" against "ceasefire").
+Left out: different deadlines, joined conditions ("invade or blockade"), "war" against "strike", questions worded as a denial.
+topic  the situation the question belongs to, for clustering.
+copied_from_polymarket  1 when the Manifold title says it repeats a Polymarket contract. Others may be copies without saying so.

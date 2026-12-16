@@ -1,33 +1,37 @@
 group,claim,p,p_adjusted,survives_5pct
-accuracy,Polymarket's conflict prices forecast better than a base rate,1.945704256132536e-29,6.226253619624115e-28,True
-accuracy,Manifold: 'yes' is overpriced on conflict,9.999000099990002e-05,0.0005332800053328001,True
-accuracy,"Good Judgment markets: 'yes' is overpriced, all subjects",9.999000099990002e-05,0.0005332800053328001,True
-markets and polls,"superforecasters beat a market, all subjects",9.999000099990002e-05,0.0005332800053328001,True
-Iran 2026,strike contracts move with the street dollar in Tehran,9.999000099990002e-05,0.0005332800053328001,True
-Iran 2026,truce contracts move against the street dollar in Tehran,9.999000099990002e-05,0.0005332800053328001,True
-news,coverage and prices move on the same day,0.0004997501249375312,0.0022845719997144284,True
-trend,"overpricing shrank from 2022 to 2026, both sites",0.0009995002498750624,0.0031984007996002,True
-traders,chosen after a first look: experienced traders earn more than new ones on the same question,0.0009995002498750624,0.0031984007996002,True
-questions,chosen after a first look: Polymarket's trend holds inside each war,0.0009995002498750624,0.0031984007996002,True
-war length,long wars are overpriced more than the rest,0.00399800099950025,0.011630548362182545,True
-markets and polls,"a market beats the plain average of a poll, all subjects",0.0105989401059894,0.0282638402826384,True
-questions,chosen after a first look: which war is asked about explains Manifold's trend,0.02798600699650175,0.06888863260677354,False
-markets and polls,"a market differs from a sharpened poll, all subjects",0.06059394060593941,0.13850043567071865,False
-violence,a rise in real events goes with escalation being underpriced,0.1060893910608939,0.22632403426324033,False
-news,coverage of a question's own kind matters more than the other kind,0.13558644135586442,0.27117288271172885,False
-news,more coverage goes with more overpricing,0.26317368263173685,0.4953857555420929,False
-traders,one person does better with experience,0.2978510744627686,0.518011356759061,False
-news,more public attention goes with more overpricing,0.30756924307569244,0.518011356759061,False
-questions,"the kind of question, all parts together, explains Manifold's trend",0.33383308345827084,0.5341329335332333,False
-violence,escalation and calm questions moved apart,0.3588205897051474,0.5467742319316532,False
-money,one of them is more accurate on the same question,0.44815518448155184,0.6518620865186209,False
-Iran 2026,strike contracts move a day before the street dollar,0.52004799520048,0.7121207879212079,False
-traders,new people explain Manifold's trend,0.5467266366816592,0.7121207879212079,False
-accuracy,Polymarket: events priced at 50% or more are overpriced,0.5563443655634437,0.7121207879212079,False
-accuracy,Polymarket: 'yes' is mispriced on average,0.6305369463053695,0.7760454723758394,False
-markets and polls,"a market beats a base rate on conflict, 2012-2015",0.768023197680232,0.9102497157691638,False
-money,Manifold and Polymarket price the same question differently,0.8176182381761824,0.9163418290854572,False
-war length,questions where 'yes' means no change are underpriced,0.8515742128935532,0.9163418290854572,False
-news,coverage moves the day before prices,0.8590704647676162,0.9163418290854572,False
-war length,the same war is overpriced more once it is long,0.9505247376311844,0.9805097451274363,False
-news,coverage explains the gap between Iran and Ukraine and Gaza,0.9805097451274363,0.9805097451274363,False
+accuracy,Polymarket's conflict prices forecast better than a base rate,1.945704256132536e-29,7.00453532207713e-28,True
+accuracy,Manifold: 'yes' is overpriced on conflict,9.999000099990002e-05,0.0005999400059994002,True
+accuracy,"Good Judgment markets: 'yes' is overpriced, all subjects",9.999000099990002e-05,0.0005999400059994002,True
+markets and polls,"superforecasters beat a market, all subjects",9.999000099990002e-05,0.0005999400059994002,True
+Iran 2026,strike contracts move with the street dollar in Tehran,9.999000099990002e-05,0.0005999400059994002,True
+Iran 2026,truce contracts move against the street dollar in Tehran,9.999000099990002e-05,0.0005999400059994002,True
+news,coverage and prices move on the same day,0.0004997501249375312,0.002570143499678732,True
+trend,"overpricing shrank from 2022 to 2026, both sites",0.0009995002498750624,0.0035982008995502244,True
+traders,chosen after a first look: experienced traders earn more than new ones on the same question,0.0009995002498750624,0.0035982008995502244,True
+questions,chosen after a first look: Polymarket's trend holds inside each war,0.0009995002498750624,0.0035982008995502244,True
+war length,long wars are overpriced more than the rest,0.00399800099950025,0.013084366907455361,True
+markets and polls,"a market beats the plain average of a poll, all subjects",0.0105989401059894,0.031796820317968204,True
+bonds and winners,losers' bonds have fallen further than winners' by the last months,0.015298470152984701,0.042364994269803787,True
+questions,chosen after a first look: which war is asked about explains Manifold's trend,0.02798600699650175,0.07196401799100449,False
+markets and polls,"a market differs from a sharpened poll, all subjects",0.06059394060593941,0.1454254574542546,False
+violence,a rise in real events goes with escalation being underpriced,0.1060893910608939,0.2387011298870113,False
+news,coverage of a question's own kind matters more than the other kind,0.13558644135586442,0.2871242287535953,False
+news,more coverage goes with more overpricing,0.26317368263173685,0.5263473652634737,False
+bonds and winners,the side with the lower bond yield before a war wins,0.28627872467041016,0.5272615595583299,False
+traders,one person does better with experience,0.2978510744627686,0.5272615595583299,False
+news,more public attention goes with more overpricing,0.30756924307569244,0.5272615595583299,False
+questions,"the kind of question, all parts together, explains Manifold's trend",0.33383308345827084,0.5462723183862613,False
+violence,escalation and calm questions moved apart,0.3588205897051474,0.5616322273645786,False
+money,one of them is more accurate on the same question,0.44815518448155184,0.6722327767223278,False
+Iran 2026,strike contracts move a day before the street dollar,0.52004799520048,0.7417924874179249,False
+traders,new people explain Manifold's trend,0.5467266366816592,0.7417924874179249,False
+accuracy,Polymarket: events priced at 50% or more are overpriced,0.5563443655634437,0.7417924874179249,False
+accuracy,Polymarket: 'yes' is mispriced on average,0.6305369463053695,0.8106903595354751,False
+markets and polls,"a market beats a base rate on conflict, 2012-2015",0.768023197680232,0.9534081074651155,False
+money,Manifold and Polymarket price the same question differently,0.8176182381761824,0.9642672096426722,False
+war length,questions where 'yes' means no change are underpriced,0.8515742128935532,0.9642672096426722,False
+news,coverage moves the day before prices,0.8590704647676162,0.9642672096426722,False
+bonds and winners,the winner's lead in bond prices grows during the war,0.8839116088391161,0.9642672096426722,False
+war length,the same war is overpriced more once it is long,0.9505247376311844,1.0,False
+news,coverage explains the gap between Iran and Ukraine and Gaza,0.9805097451274363,1.0,False
+bonds and winners,the side whose bonds do better at the outbreak wins,1.0,1.0,False

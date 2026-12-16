@@ -68,7 +68,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
 | **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison and a provisional comparison across eight senders |
 | **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `notebooks/trade_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
-| **Markets** — can prediction markets forecast conflict, and where do they go wrong (Polymarket, Manifold, Good Judgment Project, UCDP, GDELT) | `markets/` (`scripts/`, `notebooks/prediction_markets.ipynb`, `artifacts/`) | Analysis and notebook complete for prediction markets; bond prices and who wins still open |
+| **Markets** — can prediction markets forecast conflict, and where do they go wrong (Polymarket, Manifold, Good Judgment Project, UCDP, GDELT) | `markets/` (`scripts/`, `notebooks/prediction_markets.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -203,7 +203,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   headline test goes there; a new step takes the next number below 99). `scripts/01`, `04`, `06`, `11` download from Polymarket,
   Manifold and Opinion. Kalshi was dropped on 2026-12-15 (its terms forbid storing its data): do not add it back; step `02` is unused. Their terms do not allow republishing, so the data and every table with one row per
   contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
-  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23` and `99`.
+  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23`, `25` and `99`.
   Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a
   market resolves: cut at `resolved`. `12` fetches the Good Judgment Project archive (CC0, checksummed; large files
   ignored for size); `13` reads its markets and polls on the same questions (`KIND` is a hand coding; market prices always
@@ -216,7 +216,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   shift from Ukraine and Gaza to Iran, so hold the theatre fixed as well as the year. `21` streams GDELT and Wikipedia views into
   `coverage_theatre_days.csv` and `attention_theatre_days.csv` (both tracked; about 17 GB read, none kept; GDELT lacks 14 June to 1 July 2025: leave those days empty,
   never zero); `22` tests coverage against the pricing error and the timing of the two. `23` tests war age (its `CONTINUITY` list is hand coded).
-  Steps 18 to 23 reuse the same questions: treat any further explanation found in them as a lead to check on new questions. Only settled
+  Steps 18 to 23 reuse the same questions: treat any further explanation found in them as a lead to check on new questions.
+  `24` fetches two centuries of government bond prices (CC0, checksummed, ignored for size); `25` tests whether they picked the winners of 22 wars and reads `economy/data/processed/`
+  (its `bond_wars.csv` copies Correlates of War fields and is git-ignored).
+  Follow a bond only against itself, and leave out debt a government had disowned (Soviet Russia from 1918, the People's Republic of China). Only settled
   questions were downloaded, so any comparison across years must use `same_window()` from `15`: otherwise the latest year looks too full of yes.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
   stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.

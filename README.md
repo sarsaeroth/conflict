@@ -142,9 +142,10 @@ site (Polymarket), a play-money site (Manifold) and a research tournament (2011-
 - **Why is not known.** More violence, new traders, learning, news coverage and the age of the war
   were each tested and none is supported. Manifold overpriced Ukraine and Gaza and not Iran, which
   is a lead and not a finding.
+- **Bond markets did not know who would win.** In 22 wars from 1851 to 1956 with both sides' bonds
+  trading, the side whose bonds held up better at the outbreak won 11 of 21 times.
 
-12 of 32 headline tests survive correction; they describe the prices and do not explain the error.
-Whether markets know who will win a war, the question the project started from, is still open.
+13 of 36 headline tests survive correction; they describe the prices and do not explain the error.
 
 ## Planned
 
@@ -201,7 +202,8 @@ developed, including the original headline and the tests that overturned it.
   (CC BY-NC-SA 4.0; those files stay under that licence); The Migrants' Files (CC BY); parallel exchange rates
   for Iraq (Hussein 2026, CC BY 4.0), Libya and Iran (MIT); conflict events from the Uppsala Conflict Data
   Program (Sundberg and Melander 2013, GED 26.1 and 2026 candidate files, CC BY 4.0); news coverage from the
-  GDELT Project (<https://www.gdeltproject.org/>); Wikipedia page views (Wikimedia, CC0). Prices and bets from
+  GDELT Project (<https://www.gdeltproject.org/>); Wikipedia page views (Wikimedia, CC0); sovereign bond prices
+  (Meyer, Reinhart and Trebesch 2022, Harvard Dataverse, doi:10.7910/DVN/RTCS2B, CC0). Prices and bets from
   Polymarket and Manifold are not included here: their terms do not allow passing them on.
 - **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.
 - **Sabotage**: Schuurman, *Russian Operations Against Europe Dataset* (Harvard Dataverse,

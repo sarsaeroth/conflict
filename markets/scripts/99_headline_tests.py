@@ -1,6 +1,6 @@
 """Markets step 99: one test per claim, corrected together (Benjamini-Hochberg).
 
-Collects the headline test for each claim from steps 05 to 23 and reports which survive a 5% false-discovery rate.
+Collects the headline test for each claim from steps 05 to 25 and reports which survive a 5% false-discovery rate.
 A new headline test goes here; it is numbered 99 so that it runs after every analysis step. Where a step
 reports an interval and no p-value (step 05), p comes from the interval by the normal approximation.
 Claims marked 'chosen after a first look' were not planned; for them even a corrected p-value is too kind.
@@ -28,6 +28,7 @@ def row(name: str, where: dict) -> pd.Series:
 def main() -> None:
     OV, GJ, SQ, LE, TR, HY, TI, LW, IR, LL = ("overpricing_tests.csv", "gjp_market_against_poll.csv", "same_question_tests.csv", "learning_tests.csv", "same_traders_tests.csv", "hype_tests.csv",
                                               "hype_timing.csv", "long_war_tests.csv", "iran_correlations.csv", "iran_lead_lag.csv")
+    BO = "bond_tests.csv"
     p = lambda name, where, col="p": float(row(name, where)[col])
     test = lambda name, label: p(name, {"test": label})
     week = {"at": "a week after opening"}
@@ -66,6 +67,10 @@ def main() -> None:
         ("war length", "long wars are overpriced more than the rest", test(LW, "1 both sites: long wars minus the rest")),
         ("war length", "the same war is overpriced more once it is long", test(LW, "2 both sites: the same theatre, long minus before")),
         ("war length", "questions where 'yes' means no change are underpriced", test(LW, "4 continuity questions: came true minus price")),
+        ("bonds and winners", "the side with the lower bond yield before a war wins", test(BO, "1 lower yield before the war wins")),
+        ("bonds and winners", "the side whose bonds do better at the outbreak wins", test(BO, "2 better bonds at the outbreak wins")),
+        ("bonds and winners", "the winner's lead in bond prices grows during the war", test(BO, "3 growth of the winner's lead from the outbreak to the last months")),
+        ("bonds and winners", "losers' bonds have fallen further than winners' by the last months", test(BO, "4 all wars, winners minus losers against neutral countries, last months of the war")),
         ("Iran 2026", "strike contracts move with the street dollar in Tehran", p(IR, {"series_a": strikes, "series_b": "street dollar in Tehran"}, "p_rotation")),
         ("Iran 2026", "truce contracts move against the street dollar in Tehran", p(IR, {"series_a": truce, "series_b": "street dollar in Tehran"}, "p_rotation")),
         ("Iran 2026", "strike contracts move a day before the street dollar", p(LL, {"yesterday": strikes, "today": "street dollar in Tehran"}, "p_rotation")),

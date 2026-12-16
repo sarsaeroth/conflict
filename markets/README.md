@@ -1,6 +1,6 @@
 # Do markets know who will win?
 
-**Status:** analysis and notebook done for prediction markets (`notebooks/prediction_markets.ipynb`, the place to start). The question in the title is still open: it needs bond prices for older wars. Remaining questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
+**Status:** analysis and notebook done for prediction markets (`notebooks/prediction_markets.ipynb`, the place to start). The question in the title is tested on bond prices for 22 older wars (steps 24 and 25): no sign that markets knew. Remaining questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
 
 **Scope of venues.** Polymarket is the main source so far, not the limit. The project covers any market that has put a price on a conflict event: other prediction venues (PredictIt, Betfair, Manifold, Metaculus, the defunct Intrade), and conventional markets that price war (bonds, war-risk shipping insurance, oil, currencies, defence shares).
 
@@ -51,7 +51,9 @@ Steps 01, 04 and 06 are downloads: their snapshots in `data/raw/` are the source
 | `21_download_coverage.py` | News coverage of each conflict by day (GDELT) and Wikipedia page views (CC0), October 2021 to December 2026 |
 | `22_hype.py` | Does news coverage or public attention go with overpriced questions? |
 | `23_long_wars.py` | Are questions about long-running wars the overpriced ones? |
-| `99_headline_tests.py` | One test per claim, 32 in all, corrected together: 12 survive (`artifacts/headline_tests_adjusted.csv`) |
+| `24_download_bonds.py` | Monthly government bond prices, 1822-1980, 54 countries (Meyer, Reinhart and Trebesch 2022, CC0) |
+| `25_bonds_and_winners.py` | Did bond prices pick the winner of a war, before it, at the outbreak or during it? Needs `economy/` steps 00 and 01 |
+| `99_headline_tests.py` | One test per claim, 36 in all, corrected together: 13 survive (`artifacts/headline_tests_adjusted.csv`) |
 
 First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, 2,277 conflict contracts in 885 events were priced at 0.277 on average and 28.5% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.137 against 0.199). Figures before 2026-12-15 left out 141 contracts that closed within a day of the reading, including 47 priced above 30% that all came true; that rule was wrong and is gone.
 
@@ -74,7 +76,7 @@ Sixth result (`artifacts/same_traders_tests.csv`, `same_traders_by_year.csv`, `e
 - *The questions are.* A constant for each theatre takes Manifold's trend from 3.9 points a year to 0.8 (p = 0.61); the part removed is 3.1 (0.5 to 5.8, p = 0.028). Ukraine and Gaza questions were overpriced by 11 to 19 points in every year from 2022 to 2025; Iran questions, most of the 2026 sample, were close to right from 2024.
 - *Polymarket is different.* There the trend stays at 6.8 points a year inside each theatre (p = 0.001), against 7.2 without the split. Why is open: its traders were not followed.
 
-The theatre split was chosen after a first look, as one of three parts of "kind of question". The planned control, all the parts together, removed 1.7 points and was not significant (p = 0.33), so the Manifold explanation is a lead and not a settled result. It also fails the correction over all headline tests (step 99: 0.069). Why Iran was priced better than Ukraine and Gaza is not shown. Traders on one question share nearly the same price, so the first test rules out turnover but is no evidence of learning. One play-money site, 57 questions from 2022.
+The theatre split was chosen after a first look, as one of three parts of "kind of question". The planned control, all the parts together, removed 1.7 points and was not significant (p = 0.33), so the Manifold explanation is a lead and not a settled result. It also fails the correction over all headline tests (step 99: 0.072). Why Iran was priced better than Ukraine and Gaza is not shown. Traders on one question share nearly the same price, so the first test rules out turnover but is no evidence of learning. One play-money site, 57 questions from 2022.
 
 Correction, 2026-12-15: step 09 took the first instead of the last of several Manifold bets in the same second. That changed 2.4% of the price readings. The results above are re-run; no conclusion changed, the largest change to a yearly figure was 0.3 points, and only the two thinnest Manifold price bands (above 85%, 32 questions) moved by more than a point.
 
@@ -95,3 +97,12 @@ Eighth result (`artifacts/long_war_tests.csv`, `long_war_by_age.csv`, `fig_long_
 - *Continuity questions* (26, where 'yes' means things stay as they are) should have been underpriced. They were not (-1.4 points, p = 0.85), though that is too few to say much.
 
 Error here refers to the side of a question that means a change, so Iran's gap differs slightly from the sixth and seventh results. With two long wars, nothing that Ukraine and Gaza share can be told apart from war length. Steps 18 to 23 have tried five explanations on the same questions; a sixth found here would need checking on questions not yet asked.
+
+Ninth result (`artifacts/bond_tests.csv`, `fig_bonds_winners.png`; the table by war, `bond_wars.csv`, is git-ignored because it copies Correlates of War fields): bond markets did not pick the winners of wars. In 22 wars, 1851-1956, bonds of both sides were trading beforehand.
+
+- *Before the war:* the side with the lower yield won 14 of 22 (p = 0.29).
+- *At the outbreak:* the side whose bonds held up better won 11 of 21 (p = 1.0). Both sides' bonds fell against neutral countries' (winners 4.5%, p = 0.006; losers 6.8%, p = 0.04).
+- *During the war:* the winner's lead did not grow (p = 0.88, 18 wars). Over all 42 wars with at least one side priced, losers had fallen 14 log points further by the last months (p = 0.015). Without governments that had disowned the debt it is 11 (p = 0.039, interval touching zero); with two or more bonds a side, 6 (p = 0.16).
+- *Against strength, same wars:* larger military spending won 13 of 16 (p = 0.021), GDP 11 of 18, overall capability 12 of 22. On the 15 wars with everything known, spending and yield cannot be told apart (p = 0.45).
+
+Only a market right 17 times in 22 would have stood out. A bond prices being paid, not winning.

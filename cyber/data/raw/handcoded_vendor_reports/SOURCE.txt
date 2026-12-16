@@ -1,0 +1,10 @@
+codes.csv: what 508 threat reports say about where a hacking group comes from (512 report x group rows), coded on 2026-12-16 by language-model
+agents from excerpts with publishers' names masked; the coders were told neither the publishers nor the hypotheses (CODEBOOK.md). Columns ending in _second
+are the second coding of 77 rows. Report numbers are row numbers in the corpus of Yuldoshkhujaev et al. 2025 (Zenodo 16869733, CC BY 4.0), which also gives
+publisher, date and group; group_country is that corpus's. Row 374 was corrected, still blind, after a search of the full texts found an attribution the excerpt missed.
+The reports themselves are not ours to pass on (cyber/scripts/24_vendor_reports.py fetches them).
+
+publishers.csv: Publishers of the threat reports read in scripts 24-26: which company they belong to, the country of its headquarters, and whether it is a
+commercial security company. Compiled by hand on 2026-12-16 from general knowledge, before any code was joined to a publisher; not checked one by one.
+Headquarters are debatable for some: Group-IB (Russia until it moved to Singapore in 2019; kept as Russia), Cybereason, SentinelOne, Intezer,
+Morphisec, Deep Instinct and enSilo (Israeli founders, US offices; either way Western), Trend Micro (Japan, founded in the US), Recorded Future (US).

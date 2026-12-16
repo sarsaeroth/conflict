@@ -1,0 +1,15 @@
+what,case,value
+power,own-bloc effect 0 log-odds,0.0
+power,own-bloc effect -1.5 log-odds,0.035
+power,own-bloc effect -3 log-odds,0.205
+Russian companies on non-Russian groups,reports,32
+Russian companies on non-Russian groups,compared within group,30
+Russian companies on non-Russian groups,share naming,0.1875
+Russian companies on non-Russian groups,within-group difference,-0.13466065598440188
+Russian companies on non-Russian groups,"p, shuffling companies",0.6387361263873612
+West companies' reports on own bloc,2014-2016,2 of 66
+West companies' reports on own bloc,2017-2023,3 of 212
+RU companies' reports on own bloc,2014-2016,9 of 18
+RU companies' reports on own bloc,2017-2023,4 of 27
+CN companies' reports on own bloc,2014-2016,0 of 2
+CN companies' reports on own bloc,2017-2023,0 of 6

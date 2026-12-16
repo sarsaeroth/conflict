@@ -114,3 +114,6 @@ drafting/data/raw/*/*
 # methods: replication file fetched by script
 methods/data/raw/*/*
 !methods/data/raw/*/SOURCE.txt
+# Security companies' threat reports: theirs, not ours to pass on; cyber/scripts/24_vendor_reports.py fetches them
+cyber/data/raw/vendor_reports/*
+!cyber/data/raw/vendor_reports/SOURCE.txt

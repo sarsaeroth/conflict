@@ -1,0 +1,5 @@
+corpus/  Yuldoshkhujaev et al. 2025, "A Decade-long Landscape of Advanced Persistent Threats", Zenodo record 16869733, CC BY 4.0.
+         Threat_country there is the country of the named group in the authors' own list, NOT what the report says.
+pdf/, text/  Threat reports by security companies and others, as copied in github.com/CyberMonitor/APT_CyberCriminal_Campagin_Collections
+         (no licence; the reports belong to their publishers). Used, not shared: kept out of git.
+Fetched by cyber/scripts/24_vendor_reports.py from zenodo.org and github.com only. It never contacts a publisher's own site.

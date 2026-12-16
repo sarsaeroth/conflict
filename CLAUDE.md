@@ -141,6 +141,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   null under the within-year shift.
 - `scripts/23` — repeats every P1 regression and headline comparison with the year held fixed. Any comparison of kinds of operation must hold the year
   fixed (the mix and the recording of responses both change), and EuRepoC responses are coded per incident: count each incident once, also within dyads.
+- `scripts/24..27` — do security companies avoid naming the state behind hackers from their own bloc? `24` fetches report texts (git-ignored, from GitHub only),
+  `25` cuts them to excerpts with publishers masked, `26` tests `data/raw/handcoded_vendor_reports/codes.csv` (tracked; coded blind), `27` measures its power.
+  Not answerable with these reports: 18 of 366 are on a company's own bloc, so a null there is not evidence of no bias. Do not use that corpus's
+  `Threat_country` as what a report says: it is looked up from the group's name.
 - `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
 - `notebooks/working_log.ipynb` — the chronological record, including the original

@@ -170,6 +170,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 - `methods/` — shared estimators. `partial.py` holds Nieman's models for records whose zeros may be uncaught acts (2015 probit, 2018 logit, split-population logit);
   `01` reproduces their published results, `02` (run after cyber `22` and sabotage `17`) repeats the trial on more data. On our data they fail a pass mark set beforehand: do not use them
   to say which side a pattern comes from, and run `partial.study`'s simulated trial before applying them to anything new. Set `OMP_NUM_THREADS=1`.
+  `03` is a simulated trial of whether several security vendors' reports can tell "did not see it" from "kept quiet" (conflict-1re): comparing which
+  vendors name the country among those that published on the same group can; counting who is silent cannot, and a vendor that drops a story entirely looks the same as one that never saw it.
 - `sabotage/` — started. `scripts/01_load_leiden.py` loads the Leiden event list
   (`sabotage/data/raw/leiden/`, CC BY 4.0) into `sabotage/data/processed/leiden_events.csv`. Dates there are
   year and month only, and a third of rows are spans of months: never run a day-level

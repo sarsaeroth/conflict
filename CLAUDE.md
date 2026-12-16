@@ -246,6 +246,11 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 
 ## Conventions & Patterns
 
+- Literature first (user, 2026-12-16): before hypotheses are fixed, review (1) the theory, (2) prior quantitative results on the question, and
+  (3) methods papers that bear on the design, starting with Nieman's in `materials/` and then others in the field. Write into the beads issue what each
+  predicts or warns of, then fix the hypotheses and tests there before opening outcomes. Every notebook's section 2 covers all three and says for each
+  work whether it was read in full, by abstract, or not at all; anything added after results were seen is marked. Earlier notebooks are being
+  brought up to this rule: see the epic "Literature and methods compliance" in beads.
 - Scripts locate files relative to `__file__`; no absolute paths. Run them from anywhere.
 - Scripts are numbered and run in order; a new step gets the next number.
 - Commits correspond to beads issues whenever possible: one commit per issue, with the

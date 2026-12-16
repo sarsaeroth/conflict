@@ -1,0 +1,19 @@
+test,wars,right,estimate,ci_low,ci_high,p
+lower yield before the war wins,24,17.0,0.7083333333333334,0.5083230633550337,0.8508535180303913,0.06391465663909912
+better bonds at the outbreak wins,22,16.0,0.7272727272727273,0.5184826598759762,0.8684923971201053,0.052478790283203125
+"better bonds wins, last months of the war",20,17.0,0.85,0.6395811352592431,0.9476312541037835,0.0025768280029296875
+"winner's average lead, last months of the war",20,,0.1606,0.05620000000000001,0.27230124999999994,0.008899110088991101
+growth of the winner's lead,19,,0.06863157894736842,-0.0031052631578947234,0.15237236842105256,0.11298870112988701
+"lower yield before the war wins, without repudiated Soviet debt",22,17.0,0.7727272727272727,0.5656004682477829,0.898769600147515,0.01690053939819336
+"better bonds at the outbreak wins, without repudiated Soviet debt",20,15.0,0.75,0.5312991223812561,0.8881382985923344,0.04138946533203125
+"better bonds wins, last months of the war, without repudiated Soviet debt",19,16.0,0.8421052631578947,0.6243452472967093,0.9447952836146587,0.004425048828125
+"winner's average lead, last months of the war, without repudiated Soviet debt",19,,0.16615789473684212,0.054473684210526334,0.28437368421052617,0.0103989601039896
+"growth of the winner's lead, without repudiated Soviet debt",18,,0.07155555555555554,-0.00516944444444444,0.15889027777777776,0.11988801119888011
+"better bonds wins at the outbreak, wars priced under both lists: Correlates of War dates and winners",25,13.0,0.52,0.3349851695035677,0.6996871404588703,1.0
+"better bonds wins at the outbreak, wars priced under both lists: Correlates of War dates, open winners",22,14.0,0.6363636363636364,0.42951708090131013,0.8026679532963387,0.28627872467041016
+"better bonds wins at the outbreak, wars priced under both lists: open dates, Correlates of War winners",25,16.0,0.64,0.44518497748164865,0.7975211922554178,0.2295229434967041
+"better bonds wins at the outbreak, wars priced under both lists: open dates and winners",22,16.0,0.7272727272727273,0.5184826598759762,0.8684923971201053,0.052478790283203125
+"better bonds wins in the last months of the war, wars priced under both lists: Correlates of War dates and winners",22,15.0,0.6818181818181818,0.47318597741042745,0.8363940681864375,0.13380050659179688
+"better bonds wins in the last months of the war, wars priced under both lists: Correlates of War dates, open winners",19,14.0,0.7368421052631579,0.5120844910218489,0.881935876532175,0.063568115234375
+"better bonds wins in the last months of the war, wars priced under both lists: open dates, Correlates of War winners",22,17.0,0.7727272727272727,0.5656004682477829,0.898769600147515,0.01690053939819336
+"better bonds wins in the last months of the war, wars priced under both lists: open dates and winners",19,16.0,0.8421052631578947,0.6243452472967093,0.9447952836146587,0.004425048828125

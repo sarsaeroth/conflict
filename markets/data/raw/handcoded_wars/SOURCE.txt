@@ -1,0 +1,7 @@
+wars.csv  The wars of markets/scripts/27, compiled by hand on 2026-12-16 from the page cited in each row (Wikipedia at a fixed revision,
+OnWar for the two Central American wars), so that results can be published war by war. Facts only; nothing here is copied from Correlates of War,
+which does not allow its files to be passed on. Which wars are listed follows the analysis, which chose them from that project's list by whether
+both sides' bonds were trading.
+
+Rule for `winner`: side 1 if the cited page names it as the victor, none if the page reports an armistice, a mediated end or a disputed result.
+Dates are the page's, to the month where it gives no day. Countries are named as in the bond data. Wikipedia text is CC BY-SA 4.0; no text is copied.

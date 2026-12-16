@@ -203,7 +203,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   headline test goes there; a new step takes the next number below 99). `scripts/01`, `04`, `06`, `11` download from Polymarket,
   Manifold and Opinion. Kalshi was dropped on 2026-12-15 (its terms forbid storing its data): do not add it back; step `02` is unused. Their terms do not allow republishing, so the data and every table with one row per
   contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
-  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23`, `25` and `99`.
+  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23`, `25`, `27`, `28` and `99`.
   Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a
   market resolves: cut at `resolved`. `12` fetches the Good Judgment Project archive (CC0, checksummed; large files
   ignored for size); `13` reads its markets and polls on the same questions (`KIND` is a hand coding; market prices always
@@ -218,7 +218,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   never zero); `22` tests coverage against the pricing error and the timing of the two. `23` tests war age (its `CONTINUITY` list is hand coded).
   Steps 18 to 23 reuse the same questions: treat any further explanation found in them as a lead to check on new questions.
   `24` fetches two centuries of government bond prices (CC0, checksummed, ignored for size); `25` tests whether they picked the winners of 22 wars and reads `economy/data/processed/`
-  (its `bond_wars.csv` copies Correlates of War fields and is git-ignored).
+  (its `bond_wars.csv` copies Correlates of War fields and is git-ignored, as is `27`'s `bond_wars_27.csv`).
+  `26` fetches Yale's London prices and US federal debt prices (not redistributable, git-ignored); `27` adds five wars and holds the headline
+  version of `25`'s tests; `28` repeats them on `data/raw/handcoded_wars/` (own list, one open source per row) and writes `bond_wars_open.csv`, the
+  table by war that may be published. The outbreak result changes with the list of wars: always report both.
   Follow a bond only against itself, and leave out debt a government had disowned (Soviet Russia from 1918, the People's Republic of China). Only settled
   questions were downloaded, so any comparison across years must use `same_window()` from `15`: otherwise the latest year looks too full of yes.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it

@@ -1,6 +1,6 @@
 # Do markets know who will win?
 
-**Status:** analysis and notebook done for prediction markets (`notebooks/prediction_markets.ipynb`, the place to start). The question in the title is tested on bond prices for 22 older wars (steps 24 and 25): no sign that markets knew. Remaining questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
+**Status:** analysis and notebook done for prediction markets (`notebooks/prediction_markets.ipynb`, the place to start). The question in the title is tested on bond prices for 27 older wars (steps 24 to 28): no reliable sign that markets knew, and the answer depends on how the wars are coded. Remaining questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
 
 **Scope of venues.** Polymarket is the main source so far, not the limit. The project covers any market that has put a price on a conflict event: other prediction venues (PredictIt, Betfair, Manifold, Metaculus, the defunct Intrade), and conventional markets that price war (bonds, war-risk shipping insurance, oil, currencies, defence shares).
 
@@ -53,6 +53,9 @@ Steps 01, 04 and 06 are downloads: their snapshots in `data/raw/` are the source
 | `23_long_wars.py` | Are questions about long-running wars the overpriced ones? |
 | `24_download_bonds.py` | Monthly government bond prices, 1822-1980, 54 countries (Meyer, Reinhart and Trebesch 2022, CC0) |
 | `25_bonds_and_winners.py` | Did bond prices pick the winner of a war, before it, at the outbreak or during it? Needs `economy/` steps 00 and 01 |
+| `26_download_more_bonds.py` | London prices 1869-1929 (Yale) and US federal debt (Hall, Payne and Sargent); neither may be passed on |
+| `27_more_bonds.py` | Five more wars, for 27; the headline version of step 25's tests |
+| `28_wars_open.py` | The same wars from open pages: a table by war that can be published, and a check on the coding |
 | `99_headline_tests.py` | One test per claim, 36 in all, corrected together: 13 survive (`artifacts/headline_tests_adjusted.csv`) |
 
 First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, 2,277 conflict contracts in 885 events were priced at 0.277 on average and 28.5% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.137 against 0.199). Figures before 2026-12-15 left out 141 contracts that closed within a day of the reading, including 47 priced above 30% that all came true; that rule was wrong and is gone.
@@ -98,11 +101,12 @@ Eighth result (`artifacts/long_war_tests.csv`, `long_war_by_age.csv`, `fig_long_
 
 Error here refers to the side of a question that means a change, so Iran's gap differs slightly from the sixth and seventh results. With two long wars, nothing that Ukraine and Gaza share can be told apart from war length. Steps 18 to 23 have tried five explanations on the same questions; a sixth found here would need checking on questions not yet asked.
 
-Ninth result (`artifacts/bond_tests.csv`, `fig_bonds_winners.png`; the table by war, `bond_wars.csv`, is git-ignored because it copies Correlates of War fields): bond markets did not pick the winners of wars. In 22 wars, 1851-1956, bonds of both sides were trading beforehand.
+Ninth result (`artifacts/bond_tests_27.csv`, `bond_wars_open.csv`, `bond_wars_open_tests.csv`, `fig_bonds_by_war.png`): bond markets gave no reliable sign of who would win, and the answer depends on how the wars are coded. 27 wars, 1846-1956; the 22 covered by the main source alone are in `bond_tests.csv`.
 
-- *Before the war:* the side with the lower yield won 14 of 22 (p = 0.29).
-- *At the outbreak:* the side whose bonds held up better won 11 of 21 (p = 1.0). Both sides' bonds fell against neutral countries' (winners 4.5%, p = 0.006; losers 6.8%, p = 0.04).
-- *During the war:* the winner's lead did not grow (p = 0.88, 18 wars). Over all 42 wars with at least one side priced, losers had fallen 14 log points further by the last months (p = 0.015). Without governments that had disowned the debt it is 11 (p = 0.039, interval touching zero); with two or more bonds a side, 6 (p = 0.16).
-- *Against strength, same wars:* larger military spending won 13 of 16 (p = 0.021), GDP 11 of 18, overall capability 12 of 22. On the 15 wars with everything known, spending and yield cannot be told apart (p = 0.45).
+- *Before the war:* the side with the lower yield won 19 of 27 (p = 0.052; 0.125 corrected). Without two wars resting on repudiated Soviet debt, 19 of 25 (p = 0.015).
+- *At the outbreak:* the side whose bonds held up better won 13 of 25 (p = 1.0).
+- *Last months:* over 43 wars with at least one side priced, losers' bonds had fallen 16 log points further than winners' (p = 0.003; 0.011 corrected); 10 with two or more bonds a side (p = 0.051). The winner's lead did not grow measurably inside wars (p = 0.51).
+- *Strength, same wars:* larger military spending won 16 of 19 (p = 0.004), GDP 14 of 22, overall capability 16 of 27.
+- *With open dates and winners:* 17 of 24 before the war (p = 0.064), 16 of 22 at the outbreak (p = 0.053), 17 of 20 in the last months (p = 0.003). Dates and winners matter about equally. This list was coded after the first results were seen.
 
-Only a market right 17 times in 22 would have stood out. A bond prices being paid, not winning.
+Only a market right 20 times in 27 would have stood out. A bond prices being paid, not winning. `bond_wars.csv` and `bond_wars_27.csv` copy Correlates of War fields and are git-ignored; `bond_wars_open.csv` is the version that can be shared.

@@ -100,3 +100,13 @@ markets/data/raw/bonds_more/*
 # One row per war, with winners and strength ratios from Correlates of War (no redistribution); step 25 rebuilds it
 markets/artifacts/bond_wars.csv
 markets/artifacts/bond_wars_27.csv
+# Climate sources: open to anyone, ignored for size or because the terms are unclear; climate/scripts/01_download.py fetches them by checksum
+climate/data/raw/**
+!climate/data/raw/*/
+!climate/data/raw/.gitkeep
+!climate/data/raw/checksums.csv
+!climate/data/raw/*/SOURCE.txt
+# Foreign recruits and mercenaries: CC0 deposits, but several copy Correlates of War and other fields; drafting/scripts/01_download.py fetches them
+drafting/data/raw/*/*
+!drafting/data/raw/*/SOURCE.txt
+!drafting/data/raw/handcoded_*/*.csv

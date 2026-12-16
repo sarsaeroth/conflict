@@ -16,7 +16,9 @@ together, so every interval is a bootstrap over events, not contracts (2,000 dra
 
 'Days before close' looks backward from a date fixed by the outcome: a contract that
 resolves yes early closes early. 'A week after opening' has no such problem and is the
-cleaner test; both are reported.
+cleaner test; both are reported. It counts every contract still trading at that moment. (Until
+2026-12-15 a contract closing within the next day was dropped. That removed 141 contracts; every
+one of them priced above 30% came true, so the rule made likely events look overpriced.)
 
 Reads data/processed/contracts.csv and data/raw/*/prices.csv.gz.
 Writes data/processed/forecasts.csv, artifacts/calibration_bins.csv, calibration_scores.csv,
@@ -51,14 +53,14 @@ def forecasts() -> pd.DataFrame:
         if s is None or pd.isna(r.closed):
             continue
         ts, px = s
-        close = pd.Timestamp(r.closed, tz="UTC").timestamp()
+        close = pd.Timestamp(r.closed_at).timestamp()
         first = ts[0]
         row = {"exchange": r.exchange, "contract_id": r.contract_id, "event": f"{r.exchange}:{r.event_id}", "kind": r.kind,
                "resolved_yes": r.resolved_yes, "days_open": (close - first) / DAY}
         for name, (anchor, days) in POINTS.items():
             at = first + days * DAY if anchor == "open" else close - days * DAY
-            # the price must exist at that moment and the contract must still have at least a day to run
-            ok = (first <= at) and (at <= close - DAY)
+            # the price must exist at that moment and the contract must still be trading
+            ok = first <= at < close
             i = np.searchsorted(ts, at, side="right") - 1
             row[name] = px[i] if ok and i >= 0 else np.nan
         rows.append(row)

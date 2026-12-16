@@ -81,7 +81,7 @@ def polymarket() -> list[dict]:
             tokens = json.loads(m.get("clobTokenIds") or "[]")
             rows.append({"exchange": "Polymarket", "contract_id": str(m["id"]), "event_id": str(e["id"]), "event_title": e.get("title"),
                          "question": " ".join((m.get("question") or "").split()), "opened": (m.get("startDate") or m.get("createdAt") or "")[:10],
-                         "deadline": (m.get("endDate") or "")[:10], "closed": (m.get("closedTime") or "")[:10], "resolved_yes": yes,
+                         "deadline": (m.get("endDate") or "")[:10], "closed": (m.get("closedTime") or "")[:10], "closed_at": m.get("closedTime") or "", "resolved_yes": yes,
                          "volume": float(m.get("volumeNum") or 0), "price_key": tokens[0] if tokens else None})
     return rows
 

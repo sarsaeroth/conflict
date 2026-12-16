@@ -1,0 +1,11 @@
+Sources of data/processed/coverage_theatre_days.csv and attention_theatre_days.csv, fetched 2026-12-15 by
+markets/scripts/21_download_coverage.py. No raw files are kept: about 17 GB was read in memory and reduced to daily counts.
+
+GDELT 1.0 daily event files, https://data.gdeltproject.org/events/, 1 October 2021 to 13 December 2026.
+Terms (https://www.gdeltproject.org/about.html): "available for unlimited and unrestricted use for any academic, commercial, or
+governmental use of any kind without fee"; may be redistributed "in any form" with a citation to the GDELT Project and a link
+to https://www.gdeltproject.org/.
+No file exists for 10 November 2022, 23 March 2023 and 14 June to 1 July 2025.
+
+Wikimedia Analytics API, daily page views by people, English Wikipedia. Terms: "Data provided by the API is available under the
+CC0 1.0 license".

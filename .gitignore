@@ -91,3 +91,8 @@ sabotage/data/raw/published_aggregates/taiwan_adiz_nids/*.csv
 # UCDP event files: CC BY 4.0, ignored for size; markets/scripts/17_download_ucdp.py fetches them
 markets/data/raw/ucdp/*
 !markets/data/raw/ucdp/SOURCE.txt
+# Sovereign bond prices: CC0, ignored for size; markets/scripts/24_download_bonds.py fetches them
+markets/data/raw/bonds/*
+!markets/data/raw/bonds/SOURCE.txt
+# One row per war, with winners and strength ratios from Correlates of War (no redistribution); step 25 rebuilds it
+markets/artifacts/bond_wars.csv

@@ -1,0 +1,9 @@
+Meyer, Josefin, Carmen M. Reinhart and Christoph Trebesch. 2022. Replication Data for: "Sovereign Bonds since Waterloo".
+Harvard Dataverse, doi:10.7910/DVN/RTCS2B. Licence: CC0 1.0. Open download, no account. Fetched 2026-12-16 by
+markets/scripts/24_download_bonds.py, which checks it against a recorded checksum.
+
+returns_prices.tab  monthly prices of foreign-currency government bonds in London and New York, 1822-1980: 209,890 prices, 911 bonds,
+                    54 countries. Git-ignored only because of size (43 MB).
+
+The authors removed 1995-2016 (JP Morgan's data, not theirs to pass on). Foreign-currency bonds only, so Britain and the United States
+are not in it, and France and Germany are in it for few years.

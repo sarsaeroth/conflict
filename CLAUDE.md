@@ -68,6 +68,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 | **Extension** — DCID + MITRE ATT&CK + MSTIC + hand-curated FVEY supplement, to correct DCID's espionage filter and end-2020 cutoff | `cyber/extension/` (see its `README.md`) | Built; open limitations tracked in beads |
 | **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison and a provisional comparison across eight senders |
 | **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `notebooks/trade_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
+| **Markets** — can prediction markets forecast conflict, and where do they go wrong (Polymarket, Manifold, Good Judgment Project, UCDP, GDELT) | `markets/` (`scripts/`, `notebooks/prediction_markets.ipynb`, `artifacts/`) | Analysis and notebook complete for prediction markets; bond prices and who wins still open |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -108,7 +109,7 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight newer project folders (`sabotage/`, `markets/` and `trade/` started, the rest not: `climate/`, `drafting/`,
+eight newer project folders (`sabotage/`, `markets/` and `trade/` done, the rest not started: `climate/`, `drafting/`,
 `chokepoints/`, `fishing/`, `training/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
@@ -198,10 +199,11 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   headline test goes there; a new step takes the next number below 99). `trade/data/raw/handcoded_huawei/` is a hand-compiled source file
   (300 decisions; `country_status.csv` is derived from it by `.work/trade_huawei/pass2/derive.py`). Other raw
   downloads are git-ignored with a tracked `SOURCE.txt` each. Fit `PHReg` with `method="bfgs"`: the default fails here.
-- `markets/` — started. `scripts/01`, `04`, `06`, `11` download from Polymarket,
+- `markets/` — `notebooks/prediction_markets.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_markets.py`. `99` corrects all headline tests together (a new
+  headline test goes there; a new step takes the next number below 99). `scripts/01`, `04`, `06`, `11` download from Polymarket,
   Manifold and Opinion. Kalshi was dropped on 2026-12-15 (its terms forbid storing its data): do not add it back; step `02` is unused. Their terms do not allow republishing, so the data and every table with one row per
   contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
-  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22` and `23`.
+  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23` and `99`.
   Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a
   market resolves: cut at `resolved`. `12` fetches the Good Judgment Project archive (CC0, checksummed; large files
   ignored for size); `13` reads its markets and polls on the same questions (`KIND` is a hand coding; market prices always

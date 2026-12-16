@@ -1,8 +1,8 @@
 # Conflict
 
-Four quantitative analyses of interstate conflict and influence. The first two recreate term
+Five quantitative analyses of interstate conflict and influence. The first two recreate term
 projects from PolS 357 (International Security Policy, Iowa State University, Fall 2019) whose
-original code was lost, and then go further than the originals did. The other two are new. This
+original code was lost, and then go further than the originals did. The other three are new. This
 is a hobby project, not a publication.
 
 | Folder | Question | Read this |
@@ -11,6 +11,7 @@ is a hobby project, not a publication.
 | [`economy/`](economy/) | Does the materially stronger side win interstate wars? | [`economy/notebooks/war_economy.ipynb`](economy/notebooks/war_economy.ipynb) |
 | [`sabotage/`](sabotage/) | Are deniable operations below the threshold of war signals, are they answered, and does answering buy quiet? | [`sabotage/notebooks/sabotage.ipynb`](sabotage/notebooks/sabotage.ipynb) |
 | [`trade/`](trade/) | How do great powers reshape other states' markets, and does economic presence become political alignment? | [`trade/notebooks/trade_influence.ipynb`](trade/notebooks/trade_influence.ipynb) |
+| [`markets/`](markets/) | Can prediction markets forecast conflict, and where do they go wrong? | [`markets/notebooks/prediction_markets.ipynb`](markets/notebooks/prediction_markets.ipynb) |
 
 Only openly downloadable data is used. Where no dataset existed, one was compiled from public
 sources with a source on every row.
@@ -128,11 +129,27 @@ finance, the Belt and Road, Huawei), and the question behind both: does presence
 
 10 of 28 headline tests survive correction; none is a test of money or trade buying alignment.
 
+## Markets
+
+Prices on thousands of contracts about strikes, invasions, territory and truces, from a real-money
+site (Polymarket), a play-money site (Manifold) and a research tournament (2011-2015).
+
+- **Conflict prices carry real information.** On Polymarket they averaged 28% and 29% came true, and
+  their error is nearly a third lower than a base rate's. Superforecasters still beat markets.
+- **Play money prices the same question like real money** (difference 0.2 points, p=0.82).
+- **The crowd expected too much to happen, until 2025.** Both sites overpriced conflict questions
+  opened in 2024 by about ten points. That error has since shrunk.
+- **Why is not known.** More violence, new traders, learning, news coverage and the age of the war
+  were each tested and none is supported. Manifold overpriced Ukraine and Gaza and not Iran, which
+  is a lead and not a finding.
+
+12 of 32 headline tests survive correction; they describe the prices and do not explain the error.
+Whether markets know who will win a war, the question the project started from, is still open.
+
 ## Planned
 
-Six further projects have a folder and a statement of their question, and little or no analysis yet:
-`markets/` (do bond and
-prediction markets know who will win), `climate/` (climate shocks, food scarcity and
+Five further projects have a folder and a statement of their question, and no analysis yet:
+`climate/` (climate shocks, food scarcity and
 political change), `drafting/` (who bears Russia's war deaths), `chokepoints/` (closed
 straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),
 and `training/` (military training as influence).
@@ -157,7 +174,9 @@ Some steps need files that are not in the repository, because their publishers l
 them but do not let others pass them on. In `cyber/` and `economy/` the first step
 (`00_download_restricted.py`) fetches them from the publishers and checks they match the copies used
 here. In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
-`data/raw/` has a `SOURCE.txt` with the address to fetch from and the terms.
+`data/raw/` has a `SOURCE.txt` with the address to fetch from and the terms. `markets/` is the one
+exception to reproducing every number: its prices are fetched live from the sites, so a new download gives
+slightly different counts. Its notebook opens without them, because it only reads the tables in `artifacts/`.
 
 `cyber/notebooks/working_log.ipynb` is the step-by-step record of how the cyber analysis
 developed, including the original headline and the tests that overturned it.
@@ -180,7 +199,10 @@ developed, including the original headline and the tests that overturned it.
   IT.NET.USER.ZS, licensed CC BY 4.0.
 - **Markets**: Good Judgment Project (Harvard Dataverse, doi:10.7910/DVN/BPCDH5, CC0); Binance Vision
   (CC BY-NC-SA 4.0; those files stay under that licence); The Migrants' Files (CC BY); parallel exchange rates
-  for Iraq (Hussein 2026, CC BY 4.0), Libya and Iran (MIT).
+  for Iraq (Hussein 2026, CC BY 4.0), Libya and Iran (MIT); conflict events from the Uppsala Conflict Data
+  Program (Sundberg and Melander 2013, GED 26.1 and 2026 candidate files, CC BY 4.0); news coverage from the
+  GDELT Project (<https://www.gdeltproject.org/>); Wikipedia page views (Wikimedia, CC0). Prices and bets from
+  Polymarket and Manifold are not included here: their terms do not allow passing them on.
 - **MITRE ATT&CK** and the Microsoft threat-actor naming catalog, used by `cyber/extension/`.
 - **Sabotage**: Schuurman, *Russian Operations Against Europe Dataset* (Harvard Dataverse,
   doi:10.7910/DVN/TQ0FMQ, CC BY 4.0); Kiel Institute, Ukraine Support Tracker; Japan Coast Guard

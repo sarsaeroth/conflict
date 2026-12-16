@@ -1,6 +1,6 @@
 # Do markets know who will win?
 
-**Status:** data collection and first analysis done; research questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
+**Status:** analysis and notebook done for prediction markets (`notebooks/prediction_markets.ipynb`, the place to start). The question in the title is still open: it needs bond prices for older wars. Remaining questions and data tasks are filed as child issues. Tracked as `conflict-zdj.2` (`bd show conflict-zdj.2`).
 
 **Scope of venues.** Polymarket is the main source so far, not the limit. The project covers any market that has put a price on a conflict event: other prediction venues (PredictIt, Betfair, Manifold, Metaculus, the defunct Intrade), and conventional markets that price war (bonds, war-risk shipping insurance, oil, currencies, defence shares).
 
@@ -51,6 +51,7 @@ Steps 01, 04 and 06 are downloads: their snapshots in `data/raw/` are the source
 | `21_download_coverage.py` | News coverage of each conflict by day (GDELT) and Wikipedia page views (CC0), October 2021 to December 2026 |
 | `22_hype.py` | Does news coverage or public attention go with overpriced questions? |
 | `23_long_wars.py` | Are questions about long-running wars the overpriced ones? |
+| `99_headline_tests.py` | One test per claim, 32 in all, corrected together: 12 survive (`artifacts/headline_tests_adjusted.csv`) |
 
 First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, 2,277 conflict contracts in 885 events were priced at 0.277 on average and 28.5% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.137 against 0.199). Figures before 2026-12-15 left out 141 contracts that closed within a day of the reading, including 47 priced above 30% that all came true; that rule was wrong and is gone.
 
@@ -73,13 +74,13 @@ Sixth result (`artifacts/same_traders_tests.csv`, `same_traders_by_year.csv`, `e
 - *The questions are.* A constant for each theatre takes Manifold's trend from 3.9 points a year to 0.8 (p = 0.61); the part removed is 3.1 (0.5 to 5.8, p = 0.028). Ukraine and Gaza questions were overpriced by 11 to 19 points in every year from 2022 to 2025; Iran questions, most of the 2026 sample, were close to right from 2024.
 - *Polymarket is different.* There the trend stays at 6.8 points a year inside each theatre (p = 0.001), against 7.2 without the split. Why is open: its traders were not followed.
 
-The theatre split was chosen after a first look, as one of three parts of "kind of question". The planned control, all the parts together, removed 1.7 points and was not significant (p = 0.33), so the Manifold explanation is a lead and not a settled result. Why Iran was priced better than Ukraine and Gaza is not shown. Traders on one question share nearly the same price, so the first test rules out turnover but is no evidence of learning. One play-money site, 57 questions from 2022.
+The theatre split was chosen after a first look, as one of three parts of "kind of question". The planned control, all the parts together, removed 1.7 points and was not significant (p = 0.33), so the Manifold explanation is a lead and not a settled result. It also fails the correction over all headline tests (step 99: 0.069). Why Iran was priced better than Ukraine and Gaza is not shown. Traders on one question share nearly the same price, so the first test rules out turnover but is no evidence of learning. One play-money site, 57 questions from 2022.
 
 Correction, 2026-12-15: step 09 took the first instead of the last of several Manifold bets in the same second. That changed 2.4% of the price readings. The results above are re-run; no conclusion changed, the largest change to a yearly figure was 0.3 points, and only the two thinnest Manifold price bands (above 85%, 32 questions) moved by more than a point.
 
 Seventh result (`artifacts/hype_tests.csv`, `hype_timing.csv`, `hype_by_theatre.csv`, `fig_hype.png`, `fig_hype_timing.png`): news coverage does not explain why Manifold overpriced Ukraine and Gaza and not Iran. The tests were fixed before coverage was set against prices.
 
-- *The gap between wars.* In the week before each price was read, Iran took up as much of the news (5.2% of articles) as Ukraine (4.8%) and Gaza (6.1%). Coverage predicts 0.1 points of the 14.3-point gap in error (95% interval -3.2 to +2.7). Wikipedia page views give the same answer.
+- *The gap between wars.* In the week before each price was read, Iran took up as much of the news (5.2% of articles) as Ukraine (4.8%) and Gaza (6.1%). Coverage predicts 0.1 points of the 14.3-point gap in error (95% interval -3.4 to +2.6). Wikipedia page views give the same answer.
 - *Hype within a war.* Twice the usual coverage goes with 2 points more overpricing, holding deadly events fixed, but that is not significant (p = 0.26; interval from 6 points more to 1 less), and it vanishes with a 14-day window. Page views: p = 0.31.
 - *Type of news: a hint.* Twice the coverage of a question's own kind (fighting for escalation questions, talks for ceasefire questions) goes with 3.2 points more overpricing (p = 0.036), and coverage of the other kind with none. But the interval over theatre-quarters includes zero (7.6 more to 1.0 less), and the difference between the two kinds, which is the real test, is not significant on both sites together (p = 0.14; Manifold alone 0.033, Polymarket alone 0.41).
 - *Timing.* Prices and coverage of the same kind move together on the same day (correlation 0.16, p < 0.001) and coverage also rises the day after prices (0.07, p < 0.001). A rise in coverage does not precede prices by one to three days (p = 0.36 or more, allowing for the seven days looked at). So prices answer events at least as fast as the articles do; days cannot show the order within a day.

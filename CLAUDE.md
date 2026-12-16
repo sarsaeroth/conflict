@@ -238,7 +238,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 - `drafting/` — started; no notebook yet. `01` fetches CC0 deposits and V-Dem; `02` replicates two published studies (the legions file gives income and
   population as logarithms already); `03` tests who recruits foreigners to fight (`data/raw/handcoded_policies/` sorts Grasmeder's policies by kind;
   stop at 2019, her 2020 rows list recruiters only); `04` who hires companies (CMAD); `05` Wagner (`data/raw/handcoded_wagner/`; reads UCDP events from
-  `markets/data/raw/ucdp/`, and compares hosts with states at war in the same year); `99` corrects the headline tests together. Design fixed in conflict-zdj.5.21.
+  `markets/data/raw/ucdp/`, and compares hosts with states at war in the same year); `06` tests whether the democracy result is really a safer neighbourhood (needs the CEPII and MID downloads of `trade/` and `cyber/`; design in conflict-ezz.2);
+  `99` corrects the headline tests together (a re-test of a claim does not get its own row). Design fixed in conflict-zdj.5.21.
+  The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it

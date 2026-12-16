@@ -1,10 +1,10 @@
 claim,term,b,se,p_cluster,p_flip,p_swap,odds_ratio_per_sd_or_yes,n,countries,events
-at home: democracy,democracy,0.8822,1.0839,0.4157,0.4359,0.4836,1.2071,1111,81,92
-at home: coup attempt in the last five years,coup5,-0.0181,0.4122,0.965,0.9685,,0.9821,1111,81,92
-"at home: personal rule, among dictatorships",personalism,0.3112,0.8218,0.7049,0.702,0.7393,1.09,615,64,47
-at home: small population (weak state),ln_pop,-0.3746,0.1343,0.0053,0.0185,,0.5964,1111,81,92
-at home: low income (weak state),ln_gdp_pc,-0.4674,0.2061,0.0233,0.0301,,0.6211,1111,81,92
-at home: big war,war_big,1.033,0.3073,0.0008,0.0026,,2.8095,1111,81,92
-abroad: democracy,democracy,-0.692,0.7224,0.3381,0.3916,0.4635,0.8211,5784,173,156
-"abroad: democracy, without the United States",democracy,-0.8967,0.7162,0.2105,0.2766,0.3304,0.7751,5748,172,123
-abroad: has troops in a war elsewhere,war_abroad,1.624,0.4041,0.0001,0.001,,5.0732,5784,173,156
+at home: democracy,democracy,0.8701,1.0785,0.4198,0.4387,0.4883,1.2032,1120,82,93
+at home: coup attempt in the last five years,coup5,-0.0159,0.4109,0.9692,0.9704,,0.9843,1120,82,93
+"at home: personal rule, among dictatorships",personalism,0.2479,0.8095,0.7594,0.7584,0.7988,1.0718,623,65,47
+at home: small population (weak state),ln_pop,-0.3737,0.134,0.0053,0.0173,,0.5984,1120,82,93
+at home: low income (weak state),ln_gdp_pc,-0.4597,0.2047,0.0247,0.0305,,0.627,1120,82,93
+at home: big war,war_big,1.0381,0.3049,0.0007,0.0027,,2.8237,1120,82,93
+abroad: democracy,democracy,-0.3322,0.7773,0.6691,0.694,0.7359,0.9097,5784,173,181
+"abroad: democracy, without the United States",democracy,-0.4541,0.7848,0.5629,0.5893,0.6451,0.879,5748,172,148
+abroad: has troops in a war elsewhere,war_abroad,1.4398,0.3882,0.0002,0.002,,4.2199,5784,173,181

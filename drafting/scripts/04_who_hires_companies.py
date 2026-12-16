@@ -14,14 +14,15 @@ import pandas as pd
 three = import_module("03_who_recruits_foreigners")
 base, RAW, ART = three.base, three.RAW, three.ART
 # Client names that are states, by Correlates of War number; the rest are embassies, blocs or unknown
-CLIENTS = {"USA": 2, "CAN": 20, "CUB": 40, "UKG": 200, "IRE": 205, "NTH": 210, "FRN": 220, "SWZ": 225, "GMY": 255, "SWD": 380, "NOR": 385, "DEN": 390,
+CLIENTS = {"USA": 2, "CAN": 20, "CUB": 40, "UKG": 200, "IRE": 205, "NTH": 210, "FRN": 220, "SWZ": 225, "GMY": 260, "SWD": 380, "NOR": 385, "DEN": 390,
            "LBR": 450, "SAF": 560, "LIB": 620, "SUD": 625, "KUW": 690, "SAU": 670, "UAE": 696, "JPN": 740, "PAK": 770, "AUL": 900}
 
 
 def cmad() -> pd.DataFrame:
     c = pd.read_excel(RAW / "cmad" / "Petersohn_et.al_CMA_Dataset_Version2.xlsx", sheet_name="CMA-Dataset")
     c.columns = [str(x).strip() for x in c.columns]
-    return c[c.CMA.ne(0)].rename(columns={"COWCCode": "ccode", "YEAR": "year"})
+    c = c[c.CMA.ne(0)].rename(columns={"COWCCode": "ccode", "YEAR": "year"})
+    return c.assign(ccode=c.ccode.replace(three.TABLE_CODE))
 
 
 def main() -> None:

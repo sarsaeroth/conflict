@@ -20,10 +20,12 @@ HERE = Path(__file__).resolve().parents[1]
 RAW, OUT, ART = HERE / "data" / "raw", HERE / "data" / "processed", HERE / "artifacts"
 base = import_module("02_replicate")
 N_PERM, LAST = 10_000, 2015
+# The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout; other sources change number in 1990 or 2006
+TABLE_CODE = {255: 260, 679: 678, 340: 345}
 
 
 def wars() -> pd.DataFrame:
-    """Country-years as a party to an armed conflict. UCDP's state numbers are turned into Correlates of War's."""
+    """Country-years as a party to an armed conflict. State numbers are turned into the country table's."""
     u = pd.read_excel(RAW / "buying_survival" / "ucdp-prio-acd-221.xlsx")
     rows = []
     for r in u.itertuples():
@@ -35,8 +37,7 @@ def wars() -> pd.DataFrame:
                 if c.isdigit():
                     rows.append((int(c), r.year, primary, int(c in home), int(r.intensity_level == 2)))
     w = pd.DataFrame(rows, columns=["ccode", "year", "primary", "home", "big"])
-    w["ccode"] = w.ccode.replace({340: 345, 678: 679})
-    w.loc[w.ccode.eq(260) & w.year.ge(1990), "ccode"] = 255
+    w["ccode"] = w.ccode.replace(TABLE_CODE)
     g = w.groupby(["ccode", "year"])
     return pd.DataFrame({"war": g.size().gt(0).astype(int), "war_home": g.home.max(), "war_abroad": 1 - g.home.min(), "war_big": g.big.max()}).reset_index()
 
@@ -49,6 +50,7 @@ def prepare() -> tuple[pd.DataFrame, pd.DataFrame]:
         d[c] = np.maximum(d[c], d.groupby("ccode")[c].shift().fillna(0))
     p = pd.read_csv(RAW / "legionnaires" / "Grasmeder_Leaning_on_Legionnaires_Legionnaire_Policies_List.tab", sep="\t")
     p = p.merge(pd.read_csv(RAW / "handcoded_policies" / "kinds.csv"), on="obs", validate="one_to_one").rename(columns={"start": "year"})
+    p["ccode"] = p.ccode.replace(TABLE_CODE)
     starts = pd.crosstab([p.ccode, p.year], p.kind).clip(upper=1).add_prefix("new_").reset_index()
     d = d.merge(starts, on=["ccode", "year"], how="left")
     new = [c for c in d if c.startswith("new_")]

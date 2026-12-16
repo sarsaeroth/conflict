@@ -1,0 +1,15 @@
+claim,kind,term,b,se,p_cluster,p_flip,n,countries,new_policies,share_of_baseline
+"democracy, as in step 03",baseline,democracy,-3.7235,0.9223,0.0001,0.0002,9279,175,43,1.0
+"democracy, with neighbourhood held fixed",A1,democracy,-3.3424,1.1871,0.0049,0.0033,9279,175,43,0.8976
+territorial threat raises recruiting,A3,threat,-0.0605,0.1557,0.6974,0.6993,9279,175,43,
+"democracy, threat only",detail,democracy,-3.6795,0.9181,0.0001,0.0003,9279,175,43,0.9882
+"democracy, war next door only",detail,democracy,-3.6531,0.9228,0.0001,0.0004,9279,175,43,0.9811
+"democracy, neighbours' democracy only",detail,democracy,-3.2807,1.2135,0.0069,0.0034,9279,175,43,0.8811
+war next door raises recruiting,detail,war_next_door,0.9697,0.5705,0.0892,0.1285,9279,175,43,
+neighbours' democracy,detail,neighbours_democracy,-0.7338,1.8013,0.6837,0.6992,9279,175,43,
+"democracy, other measure of threat: rivals counted by others, to 2010",detail,democracy,-2.7379,0.9259,0.0031,0.0032,8595,174,37,0.7353
+"democracy, other measure of threat: target of a territorial claim, to 2001",detail,democracy,-3.1431,1.0022,0.0017,0.002,7075,171,33,0.8441
+"democracy, other measure of threat: target of a dispute that year",detail,democracy,-3.6721,0.9004,0.0,0.0002,9279,175,43,0.9862
+"threat, war not held fixed (added after results were seen)",detail,threat,0.2343,0.1574,0.1367,0.1849,9279,175,43,
+"democracy, war not held fixed (added after results were seen)",detail,democracy,-3.1394,1.1044,0.0045,0.004,9279,175,43,0.8431
+"democracy, same decade, same war status, similar threat",A2,democracy,-4.2501,0.9066,0.0,0.0001,3586,173,43,1.1414

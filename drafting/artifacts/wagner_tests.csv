@@ -1,0 +1,7 @@
+test,hosts,others,n_hosts,n_others,p
+hosts against states at war the same year: democracy_year_before,0.3416,0.3637,7,81,0.8687
+hosts against states at war the same year: coup_attempt_3y_before,0.4286,0.037,7,81,0.0115
+hosts against states at war the same year: deaths_2y_before,2761.0,4296.5556,7,81,0.2682
+after arrival: civilians killed by the government and its allies,0.5339,-0.0586,6,4792,0.1953
+"after arrival: civilians killed by anyone, in one-sided attacks",0.4368,0.0897,6,4792,0.4466
+after arrival: all deaths in organised violence,0.2264,0.0878,6,4792,0.6992

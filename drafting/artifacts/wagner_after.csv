@@ -1,0 +1,19 @@
+measure,country,arrived,a_month_before,a_month_after,months_after,log_change,median_change_of_comparisons,share_of_comparisons_as_high,comparison_countries
+civilians killed by the government and its allies,Sudan,2017-12,22.75,12.208,24,-0.587,-0.26,0.659,13
+civilians killed by the government and its allies,Central African Republic,2017-12,0.125,0.208,24,0.071,-0.198,0.35,14
+civilians killed by the government and its allies,Mozambique,2019-09,0.042,6.875,24,2.023,0.0,0.076,14
+civilians killed by the government and its allies,Mali,2021-12,12.042,19.958,24,0.474,-0.223,0.195,13
+civilians killed by the government and its allies,Burkina Faso,2024-01,24.042,65.375,24,0.975,-0.17,0.084,8
+civilians killed by the government and its allies,Niger,2024-04,0.042,0.333,24,0.247,0.0,0.368,15
+"civilians killed by anyone, in one-sided attacks",Sudan,2017-12,22.833,12.25,24,-0.587,-0.125,0.784,13
+"civilians killed by anyone, in one-sided attacks",Central African Republic,2017-12,49.458,15.5,24,-1.118,-0.082,0.926,14
+"civilians killed by anyone, in one-sided attacks",Mozambique,2019-09,13.417,73.5,24,1.642,-0.017,0.156,14
+"civilians killed by anyone, in one-sided attacks",Mali,2021-12,28.167,81.917,24,1.045,-0.1,0.139,13
+"civilians killed by anyone, in one-sided attacks",Burkina Faso,2024-01,80.375,136.833,24,0.527,-0.12,0.202,8
+"civilians killed by anyone, in one-sided attacks",Niger,2024-04,9.958,32.292,24,1.111,-0.038,0.198,15
+all deaths in organised violence,Sudan,2017-12,110.125,36.125,24,-1.096,0.056,0.939,13
+all deaths in organised violence,Central African Republic,2017-12,105.208,47.917,24,-0.775,0.079,0.9,14
+all deaths in organised violence,Mozambique,2019-09,21.208,148.125,24,1.904,-0.025,0.069,14
+all deaths in organised violence,Mali,2021-12,113.833,240.583,24,0.744,0.046,0.131,13
+all deaths in organised violence,Burkina Faso,2024-01,377.583,365.542,24,-0.032,-0.008,0.519,8
+all deaths in organised violence,Niger,2024-04,54.333,101.25,24,0.614,0.136,0.232,15

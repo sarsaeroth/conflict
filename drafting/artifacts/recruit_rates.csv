@@ -1,0 +1,7 @@
+regime,war,country_years,fighters,open_door,any,fighters_per_1000
+closed (under 0.25),0.0,2805,6.0,1.0,24.0,2.14
+closed (under 0.25),1.0,1186,25.0,0.0,28.0,21.08
+middle (0.25-0.5),0.0,1261,1.0,1.0,10.0,0.79
+middle (0.25-0.5),1.0,671,9.0,1.0,12.0,13.41
+democratic (over 0.5),0.0,2538,0.0,7.0,9.0,0.0
+democratic (over 0.5),1.0,1106,2.0,9.0,17.0,1.81

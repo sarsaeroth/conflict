@@ -1,0 +1,2 @@
+Mehrl and Escriba-Folch 2024, doi:10.7910/DVN/1SQ044, CC0 as deposited, but it copies Correlates of War columns, so it stays out of git. Income and population columns are logarithms already.
+Fetched by drafting/scripts/01_download.py, checked against checksums.csv.

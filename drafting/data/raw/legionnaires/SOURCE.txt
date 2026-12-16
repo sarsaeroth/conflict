@@ -1,0 +1,2 @@
+Grasmeder 2021, doi:10.7910/DVN/U8GLNS, CC0. The country-year file lists only recruiting states for 2020: stop at 2019.
+Fetched by drafting/scripts/01_download.py, checked against checksums.csv.

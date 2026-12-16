@@ -1,0 +1,2 @@
+Gentil-Fernandes, Morrison and Otto 2026, doi:10.7910/DVN/RDRPC0, CC0 as deposited; includes a copy of the UCDP/PRIO armed conflict list 22.1 (CC BY 4.0).
+Fetched by drafting/scripts/01_download.py, checked against checksums.csv.

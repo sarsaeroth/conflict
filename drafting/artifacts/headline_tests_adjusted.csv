@@ -1,0 +1,24 @@
+claim,effect,p,p_adjusted,survives
+foreign fighters: being at war,2.5097,0.0001,0.0023,True
+foreign fighters: democracy,-3.7936,0.0002,0.0023,True
+"companies, abroad: has troops in a war elsewhere",1.624,0.001,0.0077,True
+"companies, at home: big war",1.033,0.0026,0.015,True
+"Wagner, hosts against states at war the same year: coup_attempt_3y_before",0.3916,0.0115,0.0529,False
+"companies, at home: small population (weak state)",-0.3746,0.0185,0.0709,False
+"companies, at home: low income (weak state)",-0.4674,0.0301,0.0989,False
+"foreign fighters: personal rule, among dictatorships",1.2329,0.1169,0.3361,False
+foreign fighters: high income,0.1786,0.1658,0.4237,False
+"Wagner, after arrival: civilians killed by the government and its allies",0.5925,0.1953,0.4492,False
+"Wagner, hosts against states at war the same year: deaths_2y_before",-1535.5556,0.2682,0.5608,False
+foreign fighters: casualty politics abroad: democracy matters more in wars fought elsewhere,-2.2903,0.381,0.6952,False
+"Wagner, after arrival: civilians killed by anyone, in one-sided attacks",0.3471,0.4466,0.6952,False
+"companies, abroad: democracy",-0.692,0.4635,0.6952,False
+foreign fighters: coup attempt in the last five years,0.2856,0.4653,0.6952,False
+"companies, at home: democracy",0.8822,0.4836,0.6952,False
+"Wagner, after arrival: all deaths in organised violence",0.1386,0.6992,0.9082,False
+"companies, at home: personal rule, among dictatorships",0.3112,0.7393,0.9082,False
+foreign fighters: casualty politics: democracy matters more at war,-0.3683,0.8208,0.9082,False
+foreign fighters: threat and constraint together,0.1788,0.8345,0.9082,False
+foreign fighters: small population,-0.0218,0.8358,0.9082,False
+"Wagner, hosts against states at war the same year: democracy_year_before",-0.0221,0.8687,0.9082,False
+"companies, at home: coup attempt in the last five years",-0.0181,0.9685,0.9685,False

@@ -1,0 +1,16 @@
+study,model,term,published_b,published_se,b,se,p,n,countries,events
+"Mehrl and Escriba-Folch, Table 1",model 1,personalism,1.641,0.65,1.6418,0.6502,0.0116,3979,115,30
+"Mehrl and Escriba-Folch, Table 1",model 2,personalism,1.893,0.647,1.8934,0.6474,0.0035,3979,115,30
+"Mehrl and Escriba-Folch, Table 1","model 2, income and population logged once",personalism,,,1.9111,0.6526,0.0034,3979,115,30
+"Mehrl and Escriba-Folch, Table 1",model 3,personalism,1.565,0.66,1.5644,0.6603,0.0178,3979,115,30
+"Mehrl and Escriba-Folch, Table 1","model 3, income and population logged once",personalism,,,1.576,0.6643,0.0177,3979,115,30
+Gentil-Fernandes et al.,"model 1, errors as their code computes them",coup risk,,,3.5354,4.7019,0.4521,432,32,50
+Gentil-Fernandes et al.,"model 1, errors clustered by country",coup risk,,,3.5354,8.9125,0.6916,432,32,50
+Gentil-Fernandes et al.,"model 2, errors as their code computes them",coup risk,,,12.4506,5.8505,0.0333,432,32,50
+Gentil-Fernandes et al.,"model 2, errors clustered by country",coup risk,,,12.4506,8.3227,0.1347,432,32,50
+Gentil-Fernandes et al.,"model 2, errors as their code computes them",coup risk x accountability,,,-10.0652,3.5974,0.0051,432,32,50
+Gentil-Fernandes et al.,"model 2, errors clustered by country",coup risk x accountability,,,-10.0652,2.6911,0.0002,432,32,50
+Gentil-Fernandes et al.,"model 3, errors as their code computes them",coup risk,,,11.2363,4.66,0.0159,432,32,50
+Gentil-Fernandes et al.,"model 3, errors clustered by country",coup risk,,,11.2363,6.5011,0.0839,432,32,50
+Gentil-Fernandes et al.,"model 3, errors as their code computes them",coup risk x accountability,,,-9.6911,3.5569,0.0064,432,32,50
+Gentil-Fernandes et al.,"model 3, errors clustered by country",coup risk x accountability,,,-9.6911,2.4353,0.0001,432,32,50

@@ -1,0 +1,7 @@
+Own coding, 2026-12-16, of the 114 policies started since 1945 in Grasmeder's list (obs = her row number), by one coder from her one-line
+descriptions and flags alone, before they were joined to any country data. Not re-checked by a second coder yet.
+war        recruited to fight in, or because of, a war or insurgency
+guard      protects the ruler or puts down unrest
+specialist officers, pilots, technicians, language skills; mostly departing colonial or Soviet officers
+standing   a standing foreign unit or force outside a particular war (Gurkhas, Gulf armies, exile brigades)
+open_door  the ordinary army opened by law to residents, allied citizens or veterans

@@ -1,0 +1,2 @@
+V-Dem v16 country-year data from github.com/vdeminstitute/vdemdata, CC BY-SA 4.0 (package GPL-3). Ignored for size.
+Fetched by drafting/scripts/01_download.py, checked against checksums.csv.

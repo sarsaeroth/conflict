@@ -1,0 +1,2 @@
+Petersohn et al. 2022, Commercial Military Actor Database V2, doi:10.7910/DVN/TOFZ09, CC0. Countries at civil war 1980-2016, without Europe and China.
+Fetched by drafting/scripts/01_download.py, checked against checksums.csv.

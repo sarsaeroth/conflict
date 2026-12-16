@@ -109,7 +109,7 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight newer project folders (`sabotage/`, `markets/` and `trade/` done, the rest not started: `climate/`, `drafting/`,
+eight newer project folders (`sabotage/`, `markets/` and `trade/` done, `drafting/` started, `climate/` paused, the rest not started:
 `chokepoints/`, `fishing/`, `training/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
@@ -224,6 +224,12 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   table by war that may be published. The outbreak result changes with the list of wars: always report both.
   Follow a bond only against itself, and leave out debt a government had disowned (Soviet Russia from 1918, the People's Republic of China). Only settled
   questions were downloaded, so any comparison across years must use `same_window()` from `15`: otherwise the latest year looks too full of yes.
+- `drafting/` — started; no notebook yet. `01` fetches CC0 deposits and V-Dem; `02` replicates two published studies (the legions file gives income and
+  population as logarithms already); `03` tests who recruits foreigners to fight (`data/raw/handcoded_policies/` sorts Grasmeder's policies by kind;
+  stop at 2019, her 2020 rows list recruiters only); `04` who hires companies (CMAD); `05` Wagner (`data/raw/handcoded_wagner/`; reads UCDP events from
+  `markets/data/raw/ucdp/`, and compares hosts with states at war in the same year); `99` corrects the headline tests together. Design fixed in conflict-zdj.5.21.
+  Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
+- `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
   stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.
   Audited 2026-12-15 for the whole repository (conflict-zdj.12). Correlates of War forbids redistribution: its files and every table

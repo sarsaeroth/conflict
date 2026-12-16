@@ -139,6 +139,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   Internet-access argument with `data/raw/worldbank/internet_users_pct.csv`.
 - `scripts/21` — reactions outside the dyad (redirected reply, pile-on, attacker moves on);
   null under the within-year shift.
+- `scripts/23` — repeats every P1 regression and headline comparison with the year held fixed. Any comparison of kinds of operation must hold the year
+  fixed (the mix and the recording of responses both change), and EuRepoC responses are coded per incident: count each incident once, also within dyads.
 - `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
 - `notebooks/working_log.ipynb` — the chronological record, including the original

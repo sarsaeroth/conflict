@@ -3,21 +3,21 @@ test,p,p_adjusted,survives_5pct
 "Severity matching above chance, DCID pairs over 30 days apart",0.7652234776522348,0.7788014327846084,False
 "Severity matching above chance, EuRepoC precise dates",0.5163483651634837,0.5978770543998232,False
 "Escalation differs from chance, DCID campaigns",0.4861513848615138,0.5978770543998232,False
-"Escalation differs from chance, EuRepoC precise dates",0.40635936406359363,0.5587441255874412,False
-"Coercive answered more than espionage, DCID campaigns",0.0013105436050895015,0.004118851330281291,True
-"Coercive answered more than espionage, DCID within dyad",0.007158089766314379,0.017497552762101815,True
-"Coercive answered more than espionage, EuRepoC precise dates",0.00564029574266083,0.015510813292317283,True
-"Coercive answered more than espionage, EuRepoC within dyad",0.35403556401390857,0.5214421941792005,False
+"Escalation differs from chance, EuRepoC precise dates",0.40635936406359363,0.5652059784930592,False
+"Coercive answered more than espionage, DCID within year",0.0032342858440252975,0.01423085771371131,True
+"Coercive answered more than espionage, DCID within dyad",0.007158089766314379,0.026246329143152728,True
+"Coercive answered more than espionage, EuRepoC within year",0.051885743461065004,0.12683181734927,False
+"Coercive answered more than espionage, EuRepoC within dyad",0.35403556401390857,0.5563416005932849,False
 "High severity answered more than low, DCID campaigns",0.7788014327846084,0.7788014327846084,False
 "High severity answered more than low, EuRepoC precise dates",0.5043737594269213,0.5978770543998232,False
-"Coercive wins concessions more than espionage, DCID campaigns",0.03391049326475025,0.07460308518245055,False
-"Coercive draws political response more, EuRepoC by incident",0.00012338116441767508,0.0008798240351929614,True
-"Coercive draws political response more, EuRepoC within dyad",7.248017146688213e-05,0.0007972818861357034,True
-"Coercive tied to offline conflict more, EuRepoC by incident",5.751836339528869e-06,0.00012654039946963512,True
-"Coercive tied to offline conflict more, EuRepoC within dyad",0.3555287687585458,0.5214421941792005,False
-"Coercive cyber followed by military action, DCID campaigns",0.0011997600479904018,0.004118851330281291,True
-"Military action followed by coercive cyber, DCID campaigns",0.0001999600079984003,0.0008798240351929614,True
-"Espionage followed by military action, DCID campaigns",0.15636872625474904,0.2866759981337066,False
-"Coercive cyber starts during a militarized dispute, DCID",0.0001999600079984003,0.0008798240351929614,True
-Cross-domain link survives within-year shift (coercive -> military),0.3343331333733253,0.5214421941792005,False
-"Defense industry more espionage than military, EuRepoC by incident",0.12242506087273285,0.2448501217454657,False
+"Coercive wins concessions more than espionage, DCID within year",0.031341524407767496,0.09850193385298356,False
+"Coercive draws political response more, EuRepoC within year",0.05034987511019107,0.12683181734927,False
+"Coercive draws political response more, EuRepoC within dyad",0.32272160246554593,0.5563416005932849,False
+"Coercive tied to offline conflict more, EuRepoC within year",0.0002097818849249311,0.001538400489449495,True
+"Coercive tied to offline conflict more, EuRepoC within dyad",0.41105889344949764,0.5652059784930592,False
+"Coercive cyber followed by military action, DCID campaigns",0.0011997600479904018,0.00659868026394721,True
+"Military action followed by coercive cyber, DCID campaigns",0.0001999600079984003,0.001538400489449495,True
+"Espionage followed by military action, DCID campaigns",0.15636872625474904,0.3127374525094981,False
+"Coercive cyber starts during a militarized dispute, DCID",0.0001999600079984003,0.001538400489449495,True
+Cross-domain link survives within-year shift (coercive -> military),0.3343331333733253,0.5563416005932849,False
+"Defense industry more espionage than military, EuRepoC by incident",0.12242506087273285,0.2693351339200123,False

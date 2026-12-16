@@ -24,10 +24,11 @@ dataset, that claim does not hold. What does:
 
 - **The severity of the next incident is unpredictable.** The apparent tit-for-tat pattern
   comes from single operations recorded several times in the data.
-- **Operations meant to be noticed are the ones that get answered.** Disruptive and
-  destructive operations draw a reply or a political response more often than espionage,
-  by a factor of about two on most measures, and only partly because they are noticed
-  sooner. How severe they are makes no difference.
+- **Operations meant to be noticed are answered more, in one dataset of the two.** In the
+  Dyadic Cyber Incident Dataset, disruptive and destructive operations draw a reply about
+  twice as often as espionage. The European repository leans the same way but does not
+  confirm it once incidents from the same year are compared. How severe they are makes no
+  difference.
 - **Those same operations cluster with military action; espionage does not.** 38% of
   coercive cyber operations are followed within 90 days by a military action from the
   target, against 23% expected by chance.

@@ -1,0 +1,25 @@
+comparison,within,odds_ratio,p,n_informative,coercive_informative,strata
+"next incident is a reply, DCID campaigns",nothing,2.3889,0.0012,353,148,1
+"next incident is a reply, DCID campaigns",dyad,2.2682,0.0108,283,120,12
+"next incident is a reply, DCID campaigns",year,2.4004,0.0034,315,130,17
+"next incident is a reply, DCID campaigns",dyad and year,3.547,0.0737,54,25,11
+"next incident is a reply, EuRepoC precise dates",nothing,2.6238,0.0046,406,121,1
+"next incident is a reply, EuRepoC precise dates",dyad,1.529,0.3771,164,64,7
+"next incident is a reply, EuRepoC precise dates",year,1.8659,0.0569,358,110,14
+"next incident is a reply, EuRepoC precise dates",dyad and year,1.193,1.0,46,31,5
+"political response, EuRepoC by incident",nothing,2.8096,0.0002,625,169,1
+"political response, EuRepoC by incident",dyad,1.4364,0.3745,280,96,17
+"political response, EuRepoC by incident",year,1.7362,0.061,403,122,9
+"political response, EuRepoC by incident",dyad and year,1.1245,1.0,81,44,13
+"political response, EuRepoC by incident, 2021 on",nothing,2.4237,0.0044,260,88,1
+"political response, EuRepoC by incident, 2021 on",dyad,1.7031,0.2713,121,58,12
+"political response, EuRepoC by incident, 2021 on",year,1.7386,0.0854,260,88,5
+"political response, EuRepoC by incident, 2021 on",dyad and year,0.9378,1.0,77,43,12
+"tied to offline conflict, EuRepoC by incident",nothing,2.3177,0.0001,625,169,1
+"tied to offline conflict, EuRepoC by incident",dyad,1.4198,0.3321,280,67,24
+"tied to offline conflict, EuRepoC by incident",year,2.0307,0.0001,613,169,20
+"tied to offline conflict, EuRepoC by incident",dyad and year,1.4737,0.5851,47,19,15
+"wins a concession, DCID campaigns",nothing,3.4272,0.0213,392,158,1
+"wins a concession, DCID campaigns",dyad,8.6488,0.0003,182,59,6
+"wins a concession, DCID campaigns",year,3.369,0.0528,186,82,8
+"wins a concession, DCID campaigns",dyad and year,inf,0.0002,34,13,8

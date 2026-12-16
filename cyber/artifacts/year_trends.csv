@@ -1,0 +1,160 @@
+script,years,outcome,timing,term,time_control,odds_ratio,ci_low,ci_high,p,p_flip,n,events
+17,2001-2010,"military by same state, year t",lagged,mil_lag,none,11.662,5.8243,23.3507,0.0,0.0001,780,157
+17,2001-2010,"military by same state, year t",lagged,coer_lag,none,1.3889,0.612,3.1518,0.432,0.4873,780,157
+17,2001-2010,"military by same state, year t",lagged,esp_lag,none,1.529,0.5573,4.195,0.4096,0.4402,780,157
+17,2001-2010,"military by same state, year t",lagged,mil_lag,linear,11.2869,5.5104,23.1187,0.0,0.0001,780,157
+17,2001-2010,"military by same state, year t",lagged,coer_lag,linear,1.5703,0.7097,3.4744,0.2654,0.3512,780,157
+17,2001-2010,"military by same state, year t",lagged,esp_lag,linear,1.8955,0.6917,5.1943,0.2137,0.2638,780,157
+17,2001-2010,"military by same state, year t",lagged,mil_lag,each year,12.2817,5.9158,25.4978,0.0,0.0001,780,157
+17,2001-2010,"military by same state, year t",lagged,coer_lag,each year,1.6402,0.7099,3.7898,0.2468,0.33,780,157
+17,2001-2010,"military by same state, year t",lagged,esp_lag,each year,2.0017,0.6999,5.7249,0.1955,0.2488,780,157
+17,2001-2010,"military by same state, year t",same year,mil_lag,none,12.0082,5.9649,24.1742,0.0,0.0001,780,157
+17,2001-2010,"military by same state, year t",same year,coer,none,3.1515,1.4804,6.7091,0.0029,0.0076,780,157
+17,2001-2010,"military by same state, year t",same year,esp,none,0.7851,0.3857,1.598,0.5046,0.5196,780,157
+17,2001-2010,"military by same state, year t",same year,mil_lag,linear,11.6333,5.6425,23.9845,0.0,0.0001,780,157
+17,2001-2010,"military by same state, year t",same year,coer,linear,3.5453,1.6185,7.7661,0.0016,0.0057,780,157
+17,2001-2010,"military by same state, year t",same year,esp,linear,0.937,0.427,2.0561,0.8711,0.8762,780,157
+17,2001-2010,"military by same state, year t",same year,mil_lag,each year,12.6474,6.0647,26.3748,0.0,0.0001,780,157
+17,2001-2010,"military by same state, year t",same year,coer,each year,3.6965,1.6895,8.0875,0.0011,0.0045,780,157
+17,2001-2010,"military by same state, year t",same year,esp,each year,0.8385,0.3801,1.8499,0.6626,0.6629,780,157
+17,2001-2010,"military by the target, year t",lagged,mil_by_target_lag,none,11.8768,5.9699,23.6282,0.0,0.0001,780,157
+17,2001-2010,"military by the target, year t",lagged,coer_lag,none,1.8085,0.6196,5.2787,0.2783,0.3376,780,157
+17,2001-2010,"military by the target, year t",lagged,esp_lag,none,0.4696,0.1776,1.2414,0.1275,0.1107,780,157
+17,2001-2010,"military by the target, year t",lagged,mil_by_target_lag,linear,11.5173,5.6692,23.3983,0.0,0.0001,780,157
+17,2001-2010,"military by the target, year t",lagged,coer_lag,linear,1.9903,0.6812,5.8151,0.2083,0.2569,780,157
+17,2001-2010,"military by the target, year t",lagged,esp_lag,linear,0.5669,0.2065,1.5564,0.2707,0.2477,780,157
+17,2001-2010,"military by the target, year t",lagged,mil_by_target_lag,each year,12.5033,6.0558,25.8154,0.0,0.0001,780,157
+17,2001-2010,"military by the target, year t",lagged,coer_lag,each year,2.0571,0.6241,6.7803,0.2359,0.2894,780,157
+17,2001-2010,"military by the target, year t",lagged,esp_lag,each year,0.5641,0.2111,1.5077,0.2537,0.2361,780,157
+17,2001-2010,"military by the target, year t",same year,mil_by_target_lag,none,11.9252,5.9251,24.0013,0.0,0.0001,780,157
+17,2001-2010,"military by the target, year t",same year,coer,none,2.1112,0.8198,5.4368,0.1215,0.2298,780,157
+17,2001-2010,"military by the target, year t",same year,esp,none,1.5948,0.7256,3.5052,0.2454,0.3045,780,157
+17,2001-2010,"military by the target, year t",same year,mil_by_target_lag,linear,11.6222,5.6593,23.8679,0.0,0.0001,780,157
+17,2001-2010,"military by the target, year t",same year,coer,linear,2.3819,0.8868,6.3978,0.0852,0.1731,780,157
+17,2001-2010,"military by the target, year t",same year,esp,linear,1.8897,0.8115,4.4004,0.14,0.2023,780,157
+17,2001-2010,"military by the target, year t",same year,mil_by_target_lag,each year,12.5002,5.9845,26.11,0.0,0.0001,780,157
+17,2001-2010,"military by the target, year t",same year,coer,each year,2.4383,0.9136,6.508,0.0752,0.1438,780,157
+17,2001-2010,"military by the target, year t",same year,esp,each year,1.74,0.7606,3.9808,0.1896,0.2526,780,157
+17,2001-2010,"coercive cyber, year t",lagged,coer_lag,none,6.4509,1.751,23.7656,0.0051,0.0543,780,43
+17,2001-2010,"coercive cyber, year t",lagged,mil_lag,none,1.3066,0.5559,3.0711,0.5396,0.5548,780,43
+17,2001-2010,"coercive cyber, year t",lagged,coer_lag,linear,4.747,1.1552,19.5065,0.0308,0.1349,780,43
+17,2001-2010,"coercive cyber, year t",lagged,mil_lag,linear,1.4914,0.5832,3.8137,0.4041,0.432,780,43
+17,2001-2010,"coercive cyber, year t",lagged,coer_lag,each year,5.458,1.2631,23.5857,0.023,0.1269,702,43
+17,2001-2010,"coercive cyber, year t",lagged,mil_lag,each year,1.5355,0.5749,4.1015,0.3923,0.421,702,43
+17,2001-2010,"espionage, year t",lagged,esp_lag,none,11.6907,4.1813,32.6867,0.0,0.0194,780,34
+17,2001-2010,"espionage, year t",lagged,mil_lag,none,1.5411,0.7639,3.1087,0.2271,0.2634,780,34
+17,2001-2010,"espionage, year t",lagged,esp_lag,linear,6.669,2.0688,21.4983,0.0015,0.0236,780,34
+17,2001-2010,"espionage, year t",lagged,mil_lag,linear,1.8014,0.8744,3.711,0.1105,0.1455,780,34
+17,2001-2010,"espionage, year t",lagged,esp_lag,each year,7.5887,2.174,26.49,0.0015,0.0175,624,34
+17,2001-2010,"espionage, year t",lagged,mil_lag,each year,2.0303,0.9361,4.4035,0.073,0.1114,624,34
+17,2001-2014,"military by same state, year t",lagged,mil_lag,none,11.0726,6.1989,19.7783,0.0,0.0001,1092,292
+17,2001-2014,"military by same state, year t",lagged,coer_lag,none,1.138,0.4991,2.5945,0.7586,0.7825,1092,292
+17,2001-2014,"military by same state, year t",lagged,esp_lag,none,1.9073,1.1743,3.0977,0.0091,0.0182,1092,292
+17,2001-2014,"military by same state, year t",lagged,mil_lag,linear,11.267,6.2671,20.2557,0.0,0.0001,1092,292
+17,2001-2014,"military by same state, year t",lagged,coer_lag,linear,1.0242,0.4186,2.5062,0.9582,0.9597,1092,292
+17,2001-2014,"military by same state, year t",lagged,esp_lag,linear,1.5442,0.9005,2.6481,0.1143,0.1271,1092,292
+17,2001-2014,"military by same state, year t",lagged,mil_lag,each year,11.6265,6.1065,22.1361,0.0,0.0001,1092,292
+17,2001-2014,"military by same state, year t",lagged,coer_lag,each year,1.2306,0.4884,3.101,0.6598,0.6999,1092,292
+17,2001-2014,"military by same state, year t",lagged,esp_lag,each year,2.0143,1.0936,3.7099,0.0246,0.0424,1092,292
+17,2001-2014,"military by same state, year t",same year,mil_lag,none,10.9392,6.073,19.7045,0.0,0.0001,1092,292
+17,2001-2014,"military by same state, year t",same year,coer,none,2.0983,1.095,4.0212,0.0255,0.05,1092,292
+17,2001-2014,"military by same state, year t",same year,esp,none,1.5754,0.9827,2.5255,0.0591,0.0778,1092,292
+17,2001-2014,"military by same state, year t",same year,mil_lag,linear,11.1004,6.1267,20.1119,0.0,0.0001,1092,292
+17,2001-2014,"military by same state, year t",same year,coer,linear,1.9265,0.9906,3.7465,0.0533,0.0914,1092,292
+17,2001-2014,"military by same state, year t",same year,esp,linear,1.2968,0.7779,2.1617,0.3189,0.339,1092,292
+17,2001-2014,"military by same state, year t",same year,mil_lag,each year,11.5114,5.9879,22.13,0.0,0.0001,1092,292
+17,2001-2014,"military by same state, year t",same year,coer,each year,2.2126,1.0898,4.4922,0.028,0.0599,1092,292
+17,2001-2014,"military by same state, year t",same year,esp,each year,1.2348,0.683,2.2323,0.4851,0.4954,1092,292
+17,2001-2014,"military by the target, year t",lagged,mil_by_target_lag,none,11.2119,6.2917,19.9799,0.0,0.0001,1092,292
+17,2001-2014,"military by the target, year t",lagged,coer_lag,none,1.9062,0.8119,4.4753,0.1385,0.1947,1092,292
+17,2001-2014,"military by the target, year t",lagged,esp_lag,none,1.032,0.6149,1.7322,0.905,0.9085,1092,292
+17,2001-2014,"military by the target, year t",lagged,mil_by_target_lag,linear,11.382,6.3299,20.4663,0.0,0.0001,1092,292
+17,2001-2014,"military by the target, year t",lagged,coer_lag,linear,1.7321,0.7057,4.2509,0.2305,0.3151,1092,292
+17,2001-2014,"military by the target, year t",lagged,esp_lag,linear,0.8126,0.4628,1.4269,0.4701,0.4708,1092,292
+17,2001-2014,"military by the target, year t",lagged,mil_by_target_lag,each year,11.7665,6.2067,22.3067,0.0,0.0001,1092,292
+17,2001-2014,"military by the target, year t",lagged,coer_lag,each year,2.0599,0.799,5.3103,0.1348,0.1772,1092,292
+17,2001-2014,"military by the target, year t",lagged,esp_lag,each year,0.9738,0.5718,1.6584,0.9223,0.9196,1092,292
+17,2001-2014,"military by the target, year t",same year,mil_by_target_lag,none,11.7411,6.5451,21.0621,0.0,0.0001,1092,292
+17,2001-2014,"military by the target, year t",same year,coer,none,2.1406,1.0271,4.4612,0.0422,0.0528,1092,292
+17,2001-2014,"military by the target, year t",same year,esp,none,2.2845,1.2558,4.156,0.0068,0.0047,1092,292
+17,2001-2014,"military by the target, year t",same year,mil_by_target_lag,linear,11.7119,6.482,21.1614,0.0,0.0001,1092,292
+17,2001-2014,"military by the target, year t",same year,coer,linear,1.9672,0.9525,4.063,0.0675,0.0783,1092,292
+17,2001-2014,"military by the target, year t",same year,esp,linear,1.8981,1.0427,3.4552,0.036,0.0281,1092,292
+17,2001-2014,"military by the target, year t",same year,mil_by_target_lag,each year,12.0712,6.3204,23.0545,0.0,0.0001,1092,292
+17,2001-2014,"military by the target, year t",same year,coer,each year,2.2108,1.0401,4.6994,0.0392,0.0384,1092,292
+17,2001-2014,"military by the target, year t",same year,esp,each year,1.785,0.9355,3.4062,0.0788,0.0621,1092,292
+17,2001-2014,"coercive cyber, year t",lagged,coer_lag,none,4.5337,1.671,12.3005,0.003,0.0197,1092,70
+17,2001-2014,"coercive cyber, year t",lagged,mil_lag,none,2.0288,0.9434,4.3629,0.0702,0.098,1092,70
+17,2001-2014,"coercive cyber, year t",lagged,coer_lag,linear,4.0302,1.4376,11.2979,0.008,0.03,1092,70
+17,2001-2014,"coercive cyber, year t",lagged,mil_lag,linear,1.8926,0.8917,4.0169,0.0966,0.127,1092,70
+17,2001-2014,"coercive cyber, year t",lagged,coer_lag,each year,4.1742,1.3973,12.4698,0.0105,0.0314,1014,70
+17,2001-2014,"coercive cyber, year t",lagged,mil_lag,each year,2.1776,0.9632,4.9231,0.0615,0.0899,1014,70
+17,2001-2014,"espionage, year t",lagged,esp_lag,none,8.174,3.0184,22.1352,0.0,0.0015,1092,69
+17,2001-2014,"espionage, year t",lagged,mil_lag,none,1.8282,1.2585,2.6557,0.0015,0.0043,1092,69
+17,2001-2014,"espionage, year t",lagged,esp_lag,linear,5.986,2.0301,17.6508,0.0012,0.002,1092,69
+17,2001-2014,"espionage, year t",lagged,mil_lag,linear,1.5882,1.0432,2.4178,0.031,0.0414,1092,69
+17,2001-2014,"espionage, year t",lagged,esp_lag,each year,7.2139,2.1852,23.8147,0.0012,0.0013,936,69
+17,2001-2014,"espionage, year t",lagged,mil_lag,each year,2.0279,1.2659,3.2487,0.0033,0.0106,936,69
+20,2001-2010,military action,Internet access,mil_lag,none,11.1164,5.3796,22.9711,0.0,0.0001,760,150
+20,2001-2010,military action,Internet access,actor_internet,none,0.7533,0.541,1.0489,0.0935,0.1605,760,150
+20,2001-2010,military action,Internet access,target_internet,none,0.6731,0.503,0.9008,0.0077,0.0167,760,150
+20,2001-2010,military action,Internet access,mil_lag,linear,11.1176,5.3772,22.9862,0.0,0.0001,760,150
+20,2001-2010,military action,Internet access,actor_internet,linear,0.7509,0.5245,1.0748,0.1174,0.1827,760,150
+20,2001-2010,military action,Internet access,target_internet,linear,0.6712,0.489,0.9211,0.0136,0.0226,760,150
+20,2001-2010,military action,Internet access,mil_lag,each year,11.8895,5.6714,24.9249,0.0,0.0001,760,150
+20,2001-2010,military action,Internet access,actor_internet,each year,0.7499,0.5206,1.0804,0.1224,0.1815,760,150
+20,2001-2010,military action,Internet access,target_internet,each year,0.6693,0.4824,0.9285,0.0162,0.0239,760,150
+20,2001-2010,coercive cyber,Internet access,coer_lag,none,6.2835,1.9209,20.5547,0.0024,0.0208,760,42
+20,2001-2010,coercive cyber,Internet access,actor_internet,none,1.0455,0.7072,1.5458,0.8234,0.8283,760,42
+20,2001-2010,coercive cyber,Internet access,target_internet,none,1.3544,0.6737,2.7226,0.3945,0.2978,760,42
+20,2001-2010,coercive cyber,Internet access,coer_lag,linear,4.875,1.2992,18.2919,0.0189,0.0999,760,42
+20,2001-2010,coercive cyber,Internet access,actor_internet,linear,0.9207,0.6003,1.412,0.705,0.7259,760,42
+20,2001-2010,coercive cyber,Internet access,target_internet,linear,1.1179,0.5845,2.1379,0.7363,0.725,760,42
+20,2001-2010,coercive cyber,Internet access,coer_lag,each year,5.5018,1.426,21.2268,0.0133,0.0886,684,42
+20,2001-2010,coercive cyber,Internet access,actor_internet,each year,0.9259,0.5883,1.4571,0.7393,0.7608,684,42
+20,2001-2010,coercive cyber,Internet access,target_internet,each year,1.1403,0.5776,2.251,0.7052,0.6903,684,42
+20,2001-2010,espionage,Internet access,esp_lag,none,8.7409,2.8965,26.3783,0.0001,0.0338,760,32
+20,2001-2010,espionage,Internet access,actor_internet,none,1.696,0.9107,3.1586,0.0959,0.0195,760,32
+20,2001-2010,espionage,Internet access,target_internet,none,1.4422,0.883,2.3554,0.1435,0.082,760,32
+20,2001-2010,espionage,Internet access,esp_lag,linear,6.2647,1.7732,22.1333,0.0044,0.0454,760,32
+20,2001-2010,espionage,Internet access,actor_internet,linear,1.3096,0.8303,2.0655,0.246,0.1651,760,32
+20,2001-2010,espionage,Internet access,target_internet,linear,1.1887,0.7343,1.9245,0.4819,0.4585,760,32
+20,2001-2010,espionage,Internet access,esp_lag,each year,7.4665,2.032,27.4351,0.0025,0.0308,608,32
+20,2001-2010,espionage,Internet access,actor_internet,each year,1.3104,0.8651,1.9849,0.2019,0.1378,608,32
+20,2001-2010,espionage,Internet access,target_internet,each year,1.1939,0.732,1.9474,0.4776,0.453,608,32
+20,2001-2014,military action,Internet access,mil_lag,none,12.4369,7.0193,22.0359,0.0,0.0001,1064,281
+20,2001-2014,military action,Internet access,actor_internet,none,1.0458,0.7805,1.4011,0.7644,0.7686,1064,281
+20,2001-2014,military action,Internet access,target_internet,none,0.9175,0.7338,1.1471,0.4498,0.4698,1064,281
+20,2001-2014,military action,Internet access,mil_lag,linear,11.8281,6.5491,21.3624,0.0,0.0001,1064,281
+20,2001-2014,military action,Internet access,actor_internet,linear,0.888,0.6417,1.2289,0.4737,0.4995,1064,281
+20,2001-2014,military action,Internet access,target_internet,linear,0.787,0.5907,1.0486,0.1019,0.0888,1064,281
+20,2001-2014,military action,Internet access,mil_lag,each year,12.2579,6.4327,23.3583,0.0,0.0001,1064,281
+20,2001-2014,military action,Internet access,actor_internet,each year,0.9066,0.6401,1.2842,0.5811,0.6033,1064,281
+20,2001-2014,military action,Internet access,target_internet,each year,0.7962,0.5824,1.0886,0.1533,0.1328,1064,281
+20,2001-2014,coercive cyber,Internet access,coer_lag,none,4.9548,2.084,11.7803,0.0003,0.0051,1064,69
+20,2001-2014,coercive cyber,Internet access,actor_internet,none,0.9516,0.721,1.2558,0.7257,0.7473,1064,69
+20,2001-2014,coercive cyber,Internet access,target_internet,none,1.413,0.8583,2.3259,0.174,0.0494,1064,69
+20,2001-2014,coercive cyber,Internet access,coer_lag,linear,4.3318,1.6393,11.4465,0.0031,0.0198,1064,69
+20,2001-2014,coercive cyber,Internet access,actor_internet,linear,0.861,0.6242,1.1877,0.3618,0.4367,1064,69
+20,2001-2014,coercive cyber,Internet access,target_internet,linear,1.1675,0.7317,1.8629,0.516,0.4591,1064,69
+20,2001-2014,coercive cyber,Internet access,coer_lag,each year,4.5634,1.6232,12.8291,0.004,0.0194,988,69
+20,2001-2014,coercive cyber,Internet access,actor_internet,each year,0.8592,0.6103,1.2096,0.3845,0.4536,988,69
+20,2001-2014,coercive cyber,Internet access,target_internet,each year,1.1722,0.723,1.9005,0.5193,0.4614,988,69
+20,2001-2014,espionage,Internet access,esp_lag,none,7.3797,2.7025,20.1511,0.0001,0.0042,1064,66
+20,2001-2014,espionage,Internet access,actor_internet,none,1.4105,0.7968,2.4968,0.2379,0.0885,1064,66
+20,2001-2014,espionage,Internet access,target_internet,none,1.7383,1.136,2.6599,0.0109,0.007,1064,66
+20,2001-2014,espionage,Internet access,esp_lag,linear,6.1715,2.0925,18.2023,0.001,0.0032,1064,66
+20,2001-2014,espionage,Internet access,actor_internet,linear,1.1542,0.7426,1.7939,0.5239,0.4781,1064,66
+20,2001-2014,espionage,Internet access,target_internet,linear,1.3169,0.8765,1.9785,0.185,0.1595,1064,66
+20,2001-2014,espionage,Internet access,esp_lag,each year,8.1756,2.4861,26.8862,0.0005,0.001,912,66
+20,2001-2014,espionage,Internet access,actor_internet,each year,1.164,0.7631,1.7755,0.4808,0.4255,912,66
+20,2001-2014,espionage,Internet access,target_internet,each year,1.3381,0.8691,2.0602,0.1859,0.1527,912,66
+18,2003-2024,political response,by incident,coercive,none,2.4182,1.2754,4.5849,0.0068,0.0051,607,63
+18,2003-2024,political response,by incident,quick,none,1.8211,0.9264,3.5801,0.0822,0.1651,607,63
+18,2003-2024,political response,by incident,victim,none,5.727,2.4442,13.4189,0.0001,0.0002,607,63
+18,2003-2024,political response,by incident,coercive,linear,2.0999,0.9983,4.4173,0.0505,0.0301,607,63
+18,2003-2024,political response,by incident,quick,linear,0.778,0.4441,1.3628,0.3801,0.3718,607,63
+18,2003-2024,political response,by incident,victim,linear,15.2386,5.5372,41.9371,0.0,0.0001,607,63
+18,2003-2024,political response,by incident,coercive,each year,2.0075,0.8742,4.61,0.1004,0.0839,387,63
+18,2003-2024,political response,by incident,quick,each year,0.7817,0.4034,1.5148,0.4657,0.4564,387,63
+18,2003-2024,political response,by incident,victim,each year,17.3121,5.8408,51.3125,0.0,0.0001,387,63

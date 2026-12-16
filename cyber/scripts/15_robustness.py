@@ -11,6 +11,9 @@ R6  EuRepoC sequence tests using only incidents whose start date is known to
     better than the year.
 R7  Cross-domain rates on collapsed DCID campaigns.
 R8  Benjamini-Hochberg correction across the headline tests.
+R9  Compare within the year an incident started (added 2026-12-16): the mix of kinds and the recording of responses both change over the years.
+R10 EuRepoC within dyad with each incident counted once (added 2026-12-16). Responses are coded per incident, so a campaign against 20 countries is
+    one observation, not 20; R2's rows for EuRepoC count it 20 times and are kept only for the record.
 """
 from __future__ import annotations
 
@@ -19,6 +22,7 @@ from pathlib import Path
 
 import numpy as np
 import pandas as pd
+import statsmodels.api as sm
 from scipy import stats
 from statsmodels.stats.contingency_tables import StratifiedTable
 from statsmodels.stats.multitest import multipletests
@@ -65,9 +69,9 @@ def two(check, dataset, spec, df, group, outcome, a, b) -> dict:
             "rate_1": x.mean(), "group_2": b, "n_2": len(y), "rate_2": y.mean(), "p": stats.fisher_exact(t).pvalue}
 
 
-def cmh(check, dataset, spec, df, group, outcome, a, b) -> dict:
+def cmh(check, dataset, spec, df, group, outcome, a, b, by="dyad") -> dict:
     tables = []
-    for _, g in df[df[group].isin([a, b])].groupby("dyad"):
+    for _, g in df[df[group].isin([a, b])].groupby(by):
         t = pd.crosstab(g[group] == a, g[outcome].astype(bool)).reindex(index=[True, False], columns=[True, False], fill_value=0)
         if t.to_numpy().sum() >= 2 and t.sum(axis=1).min() > 0:
             tables.append(t.to_numpy())
@@ -75,6 +79,15 @@ def cmh(check, dataset, spec, df, group, outcome, a, b) -> dict:
     return {"check": check, "dataset": dataset, "spec": spec, "outcome": outcome, "group_1": a, "group_2": b,
             "n_1": int(sum(t.sum() for t in tables)), "n_2": len(tables),
             "odds_ratio": st.oddsratio_pooled, "p": st.test_null_odds().pvalue}
+
+
+def once(check, dataset, spec, df, outcome) -> dict:
+    """Difference in shares within dyads; each incident has total weight one, errors clustered by incident."""
+    c, v = (df["kind"] == "coercive").to_numpy(float), df[outcome].to_numpy(float)
+    w = 1 / df.groupby("incident_id")["dyad"].transform("size").to_numpy()
+    f = sm.WLS(v, np.c_[c, pd.get_dummies(df["dyad"], dtype=float)], weights=w).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(df["incident_id"])[0]})
+    return {"check": check, "dataset": dataset, "spec": spec, "outcome": outcome, "group_1": "coercive", "group_2": "espionage", "n_1": df["incident_id"].nunique(), "n_2": df["dyad"].nunique(),
+            "difference": f.params[0], "p": f.pvalues[0]}
 
 
 def matching(check, dataset, spec, df, rng) -> list[dict]:
@@ -159,6 +172,14 @@ def main() -> None:
         rows.append(two("R5 hack-and-leak", "EuRepoC", spec, alt, "kind", "responded", "coercive", "espionage"))
         rows.append(two("R5 hack-and-leak", "EuRepoC", spec, alt, "kind", "offline", "coercive", "espionage"))
 
+    # R9 within the start year, and R10 each incident counted once
+    incy = inc.merge(eur.drop_duplicates("incident_id")[["incident_id", "date"]], on="incident_id")
+    for name, d, outcome in (("DCID", seq(camp), "next_is_reply"), ("EuRepoC precise dates", seq(precise), "next_is_reply"), ("EuRepoC by incident", incy, "responded"),
+                             ("EuRepoC by incident", incy, "offline"), ("DCID", camp, "concession")):
+        rows.append(cmh("R9 within year", name, "stratified by start year", d.assign(year=d["date"].dt.year), "kind", outcome, "coercive", "espionage", by="year"))
+    for outcome in ("responded", "offline"):
+        rows.append(once("R10 incidents counted once", "EuRepoC", "within dyad", eur.dropna(subset=["kind"]), outcome))
+
     # R7 cross-domain on collapsed campaigns
     xd, chk = _mod("08_cross_domain"), _mod("10_cross_domain_checks")
     xd.N_PERM = 5_000
@@ -176,7 +197,7 @@ def main() -> None:
     out = pd.DataFrame(rows)
     out.to_csv(ART / "robustness.csv", index=False)
     pd.set_option("display.width", 230); pd.set_option("display.max_rows", 200)
-    cols = ["check", "dataset", "spec", "outcome", "group_1", "n_1", "rate_1", "group_2", "n_2", "rate_2", "odds_ratio", "p"]
+    cols = ["check", "dataset", "spec", "outcome", "group_1", "n_1", "rate_1", "group_2", "n_2", "rate_2", "odds_ratio", "difference", "p"]
     print(out[cols].round(4).to_string(index=False))
 
     # R8 Benjamini-Hochberg across the headline tests, in their most defensible form
@@ -194,17 +215,17 @@ def main() -> None:
         ("Severity matching above chance, EuRepoC precise dates", pick("R6 date precision", "EuRepoC", "date known to month or better", "matching")),
         ("Escalation differs from chance, DCID campaigns", pick("R1 split campaigns", "DCID", "campaigns collapsed", "escalation")),
         ("Escalation differs from chance, EuRepoC precise dates", pick("R6 date precision", "EuRepoC", "date known to month or better", "escalation")),
-        ("Coercive answered more than espionage, DCID campaigns", pick("R1 split campaigns", "DCID", "campaigns collapsed", "next_is_reply", "coercive")),
+        ("Coercive answered more than espionage, DCID within year", pick("R9 within year", "DCID", "stratified by start year", "next_is_reply")),
         ("Coercive answered more than espionage, DCID within dyad", pick("R2 within dyad", "DCID", "stratified by dyad", "next_is_reply")),
-        ("Coercive answered more than espionage, EuRepoC precise dates", pick("R6 date precision", "EuRepoC", "date known to month or better", "next_is_reply", "coercive")),
+        ("Coercive answered more than espionage, EuRepoC within year", pick("R9 within year", "EuRepoC precise dates", "stratified by start year", "next_is_reply")),
         ("Coercive answered more than espionage, EuRepoC within dyad", pick("R2 within dyad", "EuRepoC precise dates", "stratified by dyad", "next_is_reply")),
         ("High severity answered more than low, DCID campaigns", pick("R1 split campaigns", "DCID", "campaigns collapsed", "next_is_reply", "high severity")),
         ("High severity answered more than low, EuRepoC precise dates", pick("R6 date precision", "EuRepoC", "date known to month or better", "next_is_reply", "high severity")),
-        ("Coercive wins concessions more than espionage, DCID campaigns", pick("R1 split campaigns", "DCID", "campaigns collapsed", "concession")),
-        ("Coercive draws political response more, EuRepoC by incident", pick("R4 by incident", "EuRepoC", "one row per incident", "responded")),
-        ("Coercive draws political response more, EuRepoC within dyad", pick("R2 within dyad", "EuRepoC", "stratified by dyad", "responded")),
-        ("Coercive tied to offline conflict more, EuRepoC by incident", pick("R4 by incident", "EuRepoC", "one row per incident", "offline")),
-        ("Coercive tied to offline conflict more, EuRepoC within dyad", pick("R2 within dyad", "EuRepoC", "stratified by dyad", "offline")),
+        ("Coercive wins concessions more than espionage, DCID within year", pick("R9 within year", "DCID", "stratified by start year", "concession")),
+        ("Coercive draws political response more, EuRepoC within year", pick("R9 within year", "EuRepoC by incident", "stratified by start year", "responded")),
+        ("Coercive draws political response more, EuRepoC within dyad", pick("R10 incidents counted once", "EuRepoC", "within dyad", "responded")),
+        ("Coercive tied to offline conflict more, EuRepoC within year", pick("R9 within year", "EuRepoC by incident", "stratified by start year", "offline")),
+        ("Coercive tied to offline conflict more, EuRepoC within dyad", pick("R10 incidents counted once", "EuRepoC", "within dyad", "offline")),
         ("Coercive cyber followed by military action, DCID campaigns", pick("R7 cross-domain", "DCID + MID", "campaigns collapsed", "coercive -> military, 90 days")),
         ("Military action followed by coercive cyber, DCID campaigns", pick("R7 cross-domain", "DCID + MID", "campaigns collapsed", "military -> coercive, 90 days")),
         ("Espionage followed by military action, DCID campaigns", pick("R7 cross-domain", "DCID + MID", "campaigns collapsed", "espionage -> military, 90 days")),

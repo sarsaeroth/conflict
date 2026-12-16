@@ -1,0 +1,3 @@
+Replication data for Nieman 2015, Political Analysis 23: 429-448. Harvard Dataverse doi:10.7910/DVN/28662, file 2529547, CC0 1.0 (checked 2026-12-16).
+It is Fearon and Laitin's (2003) country-year file, which includes Correlates of War country codes, so it stays out of git.
+Fetched by methods/01_check_models.py (sha256 f48816fe204efea1976490662c80fbc7e9979f3b5a1715b75f5975e1d5eb7066).

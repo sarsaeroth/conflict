@@ -110,3 +110,7 @@ climate/data/raw/**
 drafting/data/raw/*/*
 !drafting/data/raw/*/SOURCE.txt
 !drafting/data/raw/handcoded_*/*.csv
+
+# methods: replication file fetched by script
+methods/data/raw/*/*
+!methods/data/raw/*/SOURCE.txt

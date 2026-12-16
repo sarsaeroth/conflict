@@ -1,0 +1,100 @@
+application,model,prior,n,events,log_likelihood,sound,starts_agreeing,vuong_against_logit,vuong_p,equation,term,b,se,p
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,all,actor_internet,-0.1343,0.1634,0.411
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,all,target_internet,0.2204,0.2595,0.3957
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,all,mil_lag,0.6508,0.3809,0.0876
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,all,coer_lag,1.3292,0.5513,0.0159
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,all,year,0.4043,0.2174,0.0629
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,all,const,-3.131,0.3186,0.0
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,average change in record,target_internet,0.0138,,0.4309
+"coercive operations, dyad-years",logit,none,1064,69,-235.2537,True,2,,,average change in record,actor_internet,-0.0073,,0.3848
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,no_act,actor_internet,0.2175,0.2432,0.371
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,no_act,target_internet,-0.1463,0.2531,0.5634
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,no_act,mil_lag,-1.0833,0.6232,0.0822
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,no_act,coer_lag,-1.3019,0.7006,0.0631
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,no_act,const,0.5925,0.9826,0.5465
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,act_caught,const,-2.6035,1.4614,0.0748
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,caught,target_internet,0.339,0.2654,0.2014
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,caught,year,1.629,0.6434,0.0113
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,caught,const,-0.8552,0.6521,0.1897
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,average change in record,target_internet,0.0109,,0.464
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,average change in stage1,target_internet,0.0043,,0.8985
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,average change in stage2,target_internet,0.0501,,0.2466
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,average change in record,actor_internet,-0.0096,,0.3124
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,average change in stage1,actor_internet,-0.0345,,0.4292
+"coercive operations, dyad-years",strategic,none,1064,69,-233.2392,True,20,-3.3071,0.0009,average change in stage2,actor_internet,0.0,,
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,no_act,actor_internet,0.21,0.2375,0.3767
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,no_act,target_internet,-0.1347,0.2445,0.5818
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,no_act,mil_lag,-1.019,0.587,0.0826
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,no_act,coer_lag,-1.2824,0.6723,0.0565
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,no_act,const,0.7314,0.9838,0.4572
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,act_caught,const,-2.3529,1.4145,0.0962
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,caught,target_internet,0.3357,0.2577,0.1927
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,caught,year,1.5641,0.6076,0.01
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,caught,const,-0.7805,0.6624,0.2387
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,average change in record,target_internet,0.0108,,0.4658
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,average change in stage1,target_internet,0.0037,,0.9093
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,average change in stage2,target_internet,0.051,,0.2441
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,average change in record,actor_internet,-0.0095,,0.3192
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,average change in stage1,actor_internet,-0.0323,,0.4443
+"coercive operations, dyad-years",strategic,weak,1064,69,-233.2663,True,37,-3.6748,0.0002,average change in stage2,actor_internet,0.0,,
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,all,actor_internet,0.1742,0.2188,0.4259
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,all,target_internet,0.3287,0.2268,0.1473
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,all,mil_lag,0.555,0.2314,0.0165
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,all,esp_lag,1.739,0.5556,0.0017
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,all,year,0.5306,0.1833,0.0038
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,all,const,-3.3376,0.2334,0.0
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,average change in record,target_internet,0.0196,,0.1991
+"espionage, dyad-years",logit,none,1064,66,-215.1783,True,2,,,average change in record,actor_internet,0.0098,,0.4562
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,no_act,actor_internet,-0.1592,0.2343,0.4968
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,no_act,target_internet,-0.261,0.1827,0.1531
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,no_act,mil_lag,-0.744,0.2336,0.0014
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,no_act,esp_lag,-1.7181,0.6268,0.0061
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,no_act,const,1.142,0.8109,0.1591
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,act_caught,const,-1.7519,0.8003,0.0286
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,caught,target_internet,0.3946,0.4565,0.3873
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,caught,year,3.0333,1.2022,0.0116
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,caught,const,-0.076,0.6551,0.9076
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,average change in record,target_internet,0.0171,,0.172
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,average change in stage1,target_internet,0.0277,,0.2936
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,average change in stage2,target_internet,0.0359,,0.4401
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,average change in record,actor_internet,0.0083,,0.523
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,average change in stage1,actor_internet,0.0219,,0.4976
+"espionage, dyad-years",strategic,none,1064,66,-212.0649,True,3,-3.008,0.0026,average change in stage2,actor_internet,0.0,,
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,no_act,actor_internet,-0.1578,0.2344,0.5008
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,no_act,target_internet,-0.2524,0.1787,0.1577
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,no_act,mil_lag,-0.7195,0.2282,0.0016
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,no_act,esp_lag,-1.6954,0.6161,0.0059
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,no_act,const,1.2928,0.7763,0.0959
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,act_caught,const,-1.5605,0.7799,0.0454
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,caught,target_internet,0.3667,0.4652,0.4306
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,caught,year,2.6302,0.9173,0.0041
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,caught,const,-0.1539,0.5874,0.7934
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,average change in record,target_internet,0.017,,0.171
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,average change in stage1,target_internet,0.026,,0.3139
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,average change in stage2,target_internet,0.038,,0.4716
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,average change in record,actor_internet,0.0083,,0.5264
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,average change in stage1,actor_internet,0.0209,,0.5016
+"espionage, dyad-years",strategic,weak,1064,66,-212.1553,True,10,-3.5361,0.0004,average change in stage2,actor_internet,0.0,,
+"political response, EuRepoC incidents",logit,none,607,63,-173.7715,True,2,,,all,coercive,0.883,0.3256,0.0067
+"political response, EuRepoC incidents",logit,none,607,63,-173.7715,True,2,,,all,quick,0.5995,0.344,0.0814
+"political response, EuRepoC incidents",logit,none,607,63,-173.7715,True,2,,,all,victim,1.7452,0.4334,0.0001
+"political response, EuRepoC incidents",logit,none,607,63,-173.7715,True,2,,,all,const,-3.6221,0.3557,0.0
+"political response, EuRepoC incidents",logit,none,607,63,-173.7715,True,2,,,average change in record,coercive,0.0819,,0.0186
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,aware,coercive,0.4489,0.3319,0.1762
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,aware,quick,0.563,0.3803,0.1388
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,aware,const,-1.6996,0.2391,0.0
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,respond,coercive,1.6009,0.9014,0.0757
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,respond,victim,22.2168,1.5477,0.0
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,respond,const,-1.9651,0.579,0.0007
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,average change in record,coercive,0.085,,0.0173
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,average change in stage1,coercive,0.0787,,0.2087
+"political response, EuRepoC incidents",split,none,607,63,-172.2257,False,31,-2.2414,0.025,average change in stage2,coercive,0.1953,,0.1575
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,aware,coercive,0.0549,0.3315,0.8685
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,aware,quick,0.5922,0.419,0.1576
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,aware,const,-1.1244,0.353,0.0014
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,respond,coercive,1.6679,0.8788,0.0577
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,respond,victim,2.7984,0.5908,0.0
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,respond,const,-2.3138,0.4788,0.0
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,average change in record,coercive,0.0848,,0.0163
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,average change in stage1,coercive,0.0115,,0.8698
+"political response, EuRepoC incidents",split,weak,607,63,-172.4619,True,40,-2.8013,0.0051,average change in stage2,coercive,0.2613,,0.0902

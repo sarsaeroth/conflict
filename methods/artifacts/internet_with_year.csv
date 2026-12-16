@@ -1,0 +1,25 @@
+years,outcome,year_term,term,odds_ratio,p
+2001-2010,military action,False,actor_internet,0.7533,0.0935
+2001-2010,military action,False,target_internet,0.6731,0.0077
+2001-2010,military action,True,actor_internet,0.7509,0.1174
+2001-2010,military action,True,target_internet,0.6712,0.0136
+2001-2010,coercive cyber,False,actor_internet,1.0455,0.8234
+2001-2010,coercive cyber,False,target_internet,1.3544,0.3945
+2001-2010,coercive cyber,True,actor_internet,0.9207,0.705
+2001-2010,coercive cyber,True,target_internet,1.1179,0.7363
+2001-2010,espionage,False,actor_internet,1.696,0.0959
+2001-2010,espionage,False,target_internet,1.4422,0.1435
+2001-2010,espionage,True,actor_internet,1.3096,0.246
+2001-2010,espionage,True,target_internet,1.1887,0.4819
+2001-2014,military action,False,actor_internet,1.0458,0.7644
+2001-2014,military action,False,target_internet,0.9175,0.4498
+2001-2014,military action,True,actor_internet,0.888,0.4737
+2001-2014,military action,True,target_internet,0.787,0.1019
+2001-2014,coercive cyber,False,actor_internet,0.9516,0.7257
+2001-2014,coercive cyber,False,target_internet,1.413,0.174
+2001-2014,coercive cyber,True,actor_internet,0.861,0.3618
+2001-2014,coercive cyber,True,target_internet,1.1675,0.516
+2001-2014,espionage,False,actor_internet,1.4105,0.2379
+2001-2014,espionage,False,target_internet,1.7383,0.0109
+2001-2014,espionage,True,actor_internet,1.1542,0.5239
+2001-2014,espionage,True,target_internet,1.3169,0.185

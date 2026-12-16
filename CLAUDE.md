@@ -165,6 +165,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   per claim from every step and corrects them together (`headline_tests_adjusted.csv`). A new
   analysis step takes the next number below 99; a new headline test goes into `99`. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
+- `methods/` — shared estimators. `partial.py` holds Nieman's models for records whose zeros may be uncaught acts (2015 probit, 2018 logit, split-population logit);
+  `01` reproduces their published results, `02` (run after cyber `22` and sabotage `17`) repeats the trial on more data. On our data they fail a pass mark set beforehand: do not use them
+  to say which side a pattern comes from, and run `partial.study`'s simulated trial before applying them to anything new. Set `OMP_NUM_THREADS=1`.
 - `sabotage/` — started. `scripts/01_load_leiden.py` loads the Leiden event list
   (`sabotage/data/raw/leiden/`, CC BY 4.0) into `sabotage/data/processed/leiden_events.csv`. Dates there are
   year and month only, and a third of rows are spans of months: never run a day-level

@@ -1,0 +1,29 @@
+check,coefficient,truth,published,ours,ours_sd_or_se
+2018 simulation,"A, no act",1.0,0.966,1.0103,0.0977
+2018 simulation,"A, act and caught",1.0,1.002,1.0199,0.135
+2018 simulation,"A, common",1.0,0.976,1.0109,0.1603
+2018 simulation,B,1.0,0.999,1.0025,0.0937
+2018 simulation,"B, common",1.0,1.054,1.0113,0.1101
+2015 civil wars,log likelihood,,-477.8494,-477.8494,
+2015 civil wars,no_act gdpenl,,0.2077,0.2077,0.0668
+2015 civil wars,no_act polity2l,,-0.0119,-0.0119,0.0104
+2015 civil wars,no_act instab,,-0.2195,-0.2195,0.2729
+2015 civil wars,no_act const,,6.247,6.247,1.866
+2015 civil wars,act_caught lpopl1,,0.4133,0.4133,0.2248
+2015 civil wars,act_caught lmtnest,,0.3133,0.3133,0.1751
+2015 civil wars,act_caught Oil,,1.4672,1.4671,1.0241
+2015 civil wars,act_caught ethfrac,,0.3083,0.3083,0.6162
+2015 civil wars,act_caught relfrac,,0.2716,0.2716,0.7514
+2015 civil wars,act_caught warl,,-1.6822,-1.6822,0.9919
+2015 civil wars,act_hidden const,,4.4744,4.4744,2.0014
+2015 civil wars,caught gdpenl,,0.0221,0.0221,0.1188
+2015 civil wars,caught Oil,,-0.0984,-0.0984,0.4681
+2015 civil wars,caught nwstate,,2.5158,2.5165,3.1913
+2015 civil wars,caught instab,,0.3421,0.3421,0.46
+2015 civil wars,caught ncontig,,0.4997,0.4998,0.3936
+2015 civil wars,caught warl,,0.2735,0.2735,0.6198
+2015 civil wars,caught const,,-0.7682,-0.7682,0.5254
+"2015 civil wars, other answer at -477.85",no_act gdpenl,,0.2077,0.2077,0.0668
+"2015 civil wars, other answer at -477.85",caught gdpenl,,0.0221,0.0221,0.1188
+"2015 civil wars, other answer at -477.91",no_act gdpenl,,0.2077,0.1883,0.136
+"2015 civil wars, other answer at -477.91",caught gdpenl,,0.0221,-0.0648,0.1414

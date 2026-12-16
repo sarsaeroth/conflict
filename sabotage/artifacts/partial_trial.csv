@@ -1,0 +1,5 @@
+application,variable,works_through,prior,n,clusters,events,usable_fits,median_right,truth_right,covers_right,covers_wrong,right_side_found,wrong_side_blamed,passes
+"operations, state-months",size,more attacks,none,1488,31,159.68,0.595,-0.671,-0.7,0.485,0.3,0.38,0.295,False
+"operations, state-months",size,more attacks,weak,1488,31,159.68,1.0,-0.68,-0.7,0.83,0.47,0.74,0.53,False
+"operations, state-months",size,better detection,none,1488,31,159.715,0.59,0.432,0.7,0.275,0.4,0.27,0.19,False
+"operations, state-months",size,better detection,weak,1488,31,159.715,1.0,0.52,0.7,0.55,0.57,0.46,0.43,False

@@ -201,14 +201,16 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
 - `markets/` — started. `scripts/01`, `04`, `06`, `11` download from Polymarket,
   Manifold and Opinion. Kalshi was dropped on 2026-12-15 (its terms forbid storing its data): do not add it back; step `02` is unused. Their terms do not allow republishing, so the data and every table with one row per
   contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
-  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`.
+  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `18`.
   Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a
   market resolves: cut at `resolved`. `12` fetches the Good Judgment Project archive (CC0, checksummed; large files
   ignored for size); `13` reads its markets and polls on the same questions (`KIND` is a hand coding; market prices always
   refer to option (a), yes); `14` tests market against poll; `15` tests whether likely-looking events are overpriced (simulates
   outcomes from the prices, one draw per event). Use `closed_at`, not the `closed` date, to decide whether a contract was still trading.
   `16` compares the same question on Manifold and Polymarket (`data/raw/handcoded_pairs/`, 115 pairs made by hand, identifiers only) and splits
-  the bias by year opened: never compare venues' calibration without holding the year fixed.
+  the bias by year opened: never compare venues' calibration without holding the year fixed. `17` fetches UCDP
+  events and writes `ucdp_theatre_days.csv` (tracked, CC BY 4.0; the raw files are ignored for size); `18` tests learning against a more violent world. Only settled
+  questions were downloaded, so any comparison across years must use `same_window()` from `15`: otherwise the latest year looks too full of yes.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
   stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.
   Audited 2026-12-15 for the whole repository (conflict-zdj.12). Correlates of War forbids redistribution: its files and every table

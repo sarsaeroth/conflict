@@ -39,7 +39,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 RAW, PROC, ART = ROOT / "data" / "raw", ROOT / "data" / "processed", ROOT / "artifacts"
 DAY, N_PERM, N_BOOT = 86400, 10_000, 2000
-SNAPSHOT = "2026-12-14"
+SNAPSHOT, WINDOW = "2026-12-14", 180
 BINS = [0, 0.05, 0.15, 0.3, 0.5, 0.7, 0.85, 0.95, 1.0001]
 LABELS = ["0-5%", "5-15%", "15-30%", "30-50%", "50-70%", "70-85%", "85-95%", "95-100%"]
 PICKED = "70-85%"
@@ -59,6 +59,16 @@ def read_at(c: pd.DataFrame, prices: pd.DataFrame, days: float) -> pd.DataFrame:
         i = np.searchsorted(ts, at, side="right") - 1
         rows.append((r.contract_id, r.event, r.resolved_yes, r.deadline, px[i], (at - ts[i]) / DAY))
     return pd.DataFrame(rows, columns=["contract_id", "event", "y", "deadline", "p", "age"])
+
+
+def same_window(c: pd.DataFrame, prices: pd.DataFrame) -> pd.Series:
+    """Opened at least WINDOW days before the download AND settled within WINDOW days: the same rule for every year.
+
+    Only settled contracts were downloaded. A recent one can settle early as yes but must wait for its deadline to
+    settle as no, so without this rule the latest year looks too full of events that came true.
+    """
+    opened = c["contract_id"].map(prices.groupby("contract_id")["timestamp"].min())
+    return (opened + WINDOW * DAY <= pd.Timestamp(SNAPSHOT).timestamp()) & (c["close"] - opened <= WINDOW * DAY)
 
 
 def polymarket():
@@ -150,6 +160,7 @@ def main() -> None:
         rows.append({"venue": "Polymarket", **row(f"{PICKED}, read {days} days after opening", d[band(d) == PICKED], rng)})
     rows.append({"venue": "Polymarket", **row(f"{PICKED}, price no more than a day old", pick[pick["age"] <= 1], rng)})
     rows.append({"venue": "Polymarket", **row(f"{PICKED}, scheduled end before the download", pick[(pick["deadline"] != "") & (pick["deadline"] < SNAPSHOT)], rng)})
+    rows.append({"venue": "Polymarket", **row("all prices, scheduled end before the download", poly[(poly["deadline"].fillna("") != "") & (poly["deadline"] < SNAPSHOT)], rng)})
     each = 1 / pick.groupby("event")["y"].transform("size").to_numpy()
     _, alone, _ = simulate(pick, each[:, None], rng)
     rows.append({"venue": "Polymarket", "test": f"{PICKED}, each event given equal weight", "contracts": len(pick), "events": pick["event"].nunique(),

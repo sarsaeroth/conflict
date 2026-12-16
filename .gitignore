@@ -88,3 +88,6 @@ sabotage/data/raw/published_aggregates/taiwan_adiz_nids/*.csv
 !sabotage/data/raw/comparison/japan_senkaku_jcg/derived/
 !sabotage/data/raw/comparison/japan_senkaku_jcg/derived/*.csv
 !sabotage/data/raw/comparison/taiwan_mnd_medianmonitor/days.json
+# UCDP event files: CC BY 4.0, ignored for size; markets/scripts/17_download_ucdp.py fetches them
+markets/data/raw/ucdp/*
+!markets/data/raw/ucdp/SOURCE.txt

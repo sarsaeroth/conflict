@@ -21,6 +21,8 @@ Pairs the two sites settled differently are counted and left out of 2 and 3, sin
 
 A second table splits step 15's result (all questions, a week after opening) by the year a question opened. It was added
 after the pairs showed no difference between the sites, to ask where step 15's difference came from, so it is exploratory.
+Only questions opened 180 days or more before the download and settled within 180 days are in it, whatever the year (see
+same_window in step 15); the first version, of 2026-12-15, lacked that rule and made 2026 look underpriced.
 
 Reads data/processed/contracts.csv, contracts_manifold.csv and both price files.
 Writes artifacts/same_question_tests.csv, bias_by_year.csv, fig_same_question.png.
@@ -117,6 +119,7 @@ def by_year(rng: np.random.Generator) -> pd.DataFrame:
     spec.loader.exec_module(step15)
     rows = []
     for site, (c, prices) in (("Manifold", step15.manifold()), ("Polymarket", step15.polymarket())):
+        c = c[step15.same_window(c, prices)]
         d = step15.read_at(c, prices, 7).merge(c[["contract_id", "opened"]], on="contract_id")
         year = d["opened"].str[:4].astype(int)
         for label, part in (("opened 2022-2023", d[year.between(2022, 2023)]), ("opened 2024", d[year == 2024]), ("opened 2025", d[year == 2025]), ("opened 2026", d[year == 2026])):

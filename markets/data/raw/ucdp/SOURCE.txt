@@ -1,0 +1,5 @@
+Uppsala Conflict Data Program, https://ucdp.uu.se/downloads/ (downloaded 2026-12-15 by markets/scripts/17_download_ucdp.py).
+ged261-csv.zip: UCDP Georeferenced Event Dataset (GED) Global version 26.1, 1989-2025.
+GEDEvent_v26_01_26_09.csv, GEDEvent_v26_0_10.csv: UCDP Candidate Events Dataset 26.0.X, January-September and October 2026.
+Terms: "All datasets are free of charge and licensed under CC BY 4.0". Git-ignored only because of size.
+Cite: Sundberg, R. and Melander, E. (2013), Introducing the UCDP Georeferenced Event Dataset, Journal of Peace Research 50(4).

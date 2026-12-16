@@ -50,6 +50,7 @@ Steps 01, 04 and 06 are downloads: their snapshots in `data/raw/` are the source
 | `20_same_traders.py` | Did the traders change, did they learn, or did the questions change? |
 | `21_download_coverage.py` | News coverage of each conflict by day (GDELT) and Wikipedia page views (CC0), October 2021 to December 2026 |
 | `22_hype.py` | Does news coverage or public attention go with overpriced questions? |
+| `23_long_wars.py` | Are questions about long-running wars the overpriced ones? |
 
 First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, 2,277 conflict contracts in 885 events were priced at 0.277 on average and 28.5% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.137 against 0.199). Figures before 2026-12-15 left out 141 contracts that closed within a day of the reading, including 47 priced above 30% that all came true; that rule was wrong and is gone.
 
@@ -84,3 +85,12 @@ Seventh result (`artifacts/hype_tests.csv`, `hype_timing.csv`, `hype_by_theatre.
 - *Timing.* Prices and coverage of the same kind move together on the same day (correlation 0.16, p < 0.001) and coverage also rises the day after prices (0.07, p < 0.001). A rise in coverage does not precede prices by one to three days (p = 0.36 or more, allowing for the seven days looked at). So prices answer events at least as fast as the articles do; days cannot show the order within a day.
 
 Limits: GDELT has no files for 14 June to 1 July 2025, most of that month's Israel-Iran war, so 61 of 2,016 questions drop out of the coverage tests. It is coded by machine from news sites, with no broadcasts or social media, so hype spread there is not tested. Why Ukraine and Gaza were overpriced remains open.
+
+Eighth result (`artifacts/long_war_tests.csv`, `long_war_by_age.csv`, `fig_long_wars.png`): questions about long wars were overpriced more than the rest, but not shown to be so because the war was long.
+
+- *Between wars, yes.* In wars that had run for 180 days or more, the error was 8.9 points worse than elsewhere (p = 0.004; Manifold 10.8, Polymarket 8.3). This mostly restates the sixth result, because long wars here are almost only Ukraine and Gaza. Without Ukraine it is 5.6 points and not significant (p = 0.14).
+- *Inside a war, no sign of it.* The same theatre is no worse after 180 days than before (0.5 points better, p = 0.95), and the error does not grow with the age of the war (p = 0.45). On Manifold, Gaza was overpriced by 19 points in its first 180 days and 12 after. The interval is wide (19 points worse to 13 better), so an effect is not ruled out, but the estimate predicts none of the gap between Iran and the other two (-0.4 of 12.6 points).
+- *Prices did not tell the wars apart.* Questions on long wars were priced like the rest (1.6 points higher, p = 0.59) but came true less often (7.4 points, p = 0.042). That pattern is clear on Manifold (p = 0.020) and not on Polymarket alone (p = 0.14).
+- *Continuity questions* (26, where 'yes' means things stay as they are) should have been underpriced. They were not (-1.4 points, p = 0.85), though that is too few to say much.
+
+Error here refers to the side of a question that means a change, so Iran's gap differs slightly from the sixth and seventh results. With two long wars, nothing that Ukraine and Gaza share can be told apart from war length. Steps 18 to 23 have tried five explanations on the same questions; a sixth found here would need checking on questions not yet asked.

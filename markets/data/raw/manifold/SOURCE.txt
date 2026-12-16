@@ -7,3 +7,6 @@ Terms read 2026-12-15: https://docs.manifold.markets/terms (last updated 31 Janu
 - Using the public interface for automated access is allowed. Nothing permits republishing the data.
 
 The data files are git-ignored. Manifold's own bulk files (to July 2024) are at https://docs.manifold.markets/data
+
+bets.csv.gz and traders.csv.gz (19_download_bets.py): public bets on the conflict questions. User ids are replaced by
+running numbers and no names are kept; the only fact kept about an account is the day it was opened.

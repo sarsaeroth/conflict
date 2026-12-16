@@ -81,11 +81,11 @@ def bets(contract: str) -> list[tuple[int, float]]:
                 if attempt == 5:
                     raise
                 time.sleep(3 * (attempt + 1))
-        out += [(b["createdTime"] // 1000, b["probAfter"]) for b in page if b.get("probAfter") is not None and not b.get("isCancelled")]
+        out += [(b["createdTime"], b["probAfter"]) for b in page if b.get("probAfter") is not None and not b.get("isCancelled")]
         if len(page) < 1000:
             break
         before = page[-1]["id"]
-    return out
+    return out[::-1]  # the interface lists newest first; several bets can share a second, so order matters
 
 
 def main() -> None:
@@ -107,7 +107,7 @@ def main() -> None:
         truncated += len(pts) >= MAX_PAGES * 1000
         if pts:
             s = pd.DataFrame(pts, columns=["t", "p"]).sort_values("t", kind="stable")
-            s["b"] = s["t"] // BUCKET * BUCKET + BUCKET
+            s["b"] = s["t"] // 1000 // BUCKET * BUCKET + BUCKET
             last = s.groupby("b")["p"].last()
             rows += [(cid, int(b), float(p)) for b, p in last.items()]
         time.sleep(0.1)

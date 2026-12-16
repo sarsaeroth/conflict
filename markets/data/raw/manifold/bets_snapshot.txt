@@ -1,0 +1,1 @@
+downloaded 2026-12-15 from https://api.manifold.markets/v0: 1057 questions, 373028 bets, 15853 traders (0 without an opening date)

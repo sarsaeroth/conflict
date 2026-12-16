@@ -94,5 +94,9 @@ markets/data/raw/ucdp/*
 # Sovereign bond prices: CC0, ignored for size; markets/scripts/24_download_bonds.py fetches them
 markets/data/raw/bonds/*
 !markets/data/raw/bonds/SOURCE.txt
+# Yale's London prices and the US federal debt prices: not ours to pass on; markets/scripts/26_download_more_bonds.py fetches them
+markets/data/raw/bonds_more/*
+!markets/data/raw/bonds_more/SOURCE.txt
 # One row per war, with winners and strength ratios from Correlates of War (no redistribution); step 25 rebuilds it
 markets/artifacts/bond_wars.csv
+markets/artifacts/bond_wars_27.csv

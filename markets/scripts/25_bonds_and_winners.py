@@ -119,14 +119,17 @@ def against_neutrals(label: str, z: pd.DataFrame, p: str, rng: np.random.Generat
             "p": (1 + (np.abs(null - null.mean()) >= abs(d - null.mean()) - 1e-12).sum()) / (N_PERM + 1)}
 
 
-def main() -> None:
-    rng = np.random.default_rng(2026)
-    b, w = load()
-    sides, wars = [], []
+def build(b: pd.DataFrame, w: pd.DataFrame, more: pd.DataFrame | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """One row per two-sided war, and one row per priced side. `more` (step 27) holds prices used only for a country at war that b lacks."""
+    everything, sides, wars = b, [], []
     for num, g in w.groupby("war_num", sort=True):
         t0, t1 = int(g["t0"].iloc[0]), int(g["t1"].iloc[0])
         if t0 > 1980 * 12:
             continue
+        b = everything
+        if more is not None:
+            priced = set(b.loc[b["t"].between(t0 - BEFORE, t0 - 1), "country"])
+            b = pd.concat([b, more[more["country"].isin(set(g["country"]) - priced)]])
         c = changes(b, t0, t1)
         neutral = c[~c.index.isin(g["everyone"].iloc[0].split("|"))].median()
         traded = b[b["t"].between(t0 - BEFORE, t0 - 1)].groupby("country")["bond_ID"].nunique()
@@ -149,6 +152,12 @@ def main() -> None:
         wars[name] = wars["war_num"].map(s)
     wars["yield lead"] = wars["yield_loser"] - wars["yield_winner"]
     wars["learned"] = wars["last months of the war"] - wars["outbreak"]
+    return wars, sides
+
+
+def main() -> None:
+    rng = np.random.default_rng(2026)
+    wars, sides = build(*load())
     sound = wars[~wars["war"].isin(REPUDIATED)]
 
     rows = []

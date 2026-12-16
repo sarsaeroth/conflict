@@ -1,0 +1,14 @@
+Government bond prices for Britain, France, Germany, Austria and the United States. Fetched 2026-12-16 by
+markets/scripts/26_download_more_bonds.py. Git-ignored: neither source allows its files to be passed on.
+
+yale_imm.zip  Investor's Monthly Manual database, London Stock Exchange, 1869-1929. International Center for Finance, Yale School of
+  Management (William Goetzmann and K. Geert Rouwenhorst).
+  https://som.yale.edu/centers/international-center-for-finance/data/historical-financial-research-data/london-stock-exchange
+  Terms: "This data is supplied solely for academic research purposes. Any commercial use or redistribution without the authorization of
+  the authors and the International Center for Finance at Yale is prohibited. Any use of the data in publication must cite the source
+  appropriately."
+  The file stops at 1,048,575 rows, the limit of an Excel sheet, so it is cut off. The rows are in order of security number; government
+  bonds come mostly early, but a few with high numbers may be missing.
+
+us_BondPrice.csv, us_BondList.csv  Hall, George J., Jonathan Payne and Thomas J. Sargent, US Federal Debt 1776-1960: Quantities and Prices.
+  https://github.com/jepayne/US-Federal-Debt-Public. The repository states no licence, which leaves all rights with the authors.

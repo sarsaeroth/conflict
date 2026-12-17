@@ -1,0 +1,8 @@
+check,regions,spearman,p
+"signings and later deaths of volunteers, 2023 to mid-2024",42,0.4161,0.0061
+"signings and later deaths of volunteers, late 2024",34,0.2559,0.144
+"signings and later deaths of volunteers, March 2025",32,0.4674,0.007
+"change in signings and change in deaths, 2023 to mid-2024 to late 2024",26,-0.2055,0.314
+"change in signings and change in deaths, late 2024 to March 2025",32,0.2691,0.1365
+"the two sources against each other, 2023 to mid-2024 and late 2024",26,0.3607,0.0703
+"the two sources against each other, late 2024 and March 2025",32,0.526,0.002

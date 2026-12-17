@@ -1,0 +1,8 @@
+Men signing military contracts by Russian region, recovered from published charts. Fetched by drafting/scripts/15_fetch_signings.py; kept out of git.
+istories.csv: data inside the map in "За деньги — да?", iStories and Conflict Intelligence Team, 1 August 2024 (https://istories.media/stories/2024/08/01/za-dengi-da/). No licence stated.
+  44 regions with contract soldiers, 59 with mobilised men. From regional budgets, or officials' statements where the budget hides it (they find officials overstate by about 15%).
+  29 regions have exact counts of both; the others are estimates, and the file does not say which. The period is about January 2023 to mid-2024; 18 months is assumed here.
+  Sverdlovsk is 12,000 on the map and 10,000 in the article's bar chart.
+kluge.pdf: Janis Kluge, "Millions for a Signature", Russian Analytical Digest 329, July 2025 (https://d-nb.info/1377814971/34), CC BY-NC-ND 4.0. Figure 7: recruits a day, October to December 2024.
+kluge.jpeg: chart in "Treacherous hope" (https://janiskluge.substack.com/p/treacherous-hope-peace-talks-and), recruits a day in March 2025. No licence stated.
+  Both are spending divided by the payment in force, phased in over 60 days after a change: estimates, not counts.

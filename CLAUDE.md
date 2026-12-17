@@ -251,6 +251,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   marks flat sums whose first month nobody reports; sums between April and October 2026 are the weakest. `13` tests whether payments bring in
   recruits (design and pass mark in conflict-zdj.5.10; deaths of volunteers two to seven months later stand in for signings): not shown. `14` plants known effects to test the method
   and looks for a ceiling (added after results). Never read the null as 'money does not work': regions have quotas, men can sign in any region, and a nationwide rise drops out with the month effects.
+  `15` fetches published charts that hold signings by region and `16` reads them (`russia_signings.csv`, git-ignored; dots are matched to regions by population in
+  `data/raw/handcoded_signings/`) and tests them against payments (conflict-zdj.5.30): undecided. Deaths follow signings only loosely (rank correlation .26 to .47, below the mark set beforehand),
+  so `13`'s null is weak evidence. Kluge's counts are spending over payment: a payment error or a delay shifts the slope by up to .4 either way (`russia_signings_method.csv`). The budget portal cannot be reached: do not route around it.
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.

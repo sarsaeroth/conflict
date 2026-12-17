@@ -1,0 +1,10 @@
+test,regions,elasticity,se,p_hc3,p_permutation,low,high
+"A level, 2023 to mid-2024, alone",42,0.7374,0.3444,0.0323,,0.0624,1.4124
+"A level, 2023 to mid-2024, with income and poverty",42,0.5387,0.4601,0.2417,,-0.3632,1.4406
+"A level, late 2024, alone",34,-0.3262,0.4061,0.4219,,-1.1221,0.4698
+"A level, late 2024, with income and poverty",34,-0.2845,0.4711,0.5459,,-1.2078,0.6388
+"A level, March 2025, alone",32,0.2924,0.1473,0.0471,,0.0038,0.5811
+"A level, March 2025, with income and poverty",32,0.36,0.1592,0.0238,,0.0479,0.6721
+"B MAIN: within region, all three periods",34,0.1233,0.2482,,0.4578,-0.3632,0.6097
+"B within region, 2023 to mid-2024 and late 2024",26,-0.0008,0.2998,,0.9972,-0.5884,0.5868
+"B within region, late 2024 and March 2025",32,-0.113,0.3909,,0.5843,-0.8792,0.6532

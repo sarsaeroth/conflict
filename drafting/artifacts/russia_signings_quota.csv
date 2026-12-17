@@ -1,0 +1,4 @@
+period,regions,slope_on_men,se,r2,sd_log_rate,sd_log_payment,rate_quartile_ratio,payment_quartile_ratio,sd_log_regional_payment
+2023 to mid-2024,42,0.734,0.087,0.69,0.542,0.256,1.646,1.376,0.614
+late 2024,34,0.829,0.059,0.686,0.524,0.384,1.606,2.029,0.591
+March 2025,32,0.921,0.09,0.842,0.372,0.424,1.54,2.053,0.615

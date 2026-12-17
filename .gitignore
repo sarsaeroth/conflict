@@ -120,3 +120,4 @@ cyber/data/raw/vendor_reports/*
 # Russian regions: the joined table copies columns from a repository without a licence
 drafting/data/processed/russia_regions.csv
 drafting/data/processed/russia_bonus_*.csv
+drafting/data/processed/russia_signings.csv

@@ -1,0 +1,3 @@
+chart_populations.csv: which region each unlabelled dot in Kluge's two charts is, matched by hand on 2026-12-16 from its population in millions. One coder.
+  Populations from Wikidata and Wikipedia (Rosstat estimates for 2024 and 2025, censuses of 2010 and 2021), or read from the chart where the note says so.
+  The March 2025 chart gives 12 of the regions matched here a population from the 2010 or 2021 census. Left out: a dot at 0.766 million that fits no region, one at 0.562 (Sevastopol or Kostroma), one at 1.910 (Crimea), and two March dots at 0.795.

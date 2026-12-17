@@ -47,6 +47,9 @@ def main() -> None:
         rows.append((label, b.loc[at, "elasticity"], b.loc[at, col]))
     w = pd.read_csv(ART / "russia_bonus_who_pays.csv").set_index("term")
     rows.append(("bonuses: poorer regions pay a different sum", w.log_payment.iloc[0], w.p_permutation.iloc[0]))
+    a = pd.read_csv(ART / "russia_age_tests.csv").set_index("test")
+    for label, at in (("age: volunteers killed got older, years per year", "A1 volunteers"), ("age: volunteers against mobilised men, years per year", "A2 volunteers minus mobilised")):
+        rows.append((label, a.change_per_year[at], a.p[at]))
     t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
     t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
     t["survives"] = t.p_adjusted < .05

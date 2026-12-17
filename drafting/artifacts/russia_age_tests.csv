@@ -1,0 +1,13 @@
+test,measure,first,last,at_start,at_end,change_per_year,ci_low,ci_high,p,p_bootstrap_lenient
+A1 volunteers,mean_age,2023Q1,2026Q2,41.1734,40.9295,-0.0751,-1.8174,1.6672,0.9268,0.7366
+A2 volunteers minus mobilised,mean_age,2023Q1,2026Q2,6.5438,4.0861,-0.7562,-2.5037,0.9913,0.3643,0.0001
+A1 shorter window,mean_age,2023Q3,2025Q4,41.7012,42.5619,0.3825,-1.9195,2.6845,0.7116,0.3387
+A2 shorter window,mean_age,2023Q3,2025Q4,6.8783,5.9451,-0.4147,-2.4675,1.638,0.6537,0.0011
+A2 median,median_age,2023Q1,2026Q2,9.0,5.0,-1.2308,-3.4668,1.0053,0.2536,0.2749
+A2 share 45 or over,share_45_up,2023Q1,2026Q2,0.3075,0.2499,-0.0177,-0.1207,0.0853,0.714,0.2448
+volunteers minus officers,mean_age,2023Q1,2026Q2,3.5261,3.6513,0.0385,-2.2462,2.3233,0.9713,0.0759
+"volunteers minus officers, shorter window",mean_age,2023Q3,2025Q4,4.4036,4.8077,0.1796,-2.5533,2.9125,0.8833,0.3491
+mobilised alone,mean_age,2023Q1,2026Q2,34.6296,36.8433,0.6811,-0.1661,1.5284,0.1053,0.0096
+officers alone,mean_age,2023Q1,2026Q2,37.6473,37.2781,-0.1136,-1.9496,1.7224,0.895,0.3317
+prisoners alone (exploratory),mean_age,2023Q1,2026Q2,36.8785,37.371,0.1515,-2.4734,2.7764,0.902,0.2731
+prisoners minus mobilised (exploratory),mean_age,2023Q1,2026Q2,2.2489,0.5276,-0.5296,-3.5532,2.494,0.7094,0.1692

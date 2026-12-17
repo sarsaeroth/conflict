@@ -6,6 +6,7 @@ only counts are written, and the checksum is taken of the counts. Run with --rec
 from __future__ import annotations
 
 import csv
+import gzip
 import hashlib
 import io
 import json
@@ -18,6 +19,8 @@ from pathlib import Path
 RAW = Path(__file__).resolve().parents[1] / "data" / "raw"
 SUMS = RAW / "checksums.csv"
 MAP = "https://s3.zona.media/infographics/bodycount/main.538209c3e673f799c377.js.br"  # version of 7 December 2026
+MAP_SEPTEMBER = "https://web.archive.org/web/20260911152954id_/https://s3.zona.media/infographics/bodycount/main.95cc0c52788b22b8102a.js.br"
+AGE_GROUPS = ["all", "officers", "volunteers", "mobilised", "prisoners", "conscripts"]  # the order of the chart's own labels
 BESS = "https://raw.githubusercontent.com/abessudnov/ruCasualtiesPublic/29aa86c8d838b0825684bfd26fe1e34246f67d1c/"
 KOBAK = "https://raw.githubusercontent.com/dkobak/excess-mortality-war/d03ed7406a1cfd76f3b77810f176e612597fc106/deaths-by-age-gender-region-year/"
 KINDS = ["national guard", "motor rifle", "airborne", "pilots", "sailors", "marines", "tank", "artillery", "engineers", "other", "no data", "special forces",
@@ -27,6 +30,8 @@ KINDS = ["national guard", "motor rifle", "airborne", "pilots", "sailors", "mari
 def get(url: str) -> bytes:
     with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "research-script"}), timeout=300) as r:
         data = r.read()
+    if data[:2] == b"\x1f\x8b" and "web.archive.org" in url:
+        return gzip.decompress(data)
     if data[:2] == b"\x1f\x8b" and not url.endswith(".gz"):
         raise SystemExit(f"{url} came back compressed")
     return data
@@ -57,6 +62,21 @@ def counts() -> bytes:
     return out.getvalue().encode()
 
 
+def ages(url: str) -> bytes:
+    """Deaths by group, quarter of death and single year of age, out of the published map."""
+    text = get(url).decode("utf-8")
+    found = [json.loads(s) for s in re.findall(r"JSON\.parse\('(.*?)'\)", text, flags=re.S) if s.startswith('{"quarters"')]
+    if len(found) != 1 or len(found[0]["total"]) not in (5, 6):  # conscripts were added last
+        raise SystemExit("the map's table of ages has changed")
+    out = io.StringIO()
+    w = csv.writer(out, lineterminator="\n")
+    w.writerow(["group", "quarter", "age", "deaths"])
+    for group, quarters in zip(AGE_GROUPS, found[0]["byQuarter"]):
+        for q, by_age in zip(found[0]["quarters"], quarters, strict=True):
+            w.writerows((group, f"{q['year']}Q{q['quarter']}", int(a), n) for a, n in sorted(by_age.items()))
+    return out.getvalue().encode()
+
+
 def bessudnov() -> bytes:
     """Deaths by region to 12 April 2023, as Bessudnov (2023) had them."""
     rows = csv.DictReader(io.StringIO(get(BESS + "dfFatalitiesAnonymised.csv").decode("utf-8-sig")))
@@ -69,7 +89,8 @@ def bessudnov() -> bytes:
 
 def main() -> None:
     known = {r["file"]: r["sha256"] for r in csv.DictReader(SUMS.open())}
-    jobs = {"russia_losses/region_kind_day.csv": counts, "russia_regions/deaths_to_april_2023.csv": bessudnov}
+    jobs = {"russia_losses/region_kind_day.csv": counts, "russia_losses/age_group_quarter.csv": lambda: ages(MAP),
+            "russia_losses/age_group_quarter_september.csv": lambda: ages(MAP_SEPTEMBER), "russia_regions/deaths_to_april_2023.csv": bessudnov}
     for f in ("regionCharacteristics.csv", "census2021_nMen16-615.csv", "census_2010_ethn.csv"):
         jobs[f"russia_regions/{f}"] = lambda f=f: get(BESS + f)
     f = "deaths-by-age-gender-region-year-1990-2023.csv.gz"

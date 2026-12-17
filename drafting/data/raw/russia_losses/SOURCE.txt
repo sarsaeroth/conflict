@@ -6,3 +6,5 @@ drafting/scripts/09_fetch_russia.py keeps counts only: the script also lists off
 Mediazona confirmed part of its list against leaked Russian civil registry records. No leaked file was downloaded here.
 The numbers of the small branches (conscripts and sailors have equal totals) were inferred from totals and are not used in any test.
 The region is where the person lived; failing that, where registered, born or buried. Artifacts derived from these counts: CC BY-SA 4.0.
+Deaths by single year of age, quarter of death and group (volunteers, mobilised, prisoners, officers, conscripts) come from the same script, whole country only;
+the version of 11 September 2026 is read from the Internet Archive's copy, to see whose deaths are confirmed late. Counts only, no names.

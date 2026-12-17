@@ -245,7 +245,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `99` corrects the headline tests together (a re-test of a claim does not get its own row). Design fixed in conflict-zdj.5.21.
   Russian regions: `09` fetches documented deaths by region, kind and day (counts only; the source script lists officers by name: never write that part to disk) and official mortality;
   `10` tests them against poverty and ethnicity (83 regions; design in conflict-zdj.5.24; `russia_added_checks.csv` came after the results). `99` corrects these claims
-  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The notebook does not cover this part yet; signing bonuses are not collected.
+  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The notebook does not cover this part yet.
+  Signing bonuses: `11` fetches two published tables (git-ignored; gogov.ru only from the Internet Archive's copies: its live site runs a robot check); `12` joins them with
+  `data/raw/handcoded_bonuses/changes.csv` (own coding, one brief per row) into `russia_bonus_months.csv`, 83 regions by month (git-ignored: it copies the tables). In it `start_unknown`
+  marks flat sums whose first month nobody reports; sums between April and October 2026 are the weakest. The tests of what bonuses do are designed in conflict-zdj.5.10, not run.
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.

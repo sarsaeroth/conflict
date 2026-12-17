@@ -1,0 +1,4 @@
+Payments Russian regions offer for signing a military contract. Fetched by drafting/scripts/11_fetch_bonuses.py; neither table states a licence, so both stay out of git.
+gogov.csv: https://gogov.ru/articles/contract-payroll, read from the Internet Archive's copies (33 distinct versions, April 2024 to November 2026), never from the live site.
+  No copy between 26 April and 7 September 2024, or between 23 April and 19 October 2026. It shows changes late. "regional" is the sum used.
+novaya_gazeta_europe.tsv: https://datawrapper.dwcdn.net/6tz90/1/dataset.csv, 51 regions that raised their payment at least once, by month, February 2022 to June 2024.

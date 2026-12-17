@@ -1,6 +1,6 @@
 # Who bears the dying?
 
-**Status:** analysis and notebook done for the first part (`notebooks/who_fights.ipynb`, the place to start): who states send instead of their own citizens (foreign recruits, military companies, Wagner). The Russian regional part has its data and first tests (`scripts/09`, `10`; results in `artifacts/russia_*.csv`); bonuses and its notebook are not done. Tracked as `conflict-zdj.5`, with mercenaries in `conflict-zdj.13`.
+**Status:** analysis and notebook done for the first part (`notebooks/who_fights.ipynb`, the place to start): who states send instead of their own citizens (foreign recruits, military companies, Wagner). The Russian regional part has its data and first tests (`scripts/09`, `10`; results in `artifacts/russia_*.csv`); signing bonuses are collected by region and month (`scripts/11`, `12`), but what they do is not tested yet, and its notebook is not written. Tracked as `conflict-zdj.5`, with mercenaries in `conflict-zdj.13`.
 
 **Results.** Scripts 01-08 and 99; tables in `artifacts/`.
 - Democracies start recruiting foreigners to fight far less often than autocracies, not more: 2 of 44 new policies, 1946-2015. This is against the idea that governments answerable to voters use outsiders to spare their own citizens.
@@ -19,7 +19,7 @@
 
 **Starting case.** Russian war deaths are documented by name and home region. The headline, that poor and minority regions lose far more men per head, is known. The work here is the analysis: death rates by region against income, ethnicity and distance from Moscow; how the burden moved as recruitment changed from mobilisation to paid contracts to recruitment abroad; whether regional signing bonuses track deaths.
 
-**Data to find or build.** Regional counts from the Mediazona and BBC Russian named list (done: read from the published map, step 09), Rosstat population and income, 2021 census ethnic composition, and signing bonuses by region and date (Kluge's regional budget data is not public as far as found; press compilations exist).
+**Data to find or build.** Regional counts from the Mediazona and BBC Russian named list (done: read from the published map, step 09), Rosstat population and income, 2021 census ethnic composition, and signing bonuses by region and date (done: archived public tables joined with 224 changes coded by hand, steps 11 and 12; Kluge's regional budget data is not public as far as found).
 
 Layout follows `cyber/` and `economy/`: `data/raw/` (source files, never edited),
 `scripts/` (numbered, run in order), `data/processed/` and `artifacts/` (generated),

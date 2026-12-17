@@ -1,0 +1,5 @@
+claim,outcome,b,se,p_cluster,p_flip,odds_ratio,smallest_detectable_odds_ratio,n,countries,events,events_with_term,p_worse,p_holm
+"A1 at war: no draft, so foreign fighters",new_fighters,-1.2223,0.5397,0.0235,0.0079,0.2945,4.5326,2874,154,31,6,0.0235,0.0941
+A2 no draft matters more at war,new_fighters,0.0842,1.2438,0.946,0.9583,1.0879,32.5476,8589,171,35,6,0.9583,1.0
+A3 foreign recruiting of any kind after a draft ends,new_any,-1.1035,1.0276,0.2829,0.0585,0.3317,17.7661,9281,175,79,1,0.2829,0.8486
+"A4 foreign fighters, so no draft within five years (exact count)",began_next_5y,,,1.0,1.0,,,4717,151,182,0,1.0,1.0

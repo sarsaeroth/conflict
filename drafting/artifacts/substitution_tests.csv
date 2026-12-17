@@ -1,0 +1,5 @@
+claim,timing,slope,low,high,p,changes,effect_expected,power_for_it
+B1 foreigners rise with the payment at home,same quarter,0.3969,-0.9388,1.7326,0.5296,14,1.0,0.3145
+B1 foreigners rise with the payment at home,one quarter later,0.5085,-0.4684,1.4855,0.2762,13,1.0,0.531
+B2 foreigners rise when signings at home fall,same quarter,0.0184,-0.5472,0.584,0.9391,8,-1.0,0.9472
+B2 foreigners rise when signings at home fall,one quarter later,0.2563,-0.3522,0.8647,0.3284,7,-1.0,0.9152

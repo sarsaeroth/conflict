@@ -9,3 +9,5 @@ figures.csv: 164 public figures on contracts signed, targets or share of target,
   Vladimir region, monthly: Zebra TV (zebra-tv.ru) counts men at the send-off ceremonies officials report, from photographs where no number is given. A floor: the regional commissar gave more than 2,000 for 2023 by
   October, the tally about 1,290. October 2023 is derived by subtraction (no quote). The tally ends in August 2024: from September officials gave no numbers.
 national.csv: contracts signed in the whole country by year, read on the pages named on 2026-12-17. Officials' figures run above estimates from the federal budget (signing bonuses paid, divided by the bonus). Neither says whether foreigners are included.
+quarterly.csv: men signing contracts in the whole country by quarter, from published estimates out of budget spending. The federal count for 2025Q2 (37,900) reflects late payment, so the regional estimate stands in and 2025Q3 is what is left of the
+  nine-month total; 2026Q2 and Q3 are handled the same way. No figure for 2025Q4 was found: it is left out. 2024Q3 is the middle of a range from 49,500 to 82,788.

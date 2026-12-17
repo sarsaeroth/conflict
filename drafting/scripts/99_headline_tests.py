@@ -56,6 +56,19 @@ def main() -> None:
     t.sort_values("p").round(4).to_csv(ART / "headline_tests_russia.csv", index=False)
     print(t.sort_values("p").round(4).to_string(index=False))
 
+    # Foreigners in place of one's own citizens (design in conflict-zdj.5.18): seven claims, corrected among themselves
+    f = pd.read_csv(ART / "draft_or_foreigners_tests.csv")
+    rows = [(c.claim, c.b, c.p_worse) for c in f.itertuples()]
+    b = pd.read_csv(ART / "substitution_tests.csv").query("timing == 'same quarter'")
+    rows += [(c.claim, c.slope, c.p) for c in b.itertuples()]
+    c = pd.read_csv(ART / "stop_list_tests.csv").iloc[0]
+    rows.append(("C listed countries move up a size range less often (countries fewer than expected)", c.listed_moved_up - c.expected_if_list_made_no_difference, c.p))
+    t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
+    t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
+    t["survives"] = t.p_adjusted < .05
+    t.sort_values("p").round(4).to_csv(ART / "headline_tests_substitution.csv", index=False)
+    print(t.sort_values("p").round(4).to_string(index=False))
+
 
 if __name__ == "__main__":
     main()

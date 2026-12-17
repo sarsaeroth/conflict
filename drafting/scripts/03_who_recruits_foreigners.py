@@ -42,14 +42,16 @@ def wars() -> pd.DataFrame:
     return pd.DataFrame({"war": g.size().gt(0).astype(int), "war_home": g.home.max(), "war_abroad": 1 - g.home.min(), "war_big": g.big.max()}).reset_index()
 
 
-def prepare() -> tuple[pd.DataFrame, pd.DataFrame]:
+def prepare(kinds: pd.DataFrame | None = None) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Country-years with the covariates and new policies by kind. `kinds` (obs, kind) replaces the first coder's sorting (step 07)."""
+    kinds = pd.read_csv(RAW / "handcoded_policies" / "kinds.csv") if kinds is None else kinds
     d = base.legions()
     d = d[d.year.le(LAST)].merge(wars(), on=["ccode", "year"], how="left").sort_values(["ccode", "year"])
     for c in ("war", "war_home", "war_abroad", "war_big"):
         d[c] = d[c].fillna(0)
         d[c] = np.maximum(d[c], d.groupby("ccode")[c].shift().fillna(0))
     p = pd.read_csv(RAW / "legionnaires" / "Grasmeder_Leaning_on_Legionnaires_Legionnaire_Policies_List.tab", sep="\t")
-    p = p.merge(pd.read_csv(RAW / "handcoded_policies" / "kinds.csv"), on="obs", validate="one_to_one").rename(columns={"start": "year"})
+    p = p.merge(kinds, on="obs", validate="one_to_one").rename(columns={"start": "year"})
     p["ccode"] = p.ccode.replace(TABLE_CODE)
     starts = pd.crosstab([p.ccode, p.year], p.kind).clip(upper=1).add_prefix("new_").reset_index()
     d = d.merge(starts, on=["ccode", "year"], how="left")

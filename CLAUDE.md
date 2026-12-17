@@ -239,6 +239,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   population as logarithms already); `03` tests who recruits foreigners to fight (`data/raw/handcoded_policies/` sorts Grasmeder's policies by kind;
   stop at 2019, her 2020 rows list recruiters only); `04` who hires companies (CMAD); `05` Wagner (`data/raw/handcoded_wagner/`; reads UCDP events from
   `markets/data/raw/ucdp/`, and compares hosts with states at war in the same year); `06` tests whether the democracy result is really a safer neighbourhood (needs the CEPII and MID downloads of `trade/` and `cyber/`; design in conflict-ezz.2);
+  `07` re-runs the democracy and war results under two blind second coders (`second_coding.csv`; `kinds.csv` stays the main coding);
   `99` corrects the headline tests together (a re-test of a claim does not get its own row). Design fixed in conflict-zdj.5.21.
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.

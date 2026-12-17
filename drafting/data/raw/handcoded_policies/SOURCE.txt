@@ -1,5 +1,8 @@
-Own coding, 2026-12-16, of the 114 policies started since 1945 in Grasmeder's list (obs = her row number), by one coder from her one-line
-descriptions and flags alone, before they were joined to any country data. Not re-checked by a second coder yet.
+Own coding, 2026-12-16, of the 114 policies started since 1945 in Grasmeder's list (obs = her row number), by one coder (a language model, Claude) from her one-line
+descriptions and flags alone, before they were joined to any country data. These codes are coder A (kinds.csv).
+second_coding.csv, same day: coders B and C, two other Claude models (Opus, Sonnet) in separate sessions, given these rules word for word and
+shuffled rows, not told the question, the results or the first codes. B saw state, years, description, skill and hostilities flags; C saw only the
+description and skill flag. `second` is their next choice, `sure` how sure they were. kinds.csv was not changed afterwards.
 war        recruited to fight in, or because of, a war or insurgency
 guard      protects the ruler or puts down unrest
 specialist officers, pilots, technicians, language skills; mostly departing colonial or Soviet officers

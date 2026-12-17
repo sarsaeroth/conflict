@@ -262,6 +262,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   Foreign recruits (conflict-zdj.5.5): `data/raw/handcoded_foreigners/` holds 163 public counts for 41 countries, a size band for 150, the reported stop-list, and contracts by month for ten countries; `19` counts those out of
   published lists that name men (never write the names), `20` describes. Nearly all come from one Ukrainian government project, a party to the war. Its totals grow mostly because more men are identified (29,000 to 45,959 in a week):
   never read that growth as recruitment, and compare periods only inside one count.
+  Countries of origin (design in conflict-zdj.5.19): `21` builds predictors from before the war and never opens the counts; `22` tries out the method on made-up recruits; `23` tests five claims, corrected among themselves in
+  `origins_tests.csv`. `bands.py` holds the model for counts known only by range. Countries resemble their neighbours: the ordinary test gives up to 26% false alarms here, so use the p-value against made-up clustered
+  variables. Visa-free entry passes but vanishes without Latin America; income (poorer send more) is .016 alone and .065 corrected. Nulls are undecided (power 33 to 75% for the effect set beforehand).
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.

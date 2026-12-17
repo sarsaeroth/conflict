@@ -1,0 +1,5 @@
+check,claim,countries,coefficient,se,z,p,cluster_share,cluster_km,alpha
+Latin America as its own group,visa,153,1.2698,0.5039,1.9167,0.1456,0.6,500.0,2.38
+"Latin America, visa-free entry held fixed",latin,153,1.2324,0.6176,1.2722,0.2756,0.95,8000.0,2.38
+countries over two million people,visa,127,1.177,0.4679,2.1668,0.0718,0.6,8000.0,2.1824
+countries over two million people,income,127,-0.5989,0.1898,-2.4401,0.028,0.95,8000.0,2.1824

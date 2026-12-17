@@ -1,0 +1,5 @@
+Predictors for which countries foreign recruits come from; fetched by scripts/21 on 2026-12-17, files git-ignored for size, checksummed in ../checksums.csv.
+un_migrants_2024.xlsx: United Nations Department of Economic and Social Affairs, Population Division (2024). International Migrant Stock 2024 (POP/DB/MIG/Stock/Rev.2024). The file says: "Copyright © 2024 by United Nations,
+  made available under a Creative Commons license CC BY 3.0 IGO". By country of birth, not citizenship. Russia's rows name 42 origins (the smallest had 1,105 people in 2020); the rest are lumped together as "Others".
+wb_*.json: World Bank, World Development Indicators (SP.POP.TOTL, NY.GDP.PCAP.PP.KD) and its country list, CC BY 4.0. The World Bank revises these and stamps the date into the file: a later download will not match the checksum.
+Also read, from other folders: CEPII gravity (trade/), UN voting ideal points (trade/), UCDP events 1989-2025 (markets/), Maddison Project 2023 (economy/; income for Cuba, Venezuela, Yemen, Taiwan).

@@ -1,0 +1,5 @@
+latin,visa_free,none,1-99,100-499,500-999,1000+
+Latin America,visa needed,3,2,0,0,0
+Latin America,visa-free,3,15,1,1,2
+elsewhere,visa needed,15,71,11,8,1
+elsewhere,visa-free,5,14,1,0,0

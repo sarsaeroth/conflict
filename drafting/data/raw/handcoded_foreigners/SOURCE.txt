@@ -13,3 +13,6 @@ contracts_by_month.csv: written by scripts/19, which counts the project's publis
 
 NEVER read the growth of the totals as recruitment: 18,092 men were known in November 2025, 27,401 in March 2026, almost 29,000 on 23 September and 45,959 on 1 October. The same year is counted higher each time (2025: 13,997, then 16,085).
 Not used: Beda (robots.txt bars AI crawlers), Asia-Plus (the same), INPACT's lists (names out of leaked databases; only its totals are cited).
+
+visa_free.csv: countries whose ordinary passport holders could enter Russia without a visa on 24 February 2022, with the date it began, copied from the list "Date of visa changes" in Wikipedia's "Visa policy of Russia"
+  (CC BY-SA 4.0, read 2026-12-17). Not checked against the treaties. Changes after that date (Georgia 2023, Oman and China 2025, Myanmar, Saudi Arabia and Vietnam 2026) are left out.

@@ -1,0 +1,217 @@
+iso3,country,region,lat,lon,population,distance_km,income,income_source,migrants_2020,votes_like_russia,war_deaths,visa_free,soviet
+ABW,Aruba,Latin America & Caribbean,12.5167,-70.0167,107700.0,9937,35207.1981,World Bank,,,0.0,0,0
+AFG,Afghanistan,"Middle East, North Africa, Afghanistan & Pakistan",34.5228,69.1761,40000412.0,3370,2144.1666,World Bank,3443.0,-0.6182,199840.0,0,0
+AGO,Angola,Sub-Saharan Africa,-8.8116,13.242,34532429.0,7506,8720.1877,World Bank,,-0.5176,147.0,0,0
+ALB,Albania,Europe & Central Asia,41.3317,19.8172,2489762.0,2062,18247.3995,World Bank,,-1.0063,0.0,0,0
+AND,Andorra,Europe & Central Asia,42.5075,1.5218,78364.0,2971,59332.2029,World Bank,,-0.6949,0.0,1,0
+ARE,United Arab Emirates,"Middle East, North Africa, Afghanistan & Pakistan",24.4764,54.3705,9575152.0,3678,68580.1297,World Bank,,-0.5679,0.0,1,0
+ARG,Argentina,Latin America & Caribbean,-34.6118,-58.4173,45312281.0,13460,26300.2743,World Bank,,-0.0932,0.0,1,0
+ARM,Armenia,Europe & Central Asia,40.1596,44.509,2962300.0,1804,15921.7053,World Bank,387853.0,-0.1023,53.0,1,1
+ASM,American Samoa,East Asia & Pacific,-14.2846,-170.691,49225.0,14805,,,,,0.0,0,0
+ATG,Antigua and Barbuda,Latin America & Caribbean,17.1175,-61.8456,92349.0,9028,25745.4958,World Bank,,-0.385,0.0,1,0
+AUS,Australia,East Asia & Pacific,-35.282,149.129,25685412.0,14412,58566.0217,World Bank,,-1.282,2.0,0,0
+AUT,Austria,Europe & Central Asia,48.2201,16.3798,8955797.0,1674,62968.8539,World Bank,1667.0,-0.7146,4.0,0,0
+AZE,Azerbaijan,Europe & Central Asia,40.3834,49.8932,10137750.0,1932,20111.3757,World Bank,423015.0,-0.6276,7892.0,1,1
+BDI,Burundi,Sub-Saharan Africa,-3.3784,29.3639,12965481.0,6599,1032.3827,World Bank,,-1.101,909.0,0,0
+BEL,Belgium,Europe & Central Asia,50.8371,4.3676,11586195.0,2261,60669.2138,World Bank,,-0.9755,38.0,0,0
+BEN,Benin,Sub-Saharan Africa,6.4779,2.6323,13413417.0,6292,4081.4139,World Bank,,-0.4663,13.0,0,0
+BFA,Burkina Faso,Sub-Saharan Africa,12.3605,-1.534,21995243.0,5877,2486.4309,World Bank,,-0.5191,4180.0,0,0
+BGD,Bangladesh,South Asia,23.7055,90.4113,167658854.0,5554,7441.0691,World Bank,,-0.6125,227.0,0,0
+BGR,Bulgaria,Europe & Central Asia,42.7105,23.3238,6507301.0,1779,30983.2186,World Bank,3428.0,-1.0068,0.0,0,0
+BHR,Bahrain,"Middle East, North Africa, Afghanistan & Pakistan",26.1921,50.5354,1504365.0,3444,54954.6758,World Bank,,-0.5278,2.0,0,0
+BHS,"Bahamas, The",Latin America & Caribbean,25.0661,-77.339,396373.0,9162,31130.4918,World Bank,,-0.3116,0.0,0,0
+BIH,Bosnia and Herzegovina,Europe & Central Asia,43.8607,18.4214,3244907.0,1905,18286.6616,World Bank,,-0.6263,0.0,1,0
+BLR,Belarus,Europe & Central Asia,53.9678,27.5766,9302585.0,678,27611.1801,World Bank,381017.0,-0.3607,0.0,1,1
+BLZ,Belize,Latin America & Caribbean,17.2534,-88.7713,395346.0,10493,11716.1676,World Bank,,-0.2974,0.0,1,0
+BMU,Bermuda,North America,32.3293,-64.706,64648.0,7819,92319.6715,World Bank,,,0.0,0,0
+BOL,Bolivia,Latin America & Caribbean,-13.9908,-66.1936,11937360.0,12494,11202.441,World Bank,,-1.0266,1.0,1,0
+BRA,Brazil,Latin America & Caribbean,-15.7801,-47.9292,209550294.0,11791,18075.706,World Bank,,-0.0482,13334.0,1,0
+BRB,Barbados,Latin America & Caribbean,13.0935,-59.6105,282147.0,9261,17686.7469,World Bank,,-0.2829,0.0,0,0
+BRN,Brunei Darussalam,East Asia & Pacific,4.942,114.946,451721.0,8762,78248.7971,World Bank,,-0.7497,0.0,1,0
+BTN,Bhutan,South Asia,27.5768,89.6177,775442.0,5175,13458.8127,World Bank,,-0.4839,0.0,0,0
+BWA,Botswana,Sub-Saharan Africa,-24.6544,25.9201,2401441.0,8978,17960.6254,World Bank,,-0.3186,0.0,1,0
+CAF,Central African Republic,Sub-Saharan Africa,5.6306,21.6407,5112100.0,5948,1738.4475,World Bank,,-0.1774,12867.0,0,0
+CAN,Canada,North America,45.4215,-75.6919,38239864.0,7504,56995.0952,World Bank,,-1.2614,0.0,0,0
+CHE,Switzerland,Europe & Central Asia,46.948,7.4482,8704546.0,2203,83524.9833,World Bank,,-0.6455,0.0,0,0
+CHI,Channel Islands,Europe & Central Asia,,,166741.0,,,,,,0.0,0,0
+CHL,Chile,Latin America & Caribbean,-33.475,-70.6475,19456334.0,14117,29106.6357,World Bank,,-0.1986,0.0,1,0
+CHN,China,East Asia & Pacific,40.0495,116.286,1412360000.0,6831,20843.2978,World Bank,24009.0,-0.4525,11.0,0,0
+CIV,Cote d'Ivoire,Sub-Saharan Africa,5.332,-4.0305,29639736.0,6695,6045.2048,World Bank,,-0.1946,77.0,0,0
+CMR,Cameroon,Sub-Saharan Africa,3.8721,11.5174,26915758.0,6208,4793.5563,World Bank,,-0.0211,6712.0,0,0
+COD,"Congo, Dem. Rep.",Sub-Saharan Africa,-4.325,15.3222,99148932.0,6966,1402.3856,World Bank,,-0.2971,28010.0,0,0
+COG,"Congo, Rep.",Sub-Saharan Africa,-4.2767,15.2662,5892183.0,6961,6263.2116,World Bank,,-0.6582,95.0,0,0
+COL,Colombia,Latin America & Caribbean,4.6099,-74.082,51188173.0,10915,17383.0902,World Bank,,-0.0555,2346.0,1,0
+COM,Comoros,Sub-Saharan Africa,-11.6986,43.2418,818174.0,7494,3449.0436,World Bank,,-0.6476,0.0,0,0
+CPV,Cabo Verde,Sub-Saharan Africa,14.9218,-23.5087,516649.0,6853,7685.4192,World Bank,,-0.3833,0.0,1,0
+CRI,Costa Rica,Latin America & Caribbean,9.637,-84.0089,5059988.0,10970,24083.5988,World Bank,,-0.123,0.0,1,0
+CUB,Cuba,Latin America & Caribbean,23.1333,-82.3667,11122168.0,9605,10364.6989,Maddison,1694.0,-1.567,0.0,1,0
+CUW,Curacao,Latin America & Caribbean,,,153948.0,9912,24905.7684,World Bank,,,0.0,0,0
+CYM,Cayman Islands,Latin America & Caribbean,19.3022,-81.3857,70108.0,9924,74160.4918,World Bank,,,0.0,0,0
+CYP,Cyprus,Europe & Central Asia,35.1676,33.3736,1317309.0,2312,47632.5781,World Bank,,-0.6093,0.0,0,0
+CZE,Czechia,Europe & Central Asia,50.0878,14.4205,10505772.0,1673,47796.0337,World Bank,6559.0,-1.188,0.0,0,0
+DEU,Germany,Europe & Central Asia,52.5235,13.4115,83196078.0,1614,63153.7836,World Bank,80639.0,-1.1137,12.0,0,0
+DJI,Djibouti,"Middle East, North Africa, Afghanistan & Pakistan",11.5806,43.1425,1121248.0,4923,5960.1054,World Bank,,-0.4671,10.0,0,0
+DMA,Dominica,Latin America & Caribbean,15.2976,-61.39,67202.0,9167,15808.9744,World Bank,,-0.3925,0.0,1,0
+DNK,Denmark,Europe & Central Asia,55.6763,12.5681,5856733.0,1566,69327.9982,World Bank,,-1.0693,0.0,0,0
+DOM,Dominican Republic,Latin America & Caribbean,18.479,-69.8908,11123476.0,9373,22053.459,World Bank,,-0.3188,0.0,1,0
+DZA,Algeria,"Middle East, North Africa, Afghanistan & Pakistan",36.7397,3.051,44761099.0,3343,14496.8655,World Bank,,-0.8775,969.0,0,0
+ECU,Ecuador,Latin America & Caribbean,-0.2295,-78.5243,17682454.0,11893,13507.4446,World Bank,,-0.4842,304.0,1,0
+EGY,"Egypt, Arab Rep.","Middle East, North Africa, Afghanistan & Pakistan",30.0982,31.2461,110957008.0,2901,15579.0161,World Bank,4049.0,-0.9644,4895.0,0,0
+ERI,Eritrea,Sub-Saharan Africa,15.3315,38.9183,3350183.0,4487,,,,-0.7458,25.0,0,0
+ESP,Spain,Europe & Central Asia,40.4167,-3.7033,47443821.0,3448,44251.6658,World Bank,1576.0,-0.9123,16.0,0,0
+EST,Estonia,Europe & Central Asia,59.4392,24.7586,1330932.0,870,44247.4199,World Bank,33399.0,-1.08,0.0,0,1
+ETH,Ethiopia,Sub-Saharan Africa,9.0227,38.7468,122138588.0,5184,2588.4131,World Bank,,-0.4987,157026.0,0,0
+FIN,Finland,Europe & Central Asia,60.1608,24.9525,5541017.0,895,56790.3766,World Bank,1477.0,-0.8501,0.0,0,0
+FJI,Fiji,East Asia & Pacific,-18.1149,178.399,916711.0,14699,10322.3766,World Bank,,-0.1588,0.0,1,0
+FRA,France,Europe & Central Asia,48.8566,2.351,67910136.0,2494,52465.2707,World Bank,2148.0,-1.3693,239.0,0,0
+FRO,Faroe Islands,Europe & Central Asia,61.8926,-6.9118,53289.0,2596,68435.7828,World Bank,,,0.0,0,0
+FSM,"Micronesia, Fed. Sts.",East Asia & Pacific,6.9177,158.185,111624.0,11197,3955.7314,World Bank,,-1.3718,0.0,0,0
+GAB,Gabon,Sub-Saharan Africa,0.3883,9.4516,2376722.0,6644,18523.5798,World Bank,,-0.4144,0.0,0,0
+GBR,United Kingdom,Europe & Central Asia,51.5002,-0.1262,66978000.0,2509,52067.9898,World Bank,1336.0,-1.5884,4.0,0,0
+GEO,Georgia,Europe & Central Asia,41.71,44.793,3772960.0,1649,18593.0361,World Bank,215810.0,-0.8271,0.0,0,1
+GHA,Ghana,Sub-Saharan Africa,5.5704,-0.208,32518665.0,6447,6607.503,World Bank,,-0.3042,0.0,0,0
+GIB,Gibraltar,Europe & Central Asia,,,36858.0,3889,,,,,0.0,0,0
+GIN,Guinea,Sub-Saharan Africa,9.5167,-13.7,13710513.0,6781,5758.5052,World Bank,,-0.6225,161.0,0,0
+GMB,"Gambia, The",Sub-Saharan Africa,13.4495,-16.5885,2576010.0,6585,2777.7962,World Bank,,-0.4655,1.0,0,0
+GNB,Guinea-Bissau,Sub-Saharan Africa,11.8037,-15.1804,2058841.0,6672,2445.7588,World Bank,,-0.5063,0.0,0,0
+GNQ,Equatorial Guinea,Sub-Saharan Africa,3.7523,8.7741,1758786.0,6478,16821.4486,World Bank,,-0.5255,0.0,0,0
+GRC,Greece,Europe & Central Asia,37.9792,23.7166,10508486.0,2234,33724.9076,World Bank,2234.0,-0.8462,0.0,0,0
+GRD,Grenada,Latin America & Caribbean,12.0653,-61.7449,116688.0,9486,15290.2509,World Bank,,-0.4993,0.0,1,0
+GRL,Greenland,Europe & Central Asia,64.1836,-51.7214,56653.0,4650,69302.0089,World Bank,,,0.0,0,0
+GTM,Guatemala,Latin America & Caribbean,14.6248,-90.5328,17598650.0,10838,11825.1413,World Bank,,-0.0754,46.0,1,0
+GUM,Guam,East Asia & Pacific,13.4443,144.794,163730.0,9818,,,,,0.0,0,0
+GUY,Guyana,Latin America & Caribbean,6.8046,-58.1548,815482.0,9747,22865.9271,World Bank,,-0.3018,0.0,1,0
+HKG,"Hong Kong SAR, China",East Asia & Pacific,22.3964,114.109,7413100.0,7154,65884.9376,World Bank,,,0.0,1,0
+HND,Honduras,Latin America & Caribbean,15.1333,-87.4667,10289877.0,10727,6202.9808,World Bank,,-0.0794,205.0,1,0
+HRV,Croatia,Europe & Central Asia,45.8069,15.9614,3878981.0,1872,37196.1772,World Bank,,-1.0217,0.0,0,0
+HTI,Haiti,Latin America & Caribbean,18.5392,-72.3288,11374586.0,9506,3116.5651,World Bank,,-0.029,389.0,0,0
+HUN,Hungary,Europe & Central Asia,47.4984,19.0408,9630932.0,1573,38887.191,World Bank,9417.0,-1.1608,0.0,0,0
+IDN,Indonesia,East Asia & Pacific,-6.1975,106.83,276758053.0,9302,12757.0746,World Bank,,-0.8527,221.0,0,0
+IMN,Isle of Man,Europe & Central Asia,54.1509,-4.4793,84106.0,,,,,,0.0,0,0
+IND,India,South Asia,28.6353,77.225,1414203896.0,4341,7818.657,World Bank,6870.0,-0.2077,7430.0,0,0
+IRL,Ireland,Europe & Central Asia,53.3441,-6.2675,5110585.0,2804,116709.1135,World Bank,,-0.6612,0.0,0,0
+IRN,"Iran, Islamic Rep.","Middle East, North Africa, Afghanistan & Pakistan",35.6878,51.4447,88455488.0,2464,15884.4277,World Bank,1197.0,-1.5383,918.0,0,0
+IRQ,Iraq,"Middle East, North Africa, Afghanistan & Pakistan",33.3302,44.394,43071211.0,2545,11793.2849,World Bank,1105.0,-0.7486,61098.0,0,0
+ISL,Iceland,Europe & Central Asia,64.1353,-21.8952,372520.0,3317,62720.7917,World Bank,,-0.8589,0.0,0,0
+ISR,Israel,"Middle East, North Africa, Afghanistan & Pakistan",31.78,35.22,9371400.0,2640,46151.1008,World Bank,2864.0,-2.2679,3184.0,1,0
+ITA,Italy,Europe & Central Asia,41.8955,12.4823,59133173.0,2381,49721.7516,World Bank,2022.0,-0.9578,0.0,0,0
+JAM,Jamaica,Latin America & Caribbean,17.9927,-76.792,2837682.0,9804,10430.6953,World Bank,,-0.3775,0.0,1,0
+JOR,Jordan,"Middle East, North Africa, Afghanistan & Pakistan",31.9497,35.9263,11066356.0,2648,10056.5611,World Bank,,-0.6058,38.0,0,0
+JPN,Japan,East Asia & Pacific,35.67,139.77,125681593.0,7497,45999.4618,World Bank,,-0.6461,0.0,0,0
+KAZ,Kazakhstan,Europe & Central Asia,51.1879,71.4382,19743603.0,3112,32945.8516,World Bank,1635008.0,-0.526,0.0,1,1
+KEN,Kenya,Sub-Saharan Africa,-1.2798,36.8126,53219166.0,6324,5338.8524,World Bank,,-0.5343,2305.0,0,0
+KGZ,Kyrgyz Republic,Europe & Central Asia,42.8851,74.6057,6851224.0,2997,5736.4788,World Bank,399110.0,-0.7035,41.0,1,1
+KHM,Cambodia,East Asia & Pacific,11.5556,104.874,16974305.0,7536,6225.5327,World Bank,,-1.1023,1.0,0,0
+KIR,Kiribati,East Asia & Pacific,1.329,172.979,128377.0,12506,3023.8428,World Bank,,-0.0567,0.0,0,0
+KNA,St. Kitts and Nevis,Latin America & Caribbean,17.3,-62.7309,46763.0,9065,26896.6177,World Bank,,-0.3961,0.0,1,0
+KOR,"Korea, Rep.",East Asia & Pacific,37.5323,126.957,51769539.0,6622,51760.3124,World Bank,2258.0,-0.7923,0.0,1,0
+KWT,Kuwait,"Middle East, North Africa, Afghanistan & Pakistan",29.3721,47.9824,4360865.0,3044,50651.9575,World Bank,,-0.6366,26.0,0,0
+LAO,Lao PDR,East Asia & Pacific,18.5826,102.177,7453194.0,6812,8080.4355,World Bank,,-0.9188,0.0,1,0
+LBN,Lebanon,"Middle East, North Africa, Afghanistan & Pakistan",33.8872,35.5134,5718122.0,2434,10498.1567,World Bank,,-0.8869,1038.0,0,0
+LBR,Liberia,Sub-Saharan Africa,6.3004,-10.7957,5259323.0,6942,1539.2089,World Bank,,-0.155,3.0,0,0
+LBY,Libya,"Middle East, North Africa, Afghanistan & Pakistan",32.8578,13.1072,7135175.0,3168,12641.5098,World Bank,,-0.5851,10066.0,0,0
+LCA,St. Lucia,Latin America & Caribbean,14.0,-60.9832,178522.0,9262,19141.2514,World Bank,,-0.4025,0.0,0,0
+LIE,Liechtenstein,Europe & Central Asia,47.1411,9.5215,39182.0,2156,,,,-0.6477,0.0,0,0
+LKA,Sri Lanka,South Asia,6.9215,79.8528,22156000.0,6565,14316.1352,World Bank,,-0.6671,261.0,0,0
+LSO,Lesotho,Sub-Saharan Africa,-29.5208,27.7167,2261542.0,9475,2544.9682,World Bank,,-0.413,0.0,0,0
+LTU,Lithuania,Europe & Central Asia,54.6896,25.2799,2808380.0,793,45909.812,World Bank,36765.0,-1.1051,0.0,0,1
+LUX,Luxembourg,Europe & Central Asia,49.61,6.1296,640064.0,2214,136772.4438,World Bank,,-0.949,0.0,0,0
+LVA,Latvia,Europe & Central Asia,56.9465,24.1048,1884490.0,845,36900.0649,World Bank,50955.0,-1.0737,0.0,0,1
+MAC,"Macao SAR, China",East Asia & Pacific,22.1667,113.55,682500.0,7121,73374.4487,World Bank,,,0.0,1,0
+MAF,St. Martin (French part),Latin America & Caribbean,,,29961.0,,,,,,0.0,0,0
+MAR,Morocco,"Middle East, North Africa, Afghanistan & Pakistan",33.9905,-6.8704,36954442.0,4238,8623.2656,World Bank,,-0.4614,8.0,0,0
+MCO,Monaco,Europe & Central Asia,43.7325,7.4189,38527.0,2524,,,,-0.967,0.0,0,0
+MDA,Moldova,Europe & Central Asia,47.0167,28.8497,2595809.0,1147,15682.0703,World Bank,198728.0,-0.6537,0.0,1,1
+MDG,Madagascar,Sub-Saharan Africa,-20.4667,45.7167,29691083.0,8326,1577.4325,World Bank,,-0.4261,42.0,0,0
+MDV,Maldives,South Asia,4.1742,73.5109,516154.0,6551,19052.6225,World Bank,,-0.4192,0.0,1,0
+MEX,Mexico,Latin America & Caribbean,19.427,-99.1276,127648148.0,10738,20782.5877,World Bank,,-0.0124,82644.0,0,0
+MHL,Marshall Islands,East Asia & Pacific,7.1105,171.135,41367.0,11854,6768.8258,World Bank,,-0.8375,0.0,0,0
+MKD,North Macedonia,Europe & Central Asia,42.0024,21.4361,1837114.0,1926,23119.1568,World Bank,,-0.8991,0.0,1,0
+MLI,Mali,Sub-Saharan Africa,13.5667,-7.5003,22388630.0,6179,2796.2279,World Bank,,-0.3263,7935.0,0,0
+MLT,Malta,"Middle East, North Africa, Afghanistan & Pakistan",35.9042,14.5189,518150.0,2817,56896.633,World Bank,,-0.6397,0.0,0,0
+MMR,Myanmar,East Asia & Pacific,21.914,95.9562,53387102.0,6525,5178.4472,World Bank,,-0.7605,7565.0,0,0
+MNE,Montenegro,Europe & Central Asia,42.4602,19.2595,625053.0,1985,23689.9791,World Bank,,-0.9653,0.0,1,0
+MNG,Mongolia,East Asia & Pacific,47.9129,106.937,3393455.0,4648,14749.9071,World Bank,9512.0,-0.5235,0.0,1,0
+MNP,Northern Mariana Islands,East Asia & Pacific,15.1935,145.765,46979.0,9714,,,,,0.0,0,0
+MOZ,Mozambique,Sub-Saharan Africa,-25.9664,32.5713,31707800.0,9067,1457.2354,World Bank,,-0.5897,4464.0,0,0
+MRT,Mauritania,Sub-Saharan Africa,18.2367,-15.9824,4734874.0,6114,5836.5658,World Bank,,-0.6768,2.0,0,0
+MUS,Mauritius,Sub-Saharan Africa,-20.1605,57.4977,1266334.0,8619,25165.4429,World Bank,,-0.5392,0.0,1,0
+MWI,Malawi,Sub-Saharan Africa,-13.9899,33.7703,20047258.0,7734,1687.5936,World Bank,,-0.2572,0.0,0,0
+MYS,Malaysia,East Asia & Pacific,3.1243,101.684,34282399.0,8122,29822.8492,World Bank,,-0.6387,71.0,0,0
+NAM,Namibia,Sub-Saharan Africa,-22.5648,17.0931,2810548.0,8893,9709.0993,World Bank,,-0.5972,0.0,1,0
+NCL,New Caledonia,East Asia & Pacific,-22.2677,166.464,285214.0,14426,,,,,0.0,0,0
+NER,Niger,Sub-Saharan Africa,13.514,2.1073,24502140.0,5590,1587.8478,World Bank,,-0.5392,3702.0,0,0
+NGA,Nigeria,Sub-Saharan Africa,9.058,7.4891,218529286.0,6248,7588.4789,World Bank,,-0.4316,44504.0,0,0
+NIC,Nicaragua,Latin America & Caribbean,12.1475,-86.2734,6644741.0,10869,7119.1736,World Bank,,-1.4139,0.0,1,0
+NLD,Netherlands,Europe & Central Asia,52.3738,4.891,17533044.0,2155,68573.5649,World Bank,,-1.0108,0.0,0,0
+NOR,Norway,Europe & Central Asia,59.9138,10.7387,5408320.0,1649,92205.7699,World Bank,,-0.865,0.0,0,0
+NPL,Nepal,South Asia,27.6939,85.3157,29475010.0,4895,4546.2297,World Bank,,-0.5881,0.0,0,0
+NRU,Naoero,East Asia & Pacific,-0.5477,166.9209,11709.0,12387,12113.7878,World Bank,,-0.2915,0.0,1,0
+NZL,New Zealand,East Asia & Pacific,-41.2865,174.776,5084600.0,16191,48202.0913,World Bank,,-0.6512,0.0,0,0
+OMN,Oman,"Middle East, North Africa, Afghanistan & Pakistan",23.6105,58.5874,4500424.0,3961,38719.4588,World Bank,,-0.7871,0.0,0,0
+PAK,Pakistan,"Middle East, North Africa, Afghanistan & Pakistan",30.5167,72.8,239477801.0,4178,5372.4827,World Bank,,-0.2266,16298.0,0,0
+PAN,Panama,Latin America & Caribbean,8.9943,-79.5188,4345405.0,10811,30932.7628,World Bank,,-0.0641,0.0,1,0
+PER,Peru,Latin America & Caribbean,-12.0931,-77.0465,33155882.0,12641,15285.7707,World Bank,,-0.1886,77.0,1,0
+PHL,Philippines,East Asia & Pacific,14.5515,121.035,113100950.0,8263,8857.7897,World Bank,,-0.4838,5775.0,0,0
+PLW,Palau,East Asia & Pacific,7.3419,134.479,17783.0,9764,16312.1941,World Bank,,-0.3045,0.0,1,0
+PNG,Papua New Guinea,East Asia & Pacific,-9.4736,147.194,10012896.0,12091,3977.4134,World Bank,,-0.052,143.0,0,0
+POL,Poland,Europe & Central Asia,52.26,21.02,36981559.0,1154,41059.5848,World Bank,14463.0,-1.0895,0.0,0,0
+PRI,Puerto Rico (US),Latin America & Caribbean,18.23,-66.0,3262731.0,9156,40559.2262,World Bank,,,0.0,0,0
+PRK,"Korea, Dem. People's Rep.",East Asia & Pacific,39.0319,125.754,26232534.0,6429,2183.6616,Maddison,2401.0,-0.3703,0.0,0,0
+PRT,Portugal,Europe & Central Asia,38.7072,-9.1355,10407707.0,3915,38487.2691,World Bank,,-0.9024,0.0,0,0
+PRY,Paraguay,Latin America & Caribbean,-25.3005,-57.6362,6684182.0,12615,15400.9446,World Bank,,-0.1709,7.0,1,0
+PSE,West Bank and Gaza,"Middle East, North Africa, Afghanistan & Pakistan",31.9,35.2,4922749.0,2705,5663.1216,World Bank,,,0.0,0,0
+PYF,French Polynesia,East Asia & Pacific,-17.535,-149.57,279792.0,15719,,,,,0.0,0,0
+QAT,Qatar,"Middle East, North Africa, Afghanistan & Pakistan",25.2948,51.5082,2748162.0,3564,107446.6408,World Bank,,-0.5811,0.0,1,0
+ROU,Romania,Europe & Central Asia,44.4479,26.0979,19122380.0,1501,37337.5789,World Bank,1993.0,-1.0383,0.0,0,0
+RWA,Rwanda,Sub-Saharan Africa,-1.9532,30.0587,13355260.0,6434,2776.3928,World Bank,,-0.1351,98.0,0,0
+SAU,Saudi Arabia,"Middle East, North Africa, Afghanistan & Pakistan",24.6748,46.6977,30784383.0,3528,62690.4967,World Bank,,-0.4565,306.0,0,0
+SDN,Sudan,Sub-Saharan Africa,15.5932,32.5363,48066924.0,4482,3248.9756,World Bank,,-1.0484,12855.0,0,0
+SEN,Senegal,Sub-Saharan Africa,14.7247,-17.4734,17220867.0,6514,4735.606,World Bank,,-0.4805,42.0,0,0
+SGP,Singapore,East Asia & Pacific,1.2894,103.85,5453566.0,8423,133990.1868,World Bank,,-0.4121,0.0,0,0
+SLB,Solomon Islands,East Asia & Pacific,-9.4268,159.949,762591.0,12856,2450.184,World Bank,,-0.0043,0.0,0,0
+SLE,Sierra Leone,Sub-Saharan Africa,8.4821,-13.2134,8094602.0,6862,2849.3887,World Bank,,-0.5229,1.0,0,0
+SLV,El Salvador,Latin America & Caribbean,13.7034,-89.2073,6255782.0,10864,10809.7134,World Bank,,-0.393,52.0,1,0
+SMR,San Marino,Europe & Central Asia,43.9322,12.4486,34252.0,2217,64745.1323,World Bank,,-0.6594,0.0,0,0
+SOM,"Somalia, Fed. Rep.",Sub-Saharan Africa,2.0752,45.3254,17271431.0,5996,1405.0914,World Bank,,-0.5853,19794.0,0,0
+SRB,Serbia,Europe & Central Asia,44.8024,20.4656,6834326.0,1716,23406.3066,World Bank,,-0.3546,0.0,1,0
+SSD,South Sudan,Sub-Saharan Africa,4.85,31.6,10865780.0,5670,,,,-0.0029,12403.0,0,0
+STP,Sao Tome and Principe,Sub-Saharan Africa,0.2062,6.6071,221961.0,6747,5732.6946,World Bank,,-0.4127,0.0,0,0
+SUR,Suriname,Latin America & Caribbean,5.8232,-55.1679,617896.0,9646,18458.235,World Bank,,-0.5498,0.0,1,0
+SVK,Slovak Republic,Europe & Central Asia,48.1484,17.1073,5447247.0,1636,38330.3027,World Bank,,-1.0474,0.0,0,0
+SVN,Slovenia,Europe & Central Asia,46.0546,14.5044,2108079.0,1937,45922.6633,World Bank,,-0.9914,0.0,0,0
+SWE,Sweden,Europe & Central Asia,59.3327,18.0645,10415811.0,1232,62190.8527,World Bank,,-0.7728,5.0,0,0
+SWZ,Eswatini,Sub-Saharan Africa,-26.5225,31.4659,1206593.0,9114,9990.4355,World Bank,,-0.3968,51.0,0,0
+SXM,Sint Maarten (Dutch part),Latin America & Caribbean,,,41571.0,9017,40507.0672,World Bank,,,0.0,0,0
+SYC,Seychelles,Sub-Saharan Africa,-4.6309,55.4466,99258.0,6889,29979.8273,World Bank,,-0.377,0.0,1,0
+SYR,Syrian Arab Republic,"Middle East, North Africa, Afghanistan & Pakistan",33.5146,36.3119,21628839.0,2474,4765.5291,World Bank,4225.0,-1.7986,401562.0,0,0
+TCA,Turks and Caicos Islands,Latin America & Caribbean,21.4603,-71.1414,45243.0,9166,25056.4881,World Bank,,,0.0,0,0
+TCD,Chad,Sub-Saharan Africa,12.1048,15.0445,17828273.0,5222,2435.0727,World Bank,,-0.5704,1877.0,0,0
+TGO,Togo,Sub-Saharan Africa,6.1228,1.2255,7936176.0,6374,2952.0973,World Bank,,-0.0332,1.0,0,0
+THA,Thailand,East Asia & Pacific,13.7308,100.521,71727332.0,7071,20236.976,World Bank,,-0.4076,1005.0,1,0
+TJK,Tajikistan,Europe & Central Asia,38.5878,68.7864,9966908.0,2998,3985.9125,World Bank,426230.0,-0.5916,131.0,1,1
+TKM,Turkmenistan,Europe & Central Asia,37.9509,58.3794,7092043.0,2514,16259.87,World Bank,112339.0,-0.8048,0.0,0,1
+TLS,Timor-Leste,East Asia & Pacific,-8.5667,125.567,1350139.0,10660,6833.8782,World Bank,,-0.3242,0.0,0,0
+TON,Tonga,East Asia & Pacific,-21.136,-175.216,105490.0,15304,6930.0646,World Bank,,-0.0939,0.0,0,0
+TTO,Trinidad and Tobago,Latin America & Caribbean,10.6596,-61.4789,1367558.0,9600,30473.5666,World Bank,,-0.4641,0.0,0,0
+TUN,Tunisia,"Middle East, North Africa, Afghanistan & Pakistan",36.7899,10.21,12048622.0,2947,12444.3264,World Bank,,-0.6432,398.0,0,0
+TUR,Turkiye,Europe & Central Asia,39.7153,32.3606,84147318.0,1757,32105.5474,World Bank,9332.0,-0.5476,5109.0,0,0
+TUV,Tuvalu,East Asia & Pacific,-8.6315,179.0896,10194.0,13785,6067.7848,World Bank,,-0.0239,0.0,0,0
+TWN,Taiwan,East Asia & Pacific,25.03,121.57,,7368,71920.3299,Maddison,,,0.0,0,0
+TZA,Tanzania,Sub-Saharan Africa,-6.1749,35.7382,62830412.0,6937,3493.083,World Bank,,-0.6,91.0,0,0
+UGA,Uganda,Sub-Saharan Africa,0.3143,32.5729,45910930.0,6163,2684.9204,World Bank,,-0.7956,64.0,0,0
+URY,Uruguay,Latin America & Caribbean,-34.8941,-56.0675,3396695.0,13346,29431.8739,World Bank,,-0.2423,0.0,1,0
+USA,United States,North America,38.8895,-77.032,332100166.0,7531,71441.232,World Bank,5120.0,-2.4652,50.0,0,0
+UZB,Uzbekistan,Europe & Central Asia,41.3052,69.269,34243696.0,2798,11079.7619,World Bank,871154.0,-0.4978,0.0,1,1
+VCT,St. Vincent and the Grenadines,Latin America & Caribbean,13.2035,-61.2653,102841.0,9353,16192.5945,World Bank,,-0.5187,0.0,1,0
+VEN,"Venezuela, RB",Latin America & Caribbean,9.0816,-69.8371,28237826.0,9940,6780.0016,Maddison,,-1.511,462.0,1,0
+VGB,British Virgin Islands,Latin America & Caribbean,18.4314,-64.6231,37809.0,9074,,,,,0.0,0,0
+VIR,Virgin Islands (U.S.),Latin America & Caribbean,18.3358,-64.8963,105870.0,,46893.5497,World Bank,,,0.0,0,0
+VNM,Viet Nam,East Asia & Pacific,21.0069,105.825,98935098.0,7718,12048.902,World Bank,6280.0,-0.8346,0.0,0,0
+VUT,Vanuatu,East Asia & Pacific,-17.7404,168.321,305868.0,14115,3546.0802,World Bank,,-0.0431,0.0,1,0
+WSM,Samoa,East Asia & Pacific,-13.8314,-171.752,213779.0,14717,6350.9279,World Bank,,-0.0143,0.0,1,0
+XKX,Kosovo,Europe & Central Asia,42.565,20.926,1786079.0,,12362.421,World Bank,,,0.0,0,0
+YEM,"Yemen, Rep.","Middle East, North Africa, Afghanistan & Pakistan",15.352,44.2075,37140230.0,4519,2730.6779,Maddison,,-0.5467,60593.0,0,0
+ZAF,South Africa,Sub-Saharan Africa,-25.746,28.1871,61502603.0,9126,14271.2963,World Bank,,-0.4042,177.0,1,0
+ZMB,Zambia,Sub-Saharan Africa,-15.3982,28.2937,19603607.0,7935,3503.0349,World Bank,,-0.5546,0.0,0,0
+ZWE,Zimbabwe,Sub-Saharan Africa,-17.8312,31.0672,15797210.0,8177,4827.1096,World Bank,,-1.0071,15.0,0,0

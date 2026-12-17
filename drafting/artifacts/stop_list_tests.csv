@@ -1,0 +1,6 @@
+test,countries,listed,listed_moved_up,expected_if_list_made_no_difference,unlisted_moved_up,p
+"all countries on the earlier table, within its range",127,32,1,4.42,13,0.0471
+"the same, within range and continent",127,32,1,4.72,13,0.0079
+"the same, without former Soviet states",120,32,1,4.18,11,0.021
+"the same, without India, Nepal, Sri Lanka and Cuba",124,29,1,4.32,13,0.0209
+"the same, unconfirmed listings left out",120,32,1,3.87,10,0.038

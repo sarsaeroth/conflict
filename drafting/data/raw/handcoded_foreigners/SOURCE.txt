@@ -4,6 +4,7 @@ figures.csv: public counts by country, one source and quote per row; every quote
   2022. as_of = when the count was made. who: Ukraine project = "I Want to Live" (t.me/hochu_zhyt, its site stoprussianrecruiters.org), run by Ukraine's Coordination Headquarters for prisoners of war and military
   intelligence: a party to the war, which counts men it can identify and does not say how it gets the records. Counts are floors. home government, press or investigators, and published totals from leaked
   records are kept apart. No leaked file was downloaded. The channel's whole public archive (2,813 posts) was searched; figures held only in pictures were missed.
+country_bands_earlier.csv (git-ignored for the same reason): the same table as the Internet Archive copied it on 17 July 2026, read by scripts/27. 134 countries. Its date stamp (22 January 2026) is not reliable: the page kept it after its contents changed.
 country_bands.csv (git-ignored: the page says "All rights reserved"; scripts/19 fetches it): the project's country page (https://stoprussianrecruiters.org/russia-foreign-recruitment-countries), read 2026-12-17. The page dates itself 22.01.2026, but it names 151 countries, the October 2026 total
   (135 in March), and puts Burundi at 500 to 999 (32 men known in July, 731 in October): treat it as October 2026. 150 entries; "Congo" stands for one or both. North Korea is left out by the source.
   Syria is under 100 although the project named 101 men in May 2025.

@@ -3,4 +3,4 @@ changes.csv: 224 changes in payments for signing a contract, 60 regions, coded b
   recruit: standard = a Russian civilian signing an ordinary contract; foreigner; convict. Payments to serving conscripts and mobilised men are not coded.
   in_force_from is blank where the brief gives no date; `reported` is then the latest it can be. old_rubles is as the brief states it.
   Regional money only. Saint Petersburg's sums also hold money from city enterprises until October 2026. "derived" = a total less the federal payment.
-nemoskva_august_2023.csv: regional payments in August 2023, 82 regions (Chechnya absent), read by eye from the PDF table published by NeMoskva (nemoskva.net). Used only as a check.
+nemoskva_august_2023.csv (git-ignored, no licence stated; not needed for any result): regional payments in August 2023, 82 regions (Chechnya absent), read by eye from the PDF table published by NeMoskva (nemoskva.net). Used only as a check.

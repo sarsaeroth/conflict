@@ -141,9 +141,12 @@ def check(d: pd.DataFrame, table: pd.DataFrame) -> None:
     r["ratio"] = (r.ours / r.published).round(2)
     r.to_csv(ART / "russia_bonus_check.csv", index=False)
     print(r.to_string(index=False))
-    q = pd.read_csv(RAW / "handcoded_bonuses" / "nemoskva_august_2023.csv").set_index("code")[["volunteers", "contract"]].max(axis=1)
-    x = d[d.month.astype(str) == "2023-08"].set_index("code").regional_rubles.reindex(q.index)
-    print(f"August 2023 against NeMoskva's survey: rank correlation {q.corr(x, method='spearman'):.2f}, {len(q)} regions")
+    survey = RAW / "handcoded_bonuses" / "nemoskva_august_2023.csv"
+    if survey.exists():  # git-ignored: the publisher states no licence
+        q = pd.read_csv(survey).set_index("code")[["volunteers", "contract"]].max(axis=1)
+        x = d[d.month.astype(str) == "2023-08"].set_index("code").regional_rubles.reindex(q.index)
+        print(f"August 2023 against NeMoskva's survey: rank correlation {q.corr(x, method='spearman'):.2f}, {len(q)} regions")
+
 
 if __name__ == "__main__":
     main()

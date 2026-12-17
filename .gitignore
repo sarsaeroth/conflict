@@ -110,6 +110,10 @@ climate/data/raw/**
 drafting/data/raw/*/*
 !drafting/data/raw/*/SOURCE.txt
 !drafting/data/raw/handcoded_*/*.csv
+# Whole tables of other publishers, all rights reserved or no licence stated: used, not shared. Step 19 fetches the first and step 20 repeats it; the second was typed from a PDF
+drafting/data/raw/handcoded_foreigners/country_bands.csv
+drafting/artifacts/foreign_countries.csv
+drafting/data/raw/handcoded_bonuses/nemoskva_august_2023.csv
 
 # methods: replication file fetched by script
 methods/data/raw/*/*

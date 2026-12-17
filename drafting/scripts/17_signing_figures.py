@@ -63,6 +63,19 @@ def main() -> None:
     print(v.round(2).to_string(index=False))
     print(f"median stated over chart: {v.ratio.median():.2f} ({len(v)} figures, {v.code.nunique()} regions)")
 
+    # one region with a count for every month: Vladimir, May 2023 to August 2024 (conflict-zdj.5.32; description only)
+    z = f[f.code.eq("VLA") & f.kind.eq("press tally") & f.start.eq(f.end)].set_index("start").signed.sort_index()
+    months = pd.period_range("2023-05", "2024-08", freq="M")
+    z = pd.DataFrame({"sent": z.reindex(months.astype(str)).to_numpy(), "payment_million": (np.exp(pay.loc["VLA", months]) / 1e6).to_numpy()}, index=months)
+    z.index.name = "month"
+    z.round(3).to_csv(ART / "russia_vladimir_months.csv")
+    print(z.round(3).to_string())
+    for m in ("2023-05", "2023-06", "2023-07", "2023-08"):
+        later = pd.Period(m) + 12
+        print(m, "to", later, "sent x", round(z.sent[later] / z.sent[pd.Period(m)], 2), "payment x", round(z.payment_million[later] / z.payment_million[pd.Period(m)], 2))
+    summer = [z[f"{y}-05":f"{y}-08"] for y in (2023, 2024)]
+    print("May to August:", summer[0].sent.sum(), "then", summer[1].sent.sum(), "| mean payment", summer[0].payment_million.mean().round(3), "then", summer[1].payment_million.mean().round(3))
+
     t = f[f.target.notna() & f.scope.isin(["region"])].copy()
     t["target_share_of_men"] = t.target / r.men.reindex(t.code).to_numpy()
     t[["code", "start", "end", "target", "signed", "percent_of_target", "kind", "target_share_of_men"]].round(4).to_csv(ART / "russia_figures_targets.csv", index=False)

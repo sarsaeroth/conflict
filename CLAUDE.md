@@ -245,8 +245,11 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `99` corrects the headline tests together (a re-test of a claim does not get its own row). Design fixed in conflict-zdj.5.21.
   Russian regions: `09` fetches documented deaths by region, kind and day (counts only; the source script lists officers by name: never write that part to disk) and official mortality;
   `10` tests them against poverty and ethnicity (83 regions; design in conflict-zdj.5.24; `russia_added_checks.csv` came after the results). `99` corrects these claims
-  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The Russian notebook is `notebooks/who_fights_for_russia.ipynb`, built by `.work/tools/nb_russia.py`: it covers steps 09 to 24; `24` sets home and foreign recruiting side by side by year
+  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The Russian notebook is `notebooks/who_fights_for_russia.ipynb`, built by `.work/tools/nb_russia.py`: it covers steps 09 to 29; `24` sets home and foreign recruiting side by side by year
   (description only; both kinds of national total, official and budget, for each year) and `25` draws its figures.
+  Foreigners in place of citizens (design in conflict-zdj.5.18): `26` other states with and without a draft, `27` the reported stop-list (the project's country table archived on 17 July 2026 against
+  December's; its own date stamp is not reliable; both git-ignored; reads `country_bands.csv`), `28` quarterly timing and scale, `29` figures; seven claims corrected among themselves in `headline_tests_substitution.csv`, none survives. Russia's border records by nationality
+  (fedstat.ru 38479) would test the stop-list better but refuse scripts: do not route around it.
   Signing bonuses: `11` fetches two published tables (git-ignored; gogov.ru only from the Internet Archive's copies: its live site runs a robot check); `12` joins them with
   `data/raw/handcoded_bonuses/changes.csv` (own coding, one brief per row) into `russia_bonus_months.csv`, 83 regions by month (git-ignored: it copies the tables). In it `start_unknown`
   marks flat sums whose first month nobody reports; sums between April and October 2026 are the weakest. `13` tests whether payments bring in

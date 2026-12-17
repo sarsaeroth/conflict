@@ -182,9 +182,11 @@ signing up in 83 regions by month, and foreign recruits from 151 countries.
 - **Foreigners add to Russian recruits and do not replace them**: about 2 in 100 contracts in 2024, 5 to
   7 in 2026, most from the former Soviet Union. Poorer countries seem to send more (p=0.016; 0.065 after
   correction). The counts come from Ukraine, a party to the war.
-
-Whether Russia recruits abroad *instead of* calling up more of its own citizens fits the timing and
-cannot be tested with five yearly figures.
+- **No sign that foreigners stand in for citizens.** Other states at war started recruiting foreign
+  fighters more often when they had a draft (p=0.024; 0.16 after correction), and in Russia the one
+  nationality with a long dated record did not rise when signings at home fell.
+- **Recruiting grew less in countries on a reported stop-list** in 2026: 1 of 32 moved up a size range,
+  against 4.4 expected (p=0.047; 0.16 after correction).
 
 ## Planned
 

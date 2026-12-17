@@ -13,11 +13,13 @@
 
 **Correction, 2026-12-16.** Until this date step 03 looked up Germany's and Yemen's wars under state numbers the country table does not use, so both counted as at peace, and Yemen's 1994 policy was left out. Fixed; no conclusion changed.
 
-**Results for Russia.** Scripts 09-25; `artifacts/russia_*`, `foreign_*`, `origins_*`.
+**Results for Russia.** Scripts 09-29; `artifacts/russia_*`, `foreign_*`, `origins_*`, `draft_or_foreigners_*`, `stop_list_*`.
 - Moscow and St Petersburg lose about a sixth of the men their wealth and ethnic make-up predict (p = 0.001), the one result of 13 that survives correction. Poorer regions probably lose more (p = 0.057); at equal poverty, less Russian regions do not.
 - Higher regional payments were not followed by more volunteers dying (p = 0.13), which is weak evidence: regions recruit to quotas and deaths follow signings loosely.
 - Volunteers killed did not get older on average (p = 0.93).
-- Foreigners were about 2 in 100 contracts in 2024 and 5 to 7 in 2026, at least 60% of them from the former Soviet Union. Poorer countries seem to send more (p = 0.016; 0.065 corrected). Whether foreigners stand in for a second call-up cannot be tested with five yearly figures.
+- Foreigners were about 2 in 100 contracts in 2024 and 5 to 7 in 2026, at least 60% of them from the former Soviet Union. Poorer countries seem to send more (p = 0.016; 0.065 corrected). 
+- No sign that foreigners stand in for citizens. Other states at war started recruiting foreign fighters more often when they had a draft (p = 0.024; 0.16 corrected), and Armenian contracts did not rise when signings at home fell (p = 0.94).
+- Countries on a reported stop-list grew less as sources of recruits in 2026: 1 of 32 moved up a size range, 4.4 expected (p = 0.047; 0.16 corrected).
 
 **Limits.** Recruiting lists are found by looking, and open states are easier to look into. All three coders of the policies were language models (Claude) working from the same one-line descriptions: they agree on the reading, but no one has checked the descriptions against other sources, and no person has coded them. Only two democratic cases (two to four, depending on the coder), so whether war changes the effect of democracy cannot be judged. The Wagner list is short and some months are approximate.
 

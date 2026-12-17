@@ -1,0 +1,3 @@
+us_enlistment_elasticities.csv: published estimates of how US enlistment responds to pay, bonuses and recruiters, copied by hand 2026-12-16, one source per row (conflict-zdj.5.29).
+An elasticity of .1 means 10 percent more of the lever goes with 1 percent more enlistments. `read` says how much of the work was read; rows marked 'search extracts only' must be checked before they are cited in a notebook.
+The papers themselves are not stored here. RAND, AEA, NBER, CBO, militarypay.defense.gov and DTIC refuse scripted downloads: not routed around.

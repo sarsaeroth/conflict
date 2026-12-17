@@ -1,0 +1,5 @@
+phase,from,to,deaths,gini,capitals_rate,other_rate
+1 professional army,2022-02-24,2022-09-30,10383,0.3408,4.098,26.7748
+2 mobilised and prisoners,2022-10-01,2023-06-30,35071,0.292,21.816,89.216
+3 contracts,2023-07-01,2024-07-31,75571,0.283,45.285,192.507
+4 large bonuses,2024-08-01,2025-12-31,146459,0.3437,55.4957,378.0306

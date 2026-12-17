@@ -1,0 +1,4 @@
+Bessudnov, A. (2023), Ethnic and regional inequalities in the Russian military fatalities in Ukraine, Demographic Research 48(31), 883-898.
+Replication files: https://github.com/abessudnov/ruCasualtiesPublic (commit 29aa86c). No licence is stated, so the files are not republished here.
+regionCharacteristics.csv: poverty, unemployment, income, 2020. census2021: men aged 16-61. census_2010_ethn: men by ethnicity, 2010.
+deaths_to_april_2023.csv: counts by region made by drafting/scripts/09_fetch_russia.py; the row-level file is not kept.

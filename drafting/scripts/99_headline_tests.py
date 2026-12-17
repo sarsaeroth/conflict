@@ -33,6 +33,19 @@ def main() -> None:
     t.sort_values("p").round(4).to_csv(ART / "headline_tests_adjusted.csv", index=False)
     print(t.sort_values("p").round(4).to_string(index=False))
 
+    # Who dies inside Russia is a separate question with its own design, so its claims are corrected among themselves
+    r = pd.read_csv(ART / "russia_tests.csv")
+    names = {"poor": "poverty", "nonrus": "share not ethnic Russian"}
+    what = {"all phases": "deaths per man, whole war", "change, phase 4 against phase 1": "change from 2022 to 2024-25", "coverage: log documented over excess": "share of deaths documented"}
+    rows = [(f"{what[c.model]}: {names[c.share]}", c.b, c.p) for c in r[r.model.isin(what)].itertuples()]
+    k = pd.read_csv(ART / "russia_capitals.csv").iloc[0]
+    rows.append(("deaths per man, whole war: Moscow and St Petersburg below prediction", k.log_gap, k.p))
+    t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
+    t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
+    t["survives"] = t.p_adjusted < .05
+    t.sort_values("p").round(4).to_csv(ART / "headline_tests_russia.csv", index=False)
+    print(t.sort_values("p").round(4).to_string(index=False))
+
 
 if __name__ == "__main__":
     main()

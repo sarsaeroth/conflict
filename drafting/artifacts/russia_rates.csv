@@ -1,0 +1,84 @@
+code,region,federal_district,deaths,rate,rate_p1,rate_p2,rate_p3,rate_p4,documented_rate_2022_23,excess_rate
+TY,Republic of Tyva,Siberia,2232,2403.0,132.4,360.7,620.1,1289.8,669.7,94.6
+ZAB,Zabaykalsky Krai,Far East,5843,1961.6,69.2,327.7,436.8,1128.0,545.9,235.3
+CHU,Chukotka Autonomous District,Far East,296,1834.2,12.4,266.5,396.6,1158.8,446.2,143.4
+BU,Republic of Buryatia,Far East,5021,1800.4,125.5,278.6,367.2,1029.1,533.2,352.5
+AL,Altai Republic,Siberia,975,1674.5,77.3,166.6,489.5,941.2,377.8,273.1
+YEV,Jewish Autonomous Region,Far East,622,1368.1,72.6,154.0,244.1,897.4,307.9,410.8
+NEN,Nenets Autonomous District,North-West,163,1281.7,39.3,220.2,338.1,684.1,393.2,1106.1
+KGN,Kurgan Region,Ural,2621,1229.9,39.9,137.5,323.3,729.2,274.0,235.9
+KIR,Kirov Region,Volga,3918,1218.9,32.4,102.7,355.0,728.9,249.8,150.2
+MAG,Magadan Region,Far East,536,1172.7,17.5,227.5,260.4,667.3,341.3,53.0
+KK,Republic of Khakassia,Siberia,1728,1147.8,25.9,127.5,318.2,676.2,247.8,104.9
+SAK,Sakhalin Region,Far East,1678,1139.4,44.8,185.4,420.3,488.9,410.8,307.9
+SA,Republic of Sakha (Yakutia),Far East,3384,1094.1,17.1,117.4,268.7,691.0,220.5,118.7
+AMU,Amur Region,Far East,2617,1093.7,49.3,130.4,215.7,698.4,262.5,464.0
+KAM,Kamchatka Krai,Far East,1022,1074.5,49.4,161.9,275.5,587.7,333.3,304.4
+PER,Perm Krai,Volga,7592,1035.6,21.6,106.8,296.3,611.0,218.5,240.5
+UD,Udmurt Republic,Volga,4258,1018.3,25.6,89.7,311.8,591.2,204.7,323.0
+IRK,Irkutsk Region,Siberia,6956,1016.5,19.4,111.9,252.4,632.8,205.6,175.5
+KO,Komi Republic,North-West,2235,1010.3,59.2,131.1,248.6,571.4,280.3,174.3
+PRI,Primorsky Krai,Far East,5801,1005.6,39.4,164.9,274.2,527.2,307.9,271.0
+KR,Republic of Karelia,North-West,1510,1003.9,44.5,111.7,333.7,513.9,293.2,282.7
+ALT,Altai Krai,Siberia,5886,991.3,34.4,99.9,276.9,580.2,208.5,214.0
+ORE,Orenburg Region,Volga,5210,966.7,41.4,139.9,267.9,517.5,273.3,177.4
+BA,Republic of Bashkortostan,Volga,11591,935.3,20.3,71.6,251.9,591.5,154.8,130.9
+ARK,Arkhangelsk Region,North-West,2620,919.3,20.4,159.3,269.5,470.2,270.9,211.8
+ME,Mari El Republic,Volga,1762,890.8,39.4,110.2,295.3,445.9,233.6,176.6
+KL,Republic of Kalmykia,South,708,883.0,39.9,121.0,283.1,439.0,273.1,51.6
+TOM,Tomsk Region,Siberia,2785,865.5,13.1,84.2,240.2,528.0,169.4,132.1
+ULY,Ulyanovsk Region,Volga,2968,853.2,51.5,96.3,233.1,472.3,238.3,303.7
+KEM,Kemerovo Region,Siberia,6398,847.8,23.2,128.7,227.7,468.3,220.8,205.5
+CHE,Chelyabinsk Region,Ural,8510,844.0,24.8,95.9,205.1,518.2,178.8,206.4
+KOS,Kostroma Region,Central,1363,842.5,69.8,111.9,238.0,422.8,247.9,357.4
+OMS,Omsk Region,Siberia,4559,835.9,23.3,99.7,246.8,466.1,201.7,257.3
+PNZ,Penza Region,Volga,3053,835.3,23.0,96.6,240.5,475.3,185.2,161.7
+AST,Astrakhan Region,South,2387,827.1,31.5,133.1,226.6,435.9,256.1,214.6
+TA,Republic of Tatarstan,Volga,9821,824.5,14.4,75.1,224.0,511.0,165.1,124.6
+SAR,Saratov Region,Volga,6007,812.7,21.5,74.0,209.8,507.4,162.8,45.3
+NGR,Novgorod Region,North-West,1308,805.8,30.8,96.1,263.1,415.8,246.4,121.4
+YAN,Yamalo-Nenets Autonomous District,Ural,1332,785.0,10.6,76.6,221.0,476.8,153.8,39.0
+KYA,Krasnoyarsk Krai,Siberia,6771,780.1,15.8,116.3,210.2,437.9,194.3,115.6
+PSK,Pskov Region,North-West,1332,766.1,95.5,118.5,246.2,306.0,290.5,111.7
+KHA,Khabarovsk Krai,Far East,2986,739.8,34.4,75.8,189.8,439.8,174.4,226.4
+SE,Republic of North Ossetia-Alania,North Caucasus,1475,712.0,70.0,99.9,190.2,351.9,253.9,46.4
+SVE,Sverdlovsk Region,Ural,9000,700.5,18.1,98.6,181.7,402.1,170.1,220.0
+IVA,Ivanovo Region,Central,1859,696.5,33.0,87.3,192.2,384.0,186.2,248.0
+VLG,Vologda Region,North-West,2258,683.6,19.1,83.9,244.3,336.3,194.4,-4.8
+VGG,Volgograd Region,South,5355,680.3,32.8,114.7,182.3,350.5,218.6,181.9
+TYU,Tyumen Region,Ural,3064,673.8,16.9,76.5,205.0,375.4,144.5,114.5
+TAM,Tambov Region,Central,1922,664.9,34.2,60.9,249.4,320.3,174.7,142.4
+CU,Chuvash Republic,Volga,2247,656.2,26.3,73.0,205.6,351.3,159.8,114.9
+BRY,Bryansk Region,Central,2264,655.2,30.4,117.8,196.2,310.8,225.2,151.9
+MO,Republic of Mordovia,Volga,1535,647.5,19.4,94.9,242.6,290.6,197.8,291.8
+NVS,Novosibirsk Region,Siberia,5296,645.1,16.6,70.5,196.6,361.4,141.7,268.9
+BEL,Belgorod Region,Central,2901,639.1,34.1,89.7,222.1,293.2,198.1,220.6
+ORL,Oryol Region,Central,1288,620.7,20.7,113.2,199.0,287.7,201.4,212.3
+TVE,Tver Region,Central,2240,619.4,18.3,87.1,201.3,312.8,170.6,35.0
+MUR,Murmansk Region,North-West,1289,604.5,36.6,136.0,163.2,268.7,239.7,-13.8
+KRS,Kursk Region,Central,1773,571.6,27.1,90.3,198.9,255.4,181.2,261.7
+KGD,Kaliningrad Region,North-West,1818,568.0,47.5,111.8,132.5,276.2,216.2,7.1
+ROS,Rostov Region,South,7122,558.7,29.6,95.9,145.7,287.6,175.0,212.3
+VOR,Voronezh Region,Central,3810,550.4,25.9,74.7,181.9,268.0,160.2,172.2
+LIP,Lipetsk Region,Central,1801,541.9,15.6,83.0,187.8,255.5,164.9,188.5
+KHM,Khanty-Mansi Autonomous District,Ural,2969,541.3,8.4,64.0,175.2,293.7,130.2,120.4
+VLA,Vladimir Region,Central,2130,538.4,23.5,57.6,168.1,289.2,141.0,189.8
+SAM,Samara Region,Volga,5026,535.5,19.8,80.7,153.4,281.6,158.0,163.8
+SMO,Smolensk Region,Central,1349,513.4,28.9,78.4,154.9,251.2,159.1,41.5
+STA,Stavropol Krai,North Caucasus,4319,484.2,33.3,68.3,151.6,231.0,164.6,112.6
+KLU,Kaluga Region,Central,1547,468.6,15.1,65.4,151.5,236.6,137.5,88.2
+KDA,Krasnodar Krai,South,8273,462.6,27.6,73.5,121.7,239.9,152.7,114.7
+NIZ,Nizhny Novgorod Region,Volga,4213,461.6,18.5,72.0,138.2,232.9,130.2,146.9
+RYA,Ryazan Region,Central,1452,454.0,27.8,54.7,129.1,242.3,118.8,-6.8
+AD,Republic of Adygea,South,658,450.8,41.1,60.3,108.9,240.4,146.6,-122.3
+YAR,Yaroslavl Region,Central,1552,450.5,16.0,58.9,144.8,230.7,119.9,217.2
+TUL,Tula Region,Central,1824,413.1,25.6,67.0,118.0,202.5,135.2,36.4
+KC,Karachay-Cherkessia Republic,North Caucasus,551,395.7,29.4,48.1,110.6,207.6,112.0,30.3
+KB,Kabardino-Balkaria Republic,North Caucasus,901,327.1,31.9,31.6,91.5,172.1,92.2,175.3
+LEN,Leningrad Region,North-West,2067,323.1,15.0,49.9,107.1,151.1,103.0,77.4
+DA,Republic of Dagestan,North Caucasus,2667,269.2,33.0,38.5,73.2,124.6,98.3,146.3
+MOS,Moscow Region,Central,7065,251.2,9.9,35.6,78.9,126.8,77.6,63.5
+SPE,Saint Petersburg,North-West,2786,162.8,5.8,29.3,63.8,64.0,64.4,48.5
+IN,Republic of Ingushetia,North Caucasus,259,149.6,22.0,13.3,37.6,76.8,47.4,-15.8
+CE,Chechen Republic,North Caucasus,622,134.6,36.3,25.3,30.9,42.0,75.1,161.5
+MOW,Moscow,Central,4572,111.6,3.4,18.7,37.6,51.9,39.0,65.1

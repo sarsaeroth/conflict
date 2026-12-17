@@ -1,0 +1,84 @@
+code,region,mediazona_name,mortality_name,federal_district,capital_lat,capital_lon,km_to_moscow
+AD,Republic of Adygea,Республика Адыгея,Республика Адыгея,South,44.6,40.083,1253
+AL,Altai Republic,Республика Алтай,Республика Алтай,Siberia,51.96,85.96,3133
+ALT,Altai Krai,Алтайский край,Алтайский край,Siberia,53.357,83.787,2933
+AMU,Amur Region,Амурская область,Амурская область,Far East,50.258,127.536,5615
+ARK,Arkhangelsk Region,Архангельская область,Архангельская область без АО,North-West,64.543,40.538,990
+AST,Astrakhan Region,Астраханская область,Астраханская область,South,46.35,48.035,1271
+BA,Republic of Bashkortostan,Республика Башкортостан,Республика Башкортостан,Volga,54.726,55.947,1164
+BEL,Belgorod Region,Белгородская область,Белгородская область,Central,50.6,36.6,577
+BRY,Bryansk Region,Брянская область,Брянская область,Central,53.242,34.367,349
+BU,Republic of Buryatia,Республика Бурятия,Республика Бурятия,Far East,51.827,107.606,4420
+CE,Chechen Republic,Чеченская Республика,Чеченская Республика,North Caucasus,43.312,45.699,1499
+CHE,Chelyabinsk Region,Челябинская область,Челябинская область,Ural,55.15,61.4,1494
+CHU,Chukotka Autonomous District,Чукотский автономный округ,Чукотский АО,Far East,64.733,177.504,6191
+CU,Chuvash Republic,Чувашская Республика,Чувашская Республика,Volga,56.133,47.25,601
+DA,Republic of Dagestan,Республика Дагестан,Республика Дагестан,North Caucasus,42.983,47.505,1587
+IN,Republic of Ingushetia,Республика Ингушетия,Республика Ингушетия,North Caucasus,43.167,44.817,1491
+IRK,Irkutsk Region,Иркутская область,Иркутская область,Siberia,52.289,104.28,4201
+IVA,Ivanovo Region,Ивановская область,Ивановская область,Central,57.0,41.0,250
+KAM,Kamchatka Krai,Камчатский край,Камчатский край,Far East,53.017,158.65,6776
+KB,Kabardino-Balkaria Republic,Кабардино-Балкарская Республика,Кабардино-Балкария,North Caucasus,43.483,43.617,1430
+KC,Karachay-Cherkessia Republic,Республика Карачаево-Черкесия,Карачаево-Черкесия,North Caucasus,44.222,42.057,1320
+KDA,Krasnodar Krai,Краснодарский край,Краснодарский край,South,45.033,38.983,1196
+KEM,Kemerovo Region,Кемеровская область,Кемеровская область,Siberia,55.333,86.067,2986
+KGD,Kaliningrad Region,Калининградская область,Калининградская область,North-West,54.717,20.5,1089
+KGN,Kurgan Region,Курганская область,Курганская область,Ural,55.441,65.341,1730
+KHA,Khabarovsk Krai,Хабаровский край,Хабаровский край,Far East,48.483,135.067,6139
+KHM,Khanty-Mansi Autonomous District,Ханты-Мансийский автономный округ - Югра,Ханты-Мансийский АО,Ural,61.0,69.0,1899
+KIR,Kirov Region,Кировская область,Кировская область,Volga,58.6,49.65,790
+KK,Republic of Khakassia,Республика Хакасия,Республика Хакасия,Siberia,53.717,91.417,3374
+KL,Republic of Kalmykia,Республика Калмыкия,Республика Калмыкия,South,46.317,44.267,1147
+KLU,Kaluga Region,Калужская область,Калужская область,Central,54.533,36.267,161
+KO,Komi Republic,Республика Коми,Республика Коми,North-West,61.667,50.817,1003
+KOS,Kostroma Region,Костромская область,Костромская область,Central,57.768,40.927,301
+KR,Republic of Karelia,Республика Карелия,Республика Карелия,North-West,61.783,34.35,696
+KRS,Kursk Region,Курская область,Курская область,Central,51.737,36.187,457
+KYA,Krasnoyarsk Krai,Красноярский край,Красноярский край,Siberia,56.009,92.872,3353
+LEN,Leningrad Region,Ленинградская область,Ленинградская область,North-West,59.568,30.123,614
+LIP,Lipetsk Region,Липецкая область,Липецкая область,Central,52.617,39.6,372
+MAG,Magadan Region,Магаданская область,Магаданская область,Far East,59.567,150.8,5903
+ME,Mari El Republic,Республика Марий Эл,Республика Марий Эл,Volga,56.633,47.896,643
+MO,Republic of Mordovia,Республика Мордовия,Республика Мордовия,Volga,54.183,45.183,513
+MOS,Moscow Region,Московская область,Московская область,Central,55.822,37.339,19
+MOW,Moscow,Москва,Москва,Central,55.756,37.617,0
+MUR,Murmansk Region,Мурманская область,Мурманская область,North-West,68.967,33.083,1486
+NEN,Nenets Autonomous District,Ненецкий автономный округ,Ненецкий АО,North-West,67.638,53.007,1541
+NGR,Novgorod Region,Новгородская область,Новгородская область,North-West,58.521,31.276,491
+NIZ,Nizhny Novgorod Region,Нижегородская область,Нижегородская область,Volga,56.327,44.008,402
+NVS,Novosibirsk Region,Новосибирская область,Новосибирская область,Siberia,55.033,82.917,2810
+OMS,Omsk Region,Омская область,Омская область,Siberia,54.967,73.383,2237
+ORE,Orenburg Region,Оренбургская область,Оренбургская область,Volga,51.767,55.1,1228
+ORL,Oryol Region,Орловская область,Орловская область,Central,52.969,36.069,326
+PER,Perm Krai,Пермский край,Пермский край,Volga,58.014,56.249,1155
+PNZ,Penza Region,Пензенская область,Пензенская область,Volga,53.2,45.0,555
+PRI,Primorsky Krai,Приморский край,Приморский край,Far East,43.115,131.885,6415
+PSK,Pskov Region,Псковская область,Псковская область,North-West,57.817,28.333,610
+ROS,Rostov Region,Ростовская область,Ростовская область,South,47.222,39.71,960
+RYA,Ryazan Region,Рязанская область,Рязанская область,Central,54.63,39.742,184
+SA,Republic of Sakha (Yakutia),Республика Саха (Якутия),Якутия,Far East,62.027,129.732,4883
+SAK,Sakhalin Region,Сахалинская область,Сахалинская область,Far East,46.95,142.733,6643
+SAM,Samara Region,Самарская область,Самарская область,Volga,53.183,50.117,855
+SAR,Saratov Region,Саратовская область,Саратовская область,Volga,51.53,46.035,726
+SE,Republic of North Ossetia-Alania,Республика Северная Осетия-Алания,Северная Осетия,North Caucasus,43.04,44.678,1502
+SMO,Smolensk Region,Смоленская область,Смоленская область,Central,54.783,32.045,369
+SPE,Saint Petersburg,Санкт-Петербург,Санкт-Петербург,North-West,59.939,30.314,634
+STA,Stavropol Krai,Ставропольский край,Ставропольский край,North Caucasus,45.05,41.983,1229
+SVE,Sverdlovsk Region,Свердловская область,Свердловская область,Ural,56.836,60.613,1417
+TA,Republic of Tatarstan,Республика Татарстан,Республика Татарстан,Volga,55.791,49.114,718
+TAM,Tambov Region,Тамбовская область,Тамбовская область,Central,52.723,41.454,419
+TOM,Tomsk Region,Томская область,Томская область,Siberia,56.489,84.952,2877
+TUL,Tula Region,Тульская область,Тульская область,Central,54.2,37.617,173
+TVE,Tver Region,Тверская область,Тверская область,Central,56.858,35.922,161
+TY,Republic of Tyva,Республика Тыва,Республика Тыва,Siberia,51.717,94.45,3658
+TYU,Tyumen Region,Тюменская область,Тюменская область без АО,Ural,57.15,65.533,1710
+UD,Udmurt Republic,Удмуртская Республика,Удмуртская Республика,Volga,56.85,53.217,968
+ULY,Ulyanovsk Region,Ульяновская область,Ульяновская область,Volga,54.317,48.367,703
+VGG,Volgograd Region,Волгоградская область,Волгоградская область,South,48.709,44.515,913
+VLA,Vladimir Region,Владимирская область,Владимирская область,Central,56.129,40.406,179
+VLG,Vologda Region,Вологодская область,Вологодская область,North-West,59.217,39.9,408
+VOR,Voronezh Region,Воронежская область,Воронежская область,Central,51.672,39.211,466
+YAN,Yamalo-Nenets Autonomous District,Ямало-Ненецкий автономный округ,Ямало-Hенецкий АО,Ural,66.533,66.633,1935
+YAR,Yaroslavl Region,Ярославская область,Ярославская область,Central,57.626,39.893,250
+YEV,Jewish Autonomous Region,Еврейская автономная область,Еврейская АО,Far East,48.783,132.933,6007
+ZAB,Zabaykalsky Krai,Забайкальский край,Забайкальский край,Far East,52.033,113.501,4737

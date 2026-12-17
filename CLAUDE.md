@@ -69,7 +69,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 | **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison and a provisional comparison across eight senders |
 | **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `notebooks/trade_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
 | **Markets** — can prediction markets forecast conflict, and where do they go wrong (Polymarket, Manifold, Good Judgment Project, UCDP, GDELT) | `markets/` (`scripts/`, `notebooks/prediction_markets.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
-| **Drafting** — who fights instead of citizens: foreign recruits, military companies, Wagner (Grasmeder, CMAD, V-Dem, UCDP) | `drafting/` (`scripts/`, `notebooks/who_fights.ipynb`, `artifacts/`) | Analysis and notebook complete for this part; deaths by Russian region not started |
+| **Drafting** — who fights instead of citizens: foreign recruits, military companies, Wagner (Grasmeder, CMAD, V-Dem, UCDP) | `drafting/` (`scripts/`, `notebooks/who_fights.ipynb`, `artifacts/`) | Analysis and notebook complete for this part; deaths by Russian region tested, not yet written up |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -237,12 +237,15 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   table by war that may be published. The outbreak result changes with the list of wars: always report both.
   Follow a bond only against itself, and leave out debt a government had disowned (Soviet Russia from 1918, the People's Republic of China). Only settled
   questions were downloaded, so any comparison across years must use `same_window()` from `15`: otherwise the latest year looks too full of yes.
-- `drafting/` — `notebooks/who_fights.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_drafting.py`. The Russian regional part is not started. `01` fetches CC0 deposits and V-Dem; `02` replicates two published studies (the legions file gives income and
+- `drafting/` — `notebooks/who_fights.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_drafting.py`. `01` fetches CC0 deposits and V-Dem; `02` replicates two published studies (the legions file gives income and
   population as logarithms already); `03` tests who recruits foreigners to fight (`data/raw/handcoded_policies/` sorts Grasmeder's policies by kind;
   stop at 2019, her 2020 rows list recruiters only); `04` who hires companies (CMAD); `05` Wagner (`data/raw/handcoded_wagner/`; reads UCDP events from
   `markets/data/raw/ucdp/`, and compares hosts with states at war in the same year); `06` tests whether the democracy result is really a safer neighbourhood (needs the CEPII and MID downloads of `trade/` and `cyber/`; design in conflict-ezz.2);
   `07` re-runs the democracy and war results under two blind second coders (`second_coding.csv`; `kinds.csv` stays the main coding); `08` figures;
   `99` corrects the headline tests together (a re-test of a claim does not get its own row). Design fixed in conflict-zdj.5.21.
+  Russian regions: `09` fetches documented deaths by region, kind and day (counts only; the source script lists officers by name: never write that part to disk) and official mortality;
+  `10` tests them against poverty and ethnicity (83 regions; design in conflict-zdj.5.24; `russia_added_checks.csv` came after the results). `99` corrects these claims
+  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The notebook does not cover this part yet; signing bonuses are not collected.
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.

@@ -1,0 +1,3 @@
+regions.csv: key joining region names across the three sources, with federal district and the regional capital's position.
+Compiled 2026-12-16 with Claude. Coordinates: Wikidata (CC0); Moscow and St Petersburg typed in. km_to_moscow is great-circle distance.
+Crimea, Sevastopol, Donetsk, Luhansk, Baikonur and foreigners are left out.

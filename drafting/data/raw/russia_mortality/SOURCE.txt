@@ -1,0 +1,3 @@
+Kobak, D., Bessudnov, A., Ershov, A., Mikhailova, T. and Raksha, A. (2025), War fatalities in Russia in 2022-2023 estimated via excess
+male mortality, Demography 62(2), 335-347. Data: https://github.com/dkobak/excess-mortality-war (commit d03ed74). Registered deaths by age, sex,
+region and year, 1990-2023, which the authors got from Russia's statistics agency on request. No licence is stated: not republished here.

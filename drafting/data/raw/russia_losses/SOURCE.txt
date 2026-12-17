@@ -1,0 +1,8 @@
+Counts of documented Russian military deaths by region, kind of soldier and day of death.
+Source: Mediazona, the BBC Russian Service and volunteers, "Russian losses in the war with Ukraine", version of 7 December 2026,
+https://en.zona.media/article/2026/12/07/casualties_eng-trl ; the counts are read from the map script that the article loads
+(https://s3.zona.media/infographics/bodycount/, not the site's /api/, which robots.txt disallows). Articles are under CC BY-SA 4.0.
+drafting/scripts/09_fetch_russia.py keeps counts only: the script also lists officers by name, and that part is never written to disk.
+Mediazona confirmed part of its list against leaked Russian civil registry records. No leaked file was downloaded here.
+The numbers of the small branches (conscripts and sailors have equal totals) were inferred from totals and are not used in any test.
+The region is where the person lived; failing that, where registered, born or buried. Artifacts derived from these counts: CC BY-SA 4.0.

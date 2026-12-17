@@ -1,3 +1,8 @@
 chart_populations.csv: which region each unlabelled dot in Kluge's two charts is, matched by hand on 2026-12-16 from its population in millions. One coder.
   Populations from Wikidata and Wikipedia (Rosstat estimates for 2024 and 2025, censuses of 2010 and 2021), or read from the chart where the note says so.
   The March 2025 chart gives 12 of the regions matched here a population from the 2010 or 2021 census. Left out: a dot at 0.766 million that fits no region, one at 0.562 (Sevastopol or Kostroma), one at 1.910 (Crimea), and two March dots at 0.795.
+figures.csv: 154 public figures on contracts signed, targets or share of target, 35 regions, collected 2026-12-16 from web searches for each of the 83 regions, the Conflict
+  Intelligence Team's briefs, and figures quoted by Janis Kluge and Meduza. One source per row, address in `source`; one coder per row, no second coding; the search was at most three queries a region.
+  scope: region = whole region and a stated period, the only rows used in step 17; place = city or district; part = one group or unit; since 2022 = running totals, some with mobilised men;
+  applicants; period unclear. kind: official, court, budget estimate, press tally (Zebra TV counts send-offs in Vladimir region), media unnamed source. seen_on_page = no: known only from a search result, not used.
+  19 quotes behind the main figures were checked again on the live pages, all word for word. Most sums are rounded ("more than"), and many count men signing in the region, wherever they live.

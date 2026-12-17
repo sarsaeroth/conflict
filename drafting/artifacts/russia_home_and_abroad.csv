@@ -1,0 +1,6 @@
+year,period,foreigners_identified,contracts_low,contracts_high,foreign_per_100_low,foreign_per_100_high,foreign_per_100_prisoners,mean_regional_payment,deaths_mobilised,deaths_prisoners,deaths_volunteers
+2022,Feb-Dec,94,,,,,0.1,69000.0,1347,5304,2724
+2023,whole year,4067,500000.0,500000.0,0.81,0.81,0.5,142000.0,8140,14830,11385
+2024,whole year,8877,374000.0,450000.0,1.97,2.37,1.3,441000.0,7566,5233,50726
+2025,whole year,16085,351000.0,422000.0,3.81,4.58,4.8,1152000.0,3164,2339,30998
+2026,Jan-Sep,16168,241000.0,313000.0,5.17,6.71,10.0,1656000.0,989,473,5174

@@ -12,7 +12,7 @@ is a hobby project, not a publication.
 | [`sabotage/`](sabotage/) | Are deniable operations below the threshold of war signals, are they answered, and does answering buy quiet? | [`sabotage/notebooks/sabotage.ipynb`](sabotage/notebooks/sabotage.ipynb) |
 | [`trade/`](trade/) | How do great powers reshape other states' markets, and does economic presence become political alignment? | [`trade/notebooks/trade_influence.ipynb`](trade/notebooks/trade_influence.ipynb) |
 | [`markets/`](markets/) | Can prediction markets forecast conflict, and where do they go wrong? | [`markets/notebooks/prediction_markets.ipynb`](markets/notebooks/prediction_markets.ipynb) |
-| [`drafting/`](drafting/) | Whom do governments send to fight instead of their own citizens, and which governments do it? | [`drafting/notebooks/who_fights.ipynb`](drafting/notebooks/who_fights.ipynb) |
+| [`drafting/`](drafting/) | Whom do governments send to fight instead of their own citizens, and which governments do it? | [`who_fights.ipynb`](drafting/notebooks/who_fights.ipynb) and [`who_fights_for_russia.ipynb`](drafting/notebooks/who_fights_for_russia.ipynb) |
 
 Only openly downloadable data is used. Where no dataset existed, one was compiled from public
 sources with a source on every row.
@@ -168,7 +168,23 @@ companies and mercenaries (72 countries at war, 1980-2016), and Wagner in Africa
   not survive correction (p=0.058).
 
 4 of 25 headline tests survive correction. With two democratic cases, whether democracy matters more
-during a war cannot be judged. Who bears Russia's war deaths, by region, is the part still to come.
+during a war cannot be judged.
+
+A second notebook asks **who fights for Russia**: 291,929 documented deaths by region, payments for
+signing up in 83 regions by month, and foreign recruits from 151 countries.
+
+- **Moscow and St Petersburg are spared**: their men die at about a sixth of the rate that the cities'
+  wealth and ethnic make-up predict (p=0.001). Of 13 tests inside Russia only this one survives correction.
+- **Poor regions probably lose more men** (p=0.057). At equal poverty, regions with more ethnic
+  minorities do not.
+- **Higher payments were not followed by more volunteers dying**, which is weak evidence: regions
+  recruit to quotas, and deaths are a loose measure of signing.
+- **Foreigners add to Russian recruits and do not replace them**: about 2 in 100 contracts in 2024, 5 to
+  7 in 2026, most from the former Soviet Union. Poorer countries seem to send more (p=0.016; 0.065 after
+  correction). The counts come from Ukraine, a party to the war.
+
+Whether Russia recruits abroad *instead of* calling up more of its own citizens fits the timing and
+cannot be tested with five yearly figures.
 
 ## Planned
 
@@ -246,6 +262,10 @@ developed, including the original headline and the tests that overturned it.
   doi:10.7910/DVN/1SQ044, CC0); Gentil-Fernandes, Morrison and Otto (2024, doi:10.7910/DVN/RDRPC0, CC0), with
   the UCDP/PRIO Armed Conflict Dataset 22.1 (CC BY 4.0); Commercial Military Actor Database (Petersohn et al.
   2022, doi:10.7910/DVN/TOFZ09, CC0); V-Dem v16 (CC BY-SA 4.0). Fetched by script, not included here.
+  For Russia: Mediazona, BBC Russian Service and volunteers, losses by region (CC BY-SA 4.0); Bessudnov (2023) and
+  Kobak and others (2025), replication files (no licence stated); Conflict Intelligence Team briefs; Janis Kluge and
+  iStories on signings; Ukraine's "I Want to Live" project on foreign recruits; UN International Migrant Stock 2024
+  (CC BY 3.0 IGO); World Bank (CC BY 4.0); Maddison Project 2023 (CC BY 4.0).
 - **Compiled for this project** from public sources, with a source on every row: the day-level
   coding of the Leiden list (`sabotage/data/raw/handcoded/`), lists of deniable acts by seven other
   senders (`sabotage/data/raw/handcoded_senders/`), events that might trigger Chinese pressure

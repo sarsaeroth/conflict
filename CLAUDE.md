@@ -69,7 +69,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 | **Sabotage** — deniable operations below the threshold of war: signals or not, answered or not (Leiden list hand-coded to the day, Kiel aid tracker) | `sabotage/` (`scripts/`, `notebooks/sabotage.ipynb`, `artifacts/`) | Analysis and notebook complete for Russia in Europe, with China as a first comparison and a provisional comparison across eight senders |
 | **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `notebooks/trade_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
 | **Markets** — can prediction markets forecast conflict, and where do they go wrong (Polymarket, Manifold, Good Judgment Project, UCDP, GDELT) | `markets/` (`scripts/`, `notebooks/prediction_markets.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
-| **Drafting** — who fights instead of citizens: foreign recruits, military companies, Wagner (Grasmeder, CMAD, V-Dem, UCDP) | `drafting/` (`scripts/`, `notebooks/who_fights.ipynb`, `artifacts/`) | Analysis and notebook complete for this part; deaths by Russian region tested, not yet written up |
+| **Drafting** — who fights instead of citizens: foreign recruits, military companies, Wagner (Grasmeder, CMAD, V-Dem, UCDP) | `drafting/` (`scripts/`, `notebooks/who_fights.ipynb`, `artifacts/`) | Analysis and two notebooks complete: `who_fights.ipynb` (which governments) and `who_fights_for_russia.ipynb` (regions, payments, foreign recruits); follow-up questions open |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -245,7 +245,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `99` corrects the headline tests together (a re-test of a claim does not get its own row). Design fixed in conflict-zdj.5.21.
   Russian regions: `09` fetches documented deaths by region, kind and day (counts only; the source script lists officers by name: never write that part to disk) and official mortality;
   `10` tests them against poverty and ethnicity (83 regions; design in conflict-zdj.5.24; `russia_added_checks.csv` came after the results). `99` corrects these claims
-  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The notebook does not cover this part yet.
+  among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The Russian notebook is `notebooks/who_fights_for_russia.ipynb`, built by `.work/tools/nb_russia.py`: it covers steps 09 to 24; `24` sets home and foreign recruiting side by side by year
+  (description only; both kinds of national total, official and budget, for each year) and `25` draws its figures.
   Signing bonuses: `11` fetches two published tables (git-ignored; gogov.ru only from the Internet Archive's copies: its live site runs a robot check); `12` joins them with
   `data/raw/handcoded_bonuses/changes.csv` (own coding, one brief per row) into `russia_bonus_months.csv`, 83 regions by month (git-ignored: it copies the tables). In it `start_unknown`
   marks flat sums whose first month nobody reports; sums between April and October 2026 are the weakest. `13` tests whether payments bring in

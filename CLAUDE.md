@@ -248,7 +248,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   among themselves in `headline_tests_russia.csv`, apart from the notebook's 25. The notebook does not cover this part yet.
   Signing bonuses: `11` fetches two published tables (git-ignored; gogov.ru only from the Internet Archive's copies: its live site runs a robot check); `12` joins them with
   `data/raw/handcoded_bonuses/changes.csv` (own coding, one brief per row) into `russia_bonus_months.csv`, 83 regions by month (git-ignored: it copies the tables). In it `start_unknown`
-  marks flat sums whose first month nobody reports; sums between April and October 2026 are the weakest. The tests of what bonuses do are designed in conflict-zdj.5.10, not run.
+  marks flat sums whose first month nobody reports; sums between April and October 2026 are the weakest. `13` tests whether payments bring in
+  recruits (design and pass mark in conflict-zdj.5.10; deaths of volunteers two to seven months later stand in for signings): not shown. `14` plants known effects to test the method
+  and looks for a ceiling (added after results). Never read the null as 'money does not work': regions have quotas, men can sign in any region, and a nationwide rise drops out with the month effects.
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.

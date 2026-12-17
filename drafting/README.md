@@ -1,6 +1,6 @@
 # Who bears the dying?
 
-**Status:** analysis and notebook done for the first part (`notebooks/who_fights.ipynb`, the place to start): who states send instead of their own citizens (foreign recruits, military companies, Wagner). The Russian regional part has its data and first tests (`scripts/09`, `10`; results in `artifacts/russia_*.csv`); signing bonuses are collected by region and month (`scripts/11`, `12`), but what they do is not tested yet, and its notebook is not written. Tracked as `conflict-zdj.5`, with mercenaries in `conflict-zdj.13`.
+**Status:** analysis and notebook done for the first part (`notebooks/who_fights.ipynb`, the place to start): who states send instead of their own citizens (foreign recruits, military companies, Wagner). The Russian regional part has its data and first tests (`scripts/09`, `10`; results in `artifacts/russia_*.csv`); signing bonuses are collected by region and month (`scripts/11`, `12`), and tested (`13`, `14`: higher regional payments are not followed by more volunteers dying, so an effect is not shown); its notebook is not written. Tracked as `conflict-zdj.5`, with mercenaries in `conflict-zdj.13`.
 
 **Results.** Scripts 01-08 and 99; tables in `artifacts/`.
 - Democracies start recruiting foreigners to fight far less often than autocracies, not more: 2 of 44 new policies, 1946-2015. This is against the idea that governments answerable to voters use outsiders to spare their own citizens.

@@ -40,6 +40,13 @@ def main() -> None:
     rows = [(f"{what[c.model]}: {names[c.share]}", c.b, c.p) for c in r[r.model.isin(what)].itertuples()]
     k = pd.read_csv(ART / "russia_capitals.csv").iloc[0]
     rows.append(("deaths per man, whole war: Moscow and St Petersburg below prediction", k.log_gap, k.p))
+    b = pd.read_csv(ART / "russia_bonus_tests.csv").set_index(["test", "term"])
+    for label, at, col in (("bonuses: own payment and later deaths of volunteers", ("B2 own payment", "months 2-7 before"), "p_permutation"),
+                           ("bonuses: best payment nearby and deaths of volunteers", ("B3 with neighbours", "best within 1,000 km"), "p_clustered"),
+                           ("bonuses: payments raised after deaths", ("B4 with later payments", "months 1-6 after"), "p_clustered")):
+        rows.append((label, b.loc[at, "elasticity"], b.loc[at, col]))
+    w = pd.read_csv(ART / "russia_bonus_who_pays.csv").set_index("term")
+    rows.append(("bonuses: poorer regions pay a different sum", w.log_payment.iloc[0], w.p_permutation.iloc[0]))
     t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
     t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
     t["survives"] = t.p_adjusted < .05

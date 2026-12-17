@@ -1,8 +1,12 @@
 claim,effect,p,p_adjusted,survives
-"deaths per man, whole war: Moscow and St Petersburg below prediction",-1.782,0.0012,0.0083,True
-"deaths per man, whole war: poverty",0.418,0.0567,0.178,False
-"deaths per man, whole war: share not ethnic Russian",-0.0665,0.0763,0.178,False
-change from 2022 to 2024-25: poverty,-0.3104,0.1151,0.2014,False
-share of deaths documented: poverty,0.1915,0.3949,0.5434,False
-change from 2022 to 2024-25: share not ethnic Russian,-0.0364,0.4658,0.5434,False
+"deaths per man, whole war: Moscow and St Petersburg below prediction",-1.782,0.0012,0.013,True
+bonuses: poorer regions pay a different sum,-0.2312,0.019,0.1045,False
+"deaths per man, whole war: poverty",0.418,0.0567,0.2079,False
+"deaths per man, whole war: share not ethnic Russian",-0.0665,0.0763,0.2098,False
+change from 2022 to 2024-25: poverty,-0.3104,0.1151,0.2392,False
+bonuses: own payment and later deaths of volunteers,-0.1157,0.1305,0.2392,False
+bonuses: best payment nearby and deaths of volunteers,-0.119,0.2804,0.4406,False
+share of deaths documented: poverty,0.1915,0.3949,0.5124,False
+bonuses: payments raised after deaths,0.0532,0.4206,0.5124,False
+change from 2022 to 2024-25: share not ethnic Russian,-0.0364,0.4658,0.5124,False
 share of deaths documented: share not ethnic Russian,0.0182,0.694,0.694,False

@@ -1,8 +1,8 @@
 # Who bears the dying?
 
-**Status:** started. First part done: who states send instead of their own citizens (foreign recruits, military companies, Wagner). The Russian regional part is not started. Tracked as `conflict-zdj.5`, with mercenaries in `conflict-zdj.13`.
+**Status:** analysis and notebook done for the first part (`notebooks/who_fights.ipynb`, the place to start): who states send instead of their own citizens (foreign recruits, military companies, Wagner). The Russian regional part is not started. Tracked as `conflict-zdj.5`, with mercenaries in `conflict-zdj.13`.
 
-**First results (provisional, no notebook yet).** Scripts 01-07 and 99; tables in `artifacts/`.
+**Results.** Scripts 01-08 and 99; tables in `artifacts/`.
 - Democracies start recruiting foreigners to fight far less often than autocracies, not more: 2 of 44 new policies, 1946-2015. This is against the idea that governments answerable to voters use outsiders to spare their own citizens.
 - That is not because democracies live in safer places, as Nieman and Gibler (2023) would suggest. With threat from neighbours, wars next door and neighbours' own regimes held fixed, 90% of the difference is left (p = 0.005); comparing only country-years in the same decade, with the same war status and similar threat, it is no smaller (p < 0.001). Our measure of territorial threat does not itself predict recruiting (p = 0.70), against Grasmeder (2021), who measures threat as leaders saw it.
 - No sign that democracy's effect changed between 1960 and 2005 (p = 0.71), but the test would catch even a complete switch in 1990 only about half the time.

@@ -12,6 +12,7 @@ is a hobby project, not a publication.
 | [`sabotage/`](sabotage/) | Are deniable operations below the threshold of war signals, are they answered, and does answering buy quiet? | [`sabotage/notebooks/sabotage.ipynb`](sabotage/notebooks/sabotage.ipynb) |
 | [`trade/`](trade/) | How do great powers reshape other states' markets, and does economic presence become political alignment? | [`trade/notebooks/trade_influence.ipynb`](trade/notebooks/trade_influence.ipynb) |
 | [`markets/`](markets/) | Can prediction markets forecast conflict, and where do they go wrong? | [`markets/notebooks/prediction_markets.ipynb`](markets/notebooks/prediction_markets.ipynb) |
+| [`drafting/`](drafting/) | Whom do governments send to fight instead of their own citizens, and which governments do it? | [`drafting/notebooks/who_fights.ipynb`](drafting/notebooks/who_fights.ipynb) |
 
 Only openly downloadable data is used. Where no dataset existed, one was compiled from public
 sources with a source on every row.
@@ -149,11 +150,31 @@ site (Polymarket), a play-money site (Manifold) and a research tournament (2011-
 
 13 of 36 headline tests survive correction; they describe the prices and do not explain the error.
 
+## Drafting
+
+Who fights instead of citizens: foreigners recruited to fight (114 policies since 1945), military
+companies and mercenaries (72 countries at war, 1980-2016), and Wagner in Africa.
+
+- **Democracies start recruiting foreigners to fight far less often than autocracies** (2 of 44 new
+  policies, 1946-2015), against the idea that leaders who answer to voters send outsiders to spare
+  their own citizens.
+- **Safer surroundings do not explain it.** With threat from neighbours, wars next door and
+  neighbours' regimes held fixed, 90% of the difference is left (p=0.005).
+- **War is what goes with it most strongly**, with odds about 13 times higher (p<0.001). Both results
+  hold under two further blind codings of the policies.
+- **Military companies are a different tool.** Regime type does not stand out; a large war at home or
+  troops in a war elsewhere does.
+- **Wagner's African hosts more often had a recent coup attempt** (3 of 7 against 3 of 81), which does
+  not survive correction (p=0.058).
+
+4 of 25 headline tests survive correction. With two democratic cases, whether democracy matters more
+during a war cannot be judged. Who bears Russia's war deaths, by region, is the part still to come.
+
 ## Planned
 
-Five further projects have a folder and a statement of their question, and no analysis yet:
+Four further projects have a folder and a statement of their question, and no analysis yet:
 `climate/` (climate shocks, food scarcity and
-political change), `drafting/` (who bears Russia's war deaths), `chokepoints/` (closed
+political change), `chokepoints/` (closed
 straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),
 and `training/` (military training as influence).
 
@@ -166,6 +187,7 @@ for s in cyber/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done 
 for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
+for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done   # uses files fetched for cyber/, trade/ and markets/
 ```
 
 Each folder has the same layout: `data/raw/` (source files, never edited), `scripts/`
@@ -176,7 +198,7 @@ scripts reproduces every table and figure.
 Some steps need files that are not in the repository, because their publishers let anyone download
 them but do not let others pass them on. In `cyber/` and `economy/` the first step
 (`00_download_restricted.py`) fetches them from the publishers and checks they match the copies used
-here. In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
+here. In `drafting/` the first step downloads everything that is its own. In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
 `data/raw/` has a `SOURCE.txt` with the address to fetch from and the terms. `markets/` is the one
 exception to reproducing every number: its prices are fetched live from the sites, so a new download gives
 slightly different counts. Its notebook opens without them, because it only reads the tables in `artifacts/`.
@@ -220,6 +242,10 @@ developed, including the original headline and the tests that overturned it.
   1.0 (ODC-By 1.0); UN General Assembly ideal points (Bailey, Strezhnev and Voeten; CC0); Nedopil
   (2025), Countries of the Belt and Road Initiative; Christie, Jakobsen and Jakobsen (2024, CC BY
   4.0); World Bank (CC BY 4.0).
+- **Drafting**: Grasmeder (2021, doi:10.7910/DVN/U8GLNS, CC0); Mehrl and Escribà-Folch (2024,
+  doi:10.7910/DVN/1SQ044, CC0); Gentil-Fernandes, Morrison and Otto (2024, doi:10.7910/DVN/RDRPC0, CC0), with
+  the UCDP/PRIO Armed Conflict Dataset 22.1 (CC BY 4.0); Commercial Military Actor Database (Petersohn et al.
+  2022, doi:10.7910/DVN/TOFZ09, CC0); V-Dem v16 (CC BY-SA 4.0). Fetched by script, not included here.
 - **Compiled for this project** from public sources, with a source on every row: the day-level
   coding of the Leiden list (`sabotage/data/raw/handcoded/`), lists of deniable acts by seven other
   senders (`sabotage/data/raw/handcoded_senders/`), events that might trigger Chinese pressure

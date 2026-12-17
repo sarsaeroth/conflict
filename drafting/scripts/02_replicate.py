@@ -1,7 +1,7 @@
 """Drafting step 02: re-run the two published models this project builds on, and check their standard errors.
 
 Mehrl and Escriba-Folch (2024), Table 1: do more personal dictatorships start recruiting foreigners?
-Gentil-Fernandes, Morrison and Otto (2026): do leaders at risk of a coup hire mercenaries, when few outsiders hold them to account?
+Gentil-Fernandes, Morrison and Otto (2024): do leaders at risk of a coup hire mercenaries, when few outsiders hold them to account?
 """
 from __future__ import annotations
 

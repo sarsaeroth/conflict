@@ -104,6 +104,24 @@ def swap(s: pd.DataFrame, y: str, term: str, others: list[str]) -> float:
     return (1 + sum(stat(v[row, rng.permutation(v.shape[1])[col]]) >= seen - 1e-12 for _ in range(N_PERM))) / (N_PERM + 1)
 
 
+def firth(s: pd.DataFrame, y: str, x: list[str]) -> pd.Series:
+    """Logit with Firth's penalty, which takes out the small-sample bias that rare events bring (King and Zeng 2001 warn of it)."""
+    v = s[x].astype(float)
+    z = np.column_stack([np.ones(len(s)), (v - v.mean()) / v.std()])
+    t, b = s[y].to_numpy(float), np.zeros(z.shape[1])
+    b[0] = np.log(t.mean() / (1 - t.mean()))
+    for _ in range(500):
+        f = 1 / (1 + np.exp(-z @ b))
+        w = f * (1 - f)
+        inv = np.linalg.inv(z.T @ (z * w[:, None]))
+        lev = w * np.einsum("ij,jk,ik->i", z, inv, z)
+        step = inv @ (z.T @ (t - f + lev * (.5 - f)))
+        b += step * min(1, 2 / np.abs(step).max())
+        if np.abs(step).max() < 1e-9:
+            return pd.Series(b[1:] / v.std().to_numpy(), index=x)
+    raise RuntimeError("Firth logit did not settle")
+
+
 def main() -> None:
     d, p = prepare()
     OUT.mkdir(parents=True, exist_ok=True)
@@ -133,6 +151,12 @@ def main() -> None:
     run("democracy, open-door laws", "new_open_door", "democracy", ["war", *size], histories=True)
     r = pd.DataFrame(rows, columns=["claim", "outcome", "term", "b", "se", "p_cluster", "p_flip", "p_swap", "odds_ratio_per_sd_or_yes", "smallest_detectable_b", "n", "countries", "starts"])
     r.round(4).to_csv(ART / "recruit_tests.csv", index=False)
+
+    x = ["democracy", "war", *size, *(f"new_fighters_t{k}" for k in (1, 2, 3))]
+    s = d.dropna(subset=["new_fighters", *x]).reset_index(drop=True)
+    rare = pd.DataFrame({"ordinary logit": base.logit(s, "new_fighters", x).params[x], "rare-events correction": firth(s, "new_fighters", x)}).loc[["democracy", "war"]]
+    rare.round(4).rename_axis("term").to_csv(ART / "rare_events_check.csv")
+    print(rare)
 
     d["regime"] = pd.cut(d.v2x_polyarchy, [0, .25, .5, 1], labels=["closed (under 0.25)", "middle (0.25-0.5)", "democratic (over 0.5)"])
     t = d.dropna(subset=["regime"]).groupby(["regime", "war"], observed=True).agg(country_years=("year", "size"), fighters=("new_fighters", "sum"), open_door=("new_open_door", "sum"), any=("new_any", "sum")).reset_index()

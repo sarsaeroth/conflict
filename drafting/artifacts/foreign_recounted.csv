@@ -1,0 +1,6 @@
+country,year,first,last,counts,first_as_of,last_as_of,growth
+Armenia,2023,83,88,2,2026-05,2026-10,1.06
+Armenia,2025,575,630,2,2026-05,2026-10,1.096
+all foreigners,2022,34,94,2,2026-03,2026-10-01,2.765
+all foreigners,2024,8200,8877,2,2026-05,2026-10-01,1.083
+all foreigners,2025,13997,16085,2,2026-03,2026-10-01,1.149

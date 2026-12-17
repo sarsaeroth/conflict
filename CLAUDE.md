@@ -259,6 +259,9 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `18` tests whether volunteers killed got older, against mobilised men (conflict-zdj.5.33; age at death, whole country only: no source gives it by region). They did not on average; the middle
   ages shrank and both ends grew, which was noticed after the results (`russia_age_added_checks.csv`). With 14 quarters use the test on quarterly changes: Newey-West and the bootstrap give too many false alarms
   (`russia_age_trial.csv`). Press claims that the average is near 50 do not match the published counts (42.7 in 2025).
+  Foreign recruits (conflict-zdj.5.5): `data/raw/handcoded_foreigners/` holds 163 public counts for 41 countries, a size band for 150, the reported stop-list, and contracts by month for ten countries; `19` counts those out of
+  published lists that name men (never write the names), `20` describes. Nearly all come from one Ukrainian government project, a party to the war. Its totals grow mostly because more men are identified (29,000 to 45,959 in a week):
+  never read that growth as recruitment, and compare periods only inside one count.
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.

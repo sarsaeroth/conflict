@@ -1,0 +1,15 @@
+Foreign recruits of the Russian army, collected 2026-12-17. No names are kept anywhere here. One coder, no second coding.
+
+figures.csv: public counts by country, one source and quote per row; every quote was found by machine in its source, and the context of rows whose quote names no country was read. from/to empty = since February
+  2022. as_of = when the count was made. who: Ukraine project = "I Want to Live" (t.me/hochu_zhyt, its site stoprussianrecruiters.org), run by Ukraine's Coordination Headquarters for prisoners of war and military
+  intelligence: a party to the war, which counts men it can identify and does not say how it gets the records. Counts are floors. home government, press or investigators, and published totals from leaked
+  records are kept apart. No leaked file was downloaded. The channel's whole public archive (2,813 posts) was searched; figures held only in pictures were missed.
+country_bands.csv: the project's country page (https://stoprussianrecruiters.org/russia-foreign-recruitment-countries), read 2026-12-17. The page dates itself 22.01.2026, but it names 151 countries, the October 2026 total
+  (135 in March), and puts Burundi at 500 to 999 (32 men known in July, 731 in October): treat it as October 2026. 150 entries; "Congo" stands for one or both. North Korea is left out by the source.
+  Syria is under 100 although the project named 101 men in May 2025.
+stop_list.csv: countries whose citizens recruiters were told not to sign up from January 2026, as iStories found the list in recruiters' chats (36), and seven added by a blogger and not confirmed. No official
+  confirmation. The project says 39 countries by May 2026 and names only some of them.
+contracts_by_month.csv: written by scripts/19, which counts the project's published lists for ten countries by month of contract. The lists end in late September 2026, so that month is incomplete.
+
+NEVER read the growth of the totals as recruitment: 18,092 men were known in November 2025, 27,401 in March 2026, almost 29,000 on 23 September and 45,959 on 1 October. The same year is counted higher each time (2025: 13,997, then 16,085).
+Not used: Beda (robots.txt bars AI crawlers), Asia-Plus (the same), INPACT's lists (names out of leaked databases; only its totals are cited).

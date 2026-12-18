@@ -1,6 +1,6 @@
 # Does military training export influence?
 
-**Status:** two questions tested (scripts 01-04); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
+**Status:** four questions tested (scripts 01-06); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
 
 **General question.** Which security goods buy influence: training, arms, troops stationed, or guarantees? Training is one instrument among several a major power can give, and Russia and China give others (private military contractors, police training).
 
@@ -19,6 +19,16 @@
 - Nearness to a rival matters more for autocracies than for democracies (p = 0.011; 0.064 after correction).
 - No average rise among Russia's 13 non-NATO neighbours after 2014 (p = 0.89) or the 7 states in dispute with China after 2012 (p = 0.66); only a doubling or more would have shown. Seen afterwards: the rise near Russia is Ukraine and Georgia alone.
 - NATO members, Japan, Australia and New Zealand are missing from the data after 2000.
+
+**Third result: does training rise after a rival attacks?** (design in `conflict-zdj.9.16`; step 05; `artifacts/attacked_*.csv`)
+- No. In the three years after a US rival used force against a state, US officer training (IMET, 1970-2009; 64 countries hit) was no higher (x1.14, p = 0.35), and neither was all training in 1999-2017 (x1.06, p = 0.81; 19 countries). Nor after another state's use of force.
+- The Ukraine and Georgia rise seen in step 04 does not generalise. Added afterwards: with only deadly disputes counted, all training is x1.30 (p = 0.09, 13 countries).
+- Most recorded uses of force are small, and the dispute file ends in 2014.
+
+**Fourth result: which comes first, votes or training?** (design in `conflict-zdj.9.6`; step 06; `artifacts/programme_*.csv`)
+- Training is not followed by closer UN voting with the US: not officer training 1970-2009 (p = 0.07, in the wrong direction), not training in the US as against at home (p = 0.65), not programmes with a human-rights or democracy aim (p = 0.83).
+- States that got more training had moved toward the US over the five years before (officers 1970-2009, p < 0.001). Votes move first.
+- This differs from Martinez Machain (2021), whose paper is paywalled and was read by abstract only.
 
 - Limits: for China and Russia a general score of signalled support stands in for training, because no open training data was found; it ends in 2012.
 

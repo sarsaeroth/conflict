@@ -1,0 +1,17 @@
+test,trainees,window,b,se,p,country_years,countries,p_holm
+"M1 IMET officers, 1970-2009",imet_officers,next five years,0.03,0.0163,0.0661,5068,183,0.1983
+"M1 IMET officers, 1970-2009",imet_officers,five years before (check),-0.0848,0.0174,0.0,5068,183,
+"IMET officers, 1970-1989",imet_officers,next five years,-0.0149,0.0226,0.5082,1976,146,
+"IMET officers, 1970-1989",imet_officers,five years before (check),-0.0596,0.0353,0.0911,1976,146,
+"IMET officers, 1990-2009",imet_officers,next five years,0.0216,0.0144,0.1338,2398,181,
+"IMET officers, 1990-2009",imet_officers,five years before (check),-0.0403,0.0188,0.032,2398,181,
+"M2 by place of training, 1999-2016",in_us,next five years,-0.007,0.0155,0.6505,1702,140,1.0
+"M2 by place of training, 1999-2016",at_home,next five years,0.0159,0.0143,0.2671,1702,140,
+"M2 by place of training, 1999-2016",mixed_or_unknown,next five years,-0.0188,0.0159,0.2372,1702,140,
+"M2 by place of training, 1999-2016",in_us,five years before (check),-0.0434,0.0219,0.0469,1702,140,
+"M2 by place of training, 1999-2016",at_home,five years before (check),-0.0189,0.011,0.0844,1702,140,
+"M2 by place of training, 1999-2016",mixed_or_unknown,five years before (check),-0.0198,0.016,0.2173,1702,140,
+"M3 by programme aim, 1999-2016",norms_aim,next five years,0.0049,0.0222,0.8263,1702,140,1.0
+"M3 by programme aim, 1999-2016",no_norms_aim,next five years,-0.0223,0.0186,0.2302,1702,140,
+"M3 by programme aim, 1999-2016",norms_aim,five years before (check),-0.0561,0.023,0.0148,1702,140,
+"M3 by programme aim, 1999-2016",no_norms_aim,five years before (check),-0.0262,0.0209,0.2091,1702,140,

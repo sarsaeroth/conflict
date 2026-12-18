@@ -1,0 +1,4 @@
+Joyce, McLauchlin and Seymour, replication data for "'Train the World': Examining the Logics of US Foreign Military Training", International Studies Quarterly 68(2), 2024.
+Harvard Dataverse, doi:10.7910/DVN/CKP2NI, CC0 1.0. Fetched 2026-12-17 by training/scripts/01_download.py, no account.
+traintheworld.tab is a Stata file: country-years 1993-2018 with log trainees and log training spending (from 1999), UN ideal point, threats, regime. NATO members, Australia, Japan, New Zealand and
+others whose training need not be reported after 2000 carry NATOAndOthers = 1 and are left out of every model, as the authors do.

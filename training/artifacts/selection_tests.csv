@@ -1,0 +1,9 @@
+case,predictor,b,se,p,countries,p_holm
+"US training, 1999-2018",UN voting distance from the provider,-0.5641,0.209,0.0069,147,0.0363
+"US training, 1999-2018",provider's share of the country's trade,0.1598,0.0978,0.1021,147,0.3814
+"US support, 1950-2012",UN voting distance from the provider,-0.3464,0.077,0.0,185,0.0001
+"US support, 1950-2012",provider's share of the country's trade,0.0036,0.0589,0.9513,185,0.9513
+"Chinese support, 1972-2012",UN voting distance from the provider,-0.1357,0.1053,0.1978,185,0.3956
+"Chinese support, 1972-2012",provider's share of the country's trade,0.1386,0.0831,0.0954,185,0.3814
+"Russian support, 1950-2012",UN voting distance from the provider,-0.2098,0.0764,0.006,185,0.0363
+"Russian support, 1950-2012",provider's share of the country's trade,0.5821,0.1921,0.0024,185,0.0171

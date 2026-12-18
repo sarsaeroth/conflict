@@ -111,8 +111,8 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight newer project folders (`sabotage/`, `markets/`, `trade/` and the first part of `drafting/` done, `climate/` paused, the rest not started:
-`chokepoints/`, `fishing/`, `training/`; each has a README with its question and
+eight newer project folders (`sabotage/`, `markets/`, `trade/` and the first part of `drafting/` done, `climate/` paused, `training/` begun, the rest not started:
+`chokepoints/`, `fishing/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
 start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/pgclark/conflict`.
@@ -271,6 +271,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   variables. Visa-free entry passes but vanishes without Latin America; income (poorer send more) is .016 alone and .065 corrected. Nulls are undecided (power 33 to 75% for the effect set beforehand).
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
+- `training/` — started 2026-12-17, no notebook yet. `01` fetches the US training panel of Joyce, McLauchlin and Seymour (CC0, checksummed, git-ignored); `02` joins it with the Major Protege support score and
+  `trade/data/processed/influence_panel.csv` into `provider_panel.csv` (git-ignored: copies the support score); `03` tests whether training and support go with UN voting or with trade (design in conflict-zdj.9.14).
+  Leave out the states with `NATOAndOthers` set: their training is not reported after 2000. A change over the next five years must hold the starting level fixed: without it, drift back to normal looks like an effect.
+  No open training data for China, Russia, France or Britain: NDU's military diplomacy database refuses scripts, Carnegie's police training data is unpublished.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
   stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.

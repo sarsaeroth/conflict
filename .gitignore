@@ -126,3 +126,7 @@ cyber/data/raw/vendor_reports/*
 drafting/data/processed/russia_regions.csv
 drafting/data/processed/russia_bonus_*.csv
 drafting/data/processed/russia_signings.csv
+# Training: CC0 replication file fetched by training/scripts/01_download.py; the processed table copies McManus and Nieman's support score
+training/data/raw/*/*
+!training/data/raw/*/SOURCE.txt
+training/data/processed/provider_panel.csv

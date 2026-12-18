@@ -1,0 +1,17 @@
+case,check,b,se,p,n
+"US training, 1999-2018","next five years, vote_distance, starting level held fixed",-0.0047,0.0228,0.8372,2079
+"US training, 1999-2018","next five years, trade_share, starting level held fixed",-0.0097,0.0221,0.6601,2104
+"US support, 1950-2012","next five years, vote_distance, starting level held fixed",-0.0353,0.0146,0.0159,6432
+"US support, 1950-2012","next five years, trade_share, starting level held fixed",0.0119,0.0156,0.4432,6458
+"Russian support, 1950-1990","selection, vote_distance",-0.7236,0.2108,0.0006,140
+"Russian support, 1950-1990","selection, trade_share",0.2489,0.1236,0.0441,140
+"Russian support, 1992-2012","selection, vote_distance",0.0017,0.072,0.9817,185
+"Russian support, 1992-2012","selection, trade_share",0.642,0.1748,0.0002,185
+"US support, 1950-1990","selection, vote_distance",-0.3648,0.071,0.0,140
+"US support, 1950-1990","selection, trade_share",-0.0078,0.0683,0.9097,140
+"US support, 1992-2012","selection, vote_distance",-0.2785,0.0894,0.0018,185
+"US support, 1992-2012","selection, trade_share",-0.0045,0.0595,0.9399,185
+"Russian support, 1992-2012, without former Soviet states","selection, vote_distance",0.3311,0.0876,0.0002,171
+"Russian support, 1992-2012, without former Soviet states","selection, trade_share",0.2656,0.0563,0.0,171
+"Chinese support, 1992-2012","selection, vote_distance",-0.1171,0.1137,0.3032,185
+"Chinese support, 1992-2012","selection, trade_share",0.1409,0.1108,0.2036,185

@@ -1,0 +1,9 @@
+case,outcome,window,b,se,p,country_years,countries,p_holm
+"US training, 1999-2018",UN voting distance from the US,next five years,0.0696,0.0231,0.0026,2079,148,0.0103
+"US training, 1999-2018",UN voting distance from the US,five years before (placebo),0.0249,0.0209,0.2335,2024,140,
+"US training, 1999-2018",US share of the country's trade,next five years,-0.0256,0.022,0.2455,2104,148,0.4909
+"US training, 1999-2018",US share of the country's trade,five years before (placebo),-0.0088,0.0165,0.5932,2053,140,
+"US support, 1950-2012",UN voting distance from the US,next five years,0.056,0.0198,0.0046,6432,188,0.0139
+"US support, 1950-2012",UN voting distance from the US,five years before (placebo),-0.0121,0.0158,0.4429,6804,188,
+"US support, 1950-2012",US share of the country's trade,next five years,0.0003,0.0181,0.9869,6458,186,0.9869
+"US support, 1950-2012",US share of the country's trade,five years before (placebo),0.0246,0.0188,0.1911,6758,186,

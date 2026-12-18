@@ -1,0 +1,3 @@
+McLauchlin, Seymour and Boulanger Martel, replication files for "Tracking the rise of United States foreign military training: IMTAD-USA, a new dataset and research agenda", Journal of Peace Research 59(2), 2022.
+From the journal's replication page, https://www.prio.org/journals/jpr/replicationdata. Fetched 2026-12-18 by training/scripts/01_download.py, no account. The article is CC BY-NC; no licence is stated for the data, so the files are not in git.
+imtad_program_country_year.dta: US training by programme, recipient and year, 1999-2016: trainees, spending, where the training took place, who was trained, and each programme's stated aims.

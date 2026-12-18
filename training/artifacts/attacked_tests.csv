@@ -1,0 +1,7 @@
+outcome,window,b,ratio,se,p_cluster,p_shuffle,country_years,countries,p_holm
+"IMET officers, 1970-2009",after a rival's use of force,0.1285,1.1371,0.1335,0.3358,0.3523,6798,187,0.7045
+"IMET officers, 1970-2009",after another state's use of force,-0.1137,0.8926,0.099,0.2508,0.2138,6798,187,
+"IMET officers, 1970-2009","difference, rival minus other",0.2421,1.274,0.1813,0.1817,0.1523,6798,187,0.4569
+"all trainees, 1999-2017",after a rival's use of force,0.0605,1.0624,0.1735,0.7271,0.805,2644,149,0.805
+"all trainees, 1999-2017",after another state's use of force,-0.0317,0.9688,0.1195,0.7911,0.8246,2644,149,
+"all trainees, 1999-2017","difference, rival minus other",0.0922,1.0966,0.2183,0.6728,0.7389,2644,149,

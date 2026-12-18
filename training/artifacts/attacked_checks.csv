@@ -1,0 +1,20 @@
+outcome,check,b,se,p_cluster,countries_hit
+"IMET officers, 1970-2009",three years before a rival's use of force (check),0.2393,0.1665,0.1505,
+"IMET officers, 1970-2009",three years before another state's use of force (check),-0.0901,0.0905,0.3198,
+"IMET officers, 1970-2009",without Ukraine and Georgia,0.1064,0.1336,0.4259,63.0
+"IMET officers, 1970-2009",disputes the US joined left out,0.0169,0.1334,0.8995,54.0
+"IMET officers, 1970-2009","attacker by UN votes: far from the US, not the hand list",0.0812,0.0913,0.3739,118.0
+"IMET officers, 1970-2009",only disputes with deaths or war (added after the results),0.1472,0.1416,0.2986,42.0
+"IMET officers, 1970-2009","without NATO members, Japan, Australia, New Zealand",0.1501,0.1771,0.397,48.0
+"IMET officers, 1970-2009",1970-1989 only,-0.1207,0.2034,0.5528,49.0
+"IMET officers, 1970-2009",1990-2009 only,0.2301,0.1452,0.1131,50.0
+"IMET officers, 1970-2009",leaving out each attacked country in turn: lowest and highest (64 countries),0.0786,,,
+"IMET officers, 1970-2009",,0.1748,,,
+"all trainees, 1999-2017",three years before a rival's use of force (check),0.1103,0.2391,0.6447,
+"all trainees, 1999-2017",three years before another state's use of force (check),-0.3365,0.1693,0.0468,
+"all trainees, 1999-2017",without Ukraine and Georgia,0.0985,0.1862,0.5967,17.0
+"all trainees, 1999-2017",disputes the US joined left out,-0.1109,0.2394,0.6432,14.0
+"all trainees, 1999-2017","attacker by UN votes: far from the US, not the hand list",-0.0592,0.1544,0.7015,63.0
+"all trainees, 1999-2017",only disputes with deaths or war (added after the results),0.2623,0.1567,0.0941,13.0
+"all trainees, 1999-2017",leaving out each attacked country in turn: lowest and highest (19 countries),-0.0391,,,
+"all trainees, 1999-2017",,0.1446,,,

@@ -1,0 +1,17 @@
+group,window,log_gap,ratio,p,ratio_needed_for_p05,countries_hit,countries
+"P5 near Russia, from 2014",after the shock,0.055,1.0565,0.8874,2.1948,13,149
+"P5 near Russia, from 2014",the three years before (check),-0.2506,0.7783,0.4097,1.8239,13,149
+"P6 dispute with China, from 2012",after the shock,0.2288,1.2571,0.6616,2.7007,7,149
+"P6 dispute with China, from 2012",the three years before (check),0.1041,1.1097,0.7939,2.146,7,149
+"near Russia and not its ally, from 2014",after the shock,0.2106,1.2345,0.6672,2.662,8,149
+"near Russia and not its ally, from 2014",the three years before (check),-0.4141,0.661,0.2684,2.1463,8,149
+"Russia's allies, from 2014",after the shock,-0.1951,0.8228,0.7466,3.5195,5,149
+"Russia's allies, from 2014",the three years before (check),0.0352,1.0358,0.9406,2.7022,5,149
+"P7 near Russia, democracies",after the shock,0.1815,1.199,0.7776,4.0147,4,149
+"P7 near Russia, democracies",the three years before (check),-0.5971,0.5504,0.2445,2.9924,4,149
+"P7 near Russia, autocracies",after the shock,-0.0068,0.9932,0.9858,2.5268,9,149
+"P7 near Russia, autocracies",the three years before (check),-0.0751,0.9277,0.8329,2.0665,9,149
+"P7 dispute with China, democracies",after the shock,0.1231,1.131,0.8639,,3,149
+"P7 dispute with China, democracies",the three years before (check),0.0771,1.0802,0.8956,,3,149
+"P7 dispute with China, autocracies",after the shock,0.3785,1.46,0.6076,,3,149
+"P7 dispute with China, autocracies",the three years before (check),0.2506,1.2848,0.6671,,3,149

@@ -1,0 +1,7 @@
+claim,b,se,p,countries
+"P1 nearer a rival, more training",0.0969,0.1553,0.5328,141
+"P2 more democratic, more training",0.113,0.1209,0.35,141
+"(votes with the US, same model)",0.4366,0.205,0.0332,141
+P3 nearness matters differently by regime (interaction),-0.2502,0.0979,0.0106,141
+"P4 nearer a rival, votes closer to the US",0.2223,0.0991,0.0249,141
+"(more democratic, votes closer to the US)",0.4341,0.0979,0.0,141

@@ -1,4 +1,4 @@
-"""Training step 99: one test per designed claim from steps 03 to 09, corrected together (Benjamini-Hochberg).
+"""Training step 99: one test per designed claim from steps 03 to 11, corrected together (Benjamini-Hochberg).
 
 Each claim enters as it was designed, with one exception that is marked: the two 'what follows' claims of step 03 enter with the starting level held fixed,
 because the designed version measured drift back to normal (see the notebook, section 5.2).
@@ -41,6 +41,9 @@ def main() -> None:
     t = pd.read_csv(ART / "coup_tests.csv").dropna(subset=["p_holm"])
     for c in t.itertuples():
         rows.append(("coups", c.test[3:], c.b, c.p, ""))
+    for name in ("cut_off_aspa_tests.csv", "cut_off_all_tests.csv"):
+        for c in pd.read_csv(ART / name).dropna(subset=["p_holm"]).itertuples():
+            rows.append(("training cut off", f"{c.test[3:]}: {'the 2003 cut in Latin America' if 'aspa' in name else 'every cut-off 1970-2009'}", c.b, c.p, ""))
     r = pd.DataFrame(rows, columns=["question", "claim", "effect", "p", "note"])
     r["p_adjusted"] = multipletests(r.p, method="fdr_bh")[1]
     r["survives"] = r.p_adjusted < .05

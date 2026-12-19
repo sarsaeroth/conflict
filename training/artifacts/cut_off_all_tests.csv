@@ -1,0 +1,9 @@
+test,window,b,se,p,cut_offs,n,countries,p_holm
+C4 UN vote distance from the US,after the cut-off,0.0822,0.0406,0.0431,63,2368,144,0.2156
+C4 UN vote distance from the US,before the cut-off (check),0.0445,0.0529,0.4006,64,2326,143,
+C4 UN vote distance from the US,"after, cut-offs with no coup attempt nearby",0.0322,0.0422,0.4452,47,2352,144,
+C4 UN vote distance from the US,"after, cut-offs with a coup attempt nearby",0.2192,0.0837,0.0088,16,2321,143,
+C5 US share of arms imports,after the cut-off,-0.032,0.0333,0.3369,52,1795,126,0.7226
+C5 US share of arms imports,before the cut-off (check),-0.0074,0.0321,0.8188,53,1798,124,
+C5 US share of arms imports,"after, cut-offs with no coup attempt nearby",-0.0223,0.0378,0.5561,41,1784,126,
+C5 US share of arms imports,"after, cut-offs with a coup attempt nearby",-0.0607,0.0635,0.3397,11,1754,125,

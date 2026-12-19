@@ -108,7 +108,24 @@ def coups() -> None:
     save(fig, "fig_coups.png")
 
 
+def cut_off() -> None:
+    t = pd.read_csv(ART / "cut_off_votes_by_year.csv")
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    ax.axvspan(2003.5, 2006.8, color=GRID, alpha=.6, lw=0)
+    ax.text(2005.15, .25, "officer training\ncut off", ha="center", color=SOFT, fontsize=9)
+    ax.plot(t.year, t.cut_states, color=ORANGE, lw=2, marker="o", ms=4, label="twelve states cut off in 2003")
+    ax.plot(t.year, t.rest_of_region, color=BLUE, lw=2, marker="o", ms=4, label="rest of Latin America and the Caribbean")
+    ax.set_ylim(0, 4)
+    ax.set_xticks(range(1994, 2011, 2))
+    ax.set_ylabel("distance from the US in UN votes\n(ideal points; 0 = votes as the US does)")
+    ax.grid(axis="y", color=GRID, lw=.6)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(.5, -.12), ncol=2)
+    ax.set_title("The 2003 cut-off: the cut states and their neighbours vote alike before and after")
+    save(fig, "fig_cut_off.png")
+
+
 def main() -> None:
+    cut_off()
     chosen()
     votes()
     arms()

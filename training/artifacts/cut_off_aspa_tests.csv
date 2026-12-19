@@ -1,0 +1,7 @@
+test,window,b,se,p,cut_states,other_states,mean_change_cut,mean_change_other,smallest_detectable,p_holm
+C1 UN vote distance from the US,2004-2008 against 1999-2003,0.111,0.0678,0.1011,12,20,0.2011,0.0614,0.1897,0.4044
+C1 UN vote distance from the US,1999-2003 against 1994-1998 (check),-0.1257,0.0626,0.0609,12,20,-0.3152,-0.1876,0.1752,
+C2 US share of arms imports,2004-2008 against 1999-2003,-0.125,0.2174,0.5155,9,7,-0.0838,-0.2231,0.6088,0.7226
+C2 US share of arms imports,1999-2003 against 1994-1998 (check),-0.0298,0.1549,0.8241,8,6,-0.0247,-0.1319,0.4337,
+C3 Russian plus Chinese share of arms imports,2004-2008 against 1999-2003,0.1481,0.1323,0.2409,9,7,0.0143,0.0005,0.3704,0.7226
+C3 Russian plus Chinese share of arms imports,1999-2003 against 1994-1998 (check),0.1245,0.1071,0.231,8,6,-0.0636,-0.0152,0.2999,

@@ -1,0 +1,4 @@
+Powell and Thyne, "Global instances of coups from 1950 to 2010: A new dataset", Journal of Peace Research 48(2), 2011; list updated by the authors, version V2026.01.13.
+The authors' page (uky.edu/~clthyn2/coup_data) no longer answers; fetched 2026-12-19 by training/scripts/01_download.py from the Internet Archive's copy of 14 February 2026.
+One row per coup attempt 1950-2026: country, Correlates of War code, date, coup = 1 failed, 2 successful. No licence is stated, so the file is not in git.
+(The Cline Center's coup dataset would be the licensed alternative; the Illinois Data Bank refuses scripts.)

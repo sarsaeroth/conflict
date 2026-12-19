@@ -1,6 +1,6 @@
 # Does military training export influence?
 
-**Status:** five questions tested (scripts 01-08); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
+**Status:** six questions tested (scripts 01-09); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
 
 **General question.** Which security goods buy influence: training, arms, troops stationed, or guarantees? Training is one instrument among several a major power can give, and Russia and China give others (private military contractors, police training).
 
@@ -34,6 +34,10 @@
 - Yes, the one thing that does. One standard deviation more IMET officers (1970-2009) is followed by a US share of arms imports 4.4 points higher over the next five years (p < 0.001), and a Soviet or Russian share 4.0 points lower (p < 0.001); all trainees 1999-2018: 3.3 points (p = 0.003). All three survive correction.
 - The share was already rising in the five years before; the result holds with that earlier movement held fixed (added afterwards).
 - Arms sales often come with training attached, so for all trainees part of this is one purchase seen twice; IMET is grant aid and separate from sales.
+
+**Sixth result: coups** (design in `conflict-zdj.9.8`; step 09; `artifacts/coup_tests.csv`)
+- Savage and Caverley's result repeats on their file, though smaller on complete rows (odds ratio 1.47, p = 0.039, against their doubling), and it holds within countries: a year after any IMET students, a military-backed coup attempt is 2.3 points likelier, on a base of 4.1% (p = 0.005). All programmes, 1999-2018: same direction, p = 0.055.
+- Added afterwards: the link is confined to the five years after an earlier attempt. Outside those years there is none (p = 0.56; 82 attempts). Training does not predict a first coup; it goes with repeat coups in states already unstable.
 
 - Limits: for China and Russia a general score of signalled support stands in for training, because no open training data was found; it ends in 2012.
 

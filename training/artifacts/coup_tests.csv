@@ -1,0 +1,16 @@
+test,b,se,p,country_years,countries,coups,note,p_holm
+"K1 pooled logit, any IMET students the year before (their model, complete rows)",0.38439,0.18644,0.03923,3773,134,175,odds ratio 1.47,
+"pooled logit, log IMET students the year before",0.06365,0.0319,0.04602,3773,134,175,,
+"K2 within country, log IMET students the year before",0.0038,0.00138,0.00599,5607,181,229,attempts per country-year 0.041,0.01197
+"within country, any IMET students the year before",0.02296,0.00824,0.00533,5607,181,229,,
+same rows and controls as K2 without country effects,0.00204,0.00111,0.06579,5607,181,229,,
+"within country, successful military-backed coups",0.0026,0.00114,0.02297,5607,181,91,,
+"within country, IMET students the year AFTER (check; aid is suspended after coups)",-0.00434,0.00208,0.03748,5247,181,220,,
+K2 with time since the last attempt held fixed (added after results),0.0033,0.00137,0.01571,5607,181,229,,
+K2 without the five years after an attempt (added after results),0.00075,0.0013,0.56491,4247,181,82,,
+"any IMET students, without the five years after an attempt (added after results)",0.00273,0.00799,0.73293,4247,181,82,attempts per country-year 0.019,
+"K3 all programmes 1999-2018, within country, any coup attempt the next year",0.00437,0.00228,0.05485,2902,153,48,attempts per country-year 0.017,0.05485
+"all programmes, pooled with population, regime, civil conflict",-0.00023,0.00134,0.86268,2782,147,48,,
+"all programmes, within country, successful coups",0.00172,0.00108,0.11067,2902,153,23,,
+"all programmes, trainees the year AFTER a coup attempt (check)",-0.00845,0.00522,0.10564,2749,153,52,,
+K3 without the five years after an attempt (added after results),0.00062,0.00245,0.80203,2635,153,30,attempts per country-year 0.011,

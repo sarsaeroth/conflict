@@ -1,4 +1,4 @@
-"""Training step 01: fetch the three open replication files this project uses and check them against the copies the analysis used.
+"""Training step 01: fetch the replication files and the coup list this project uses and check them against the copies the analysis used.
 
 Joyce, McLauchlin and Seymour (2024), Harvard Dataverse, CC0. Savage and Caverley (2017) and McLauchlin, Seymour and Boulanger Martel (2022), from the Journal of Peace Research's
 replication page at PRIO: no licence is stated there, so the files stay out of git.
@@ -20,6 +20,10 @@ PRIO = {"imet_1970_2009": ("https://files.prio.org/Journals/JPR/2017/54/4/Jesse 
         "imtad": ("https://cdn.cloud.prio.org/files/fdb30f8f-72a1-4028-a9f8-0a88f601fc60/McLauchlin, Seymour and Boulanger Martel replication data and OA.zip", "cd66deb61906c299d117da3f0c71e58d527928c21a2f60c722abd0620c1180c5",
                   {"McLauchlin, Seymour & Boulanger Martel replication data and OA/IMTAD program-country-year data.dta": "imtad_program_country_year.dta",
                    "McLauchlin, Seymour & Boulanger Martel replication data and OA/JPR replication.do": "replication.do"})}
+
+
+ARCHIVE = {"coups/powell_thyne_coups_final.txt": ("https://web.archive.org/web/20260214115316id_/https://www.uky.edu/~clthyn2/coup_data/powell_thyne_coups_final.txt",
+                                                  "35fe8f0bc4788d905ef4d6ddb3a913469049299c6485c71b0ee7d80aec3a0b7a")}
 
 
 def get(url: str) -> bytes:
@@ -50,6 +54,14 @@ def main() -> None:
         with zipfile.ZipFile(io.BytesIO(archive.read_bytes())) as z:
             for member, out in members.items():
                 (folder / out).write_bytes(z.read(member))
+        print(name, "matches")
+    for name, (url, want) in ARCHIVE.items():
+        path = RAW / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        if not path.exists():
+            path.write_bytes(get(url))
+        if hashlib.sha256(path.read_bytes()).hexdigest() != want:
+            raise SystemExit(f"{name}: differs from the copy this analysis used")
         print(name, "matches")
 
 

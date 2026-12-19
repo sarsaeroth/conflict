@@ -1,6 +1,6 @@
 # Does military training export influence?
 
-**Status:** four questions tested (scripts 01-06); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
+**Status:** five questions tested (scripts 01-08); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
 
 **General question.** Which security goods buy influence: training, arms, troops stationed, or guarantees? Training is one instrument among several a major power can give, and Russia and China give others (private military contractors, police training).
 
@@ -29,6 +29,11 @@
 - Training is not followed by closer UN voting with the US: not officer training 1970-2009 (p = 0.07, in the wrong direction), not training in the US as against at home (p = 0.65), not programmes with a human-rights or democracy aim (p = 0.83).
 - States that got more training had moved toward the US over the five years before (officers 1970-2009, p < 0.001). Votes move first.
 - This differs from Martinez Machain (2021), whose paper is paywalled and was read by abstract only.
+
+**Fifth result: do arms purchases follow training?** (design in `conflict-zdj.9.7`; steps 07-08; `artifacts/arms_tests.csv`)
+- Yes, the one thing that does. One standard deviation more IMET officers (1970-2009) is followed by a US share of arms imports 4.4 points higher over the next five years (p < 0.001), and a Soviet or Russian share 4.0 points lower (p < 0.001); all trainees 1999-2018: 3.3 points (p = 0.003). All three survive correction.
+- The share was already rising in the five years before; the result holds with that earlier movement held fixed (added afterwards).
+- Arms sales often come with training attached, so for all trainees part of this is one purchase seen twice; IMET is grant aid and separate from sales.
 
 - Limits: for China and Russia a general score of signalled support stands in for training, because no open training data was found; it ends in 2012.
 

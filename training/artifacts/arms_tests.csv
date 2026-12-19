@@ -1,0 +1,16 @@
+test,window,b,se,p,country_years,countries,mean_starting_share,p_holm
+R1 IMET officers 1970-2009: US share,next five years,0.0441,0.0082,0.0,4659,164,0.2813,0.0
+R1 IMET officers 1970-2009: US share,five years before (check),0.0701,0.01,0.0,4540,163,0.3018,
+R2 all trainees 1999-2018: US share,next five years,0.0329,0.0112,0.0033,2036,141,0.188,0.0033
+R2 all trainees 1999-2018: US share,five years before (check),0.0336,0.0137,0.0141,1919,137,0.2036,
+R3 IMET officers 1970-2009: Soviet or Russian share,next five years,-0.0404,0.0108,0.0002,4659,164,0.1592,0.0004
+R3 IMET officers 1970-2009: Soviet or Russian share,five years before (check),-0.054,0.0116,0.0,4540,163,0.1617,
+IMET officers 1970-2009: Chinese share,next five years,0.0031,0.0066,0.6407,4659,164,0.0471,
+IMET officers 1970-2009: Chinese share,five years before (check),-0.0025,0.0059,0.6728,4540,163,0.0408,
+all trainees 1999-2018: Russian share,next five years,-0.007,0.0106,0.5094,2036,141,0.1726,
+all trainees 1999-2018: Russian share,five years before (check),-0.0207,0.0173,0.2292,1919,137,0.1746,
+all trainees 1999-2018: Chinese share,next five years,0.0074,0.0086,0.3857,2036,141,0.0887,
+all trainees 1999-2018: Chinese share,five years before (check),0.0202,0.0105,0.0546,1919,137,0.0812,
+IMET officers: US share,"next five years, earlier movement held fixed (added after results)",0.048,0.0088,0.0,4259,153,0.2972,
+all trainees: US share,"next five years, earlier movement held fixed (added after results)",0.0316,0.0097,0.0011,1798,126,0.2001,
+IMET officers: Soviet or Russian share,"next five years, earlier movement held fixed (added after results)",-0.0428,0.0112,0.0001,4259,153,0.1529,

@@ -1,0 +1,7 @@
+SIPRI Arms Transfers Database, https://armstransfers.sipri.org/ (import/export values tables). Fetched 2026-12-19 by training/scripts/07_fetch_arms.py through the
+site's own public download, no account. Four tables: deliveries by recipient and year, 1950-2024, in millions of trend-indicator values, for all suppliers, the United States,
+the Soviet Union and Russia, and China.
+Terms (https://www.sipri.org/about/terms-and-conditions): "Any reproduction ... of the data requires authorization, except where this is covered by SIPRI's fair-use policy";
+fair use is non-commercial research use and "the reproduction of less than 10 per cent of a published data set", with reference to the source.
+So the tables are not in git; only test results are published. The database is revised each year: a later fetch will differ. Each file's header carries its date.
+Source to cite: SIPRI Arms Transfers Database (c) SIPRI.

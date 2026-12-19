@@ -108,6 +108,8 @@ def main() -> None:
     by = t[t.iso3.isin(NEAR_RUSSIA + DISPUTE_CHINA)].assign(group=lambda d: np.where(d.iso3.isin(NEAR_RUSSIA), "near Russia", "dispute with China"))
     by["trainees"] = np.expm1(by.log_trainees)
     by.groupby(["group", "year"]).trainees.sum().round(0).unstack(0).to_csv(ART / "protection_trainees_by_year.csv")
+    near = by[by.group.eq("near Russia")].assign(who=lambda d: np.where(d.iso3.isin(["UKR", "GEO"]), "Ukraine and Georgia", "the other eleven"))
+    near.groupby(["who", "year"]).trainees.sum().round(0).unstack(0).to_csv(ART / "protection_near_russia_by_year.csv")
     pd.set_option("display.width", 250)
     for x in (s, h, head):
         print(x.round(3).to_string(index=False), "\n")

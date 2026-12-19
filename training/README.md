@@ -1,6 +1,6 @@
 # Does military training export influence?
 
-**Status:** six questions tested (scripts 01-09); no notebook yet. Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
+**Status:** six questions tested and written up in [`notebooks/training_influence.ipynb`](notebooks/training_influence.ipynb) (scripts 01-10 and 99; built by `.work/tools/nb_training.py`). Ten of 29 designed tests survive correction (`artifacts/headline_tests_adjusted.csv`). Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
 
 **General question.** Which security goods buy influence: training, arms, troops stationed, or guarantees? Training is one instrument among several a major power can give, and Russia and China give others (private military contractors, police training).
 

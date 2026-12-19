@@ -70,6 +70,7 @@ Quantitative political-science analysis of interstate conflict, in three parts:
 | **Trade** — great-power influence over regional markets: WTO, Belt and Road, Huawei (GRT 2007 replication, CEPII gravity, AidData, UN voting, own Huawei decisions list) | `trade/` (`scripts/`, `notebooks/trade_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
 | **Markets** — can prediction markets forecast conflict, and where do they go wrong (Polymarket, Manifold, Good Judgment Project, UCDP, GDELT) | `markets/` (`scripts/`, `notebooks/prediction_markets.ipynb`, `artifacts/`) | Analysis and notebook complete; follow-up questions open |
 | **Drafting** — who fights instead of citizens: foreign recruits, military companies, Wagner (Grasmeder, CMAD, V-Dem, UCDP) | `drafting/` (`scripts/`, `notebooks/who_fights.ipynb`, `artifacts/`) | Analysis and two notebooks complete: `who_fights.ipynb` (which governments) and `who_fights_for_russia.ipynb` (regions, payments, foreign recruits); follow-up questions open |
+| **Training** — does military training buy influence: whom the US trains and what follows (Joyce et al., IMTAD-USA, Savage and Caverley's IMET file, Major Protégé, SIPRI, Powell and Thyne) | `training/` (`scripts/`, `notebooks/training_influence.ipynb`, `artifacts/`) | Analysis and notebook complete; three central papers read by abstract only; follow-up questions open |
 | **P2** — war economy: do the GDP ratio and the military-spending ratio decide who wins interstate wars? (COW wars + NMC + Maddison GDP + COW alliances + Major Protégé) | `economy/` (`scripts/`, `notebooks/war_economy.ipynb`, `artifacts/`) | Analysis and notebook complete; question confirmed by the user |
 
 P1 and P2 recreate two research posters from PolS 357 (International Security Policy,
@@ -93,6 +94,7 @@ for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # needs the cyber, trade and markets downloads
+for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # about fifteen minutes; needs the cyber, economy and trade downloads
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -111,7 +113,7 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight newer project folders (`sabotage/`, `markets/`, `trade/` and the first part of `drafting/` done, `climate/` paused, `training/` begun, the rest not started:
+eight newer project folders (`sabotage/`, `markets/`, `trade/` and the first part of `drafting/` done, `training/` done, `climate/` paused, the rest not started:
 `chokepoints/`, `fishing/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
@@ -271,7 +273,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   variables. Visa-free entry passes but vanishes without Latin America; income (poorer send more) is .016 alone and .065 corrected. Nulls are undecided (power 33 to 75% for the effect set beforehand).
   The country table keeps 260 for Germany, 678 for Yemen and 345 for Serbia throughout: map other sources with `TABLE_CODE` in `03`, and check that every war-year finds a row.
   Do not download the hacked Rosstat death records or script Mediazona's `/api/` (its robots.txt disallows it): use published totals.
-- `training/` — started 2026-12-17, no notebook yet. `01` fetches the US training panel of Joyce, McLauchlin and Seymour (CC0, checksummed, git-ignored); `02` joins it with the Major Protege support score and
+- `training/` — `notebooks/training_influence.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_training.py`. `10` draws the figures; `99` corrects the 29 designed tests together (a new headline test goes there; a new step takes the next number below 99). `01` fetches the US training panel of Joyce, McLauchlin and Seymour (CC0, checksummed, git-ignored); `02` joins it with the Major Protege support score and
   `trade/data/processed/influence_panel.csv` into `provider_panel.csv` (git-ignored: copies the support score); `03` tests whether training and support go with UN voting or with trade (design in conflict-zdj.9.14). `04` separates regime type, UN votes and nearness to a US rival, and tests two shocks (design in conflict-zdj.9.15; about a minute; needs `pyreadr` and the CEPII download of `trade/`). `05` tests whether training rises after a US rival uses force against a state (COW disputes, so it needs `cyber/data/raw/mid/`; `RIVALS` is a hand list with years; about four minutes; design in conflict-zdj.9.16): it does not.
   `06` tests whether closer UN voting follows training, by programme and place of training (IMTAD) and for IMET officers 1970-2009 (design in conflict-zdj.9.6): votes move before training, not after.
   The two files from the Journal of Peace Research's replication page carry no licence: git-ignored, fetched by `01`. For a change over an earlier window, hold the distance at the start of that window fixed, not the current one. `07` fetches four tables from SIPRI's arms transfers database (public download; terms forbid reproduction: git-ignored; kept if already on disk, since SIPRI revises yearly);

@@ -1,8 +1,8 @@
 # Conflict
 
-Five quantitative analyses of interstate conflict and influence. The first two recreate term
+Seven quantitative analyses of interstate conflict and influence. The first two recreate term
 projects from PolS 357 (International Security Policy, Iowa State University, Fall 2019) whose
-original code was lost, and then go further than the originals did. The other three are new. This
+original code was lost, and then go further than the originals did. The other five are new. This
 is a hobby project, not a publication.
 
 | Folder | Question | Read this |
@@ -13,6 +13,7 @@ is a hobby project, not a publication.
 | [`trade/`](trade/) | How do great powers reshape other states' markets, and does economic presence become political alignment? | [`trade/notebooks/trade_influence.ipynb`](trade/notebooks/trade_influence.ipynb) |
 | [`markets/`](markets/) | Can prediction markets forecast conflict, and where do they go wrong? | [`markets/notebooks/prediction_markets.ipynb`](markets/notebooks/prediction_markets.ipynb) |
 | [`drafting/`](drafting/) | Whom do governments send to fight instead of their own citizens, and which governments do it? | [`who_fights.ipynb`](drafting/notebooks/who_fights.ipynb) and [`who_fights_for_russia.ipynb`](drafting/notebooks/who_fights_for_russia.ipynb) |
+| [`training/`](training/) | Does military training buy influence: whom does the United States train, and what follows? | [`training/notebooks/training_influence.ipynb`](training/notebooks/training_influence.ipynb) |
 
 Only openly downloadable data is used. Where no dataset existed, one was compiled from public
 sources with a source on every row.
@@ -188,13 +189,31 @@ signing up in 83 regions by month, and foreign recruits from 151 countries.
 - **Recruiting grew less in countries on a reported stop-list** in 2026: 1 of 32 moved up a size range,
   against 4.4 expected (p=0.047; 0.16 after correction).
 
+## Training
+
+Great powers train other states' soldiers, and the usual case for it is influence. For the United States,
+which is the only provider with open data:
+
+- **It trains states that already vote with it, not states that trade with it** (p=0.007 for votes,
+  p=0.10 for trade). Russian support goes with both; Chinese support with neither clearly.
+- **Voting with the US is mostly regime type, partly nearness to a US rival.** With votes held fixed,
+  neither predicts training.
+- **Training does not rise after a rival attacks.** Ukraine and Georgia are two cases, not a pattern
+  (64 states attacked since 1970, p=0.35).
+- **Votes move toward the US before training, not after**, whatever the programme and wherever it is held.
+- **Arms purchases do follow.** More officer training is followed by a US share of arms imports 4.4
+  points higher and a Soviet or Russian share 4.0 points lower (both p<0.001).
+- **Coups.** A published link between officer training and coup attempts holds within countries
+  (p=0.005), but comes from the years just after an earlier attempt.
+
+Ten of 29 designed tests survive correction. Three central papers could be read only by abstract.
+
 ## Planned
 
-Four further projects have a folder and a statement of their question, and no analysis yet:
+Three further projects have a folder and a statement of their question, and no analysis yet:
 `climate/` (climate shocks, food scarcity and
 political change), `chokepoints/` (closed
-straits and outside pressure to end wars), `fishing/` (El Niño and fishing disputes),
-and `training/` (military training as influence).
+straits and outside pressure to end wars) and `fishing/` (El Niño and fishing disputes).
 
 ## Running it
 
@@ -206,6 +225,7 @@ for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done   # uses files fetched for cyber/, trade/ and markets/
+for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done   # about fifteen minutes; uses files fetched for cyber/, economy/ and trade/
 ```
 
 Each folder has the same layout: `data/raw/` (source files, never edited), `scripts/`
@@ -216,7 +236,7 @@ scripts reproduces every table and figure.
 Some steps need files that are not in the repository, because their publishers let anyone download
 them but do not let others pass them on. In `cyber/` and `economy/` the first step
 (`00_download_restricted.py`) fetches them from the publishers and checks they match the copies used
-here. In `drafting/` the first step downloads everything that is its own. In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
+here. In `drafting/` and `training/` the first step downloads everything that is its own (in `training/`, step 07 as well). In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
 `data/raw/` has a `SOURCE.txt` with the address to fetch from and the terms. `markets/` is the one
 exception to reproducing every number: its prices are fetched live from the sites, so a new download gives
 slightly different counts. Its notebook opens without them, because it only reads the tables in `artifacts/`.
@@ -268,6 +288,10 @@ developed, including the original headline and the tests that overturned it.
   Kobak and others (2025), replication files (no licence stated); Conflict Intelligence Team briefs; Janis Kluge and
   iStories on signings; Ukraine's "I Want to Live" project on foreign recruits; UN International Migrant Stock 2024
   (CC BY 3.0 IGO); World Bank (CC BY 4.0); Maddison Project 2023 (CC BY 4.0).
+- **Training**: Joyce, McLauchlin and Seymour (2024, doi:10.7910/DVN/CKP2NI, CC0); replication files of McLauchlin,
+  Seymour and Boulanger Martel (2022) and of Savage and Caverley (2017), from the Journal of Peace Research's
+  replication page; SIPRI Arms Transfers Database (c) SIPRI; Powell and Thyne's coup list. Fetched by script,
+  not included here.
 - **Compiled for this project** from public sources, with a source on every row: the day-level
   coding of the Leiden list (`sabotage/data/raw/handcoded/`), lists of deniable acts by seven other
   senders (`sabotage/data/raw/handcoded_senders/`), events that might trigger Chinese pressure

@@ -1,0 +1,14 @@
+test,b,se,p,n,countries,p_holm
+T1 officers where there is a defence pact,0.3921,0.1125,0.0005,4697,181,0.0039
+T2 arms where there is a defence pact,0.1837,0.1001,0.0664,4697,181,0.3319
+"T3 visible minus quiet instruments, by democracy",0.254,0.0866,0.0034,4697,181,0.0235
+"officers where there is a defence pact, within country (check)",0.4953,0.1616,0.0022,4697,181,
+"arms where there is a defence pact, within country (check)",0.4417,0.2611,0.0907,4697,181,
+each instrument by democracy: officers,0.4689,0.0988,0.0,4697,181,
+each instrument by democracy: arms,-0.0373,0.084,0.6574,4697,181,
+each instrument by democracy: troops,0.0289,0.0747,0.699,4697,181,
+each instrument by democracy: exercises,0.0963,0.0614,0.1165,4697,181,
+each instrument by democracy: pact,0.8434,0.1336,0.0,4697,181,
+"T4 officers when more of the state's arms come from the Soviet Union or Russia, within country",-0.1906,0.0401,0.0,3877,167,0.0
+"officers and the Soviet share, 1980-1991 (added after results)",-0.1303,0.0568,0.0218,1553,143,
+"officers and the Russian share, 1992-2009 (added after results)",-0.0794,0.0358,0.0265,2324,160,

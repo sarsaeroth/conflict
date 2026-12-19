@@ -1,0 +1,16 @@
+test,window,b,se,p,n,countries,p_all_five_zero,p_holm
+I1 officers: closer UN votes,next five years,0.0035,0.0146,0.8122,3857,182,0.1,1.0
+I2 arms: closer UN votes,next five years,0.0202,0.0266,0.4486,3857,182,0.1,1.0
+I3 troops: closer UN votes,next five years,0.0364,0.0165,0.0276,3857,182,0.1,0.1656
+I4 exercises: closer UN votes,next five years,-0.0022,0.0119,0.8528,3857,182,0.1,1.0
+I5 pact: closer UN votes,next five years,0.0599,0.0383,0.1177,3857,182,0.1,0.4708
+officers alone: UN votes,next five years,0.0094,0.0149,0.5267,3857,182,,
+arms alone: UN votes,next five years,0.0284,0.0255,0.2653,3857,182,,
+troops alone: UN votes,next five years,0.0394,0.0168,0.0191,3857,182,,
+exercises alone: UN votes,next five years,0.0038,0.0119,0.752,3857,182,,
+pact alone: UN votes,next five years,0.0615,0.0377,0.1032,3857,182,,
+officers: UN votes,five years before (check),-0.0915,0.018,0.0,3867,182,0.0,
+arms: UN votes,five years before (check),-0.0317,0.0203,0.1193,3867,182,0.0,
+troops: UN votes,five years before (check),-0.0241,0.0208,0.2458,3867,182,0.0,
+exercises: UN votes,five years before (check),-0.0473,0.0137,0.0006,3867,182,0.0,
+pact: UN votes,five years before (check),0.0785,0.0517,0.1287,3867,182,0.0,

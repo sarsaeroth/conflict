@@ -206,7 +206,14 @@ which is the only provider with open data:
 - **Coups.** A published link between officer training and coup attempts holds within countries
   (p=0.005), but comes from the years just after an earlier attempt.
 
-Ten of 29 designed tests survive correction. Three central papers could be read only by abstract.
+- **Cutting training off.** When the US ended officer training for twelve Latin American states in 2003,
+  their votes and arms purchases moved no differently from their neighbours' (p=0.10 to 0.52; twelve
+  states, so only large effects would show). The small drift after cut-offs in general comes with coups.
+- **Other instruments.** Arms, troops, exercises and defence pacts are no more followed by closer
+  voting than training is. They come as a package, and US officer training falls as Moscow's share
+  of a state's arms rises (p<0.001).
+
+Twelve of 43 designed tests survive correction. Three central papers could be read only by abstract.
 
 ## Planned
 
@@ -236,7 +243,7 @@ scripts reproduces every table and figure.
 Some steps need files that are not in the repository, because their publishers let anyone download
 them but do not let others pass them on. In `cyber/` and `economy/` the first step
 (`00_download_restricted.py`) fetches them from the publishers and checks they match the copies used
-here. In `drafting/` and `training/` the first step downloads everything that is its own (in `training/`, step 07 as well). In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
+here. In `drafting/` and `training/` the first step downloads everything that is its own (in `training/`, steps 07 and 12 as well). In `trade/`, `sabotage/` (the Kiel aid tracker) and `markets/`, each folder under
 `data/raw/` has a `SOURCE.txt` with the address to fetch from and the terms. `markets/` is the one
 exception to reproducing every number: its prices are fetched live from the sites, so a new download gives
 slightly different counts. Its notebook opens without them, because it only reads the tables in `artifacts/`.
@@ -290,7 +297,7 @@ developed, including the original headline and the tests that overturned it.
   (CC BY 3.0 IGO); World Bank (CC BY 4.0); Maddison Project 2023 (CC BY 4.0).
 - **Training**: Joyce, McLauchlin and Seymour (2024, doi:10.7910/DVN/CKP2NI, CC0); replication files of McLauchlin,
   Seymour and Boulanger Martel (2022) and of Savage and Caverley (2017), from the Journal of Peace Research's
-  replication page; SIPRI Arms Transfers Database (c) SIPRI; Powell and Thyne's coup list. Fetched by script,
+  replication page; SIPRI Arms Transfers Database (c) SIPRI; Powell and Thyne's coup list; US troop deployments and multinational exercises from Allen, Flynn and Martinez Machain's troopdata repository. Fetched by script,
   not included here.
 - **Compiled for this project** from public sources, with a source on every row: the day-level
   coding of the Leiden list (`sabotage/data/raw/handcoded/`), lists of deniable acts by seven other

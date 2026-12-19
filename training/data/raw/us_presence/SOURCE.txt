@@ -1,0 +1,11 @@
+US troops abroad and multinational exercises, from the repository of the R package troopdata
+https://github.com/meflynn/troopdata  (commit 972d0c7f0799f134a9a7ed5925e7055082b40c1e, fetched 2026-12-19 by training/scripts/12_fetch_presence.py)
+
+Files: data-raw/troopdata-rebuild-country-year.csv (active-duty US troops by country and year, 1950-2024; first compiled by Tim Kane from
+Defense Manpower Data Center reports, extended by Allen, Flynn and Martinez Machain) and data-raw/mme_v7.csv (multinational military exercises, 1980-2010).
+
+Licence: the package's DESCRIPTION says "License: GPL (>= 3)". That is a software licence and the repository says nothing separate about the data,
+so the files are kept out of git and fetched by script; only derived results are published.
+
+Cite: Allen, Michael A., Michael E. Flynn and Carla Martinez Machain. 2022. "Global U.S. military deployment data: 1950-2020."
+Conflict Management and Peace Science 39(3): 351-370. Kane, Tim. 2005. "Global U.S. troop deployment, 1950-2005." Heritage Foundation.

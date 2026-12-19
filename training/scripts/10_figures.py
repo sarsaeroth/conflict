@@ -124,7 +124,27 @@ def cut_off() -> None:
     save(fig, "fig_cut_off.png")
 
 
+def instruments() -> None:
+    t = pd.read_csv(ART / "instruments_follow_tests.csv")
+    names = {"officers": "officers trained", "arms": "arms delivered", "troops": "troops stationed", "exercises": "exercises held", "pact": "defence pact"}
+    fig, ax = plt.subplots(figsize=(8, 3.8))
+    for i, (key, name) in enumerate(names.items()):
+        before = t[t.test.eq(f"{key}: UN votes")].iloc[0]
+        after = t[t.test.str.match(rf"I\d {key}:")].iloc[0]
+        dots(ax, i - .15, before.b, before.se, ORANGE, "five years before" if i == 0 else None)
+        dots(ax, i + .15, after.b, after.se, BLUE, "five years after" if i == 0 else None)
+    ax.axvline(0, color=GRID, lw=1)
+    ax.set_yticks(range(len(names)), list(names.values()))
+    ax.set_ylim(len(names) - .5, -.5)
+    ax.set_xlim(-.2, .2)
+    ax.set_xlabel("change in distance from the US in UN votes, in standard deviations, per standard deviation more of the instrument\n(left of zero = moving toward the US; all five in one model, 1980-2009)")
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(.5, -.32), ncol=2)
+    ax.set_title("No instrument of US support is followed by closer UN voting")
+    save(fig, "fig_instruments.png")
+
+
 def main() -> None:
+    instruments()
     cut_off()
     chosen()
     votes()

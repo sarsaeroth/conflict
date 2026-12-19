@@ -1,6 +1,6 @@
 # Does military training export influence?
 
-**Status:** six questions tested and written up in [`notebooks/training_influence.ipynb`](notebooks/training_influence.ipynb) (scripts 01-10 and 99; built by `.work/tools/nb_training.py`). Ten of 29 designed tests survive correction (`artifacts/headline_tests_adjusted.csv`). Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
+**Status:** eight questions tested and written up in [`notebooks/training_influence.ipynb`](notebooks/training_influence.ipynb) (scripts 01-13 and 99; built by `.work/tools/nb_training.py`). Twelve of 43 designed tests survive correction (`artifacts/headline_tests_adjusted.csv`). Other questions and data tasks are filed as child issues. Tracked as `conflict-zdj.9` (`bd show conflict-zdj.9`).
 
 **General question.** Which security goods buy influence: training, arms, troops stationed, or guarantees? Training is one instrument among several a major power can give, and Russia and China give others (private military contractors, police training).
 
@@ -38,6 +38,16 @@
 **Sixth result: coups** (design in `conflict-zdj.9.8`; step 09; `artifacts/coup_tests.csv`)
 - Savage and Caverley's result repeats on their file, though smaller on complete rows (odds ratio 1.47, p = 0.039, against their doubling), and it holds within countries: a year after any IMET students, a military-backed coup attempt is 2.3 points likelier, on a base of 4.1% (p = 0.005). All programmes, 1999-2018: same direction, p = 0.055.
 - Added afterwards: the link is confined to the five years after an earlier attempt. Outside those years there is none (p = 0.56; 82 attempts). Training does not predict a first coup; it goes with repeat coups in states already unstable.
+
+**Seventh result: when training is cut off** (design in `conflict-zdj.9.10`; step 11; `artifacts/cut_off_*.csv`)
+- The 2003 cut to twelve Latin American and Caribbean states (over the International Criminal Court): no clear drift against the 20 other states of the region. Vote distance +0.11 (p = 0.10); US arms share p = 0.52; Russian plus Chinese share p = 0.24. The cut states had been moving toward the US beforehand (p = 0.06), so the groups were not on one path. Only large effects could have shown.
+- All 63 cut-offs 1970-2009: vote distance +0.08 (p = 0.043; 0.22 after correction). It sits in cut-offs within two years of a coup attempt (+0.22, p = 0.009), not the others (p = 0.45).
+
+**Eighth result: training beside arms, troops, exercises and pacts** (designs in `conflict-zdj.9.12` and `.9.13`; steps 12-13; `artifacts/instruments_*.csv`)
+- None of the five is followed by closer UN voting, 1980-2009 (all five together p = 0.10). More troops are followed by votes slightly further away (p = 0.028, not surviving correction).
+- They come together: 0.39 SD more officer training where there is a defence pact (p < 0.001). Pacts and officer training go to democracies; arms, troops and exercises do not depend on regime.
+- Within a country, officer training falls as the Soviet or Russian share of its arms rises (p < 0.001; both before and after 1991, added afterwards). Still, half of Moscow's arms clients had US-trained officers.
+- "When rivals both train" (`conflict-zdj.9.9`) stays open: no open training data for a rival.
 
 - Limits: for China and Russia a general score of signalled support stands in for training, because no open training data was found; it ends in 2012.
 

@@ -84,6 +84,7 @@ def main() -> None:
     n = len(h)
     adj = (h["p"] * n / (np.arange(n) + 1)).iloc[::-1].cummin().iloc[::-1].clip(upper=1)
     h["p_adjusted"], h["survives_at_0.05"] = adj, adj < 0.05
+    h["p_any_dependence"] = (adj * (1 / (np.arange(n) + 1)).sum()).clip(upper=1)  # Benjamini-Yekutieli: holds however the tests depend on each other
     h.to_csv(ART / "headline_tests_adjusted.csv", index=False)
     print(h.round(4).to_string(index=False))
     print(f"\n{int(h['survives_at_0.05'].sum())} of {n} survive.")

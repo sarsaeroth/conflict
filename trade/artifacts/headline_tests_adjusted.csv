@@ -1,29 +1,29 @@
-group,claim,p,p_adjusted,survives_5pct
-WTO,"GATT/WTO participants traded more with each other, 1946-2004 (replication)",3.030484770427332e-27,8.48535735719653e-26,True
-WTO,trade is higher five to ten years after accession,3.2561196272921402e-09,4.558567478208997e-08,True
-Huawei,states voting further from the US restrict later or never,6.263991118214426e-06,5.8463917103334646e-05,True
-Xinjiang,richer states sided against China,1.293482303260225e-05,9.054376122821576e-05,True
-Xinjiang,states already voting with China sided with China,0.0012713593321228404,0.007119612259887906,True
-Belt and Road,"after joining, China's share of imports rises (stacked)",0.0018021397286102992,0.008409985400181397,True
-Huawei,stance in 2021 follows UN voting distance from the US,0.0022068760094451616,0.008827504037780647,True
-Huawei,richer states restrict sooner,0.0054410982932481386,0.017463193407142395,True
-Belt and Road,UN voting lean differed in the years before joining from the year before (lead-up),0.005613169309438627,0.017463193407142395,True
-WTO,trade in the years before accession differed from the year before (lead-up),0.009408916875932627,0.026344967252611352,True
-Belt and Road,"after joining, Chinese finance changes (stacked)",0.036506619652931546,0.09292594093473484,False
-Huawei,states with a US security tie restrict sooner,0.04695428660430584,0.10956000207671363,False
-WTO,trade is higher in the first five years after accession,0.05122822825491671,0.11033772239520523,False
-Belt and Road,"after joining, the US share of trade falls (stacked)",0.06570069546177482,0.13140139092354963,False
-WTO,"they still did in the Uruguay period, 1995-2004 (replication)",0.09568578928713285,0.17861347333598132,False
-Huawei,"among US-tied states, China's share of trade changes the timing",0.14329895596227502,0.2504537750030091,False
-Huawei,stance in 2021 follows a US security tie,0.15209554399866138,0.2504537750030091,False
-Xinjiang,states with more Chinese finance sided with China,0.16695401680121869,0.2504537750030091,False
-presence,Chinese finance is followed by UN votes moving toward China,0.16995077589489904,0.2504537750030091,False
-presence,Chinese finance is followed by a higher Chinese share of trade,0.29090173183817225,0.40726242457344114,False
-presence,voting with China is followed by more Chinese finance,0.34972834284472887,0.46630445712630514,False
-Xinjiang,states trading more with China sided with China,0.42262501452217804,0.5378863821191358,False
-Huawei,stance in 2021 follows China's share of trade,0.5147280300919677,0.6266254279380477,False
-Huawei,states trading more with China restrict later,0.6564365083988362,0.7658425931319756,False
-WTO,"pairs that became joint members trade more, within 1995-2025",0.7519659336310467,0.8386106108440904,False
-presence,Chinese finance is followed by a lower US share of trade,0.7787098529266554,0.8386106108440904,False
-presence,a rising Chinese trade share is followed by UN votes moving toward China,0.881257352973064,0.9138965141942885,False
-Belt and Road,"after joining, UN votes move toward China (stacked)",0.9436088398697129,0.9436088398697129,False
+group,claim,p,p_adjusted,p_any_dependence,survives_5pct
+WTO,"GATT/WTO participants traded more with each other, 1946-2004 (replication)",3.030484770427332e-27,8.48535735719653e-26,3.3323449668462416e-25,True
+WTO,trade is higher five to ten years after accession,3.2561196272921402e-09,4.558567478208997e-08,1.7902274179596323e-07,True
+Huawei,states voting further from the US restrict later or never,6.263991118214426e-06,5.8463917103334646e-05,0.00022959780207274636,True
+Xinjiang,richer states sided against China,1.293482303260225e-05,9.054376122821576e-05,0.00035558083685453487,True
+Xinjiang,states already voting with China sided with China,0.0012713593321228404,0.007119612259887906,0.027959935075701683,True
+Belt and Road,"after joining, China's share of imports rises (stacked)",0.0018021397286102992,0.008409985400181397,0.033027451101722366,True
+Huawei,stance in 2021 follows UN voting distance from the US,0.0022068760094451616,0.008827504037780647,0.034667118203530835,True
+Huawei,richer states restrict sooner,0.0054410982932481386,0.017463193407142395,0.06858094739639803,True
+Belt and Road,UN voting lean differed in the years before joining from the year before (lead-up),0.005613169309438627,0.017463193407142395,0.06858094739639803,True
+WTO,trade in the years before accession differed from the year before (lead-up),0.009408916875932627,0.026344967252611352,0.10346119241697269,True
+Belt and Road,"after joining, Chinese finance changes (stacked)",0.036506619652931546,0.09292594093473484,0.36493606400759004,False
+Huawei,states with a US security tie restrict sooner,0.04695428660430584,0.10956000207671363,0.430260867184765,False
+WTO,trade is higher in the first five years after accession,0.05122822825491671,0.11033772239520523,0.43331510789596084,False
+Belt and Road,"after joining, the US share of trade falls (stacked)",0.06570069546177482,0.13140139092354963,0.5160357369148623,False
+WTO,"they still did in the Uruguay period, 1995-2004 (replication)",0.09568578928713285,0.17861347333598132,0.7014456596542575,False
+Huawei,"among US-tied states, China's share of trade changes the timing",0.14329895596227502,0.2504537750030091,0.9835748117916162,False
+Huawei,stance in 2021 follows a US security tie,0.15209554399866138,0.2504537750030091,0.9835748117916162,False
+Xinjiang,states with more Chinese finance sided with China,0.16695401680121869,0.2504537750030091,0.9835748117916162,False
+presence,Chinese finance is followed by UN votes moving toward China,0.16995077589489904,0.2504537750030091,0.9835748117916162,False
+presence,Chinese finance is followed by a higher Chinese share of trade,0.29090173183817225,0.40726242457344114,1.0,False
+presence,voting with China is followed by more Chinese finance,0.34972834284472887,0.46630445712630514,1.0,False
+Xinjiang,states trading more with China sided with China,0.42262501452217804,0.5378863821191358,1.0,False
+Huawei,stance in 2021 follows China's share of trade,0.5147280300919677,0.6266254279380477,1.0,False
+Huawei,states trading more with China restrict later,0.6564365083988362,0.7658425931319756,1.0,False
+WTO,"pairs that became joint members trade more, within 1995-2025",0.7519659336310467,0.8386106108440904,1.0,False
+presence,Chinese finance is followed by a lower US share of trade,0.7787098529266554,0.8386106108440904,1.0,False
+presence,a rising Chinese trade share is followed by UN votes moving toward China,0.881257352973064,0.9138965141942885,1.0,False
+Belt and Road,"after joining, UN votes move toward China (stacked)",0.9436088398697129,0.9436088398697129,1.0,False

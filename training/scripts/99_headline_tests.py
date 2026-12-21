@@ -50,8 +50,9 @@ def main() -> None:
         rows.append(("other instruments", c.test[3:], c.b, c.p, ""))
     r = pd.DataFrame(rows, columns=["question", "claim", "effect", "p", "note"])
     r["p_adjusted"] = multipletests(r.p, method="fdr_bh")[1]
+    r["p_any_dependence"] = multipletests(r.p, method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other
     r["survives"] = r.p_adjusted < .05
-    r = r.sort_values("p")[["question", "claim", "effect", "p", "p_adjusted", "survives", "note"]]
+    r = r.sort_values("p")[["question", "claim", "effect", "p", "p_adjusted", "survives", "p_any_dependence", "note"]]
     r.round(4).to_csv(ART / "headline_tests_adjusted.csv", index=False)
     pd.set_option("display.width", 250, "display.max_colwidth", 95)
     print(r.round(4).drop(columns="note").to_string(index=False))

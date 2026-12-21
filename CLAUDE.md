@@ -94,7 +94,7 @@ for s in economy/scripts/[0-9]*.py; do .venv/bin/python "$s"; done
 for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # needs the cyber, trade and markets downloads
-for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # about sixteen minutes; needs the cyber, economy and trade downloads
+for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # about twenty-five minutes; needs the cyber, economy and trade downloads
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -175,7 +175,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   per claim from every step and corrects them together (`headline_tests_adjusted.csv`). A new
   analysis step takes the next number below 99; a new headline test goes into `99`. `notebooks/war_economy.ipynb` only reads
   `artifacts/`.
-- `methods/` — shared estimators. `partial.py` holds Nieman's models for records whose zeros may be uncaught acts (2015 probit, 2018 logit, split-population logit);
+- `methods/` — shared estimators. `partial.py` holds models for records whose zeros may be uncaught acts (Nieman's 2015 probit and 2018 logit; Xiang's 2010 split-population logit);
   `01` reproduces their published results, `02` (run after cyber `22` and sabotage `17`) repeats the trial on more data. On our data they fail a pass mark set beforehand: do not use them
   to say which side a pattern comes from, and run `partial.study`'s simulated trial before applying them to anything new. Set `OMP_NUM_THREADS=1`.
   `03` is a simulated trial of whether several security vendors' reports can tell "did not see it" from "kept quiet" (conflict-1re): comparing which
@@ -277,7 +277,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `trade/data/processed/influence_panel.csv` into `provider_panel.csv` (git-ignored: copies the support score); `03` tests whether training and support go with UN voting or with trade (design in conflict-zdj.9.14). `04` separates regime type, UN votes and nearness to a US rival, and tests two shocks (design in conflict-zdj.9.15; about a minute; needs `pyreadr` and the CEPII download of `trade/`). `05` tests whether training rises after a US rival uses force against a state (COW disputes, so it needs `cyber/data/raw/mid/`; `RIVALS` is a hand list with years; about four minutes; design in conflict-zdj.9.16): it does not.
   `06` tests whether closer UN voting follows training, by programme and place of training (IMTAD) and for IMET officers 1970-2009 (design in conflict-zdj.9.6): votes move before training, not after.
   The two files from the Journal of Peace Research's replication page carry no licence: git-ignored, fetched by `01`. For a change over an earlier window, hold the distance at the start of that window fixed, not the current one. `07` fetches four tables from SIPRI's arms transfers database (public download; terms forbid reproduction: git-ignored; kept if already on disk, since SIPRI revises yearly);
-  `08` tests whether a supplier's share of arms imports moves after training (design in conflict-zdj.9.7): the US share rises and the Soviet or Russian share falls. `NAMES` maps SIPRI's country names; non-state recipients (marked `*`) are dropped. `09` tests coups (design in conflict-zdj.9.8; Powell and Thyne's list from the Internet Archive, git-ignored): the IMET result holds within countries but only in the five years after an earlier attempt.
+  `08` tests whether a supplier's share of arms imports moves after training (design in conflict-zdj.9.7): the US share rises and the Soviet or Russian share falls in the designed test, but `14` shows the result fails a bracket check: not secure. `NAMES` maps SIPRI's country names; non-state recipients (marked `*`) are dropped. `09` tests coups (design in conflict-zdj.9.8; Powell and Thyne's list from the Internet Archive, git-ignored): the IMET result holds within countries but only in the five years after an earlier attempt.
   US law suspends aid after a coup: any within-country test of training and coups must deal with the years after one.
   `11` tests what follows a cut-off of officer training (design in conflict-zdj.9.10; `CUT` is the twelve states of CRS report RL33337): no clear drift, and what there is comes with coups. Single empty years in the IMET file look like gaps: a cut-off needs three.
   `12` fetches US troops abroad and exercises from the troopdata repository (GPL software licence, nothing said on the data: git-ignored, pinned to one commit); `13` sets officers, arms, troops, exercises and pacts side by side
@@ -306,6 +306,13 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   predicts or warns of, then fix the hypotheses and tests there before opening outcomes. Every notebook's section 2 covers all three and says for each
   work whether it was read in full, by abstract, or not at all; anything added after results were seen is marked. Earlier notebooks are being
   brought up to this rule: see the epic "Literature and methods compliance" in beads.
+- Literature compliance pass of 20-21 December 2026 (epic conflict-ezz): every notebook's section 2 carries read marks (**[full]**, **[part: ...]**, **[abstract]**, **[not read]**; † = found after
+  the results). The reading reports are in `.work/lit/` (not tracked). `.work/tools/lit_patch.py` edits notebook cells by heading and `lit_refs.py` holds the reference lines of the methods papers.
+  The cyber and war economy notebooks have no builder: edit them with `lit_patch.Notebook` and re-execute.
+- Every combined-correction table has a column `p_any_dependence` (Benjamini-Yekutieli, valid however the tests depend on each other) beside the Benjamini-Hochberg value. Report both counts:
+  cyber 6 and 4, drafting 4 and 1, war economy 10 and 3, markets 13 and 11, sabotage 9 and 5, trade 10 and 7, training 12 and 5.
+- A regression of a change on a treatment with the starting level and unit effects both held fixed must be bracketed (unit effects without the level; the level without unit effects) and repeated
+  on non-overlapping windows before its result is stated. Training's arms result fails the bracket (`training/scripts/14_level_bias.py`, nine minutes): call it not secure.
 - Scripts locate files relative to `__file__`; no absolute paths. Run them from anywhere.
 - Scripts are numbered and run in order; a new step gets the next number.
 - Commits correspond to beads issues whenever possible: one commit per issue, with the

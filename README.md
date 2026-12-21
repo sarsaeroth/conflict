@@ -81,7 +81,7 @@ two sides affect who wins an interstate war. On 96 finished wars from 1823 to 20
   changes nothing), but not for changes in spending over time.
 
 Most of these results are near the conventional threshold of significance. Corrected
-together, 10 of 34 headline tests survive; the notebook says which.
+together, 10 of 34 headline tests survive (3 under the strictest correction, which assumes nothing about how the tests depend on each other); the notebook says which.
 
 Data: Correlates of War Inter-State War 4.0 and National Material Capabilities 7.0, and the
 Maddison Project Database 2023, Correlates of War Formal Alliances 4.1, and the Major
@@ -109,7 +109,7 @@ compiled for this project.
   against the sender; interference brings almost no arrests. Democratic and autocratic targets name,
   arrest and answer at the same rates, and democracies are slower to name the sender.
 
-9 of 37 headline tests survive correction for multiple testing. The sender lists are half to two
+9 of 37 headline tests survive correction for multiple testing (5 under the strictest correction). The sender lists are half to two
 thirds complete by their coders' estimates, so counts are floors.
 
 ## Trade
@@ -124,13 +124,13 @@ finance, the Belt and Road, Huawei), and the question behind both: does presence
   and trade was already moving before accession, which warns against reading it as an effect.
 - **Chinese finance does not redirect trade or votes.** Joining the Belt and Road is followed by a
   small rise in imports from China and no change in UN voting.
-- **Presence does not buy alignment.** States that signed for China on Xinjiang were those already
+- **Presence is not shown to buy alignment.** States that signed for China on Xinjiang were those already
   voting with it, and poorer ones; finance and trade add nothing once those are known.
 - **Security alignment decides the Huawei question; trade with China does not.** On a list of 300
   dated decisions by 104 states compiled for this project, restriction follows UN voting distance
   from the United States (p<0.001) and income, not China's share of a state's trade (p=0.66).
 
-10 of 28 headline tests survive correction; none is a test of money or trade buying alignment.
+10 of 28 headline tests survive correction (7 under the strictest one); none is a test of money or trade buying alignment.
 
 ## Markets
 
@@ -149,7 +149,7 @@ site (Polymarket), a play-money site (Manifold) and a research tournament (2011-
   bonds held up better at the outbreak won 13 of 25 times. With dates and winners from open sources it
   is 16 of 22, so the answer depends on how the wars are coded.
 
-13 of 36 headline tests survive correction; they describe the prices and do not explain the error.
+13 of 36 headline tests survive correction (11 under the strictest one); they describe the prices and do not explain the error.
 
 ## Drafting
 
@@ -168,7 +168,7 @@ companies and mercenaries (72 countries at war, 1980-2016), and Wagner in Africa
 - **Wagner's African hosts more often had a recent coup attempt** (3 of 7 against 3 of 81), which does
   not survive correction (p=0.058).
 
-4 of 25 headline tests survive correction. With two democratic cases, whether democracy matters more
+4 of 25 headline tests survive correction (1 under the strictest one). With two democratic cases, whether democracy matters more
 during a war cannot be judged.
 
 A second notebook asks **who fights for Russia**: 291,929 documented deaths by region, payments for
@@ -201,8 +201,10 @@ which is the only provider with open data:
 - **Training does not rise after a rival attacks.** Ukraine and Georgia are two cases, not a pattern
   (64 states attacked since 1970, p=0.35).
 - **Votes move toward the US before training, not after**, whatever the programme and wherever it is held.
-- **Arms purchases do follow.** More officer training is followed by a US share of arms imports 4.4
-  points higher and a Soviet or Russian share 4.0 points lower (both p<0.001).
+- **Arms purchases may follow, but the result is not secure.** In the designed test, more officer
+  training is followed by a US share of arms imports 4.4 points higher and a Soviet or Russian share
+  4.0 points lower (both p<0.001). A later check shows the result appears only when a country's usual
+  level and its current level are both held fixed; it fails one of four checks set beforehand.
 - **Coups.** A published link between officer training and coup attempts holds within countries
   (p=0.005), but comes from the years just after an earlier attempt.
 
@@ -213,7 +215,7 @@ which is the only provider with open data:
   voting than training is. They come as a package, and US officer training falls as Moscow's share
   of a state's arms rises (p<0.001).
 
-Twelve of 43 designed tests survive correction. Three central papers could be read only by abstract.
+Twelve of 43 designed tests survive the usual correction, five the strictest one. Three central papers could be read only by abstract.
 
 ## Planned
 

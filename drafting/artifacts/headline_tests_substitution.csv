@@ -1,8 +1,8 @@
-claim,effect,p,p_adjusted,survives
-"A1 at war: no draft, so foreign fighters",-1.2223,0.0235,0.1645,False
-C listed countries move up a size range less often (countries fewer than expected),-3.42,0.0471,0.1649,False
-A3 foreign recruiting of any kind after a draft ends,-1.1035,0.2829,0.6601,False
-B1 foreigners rise with the payment at home,0.3969,0.5296,0.9268,False
-B2 foreigners rise when signings at home fall,0.0184,0.9391,1.0,False
-A2 no draft matters more at war,0.0842,0.9583,1.0,False
-"A4 foreign fighters, so no draft within five years (exact count)",,1.0,1.0,False
+claim,effect,p,p_adjusted,p_any_dependence,survives
+"A1 at war: no draft, so foreign fighters",-1.2223,0.0235,0.1645,0.4265,False
+C listed countries move up a size range less often (countries fewer than expected),-3.42,0.0471,0.1649,0.4274,False
+A3 foreign recruiting of any kind after a draft ends,-1.1035,0.2829,0.6601,1.0,False
+B1 foreigners rise with the payment at home,0.3969,0.5296,0.9268,1.0,False
+B2 foreigners rise when signings at home fall,0.0184,0.9391,1.0,1.0,False
+A2 no draft matters more at war,0.0842,0.9583,1.0,1.0,False
+"A4 foreign fighters, so no draft within five years (exact count)",,1.0,1.0,1.0,False

@@ -1,26 +1,26 @@
-claim,effect,p,p_adjusted,survives
-foreign fighters: being at war,2.5334,0.0001,0.0025,True
-"companies, abroad: has troops in a war elsewhere",1.4398,0.002,0.0225,True
-"companies, at home: big war",1.0381,0.0027,0.0225,True
-foreign fighters: democracy,-3.7556,0.0049,0.0306,True
-"Wagner, hosts against states at war the same year: coup_attempt_3y_before",0.3916,0.0115,0.0575,False
-"companies, at home: small population (weak state)",-0.3737,0.0173,0.0721,False
-"companies, at home: low income (weak state)",-0.4597,0.0305,0.1089,False
-"foreign fighters: personal rule, among dictatorships",1.4495,0.0703,0.2197,False
-"Wagner, after arrival: civilians killed by the government and its allies",0.5925,0.1953,0.5412,False
-foreign fighters: high income,0.1574,0.2165,0.5412,False
-"Wagner, hosts against states at war the same year: deaths_2y_before",-1535.5556,0.2682,0.6095,False
-foreign fighters: casualty politics abroad: democracy matters more in wars fought elsewhere,-2.4645,0.3522,0.7338,False
-"Wagner, after arrival: civilians killed by anyone, in one-sided attacks",0.3471,0.4466,0.8588,False
-"companies, at home: democracy",0.8701,0.4883,0.872,False
-foreign fighters: coup attempt in the last five years,0.2465,0.5248,0.8747,False
-"Wagner, after arrival: all deaths in organised violence",0.1386,0.6992,0.9061,False
-foreign fighters: territorial threat raises recruiting,-0.0605,0.6993,0.9061,False
-"foreign fighters: largest change in democracy's effect, 1960-2005",-1.3144,0.7091,0.9061,False
-"companies, abroad: democracy",-0.3322,0.7359,0.9061,False
-foreign fighters: small population,-0.0322,0.757,0.9061,False
-foreign fighters: threat and constraint together,0.2383,0.7806,0.9061,False
-"companies, at home: personal rule, among dictatorships",0.2479,0.7988,0.9061,False
-"Wagner, hosts against states at war the same year: democracy_year_before",-0.0221,0.8687,0.9061,False
-foreign fighters: casualty politics: democracy matters more at war,-0.2708,0.8699,0.9061,False
-"companies, at home: coup attempt in the last five years",-0.0159,0.9704,0.9704,False
+claim,effect,p,p_adjusted,p_any_dependence,survives
+foreign fighters: being at war,2.5334,0.0001,0.0025,0.0095,True
+"companies, abroad: has troops in a war elsewhere",1.4398,0.002,0.0225,0.0859,True
+"companies, at home: big war",1.0381,0.0027,0.0225,0.0859,True
+foreign fighters: democracy,-3.7556,0.0049,0.0306,0.1169,True
+"Wagner, hosts against states at war the same year: coup_attempt_3y_before",0.3916,0.0115,0.0575,0.2194,False
+"companies, at home: small population (weak state)",-0.3737,0.0173,0.0721,0.2751,False
+"companies, at home: low income (weak state)",-0.4597,0.0305,0.1089,0.4157,False
+"foreign fighters: personal rule, among dictatorships",1.4495,0.0703,0.2197,0.8383,False
+"Wagner, after arrival: civilians killed by the government and its allies",0.5925,0.1953,0.5412,1.0,False
+foreign fighters: high income,0.1574,0.2165,0.5412,1.0,False
+"Wagner, hosts against states at war the same year: deaths_2y_before",-1535.5556,0.2682,0.6095,1.0,False
+foreign fighters: casualty politics abroad: democracy matters more in wars fought elsewhere,-2.4645,0.3522,0.7338,1.0,False
+"Wagner, after arrival: civilians killed by anyone, in one-sided attacks",0.3471,0.4466,0.8588,1.0,False
+"companies, at home: democracy",0.8701,0.4883,0.872,1.0,False
+foreign fighters: coup attempt in the last five years,0.2465,0.5248,0.8747,1.0,False
+"Wagner, after arrival: all deaths in organised violence",0.1386,0.6992,0.9061,1.0,False
+foreign fighters: territorial threat raises recruiting,-0.0605,0.6993,0.9061,1.0,False
+"foreign fighters: largest change in democracy's effect, 1960-2005",-1.3144,0.7091,0.9061,1.0,False
+"companies, abroad: democracy",-0.3322,0.7359,0.9061,1.0,False
+foreign fighters: small population,-0.0322,0.757,0.9061,1.0,False
+foreign fighters: threat and constraint together,0.2383,0.7806,0.9061,1.0,False
+"companies, at home: personal rule, among dictatorships",0.2479,0.7988,0.9061,1.0,False
+"Wagner, hosts against states at war the same year: democracy_year_before",-0.0221,0.8687,0.9061,1.0,False
+foreign fighters: casualty politics: democracy matters more at war,-0.2708,0.8699,0.9061,1.0,False
+"companies, at home: coup attempt in the last five years",-0.0159,0.9704,0.9704,1.0,False

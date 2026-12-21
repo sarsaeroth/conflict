@@ -29,6 +29,7 @@ def main() -> None:
     rows.append((f"foreign fighters: {k.what}", k.z_or_b, k.p))
     t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
     t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
+    t["p_any_dependence"] = multipletests(t.p, method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other
     t["survives"] = t.p_adjusted < .05
     t.sort_values("p").round(4).to_csv(ART / "headline_tests_adjusted.csv", index=False)
     print(t.sort_values("p").round(4).to_string(index=False))
@@ -52,6 +53,7 @@ def main() -> None:
         rows.append((label, a.change_per_year[at], a.p[at]))
     t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
     t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
+    t["p_any_dependence"] = multipletests(t.p, method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other
     t["survives"] = t.p_adjusted < .05
     t.sort_values("p").round(4).to_csv(ART / "headline_tests_russia.csv", index=False)
     print(t.sort_values("p").round(4).to_string(index=False))
@@ -65,6 +67,7 @@ def main() -> None:
     rows.append(("C listed countries move up a size range less often (countries fewer than expected)", c.listed_moved_up - c.expected_if_list_made_no_difference, c.p))
     t = pd.DataFrame(rows, columns=["claim", "effect", "p"])
     t["p_adjusted"] = multipletests(t.p, method="fdr_bh")[1]
+    t["p_any_dependence"] = multipletests(t.p, method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other
     t["survives"] = t.p_adjusted < .05
     t.sort_values("p").round(4).to_csv(ART / "headline_tests_substitution.csv", index=False)
     print(t.sort_values("p").round(4).to_string(index=False))

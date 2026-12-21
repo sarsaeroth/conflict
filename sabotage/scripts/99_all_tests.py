@@ -64,6 +64,7 @@ def main() -> None:
         rows.append(("across senders", claim, pick("across_senders_tests.csv", {"test": test}, "p")))
     t = pd.DataFrame(rows, columns=["group", "claim", "p"])
     t["p_adjusted"] = multipletests(t["p"], method="fdr_bh")[1]
+    t["p_any_dependence"] = multipletests(t["p"], method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other
     t["survives_5pct"] = t["p_adjusted"] < 0.05
     t = t.sort_values("p", kind="stable").reset_index(drop=True)
     t.to_csv(ART / "headline_tests_adjusted.csv", index=False)

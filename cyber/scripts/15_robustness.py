@@ -235,6 +235,7 @@ def main() -> None:
     ]
     h = pd.DataFrame(head, columns=["test", "p"])
     h["p_adjusted"] = multipletests(h["p"], method="fdr_bh")[1]
+    h["p_any_dependence"] = multipletests(h["p"], method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other
     h["survives_5pct"] = h["p_adjusted"] < 0.05
     h.to_csv(ART / "headline_tests_adjusted.csv", index=False)
     print("\n", h.round(4).to_string(index=False))

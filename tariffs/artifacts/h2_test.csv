@@ -1,0 +1,2 @@
+statistic,value,boot_se,p,countries,slope_heavy_2004,slope_heavy_2019,slope_comparison_2004,slope_comparison_2019,slope_services_2004,slope_services_2019
+"change in slope 2004 to 2019, online-heavy minus comparison goods",0.075667,0.038875,0.0524,30,0.16603,0.15996,0.33463,0.2529,0.55844,0.62712

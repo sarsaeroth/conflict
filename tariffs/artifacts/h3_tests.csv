@@ -1,0 +1,5 @@
+test,version,b,se,p,n,countries
+"H3a sellers in other EU countries: change in gap, online-heavy against comparison goods",with the starting level,-0.0053526,0.0045537,0.24939,780,30
+"H3a sellers in other EU countries: change in gap, online-heavy against comparison goods",without the starting level,-0.0051175,0.0045741,0.27241,780,30
+"H3b sellers outside the EU: change in log price, online-heavy against comparison goods",with the starting level,-0.015185,0.007311,0.046771,780,30
+"H3b sellers outside the EU: change in log price, online-heavy against comparison goods",without the starting level,-0.012561,0.013462,0.35848,780,30

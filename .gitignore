@@ -130,3 +130,6 @@ drafting/data/processed/russia_signings.csv
 training/data/raw/*/*
 !training/data/raw/*/SOURCE.txt
 training/data/processed/provider_panel.csv
+
+# tariffs: large raw Eurostat table (CC BY 4.0, fetched by tariffs/scripts/01; ignored for size, checksum tracked)
+tariffs/data/raw/eurostat/isoc_ec_ibuy.tsv.gz

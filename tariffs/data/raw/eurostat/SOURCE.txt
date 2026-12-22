@@ -1,0 +1,9 @@
+Source: Eurostat, dissemination API (https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/<table>?format=TSV&compressed=true).
+Fetched by tariffs/scripts/01_fetch_eurostat.py on 2026-12-22.
+Tables: prc_ppp_ind (purchasing power parities, price level indices and real expenditures for ESA 2010 aggregates),
+isoc_ec_ibuy (internet purchases by individuals, until 2019), isoc_ec_ib20 (internet purchases by individuals, 2020 onwards),
+isoc_ec_ibos (internet purchases: origin of sellers, 2020 onwards).
+Terms: Eurostat's copyright notice allows reuse, commercial or not, provided the source is acknowledged
+(https://ec.europa.eu/eurostat/help/copyright-notice); the data are offered under CC BY 4.0. Credit: (c) European Union, Eurostat.
+The files are unchanged copies.
+isoc_ec_ibuy.tsv.gz is not tracked in git for its size (13 MB); its checksum is in checksums.csv and data/processed/price_panel.csv holds the values used.

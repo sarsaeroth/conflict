@@ -1,0 +1,5 @@
+claim,expected,b,p,b_other_end_of_bracket,p_adjusted,p_any_dependence,sign_as_expected_at_both_ends
+H1 price gaps shrink with online buying of that kind,negative,-0.0039758,0.67088,-0.0051915,0.67088,1,True
+H2 prices of online-heavy goods follow income less over time,negative,0.075667,0.0524,,0.1048,0.21833,False
+H3a gaps shrink with buying from sellers in other EU countries,negative,-0.0053526,0.24939,-0.0051175,0.33252,0.69274,True
+H3b prices fall with buying from sellers outside the EU,negative,-0.015185,0.046771,-0.012561,0.1048,0.21833,True

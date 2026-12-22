@@ -1,0 +1,18 @@
+check,version,b,se,p,n,countries
+H1 as designed,with the starting gap,-0.0039758,0.0092612,0.67088,1162,30
+H1 as designed,without the starting gap,-0.0051915,0.007292,0.48219,1162,30
+gap measured from the mean of the 30 countries,with the starting gap,-0.002088,0.0092478,0.82296,1162,30
+gap measured from the mean of the 30 countries,without the starting gap,-0.0012718,0.0072535,0.86203,1162,30
+online-heavy goods against comparison goods (0/1),with the starting gap,-0.015657,0.0065038,0.022656,1170,30
+online-heavy goods against comparison goods (0/1),without the starting gap,0.016741,0.0064674,0.014909,1170,30
+without I_BCLOT,with the starting gap,-0.023172,0.015173,0.13755,982,30
+without I_BCLOT,without the starting gap,-0.012324,0.010631,0.25583,982,30
+without I_BEEQU,with the starting gap,-0.001048,0.0091341,0.90945,1072,30
+without I_BEEQU,without the starting gap,-0.00304,0.0079098,0.70353,1072,30
+without I_BFOOD,with the starting gap,0.019105,0.015273,0.22096,450,30
+without I_BFOOD,without the starting gap,0.010857,0.0097845,0.27628,450,30
+without I_BFURN,with the starting gap,-0.0014437,0.0087659,0.87033,982,30
+without I_BFURN,without the starting gap,-0.0068788,0.0070585,0.33785,982,30
+leave one country out: lowest and highest estimate,with the starting gap,-0.0081058,,,0.0025511,29
+placebo: change 1999-2004 against take-up in 2009,with the starting gap,0.0073912,0.012875,0.57051,369,29
+placebo: change 1999-2004 against take-up in 2009,without the starting gap,0.015484,0.01429,0.28781,369,29

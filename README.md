@@ -217,6 +217,24 @@ which is the only provider with open data:
 
 Twelve of 43 designed tests survive the usual correction, five the strictest one. Three central papers could be read only by abstract.
 
+## Tariffs and online trade
+
+Does online trade even out prices while buying power pulls apart, and is that what tariffs defend
+against? A first test on 30 European countries, 2004 to 2019
+([`tariffs/notebooks/tariffs_online_trade.ipynb`](tariffs/notebooks/tariffs_online_trade.ipynb)).
+
+- **Goods that ship cost nearly the same everywhere**, so what an income buys of them differs across
+  countries about twice as much as for local services.
+- **Online buying is not shown to be the cause.** Price gaps did not close faster where more people
+  bought that kind of good online (p=0.67), and the pattern was already there in 2004.
+- **The trend ran the other way.** Incomes converged, so buying power grew more alike.
+- **A hint on foreign sellers** (prices of online-heavy goods fell where more people bought from outside
+  the EU, p=0.047) does not survive correction.
+
+None of four designed tests survives correction. Leverage and the motive for tariffs are not tested yet;
+the United States could not be used, because its regional price figures measure goods prices in 32 areas only.
+Data: Eurostat (CC BY 4.0).
+
 ## Planned
 
 Three further projects have a folder and a statement of their question, and no analysis yet:

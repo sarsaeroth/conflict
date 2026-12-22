@@ -95,6 +95,7 @@ for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; do
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # needs the cyber, trade and markets downloads
 for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # about twenty-five minutes; needs the cyber, economy and trade downloads
+for s in tariffs/scripts/[0-9]*.py; do OMP_NUM_THREADS=1 .venv/bin/python "$s"; done  # under a minute
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -113,7 +114,7 @@ a newer bundle will change campaign counts.
 ## Architecture Overview
 
 Layout: `README.md` (for human readers), `cyber/` (P1 and its extension), `economy/` (P2),
-eight newer project folders (`sabotage/`, `markets/`, `trade/` and the first part of `drafting/` done, `training/` done, `climate/` paused, the rest not started:
+nine newer project folders (`sabotage/`, `markets/`, `trade/` and the first part of `drafting/` done, `training/` done, `tariffs/` first test done, `climate/` paused, the rest not started:
 `chokepoints/`, `fishing/`; each has a README with its question and
 beads id, epic `conflict-zdj`),
 `materials/` and `.work/` (git-ignored). Paths below are relative to `cyber/` unless they
@@ -284,6 +285,12 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   (designs in conflict-zdj.9.12 and .9.13): none is followed by closer votes; they come together. The Major Protege file's `signal1`..`signal5` are five draws of one score, not separate instruments. `EXERCISE_NAMES` maps the exercise file's country names: check the unmatched list it prints.
   Leave out the states with `NATOAndOthers` set: their training is not reported after 2000. A change over the next five years must hold the starting level fixed: without it, drift back to normal looks like an effect.
   No open training data for China, Russia, France or Britain: NDU's military diplomacy database refuses scripts, Carnegie's police training data is unpublished.
+- `tariffs/` — started 2026-12-22 (design and results in conflict-zdj.14). `notebooks/tariffs_online_trade.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_tariffs.py`. `01` fetches four Eurostat tables
+  (CC BY 4.0; kept by checksum because Eurostat revises; the 13 MB survey table is ignored for size); `02` builds `data/processed/price_panel.csv` (30 countries, 17 categories; `HEAVY`, `COMPARISON`, `SERVICES` and the
+  mapping of survey questions to categories were fixed before the data were opened: do not change them); `03` tests H1 to H3 and corrects the four together (run with `OMP_NUM_THREADS=1`: twenty seconds, otherwise minutes); `04` figures.
+  Fit regressions with many dummy effects and 30 clusters by partialling the effects out (`fit()` in `03`): statsmodels' clustered errors come out undefined otherwise. The price index on the EU27_2020 base starts in 2003;
+  earlier years exist only on the EU15 base. The US was ruled out: BEA regional price parities measure goods prices in 32 areas, apps.bea.gov disallows scripts in `/regional/`, and no open source has online buying by region.
+  Do not open the Harvard tariff tracker files before the tariff test of conflict-zdj.14.1 is designed: they are its outcome.
 - `climate/` — paused 2026-12-16 (design in conflict-zdj.3). `01` downloads, `02` builds crop weather; `02` has never been run.
 - Data rule (user, 2026-12-15): data anyone can fetch may be used even if its terms forbid republishing, but then it
   stays out of git: commit the download script, a `SOURCE.txt` quoting the terms, and derived results only.

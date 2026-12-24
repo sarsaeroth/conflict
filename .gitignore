@@ -133,3 +133,5 @@ training/data/processed/provider_panel.csv
 
 # tariffs: large raw Eurostat table (CC BY 4.0, fetched by tariffs/scripts/01; ignored for size, checksum tracked)
 tariffs/data/raw/eurostat/isoc_ec_ibuy.tsv.gz
+tariffs/data/raw/eurostat/prc_hicp_midx.tsv.gz
+tariffs/data/raw/eurostat/isoc_ci_ac_i.tsv.gz

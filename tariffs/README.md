@@ -1,6 +1,6 @@
 # Tariffs and digital trade
 
-**Status:** first test done on Europe and written up in [`notebooks/tariffs_online_trade.ipynb`](notebooks/tariffs_online_trade.ipynb) (scripts 01-04; built by `.work/tools/nb_tariffs.py`). None of four designed tests survives correction. The tariff test itself is the next step (`conflict-zdj.14.1`). Tracked as `conflict-zdj.14` (`bd show conflict-zdj.14`).
+**Status:** first test done on Europe and written up in [`notebooks/tariffs_online_trade.ipynb`](notebooks/tariffs_online_trade.ipynb) (scripts 01-07; built by `.work/tools/nb_tariffs.py`). None of eight designed tests survives correction. A second round on instant information (seeing prices, apart from buying) was added on 24 December 2026 (`conflict-zdj.14.2`). Tracked as `conflict-zdj.14` (`bd show conflict-zdj.14`).
 
 **First results** (30 European countries, 2004-2019; design fixed in `conflict-zdj.14` before the data were opened)
 - Goods that ship (clothes, electronics, furniture) cost nearly the same across countries, so what an income buys of them differs across countries about twice as much as for local services (spread 0.46 against 0.23 in 2019). This is the pattern in the argument, as a level.
@@ -8,6 +8,14 @@
 - Prices of goods that ship did not come loose from income any further; food prices did (opposite sign to the hypothesis, p = 0.052). Incomes converged, so buying power grew more alike.
 - Where more people bought from sellers outside the EU, prices of online-heavy goods fell relative to food (p = 0.047; 0.10 after correction): a hint, not secure.
 - Leverage and the motive for tariffs are not tested. The US could not be used: its regional price figures measure goods prices in 32 areas only, and no open source measures online buying by region.
+
+**Second round: instant information** (32 countries, monthly prices 2006-2019; design fixed in `conflict-zdj.14.2` before any pass-through was computed)
+- A tax change reaches prices in the month it takes effect and only in part: 30% of a rise within two months (45 rises in 21 countries), close to the published 33%. Monthly prices cannot show speed, only the amount.
+- Rises did not pass through more where more people bought that kind of good online (p = 0.56; the test had a one-in-five chance of finding the effect set beforehand). Inside one tax change the sign is the opposite (p = 0.013): a check, kept as a lead.
+- Where more people looked up goods online the estimate is positive (p = 0.08) but 0.42 by shuffling countries. Across countries looking and buying cannot be told apart (correlation 0.91).
+- Cuts passed through more than rises (p = 0.07), against the published asymmetry; the cuts here are mostly reduced rates on food and books.
+- Price gaps did not close where looking-up rose with buying held fixed (p = 0.61).
+- Not testable with open data so far: speed within a month, and the EU's parcel tax date of 1 July 2021 (four rules changed that day, no country untreated).
 
 **General question.** Does online trade even out prices across places while pulling buying power apart, and is that what tariffs defend against?
 
@@ -19,7 +27,7 @@
 
 **Starting case.** The United States let parcels under $800 in without duty, the route by which foreign sellers sold direct to American buyers, and ended that in 2025. A tariff on digital trade at a known date.
 
-**Data.** Eurostat price level indices by category and its survey of online buying (CC BY 4.0; `data/raw/eurostat/`, fetched by step 01 and kept by checksum, since Eurostat revises its tables).
+**Data.** Eurostat price level indices by category, its survey of online buying and internet use, and its monthly consumer prices with and without tax changes (CC BY 4.0; `data/raw/eurostat/`, fetched by step 01 and kept by checksum, since Eurostat revises its tables).
 
 Related: [`trade/`](../trade/) tests whether trade and finance buy political alignment.
 

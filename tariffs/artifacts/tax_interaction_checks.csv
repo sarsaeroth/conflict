@@ -1,0 +1,17 @@
+hypothesis,check,b,se,p,decreases_b,rows,countries
+H4,as designed,-0.48676,0.83426,0.56381,-2.4124,40241,32
+H4,bracket: inside one tax change (country by month effects),-2.8717,1.093,0.013253,-4.0505,40241,32
+H4,changes of at least 0.003,-0.4753,0.83485,0.57324,-2.1176,40241,32
+H4,changes of at least 0.01,0.38146,0.9221,0.68196,-2.5836,40241,32
+H4,broad increases only (five or more of the ten classes),-1.421,1.3536,0.30192,-3.1259,40241,32
+H4,without food,-0.51438,0.86466,0.55624,1.4711,36138,32
+H4,leave one country out: lowest estimate,-1.0477,,,,,
+H4,leave one country out: highest estimate,-0.025566,,,,,
+H6,looking alone (as designed),0.30712,0.1708,0.081907,0.28546,40616,32
+H6,buying anything online alone,0.25852,0.21541,0.23918,0.70454,40616,32
+H6,"looking, with buying held fixed",0.20553,0.44806,0.64965,-1.0617,40616,32
+H6,"buying, with looking held fixed",0.08963,0.50199,0.85945,1.7875,40616,32
+H6,"looking, with growth of the economy held fixed",0.37493,0.20879,0.08262,0.11007,39806,31
+H6,"looking, broad increases only",0.103,0.30535,0.73816,0.20681,40616,32
+H6,leave one country out: lowest estimate,0.19863,,,,,
+H6,leave one country out: highest estimate,0.3976,,,,,

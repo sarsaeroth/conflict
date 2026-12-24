@@ -7,8 +7,13 @@ import csv, gzip, hashlib, sys, time, urllib.request
 from pathlib import Path
 
 RAW = Path(__file__).resolve().parents[1] / "data" / "raw" / "eurostat"
-TABLES = ["prc_ppp_ind", "isoc_ec_ibuy", "isoc_ec_ib20", "isoc_ec_ibos"]
-URL = "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/{}?format=TSV&compressed=true"
+TABLES = ["prc_ppp_ind", "isoc_ec_ibuy", "isoc_ec_ib20", "isoc_ec_ibos",
+          # added for the tax-change test (conflict-zdj.14.2): monthly prices, the same at constant tax rates,
+          # internet activities, yearly real growth
+          "prc_hicp_midx", "prc_hicp_cind", "isoc_ci_ac_i", "nama_10_gdp"]
+# tables fetched in part: the key picks yearly real growth of GDP only
+KEYS = {"nama_10_gdp": "/A.CLV_PCH_PRE.B1GQ."}
+URL = "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/{}{}?format=TSV&compressed=true"
 
 
 def sha(p):
@@ -29,7 +34,7 @@ def main():
             continue
         if p.exists() and p.name in sums:
             sys.exit(f"{p.name} does not match its recorded checksum")
-        req = urllib.request.Request(URL.format(t), headers={"User-Agent": "research-script"})
+        req = urllib.request.Request(URL.format(t, KEYS.get(t, "")), headers={"User-Agent": "research-script"})
         with urllib.request.urlopen(req, timeout=300) as r:
             data = r.read()
         gzip.decompress(data)  # fails if the answer is not the table

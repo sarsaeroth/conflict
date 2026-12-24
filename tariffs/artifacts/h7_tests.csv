@@ -1,0 +1,7 @@
+version,term,b,se,p,rows,countries
+looking and buying,"looking-up, per 10 points",0.0061379,0.011997,0.6128,88,30
+looking and buying,"buying, per 10 points",-0.017882,0.013652,0.20053,88,30
+looking alone,"looking-up, per 10 points",-0.00061473,0.012757,0.9619,88,30
+buying alone,"buying, per 10 points",-0.014602,0.012945,0.26857,88,30
+"looking and buying, starting difference held fixed","looking-up, per 10 points",-0.00010066,0.010608,0.99249,88,30
+"looking and buying, starting difference held fixed","buying, per 10 points",-0.0052639,0.010727,0.62733,88,30

@@ -231,7 +231,15 @@ against? A first test on 30 European countries, 2004 to 2019
 - **A hint on foreign sellers** (prices of online-heavy goods fell where more people bought from outside
   the EU, p=0.047) does not survive correction.
 
-None of four designed tests survives correction. Leverage and the motive for tariffs are not tested yet;
+A second round asks whether the instant information of online markets matters, apart from buying:
+
+- **A tax change reaches prices in the month it takes effect, and only in part**: 30% of a rise within
+  two months, across 45 rises in 21 countries.
+- **Online buying and looking-up are not shown to change how much** (p=0.56 and p=0.08; the second is
+  0.42 under a stricter check). Monthly prices cannot show speed.
+- **Looking apart from buying is not shown to close price gaps** (p=0.61).
+
+None of eight designed tests survives correction. Leverage and the motive for tariffs are not tested yet;
 the United States could not be used, because its regional price figures measure goods prices in 32 areas only.
 Data: Eurostat (CC BY 4.0).
 

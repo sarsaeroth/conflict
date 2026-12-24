@@ -1,0 +1,6 @@
+quantity,b,se,p,rows,countries,class_months_up,class_months_down
+"pass-through of increases, month of the change and the next",0.29902,0.053537,4.0106e-06,41114,32,274,66
+"pass-through of decreases, month of the change and the next",0.48723,0.094247,1.3202e-05,41114,32,274,66
+H5 increases minus decreases,-0.18821,0.10054,0.070675,41114,32,274,66
+"pass-through of increases, three months before",0.06005,0.084959,0.48496,41114,32,274,66
+"pass-through of decreases, three months before",0.053097,0.04704,0.26766,41114,32,274,66

@@ -7,3 +7,7 @@ Terms: Eurostat's copyright notice allows reuse, commercial or not, provided the
 (https://ec.europa.eu/eurostat/help/copyright-notice); the data are offered under CC BY 4.0. Credit: (c) European Union, Eurostat.
 The files are unchanged copies.
 isoc_ec_ibuy.tsv.gz is not tracked in git for its size (13 MB); its checksum is in checksums.csv and data/processed/price_panel.csv holds the values used.
+Added on 2026-12-24: prc_hicp_midx (harmonised index of consumer prices, monthly, 2015=100), prc_hicp_cind (the same at constant tax rates),
+isoc_ci_ac_i (individuals, internet activities), nama_10_gdp (fetched in part: yearly real growth of gross domestic product, key A.CLV_PCH_PRE.B1GQ).
+prc_hicp_midx.tsv.gz (16 MB) and isoc_ci_ac_i.tsv.gz (12 MB) are not tracked for their size; their checksums are in checksums.csv and
+data/processed/tax_panel.csv and online_use.csv hold the values used.

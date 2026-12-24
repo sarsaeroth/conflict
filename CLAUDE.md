@@ -95,7 +95,7 @@ for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; do
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # needs the cyber, trade and markets downloads
 for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # about twenty-five minutes; needs the cyber, economy and trade downloads
-for s in tariffs/scripts/[0-9]*.py; do OMP_NUM_THREADS=1 .venv/bin/python "$s"; done  # under a minute
+for s in tariffs/scripts/[0-9]*.py; do OMP_NUM_THREADS=1 .venv/bin/python "$s"; done  # about eight minutes
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -286,8 +286,12 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   Leave out the states with `NATOAndOthers` set: their training is not reported after 2000. A change over the next five years must hold the starting level fixed: without it, drift back to normal looks like an effect.
   No open training data for China, Russia, France or Britain: NDU's military diplomacy database refuses scripts, Carnegie's police training data is unpublished.
 - `tariffs/` — started 2026-12-22 (design and results in conflict-zdj.14). `notebooks/tariffs_online_trade.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_tariffs.py`. `01` fetches four Eurostat tables
-  (CC BY 4.0; kept by checksum because Eurostat revises; the 13 MB survey table is ignored for size); `02` builds `data/processed/price_panel.csv` (30 countries, 17 categories; `HEAVY`, `COMPARISON`, `SERVICES` and the
+  (CC BY 4.0; kept by checksum because Eurostat revises; the three tables over 10 MB are ignored for size), and four more for the second round; `02` builds `data/processed/price_panel.csv` (30 countries, 17 categories; `HEAVY`, `COMPARISON`, `SERVICES` and the
   mapping of survey questions to categories were fixed before the data were opened: do not change them); `03` tests H1 to H3 and corrects the four together (run with `OMP_NUM_THREADS=1`: twenty seconds, otherwise minutes); `04` figures.
+  Second round on information (design in conflict-zdj.14.2): `05` builds `tax_panel.csv` (monthly price change by country and class, and the tax change `s` = change in the price index minus change in the index at constant tax rates;
+  its `CLASSES` were fixed beforehand) and `online_use.csv`; `06` tests H4 to H7 (seven minutes: 10,000 shuffles twice) and writes `headline_tests_all.csv`, the eight tests corrected together: report that file, not `headline_tests.csv`; `07` its figure.
+  Monthly prices cannot show speed of adjustment (all movement is in the month of the change): test amounts only. Never pool tax rises and cuts. Looking up goods online and buying online correlate .91 across country-years: do not claim to separate them
+  across countries. The clustered test gives about 10% false alarms here: report the shuffled p-value beside it. The single date of 1 July 2021 (EU parcel tax) is not a test: four rules changed, no country untreated.
   Fit regressions with many dummy effects and 30 clusters by partialling the effects out (`fit()` in `03`): statsmodels' clustered errors come out undefined otherwise. The price index on the EU27_2020 base starts in 2003;
   earlier years exist only on the EU15 base. The US was ruled out: BEA regional price parities measure goods prices in 32 areas, apps.bea.gov disallows scripts in `/regional/`, and no open source has online buying by region.
   Do not open the Harvard tariff tracker files before the tariff test of conflict-zdj.14.1 is designed: they are its outcome.

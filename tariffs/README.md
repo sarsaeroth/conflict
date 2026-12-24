@@ -1,6 +1,6 @@
 # Tariffs and digital trade
 
-**Status:** first test done on Europe and written up in [`notebooks/tariffs_online_trade.ipynb`](notebooks/tariffs_online_trade.ipynb) (scripts 01-11; built by `.work/tools/nb_tariffs.py`). None of eleven designed tests survives correction. A third round on regions inside the United Kingdom was added the same day (`conflict-zdj.14.3`); Poland's regional prices are still to be fetched (`conflict-zdj.14.5`). A second round on instant information (seeing prices, apart from buying) was added on 24 December 2026 (`conflict-zdj.14.2`). Tracked as `conflict-zdj.14` (`bd show conflict-zdj.14`).
+**Status:** first test done on Europe and written up in [`notebooks/tariffs_online_trade.ipynb`](notebooks/tariffs_online_trade.ipynb) (scripts 01-15; built by `.work/tools/nb_tariffs.py`). One of fourteen designed tests survives correction in the direction it predicted. A fourth round on the UK before online buying (1988-1995) was added the same day (`conflict-zdj.14.6`). A third round on regions inside the United Kingdom was added the same day (`conflict-zdj.14.3`); Poland's regional prices are still to be fetched (`conflict-zdj.14.5`). A second round on instant information (seeing prices, apart from buying) was added on 24 December 2026 (`conflict-zdj.14.2`). Tracked as `conflict-zdj.14` (`bd show conflict-zdj.14`).
 
 **First results** (30 European countries, 2004-2019; design fixed in `conflict-zdj.14` before the data were opened)
 - Goods that ship (clothes, electronics, furniture) cost nearly the same across countries, so what an income buys of them differs across countries about twice as much as for local services (spread 0.46 against 0.23 in 2019). This is the pattern in the argument, as a level.
@@ -21,8 +21,14 @@
 - Inside the UK, food and goods bought online already differed in price between regions by no more than chance sampling of shops in 2010; only services differ, by about a tenth.
 - The spread across regions did not fall faster for goods bought online than for food: the designed test has the opposite sign (p = 0.008) and fails its checks (chains only p = 0.93), and its noise correction over-corrects where national firms are priced in every region.
 - Regions with more online buying did not move closer to the national price (p = 0.69).
-- For each 1% more regional income, shop prices are 0.35% higher for services, 0.25% for goods bought online and 0.04% for food (online-bought against services: p = 0.14). The kind of good whose price ignores local income is food, sold by national chains.
+- For each 1% more regional income, shop prices are 0.35% higher for services, 0.25% for goods bought online and 0.04% for food (online-bought against services: p = 0.15). The kind of good whose price ignores local income is food, sold by national chains.
 - The file holds locally collected shop prices only: chains with one national price and items priced online are collected centrally and are not in it.
+
+**Fourth round: before online buying** (the same shop prices for October to December 1988-1995, against 2010-2019; design fixed in `conflict-zdj.14.6` before any early price was analysed)
+- Around 1990 prices of goods did differ between UK regions: the spread was 1.33 times chance for goods now bought online (about 6%) and 1.91 for food (about 5%). In 2010-2019 both are at chance (fall for goods bought online: p < 0.001, survives both corrections).
+- Food evened out more than goods bought online (p = 0.003, opposite to what online trade would predict).
+- Chains' share of sellers rose from about 60% to over 80%, and chains stopped pricing by region (1.16 and 1.48 times chance then, 0.75 now). Independent sellers differ between regions as before.
+- No open data for 1996 to 2009: the change cannot be dated, and a part for online buying in those years cannot be ruled out.
 
 **General question.** Does online trade even out prices across places while pulling buying power apart, and is that what tariffs defend against?
 

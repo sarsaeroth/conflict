@@ -1,0 +1,456 @@
+item,group,how
+210101,comparison,first four digits
+210102,comparison,same item
+210105,comparison,first four digits
+210106,comparison,same item
+210107,comparison,first four digits
+210201,comparison,same item
+210202,comparison,first four digits
+210204,comparison,same item
+210205,comparison,first four digits
+210301,comparison,same item
+210302,comparison,same item
+210304,comparison,first four digits
+210305,comparison,first four digits
+210306,comparison,first four digits
+210312,comparison,first four digits
+210316,comparison,first four digits
+210317,comparison,same item
+210318,comparison,first four digits
+210403,comparison,same item
+210405,comparison,first four digits
+210406,comparison,same item
+210407,comparison,first four digits
+210413,comparison,same item
+210414,comparison,same item
+210501,comparison,same item
+210502,comparison,same item
+210604,comparison,first four digits
+210606,comparison,same item
+210701,comparison,first four digits
+210703,comparison,same item
+210802,comparison,same item
+210805,comparison,first four digits
+210903,comparison,first four digits
+210904,comparison,first four digits
+210905,comparison,same item
+210906,comparison,first four digits
+210907,comparison,first four digits
+211001,comparison,first four digits
+211003,comparison,first four digits
+211004,comparison,first four digits
+211005,comparison,first four digits
+211007,comparison,same item
+211008,comparison,first four digits
+211009,comparison,first four digits
+211010,comparison,same item
+211011,comparison,same item
+211012,comparison,first four digits
+211104,comparison,first four digits
+211202,comparison,first four digits
+211203,comparison,first four digits
+211204,comparison,first four digits
+211207,comparison,same item
+211301,comparison,same item
+211404,comparison,first four digits
+211501,comparison,same item
+211502,comparison,first four digits
+211504,comparison,first four digits
+211505,comparison,first four digits
+211601,comparison,first four digits
+211602,comparison,same item
+211701,comparison,first four digits
+211709,comparison,same item
+211710,comparison,same item
+211802,comparison,first four digits
+211803,comparison,first four digits
+211804,comparison,first four digits
+211805,comparison,first four digits
+211901,comparison,same item
+211902,comparison,first four digits
+212001,comparison,same item
+212003,comparison,first four digits
+212004,comparison,first four digits
+212005,comparison,first four digits
+212006,comparison,same item
+212008,comparison,same item
+212009,comparison,first four digits
+212010,comparison,same item
+212011,comparison,same item
+212012,comparison,same item
+212013,comparison,first four digits
+212101,comparison,same item
+212202,comparison,same item
+212203,comparison,first four digits
+212207,comparison,same item
+212209,comparison,first four digits
+212211,comparison,same item
+212212,comparison,first four digits
+212214,comparison,same item
+212215,comparison,same item
+212217,comparison,same item
+212402,comparison,same item
+212404,comparison,same item
+212405,comparison,same item
+212501,comparison,first four digits
+212503,comparison,first four digits
+212504,comparison,same item
+212505,comparison,first four digits
+212506,comparison,first four digits
+212507,comparison,first four digits
+212508,comparison,first four digits
+212510,comparison,same item
+212511,comparison,same item
+212513,comparison,first four digits
+212601,comparison,same item
+212603,comparison,same item
+212608,comparison,same item
+212609,comparison,same item
+212611,comparison,first four digits
+212701,comparison,first four digits
+212702,comparison,first four digits
+212703,comparison,first four digits
+212705,comparison,first four digits
+212707,comparison,first four digits
+212708,comparison,first four digits
+212709,comparison,same item
+212710,comparison,same item
+212712,comparison,same item
+212714,comparison,first four digits
+212715,comparison,same item
+212805,comparison,first four digits
+212806,comparison,same item
+212901,comparison,first four digits
+212905,comparison,same item
+212907,comparison,first four digits
+212910,comparison,same item
+212911,comparison,first four digits
+212912,comparison,first four digits
+212913,comparison,first four digits
+212914,comparison,same item
+212916,comparison,first four digits
+212917,comparison,same item
+212918,comparison,same item
+212920,comparison,first four digits
+212921,comparison,first four digits
+212922,comparison,first four digits
+212923,comparison,same item
+212924,comparison,same item
+212925,comparison,first four digits
+212926,comparison,first four digits
+213001,comparison,same item
+213003,comparison,same item
+213004,comparison,first four digits
+220104,services,first four digits
+220106,services,same item
+220107,services,same item
+220108,services,first four digits
+220109,services,first four digits
+220110,services,first four digits
+220205,services,same item
+220206,services,first four digits
+220207,services,first four digits
+220301,services,same item
+220303,services,same item
+220304,services,same item
+220305,services,same item
+220310,services,same item
+220311,services,first four digits
+220314,services,first four digits
+220315,services,first four digits
+310102,services,same item
+310103,services,first four digits
+310104,services,same item
+310105,services,first four digits
+310106,services,first four digits
+310107,services,first four digits
+310108,services,first four digits
+310201,,left out
+310202,,left out
+310203,,left out
+310204,,left out
+310205,,left out
+310206,,left out
+310301,services,same item
+310302,services,same item
+310303,,left out
+310304,,left out
+310305,,left out
+310401,,left out
+310403,,left out
+310404,,left out
+310405,,left out
+310406,,left out
+310407,,left out
+310409,,left out
+310412,,left out
+310415,,left out
+320102,,left out
+320103,,left out
+320105,,left out
+320107,,left out
+320108,,left out
+320109,,left out
+320110,,left out
+320111,,left out
+320201,,left out
+320205,,left out
+410101,,left out
+410103,,left out
+410502,services,first four digits
+410504,services,first four digits
+410508,services,same item
+410509,services,same item
+410513,services,first four digits
+410602,heavy,first four digits
+410603,heavy,first four digits
+410604,heavy,first four digits
+410605,heavy,first four digits
+410607,heavy,first four digits
+410610,heavy,same item
+410611,heavy,same item
+410613,heavy,first four digits
+410614,heavy,same item
+410618,heavy,first four digits
+410619,heavy,first four digits
+410620,heavy,first four digits
+410621,heavy,first four digits
+410622,heavy,first four digits
+420101,,left out
+420102,,left out
+420103,,left out
+420104,,left out
+430101,heavy,same item
+430102,heavy,first four digits
+430103,heavy,first four digits
+430104,heavy,same item
+430105,heavy,first four digits
+430106,heavy,first four digits
+430108,heavy,same item
+430110,heavy,first four digits
+430112,heavy,same item
+430117,heavy,first four digits
+430118,heavy,same item
+430119,heavy,same item
+430120,heavy,same item
+430202,heavy,first four digits
+430204,heavy,same item
+430206,heavy,same item
+430211,heavy,same item
+430213,heavy,first four digits
+430214,heavy,first four digits
+430215,heavy,first four digits
+430216,heavy,same item
+430219,heavy,first four digits
+430301,heavy,first four digits
+430304,heavy,same item
+430305,heavy,first four digits
+430306,heavy,first four digits
+430307,heavy,same item
+430311,heavy,first four digits
+430312,heavy,first four digits
+430314,heavy,first four digits
+430404,heavy,first four digits
+430405,heavy,same item
+430407,heavy,same item
+430408,heavy,first four digits
+430409,heavy,same item
+430410,heavy,first four digits
+430413,heavy,same item
+430414,heavy,same item
+430415,heavy,first four digits
+430416,heavy,first four digits
+430501,heavy,first four digits
+430503,heavy,same item
+430505,heavy,first four digits
+430507,heavy,first four digits
+430509,heavy,first four digits
+430510,heavy,first four digits
+430511,heavy,first four digits
+430513,heavy,same item
+430515,heavy,same item
+430516,heavy,first four digits
+430517,heavy,first four digits
+430518,heavy,first four digits
+430519,heavy,first four digits
+430520,heavy,first four digits
+430521,heavy,first four digits
+430608,,left out
+430611,,left out
+430612,,left out
+440101,services,same item
+440102,services,first four digits
+440103,services,first four digits
+440104,services,same item
+440105,services,first four digits
+440110,services,first four digits
+440111,services,first four digits
+440113,services,same item
+440206,,left out
+440217,,left out
+510101,heavy,same item
+510102,heavy,first four digits
+510104,heavy,same item
+510105,heavy,first four digits
+510106,heavy,same item
+510107,heavy,first four digits
+510108,heavy,same item
+510109,heavy,same item
+510110,heavy,first four digits
+510113,heavy,same item
+510114,heavy,first four digits
+510201,heavy,first four digits
+510202,heavy,first four digits
+510204,heavy,first four digits
+510205,heavy,first four digits
+510206,heavy,same item
+510208,heavy,same item
+510209,heavy,first four digits
+510211,heavy,first four digits
+510212,heavy,same item
+510213,heavy,first four digits
+510214,heavy,first four digits
+510215,heavy,same item
+510217,heavy,first four digits
+510218,heavy,first four digits
+510301,heavy,first four digits
+510303,heavy,first four digits
+510305,heavy,first four digits
+510307,heavy,first four digits
+510309,heavy,first four digits
+510311,heavy,first four digits
+510312,heavy,first four digits
+510313,heavy,first four digits
+510314,heavy,first four digits
+510315,heavy,first four digits
+510402,heavy,same item
+510404,heavy,first four digits
+510405,heavy,same item
+510406,heavy,same item
+510407,heavy,same item
+510410,heavy,same item
+510411,heavy,same item
+510413,heavy,same item
+510415,heavy,same item
+510416,heavy,same item
+510418,heavy,first four digits
+510419,heavy,same item
+510424,heavy,first four digits
+510426,heavy,first four digits
+510427,heavy,first four digits
+510428,heavy,same item
+510501,heavy,same item
+510502,heavy,first four digits
+510503,heavy,first four digits
+510504,heavy,first four digits
+510505,heavy,first four digits
+510506,heavy,same item
+510507,heavy,same item
+510508,heavy,same item
+510510,heavy,first four digits
+510511,heavy,first four digits
+510512,heavy,first four digits
+520102,heavy,first four digits
+520103,heavy,first four digits
+520104,heavy,first four digits
+520105,heavy,first four digits
+520106,heavy,first four digits
+520108,heavy,first four digits
+520109,heavy,first four digits
+520111,heavy,first four digits
+520113,heavy,first four digits
+520114,heavy,first four digits
+520115,heavy,first four digits
+520116,heavy,first four digits
+520117,heavy,first four digits
+520201,,left out
+520202,,left out
+520203,,left out
+520206,,left out
+520208,,left out
+520209,,left out
+520213,,left out
+520214,,left out
+520215,,left out
+520216,,left out
+520217,,left out
+520219,,left out
+520220,,left out
+520221,,left out
+520222,,left out
+520223,,left out
+520224,,left out
+520225,,left out
+520301,services,same item
+520303,services,same item
+520309,services,first four digits
+520310,services,first four digits
+520311,services,same item
+610201,services,first four digits
+610204,services,first four digits
+610211,services,first four digits
+610212,services,first four digits
+610213,services,first four digits
+610214,services,first four digits
+610217,services,first four digits
+610219,services,first four digits
+610221,services,first four digits
+610222,services,first four digits
+610301,,left out
+610303,,left out
+610304,,left out
+610305,,left out
+610306,,left out
+620303,heavy,first four digits
+620304,heavy,first four digits
+620305,heavy,first four digits
+620307,heavy,first four digits
+620308,heavy,first four digits
+620309,heavy,first four digits
+630104,heavy,first four digits
+630105,heavy,first four digits
+630106,heavy,first four digits
+630108,heavy,first four digits
+630109,heavy,first four digits
+630110,heavy,first four digits
+630111,heavy,first four digits
+630204,heavy,first four digits
+630205,heavy,first four digits
+630206,heavy,first four digits
+630207,heavy,first four digits
+630208,heavy,first four digits
+630210,heavy,first four digits
+630305,,left out
+630306,,left out
+630307,,left out
+630309,,left out
+630312,,left out
+630313,,left out
+630314,,left out
+630317,heavy,same item
+630318,,left out
+630320,services,same item
+630322,,left out
+630324,,left out
+630325,,left out
+630328,,left out
+630419,heavy,first four digits
+630504,heavy,first four digits
+630505,heavy,same item
+630507,heavy,first four digits
+630509,heavy,first four digits
+630510,heavy,first four digits
+630512,heavy,first four digits
+630514,heavy,first four digits
+630516,heavy,first four digits
+630517,heavy,first four digits
+640110,,left out
+640206,services,first four digits
+640207,services,same item
+640209,services,first four digits
+640212,services,same item
+640214,services,first four digits
+640215,services,first four digits
+640218,services,first four digits
+640219,services,same item
+640220,services,first four digits

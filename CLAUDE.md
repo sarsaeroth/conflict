@@ -95,7 +95,7 @@ for s in sabotage/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; do
 for s in trade/scripts/[0-9]*.py; do MPLBACKEND=Agg .venv/bin/python "$s"; done
 for s in drafting/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # needs the cyber, trade and markets downloads
 for s in training/scripts/[0-9]*.py; do .venv/bin/python "$s"; done  # about twenty-five minutes; needs the cyber, economy and trade downloads
-for s in tariffs/scripts/[0-9]*.py; do OMP_NUM_THREADS=1 .venv/bin/python "$s"; done  # about eight minutes
+for s in tariffs/scripts/[0-9]*.py; do OMP_NUM_THREADS=1 .venv/bin/python "$s"; done  # about half an hour (step 13 reads spreadsheets for fifteen minutes)
 
 # Extension pipeline (needs cyber/data/processed/dcid_v2_normalized.csv from P1 step 01)
 for s in cyber/extension/scripts/0*.py; do .venv/bin/python "$s"; done
@@ -297,6 +297,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   were fixed beforehand); `10` tests H8 to H10 and writes `headline_tests_combined.csv`, the eleven tests corrected together: report that file; `11` figures. In the quotes a seller code is usually a firm, not one shop, and national-price chains and
   items priced online are not in the file at all. Regional averages of goods differ by no more than chance: always set a spread beside the placebo with regions shuffled (`shops_kind` "all, regions shuffled"). Subtracting within-region variance over
   the number of sellers over-corrects (the same firms are in every region): do not rely on `net`. Twelve regions: shuffle regions or items for p-values.
+  Fourth round, before online buying (design in conflict-zdj.14.6): `12` fetches the office's quotes for 1988-1995 (release 007392, OGL; 860 MB, ignored for size; column names are padded with spaces and a missing region is "."); `13` builds `uk_sellers.parquet`
+  (ignored; one price per seller, item and year for both eras; fifteen minutes of spreadsheet reading) and gives early items their kind by item number; `14` tests H11 to H13 and writes `headline_tests_fourteen.csv`, the fourteen tests corrected together: report that file
+  (3 pass Benjamini-Hochberg, 1 the stricter column; two of the three have signs opposite to their hypotheses); `15` its figure. Measure spread across regions as a multiple of the regions-shuffled spread. Quotes for February 1996 to 2009 are only on the
+  National Archives web archive, which refuses scripts, and Davies's joined file is in a Dropbox folder whose robots file disallows it: do not route around either. The eras have different sellers and variety: never compare raw spreads across them.
   Fit regressions with many dummy effects and 30 clusters by partialling the effects out (`fit()` in `03`): statsmodels' clustered errors come out undefined otherwise. The price index on the EU27_2020 base starts in 2003;
   earlier years exist only on the EU15 base. The US was ruled out: BEA regional price parities measure goods prices in 32 areas, apps.bea.gov disallows scripts in `/regional/`, and no open source has online buying by region.
   Do not open the Harvard tariff tracker files before the tariff test of conflict-zdj.14.1 is designed: they are its outcome.

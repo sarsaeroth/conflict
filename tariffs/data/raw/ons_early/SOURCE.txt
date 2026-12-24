@@ -1,0 +1,10 @@
+Source: Office for National Statistics (UK), "Consumer price inflation price quotes (1988 to 1996)", user requested data,
+reference 007392, released 25 August 2017
+(https://www.ons.gov.uk/economy/inflationandpriceindices/adhocs/007392consumerpriceinflationpricequotes1988to1996).
+Fetched by tariffs/scripts/12_fetch_early_quotes.py on 2026-12-24: the yearly files for 1988 to 1994 and the fourth quarter of 1995.
+Terms: "All content is available under the Open Government Licence v3.0, except where otherwise stated". Credit: Contains public
+sector information licensed under the Open Government Licence v3.0. The site had no robots.txt on that date.
+The office's note in each file: "extracted from archives on a best endeavor basis ... users should exercise caution when drawing
+conclusions from them."
+The files (860 MB) are not tracked in git for their size; their checksums are in checksums.csv.
+Quotes for February 1996 to 2009 are not openly served (National Archives web archive only, which refuses scripts): not fetched.

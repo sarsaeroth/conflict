@@ -248,7 +248,15 @@ A third round goes inside one country: shop prices of the same items in the 12 r
 - **The good whose price ignores local income is food**, sold by national chains (0.04% for each 1% of
   income, against 0.25% for goods bought online and 0.35% for services).
 
-None of eleven designed tests survives correction. Leverage and the motive for tariffs are not tested yet;
+A fourth round goes back before online buying, to the same shop prices in 1988 to 1995.
+
+- **Around 1990 goods did cost different amounts in different regions** (about 6% for goods now bought
+  online, 5% for food); by 2010 they did not (p<0.001).
+- **Food evened out most, and the change is inside chains**, whose share of sellers rose from about 60% to
+  over 80%. Independent shops still price locally. One price across the UK is the work of national
+  retailers; the years 1996 to 2009 have no open data.
+
+One of fourteen designed tests survives correction in the direction it predicted. Leverage and the motive for tariffs are not tested yet;
 the United States could not be used, because its regional price figures measure goods prices in 32 areas only.
 Data: Eurostat (CC BY 4.0); UK Office for National Statistics (Open Government Licence v3.0).
 

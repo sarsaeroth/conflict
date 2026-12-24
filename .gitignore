@@ -139,3 +139,5 @@ tariffs/data/raw/eurostat/isoc_ci_ac_i.tsv.gz
 tariffs/data/raw/ons/*.zip
 tariffs/data/raw/ons/upload-pricequote*.csv
 tariffs/data/processed/uk_region_items.csv
+tariffs/data/raw/ons_early/*.zip
+tariffs/data/processed/uk_sellers.parquet

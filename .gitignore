@@ -135,3 +135,7 @@ training/data/processed/provider_panel.csv
 tariffs/data/raw/eurostat/isoc_ec_ibuy.tsv.gz
 tariffs/data/raw/eurostat/prc_hicp_midx.tsv.gz
 tariffs/data/raw/eurostat/isoc_ci_ac_i.tsv.gz
+# tariffs: UK price quotes (OGL v3.0, fetched by tariffs/scripts/08; ignored for size, checksums tracked)
+tariffs/data/raw/ons/*.zip
+tariffs/data/raw/ons/upload-pricequote*.csv
+tariffs/data/processed/uk_region_items.csv

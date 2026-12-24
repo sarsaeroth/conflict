@@ -1,0 +1,5 @@
+check,b,se,p,p_shuffled,false_alarm_rate,detection_rate_planted,planted,rows
+as designed,-0.0020416,0.0035761,0.57955,0.6914,0.087,0.498,-0.010425,120
+bracket: difference in 1/shops held fixed,-0.0012523,0.0037753,0.74635,,,,,120
+online-heavy goods alone,-0.0027299,0.0045732,0.56264,,,,,120
+food alone,-0.00068833,0.001704,0.694,,,,,120

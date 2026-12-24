@@ -1,0 +1,5 @@
+Source: Statistics Poland, Local Data Bank, table P2917 "Retail prices of selected consumer goods and services (monthly data)",
+through its open interface (https://bdl.stat.gov.pl/api/v1/). Fetched by tariffs/scripts/08_fetch_regions.py.
+Terms: Creative Commons Attribution 4.0. Anonymous use is limited (documented as 100 calls in 15 minutes and 1,000 in 12 hours).
+On 2026-12-24 the interface answered "too many requests" after a few dozen calls and asked for about nine hours' wait, so no price
+file has been fetched yet (conflict-zdj.14.5). The step stops when told to wait long; run it again later. Do not route around the limit.

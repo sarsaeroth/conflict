@@ -1,0 +1,9 @@
+Source: Office for National Statistics (UK), "Consumer price inflation item indices and price quotes"
+(https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/consumerpriceindicescpiandretailpricesindexrpiitemindicesandpricequotes)
+and "Regional gross disposable household income" (1997 to 2024 edition). Fetched by tariffs/scripts/08_fetch_regions.py on 2026-12-24.
+Files: price quotes for 2010 to 2014 (yearly zips), the fourth quarters of 2015 and 2016, March to December 2017, October to December
+of 2018 and 2019; the lists of items by class for 2016 to 2019; the regional income workbook.
+Terms: "Open Government Licence v3.0, except where otherwise stated". Credit: Contains public sector information licensed under the
+Open Government Licence v3.0. The site had no robots.txt on that date.
+The price-quote files (about 400 MB) are not tracked in git for their size; their checksums are in checksums.csv.
+The table built from them, data/processed/uk_region_items.csv (20 MB), is not tracked either and is rebuilt by step 09.

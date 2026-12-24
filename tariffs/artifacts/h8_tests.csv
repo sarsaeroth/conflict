@@ -1,0 +1,11 @@
+check,b,se,p,p_shuffled,change_first,change_second,items_first,items_second,level_2010_11_first,level_2010_11_second
+"as designed: spread net of sampling noise, items in all ten years",0.0047226,0.0018118,0.010277,0.0084,0.0040432,-0.00067942,97,93,-0.003271,0.00057472
+"raw spread, noise left in",0.0029143,0.0016071,0.07205,0.0706,0.0032916,0.0003773,97,93,0.022866,0.0069167
+at least 10 shops in every region: too few items (69 and 10 items),,,,,,,,,,
+chains only,-0.00017641,0.0019223,0.92704,0.9292,-0.0013889,-0.0012125,88,78,-0.0063376,-0.001109
+independents only: too few items (1 and 0 items),,,,,,,,,,
+without sale quotes,0.0022923,0.0018571,0.21942,0.2653,0.0016406,-0.00065166,94,73,-0.0025059,0.00047616
+all items with five or more years,0.0045866,0.0018911,0.016327,0.0114,0.0041719,-0.00041469,149,143,-0.003249,0.00046219
+placebo: regions shuffled inside item and year,-0.00038342,0.0013299,0.77362,0.7719,-0.00043409,-5.067e-05,97,93,-0.00033714,-0.00027531
+standard deviation in place of variance (negative values set to zero),0.010599,0.0072061,0.1432,0.1489,0.01389,0.0032918,97,93,0.026044,0.023292
+services against food (description),0.0020845,0.0013463,0.12778,0.1113,0.0014051,-0.00067942,32,93,0.0082323,0.00057472

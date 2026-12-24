@@ -239,9 +239,18 @@ A second round asks whether the instant information of online markets matters, a
   0.42 under a stricter check). Monthly prices cannot show speed.
 - **Looking apart from buying is not shown to close price gaps** (p=0.61).
 
-None of eight designed tests survives correction. Leverage and the motive for tariffs are not tested yet;
+A third round goes inside one country: shop prices of the same items in the 12 regions of the UK, 2010 to 2019.
+
+- **Goods already cost the same in every region in 2010**: food and goods bought online differ between
+  regions by no more than chance; only services differ.
+- **Nothing is shown to move with online buying** (p=0.69), and the spread did not fall faster for goods
+  bought online than for food.
+- **The good whose price ignores local income is food**, sold by national chains (0.04% for each 1% of
+  income, against 0.25% for goods bought online and 0.35% for services).
+
+None of eleven designed tests survives correction. Leverage and the motive for tariffs are not tested yet;
 the United States could not be used, because its regional price figures measure goods prices in 32 areas only.
-Data: Eurostat (CC BY 4.0).
+Data: Eurostat (CC BY 4.0); UK Office for National Statistics (Open Government Licence v3.0).
 
 ## Planned
 

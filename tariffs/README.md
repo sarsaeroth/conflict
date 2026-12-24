@@ -1,6 +1,6 @@
 # Tariffs and digital trade
 
-**Status:** first test done on Europe and written up in [`notebooks/tariffs_online_trade.ipynb`](notebooks/tariffs_online_trade.ipynb) (scripts 01-07; built by `.work/tools/nb_tariffs.py`). None of eight designed tests survives correction. A second round on instant information (seeing prices, apart from buying) was added on 24 December 2026 (`conflict-zdj.14.2`). Tracked as `conflict-zdj.14` (`bd show conflict-zdj.14`).
+**Status:** first test done on Europe and written up in [`notebooks/tariffs_online_trade.ipynb`](notebooks/tariffs_online_trade.ipynb) (scripts 01-11; built by `.work/tools/nb_tariffs.py`). None of eleven designed tests survives correction. A third round on regions inside the United Kingdom was added the same day (`conflict-zdj.14.3`); Poland's regional prices are still to be fetched (`conflict-zdj.14.5`). A second round on instant information (seeing prices, apart from buying) was added on 24 December 2026 (`conflict-zdj.14.2`). Tracked as `conflict-zdj.14` (`bd show conflict-zdj.14`).
 
 **First results** (30 European countries, 2004-2019; design fixed in `conflict-zdj.14` before the data were opened)
 - Goods that ship (clothes, electronics, furniture) cost nearly the same across countries, so what an income buys of them differs across countries about twice as much as for local services (spread 0.46 against 0.23 in 2019). This is the pattern in the argument, as a level.
@@ -17,6 +17,13 @@
 - Price gaps did not close where looking-up rose with buying held fixed (p = 0.61).
 - Not testable with open data so far: speed within a month, and the EU's parcel tax date of 1 July 2021 (four rules changed that day, no country untreated).
 
+**Third round: regions inside one country** (shop prices of about 500 items in the 12 UK regions, October to December 2010-2019; design fixed in `conflict-zdj.14.3` before any price was analysed)
+- Inside the UK, food and goods bought online already differed in price between regions by no more than chance sampling of shops in 2010; only services differ, by about a tenth.
+- The spread across regions did not fall faster for goods bought online than for food: the designed test has the opposite sign (p = 0.008) and fails its checks (chains only p = 0.93), and its noise correction over-corrects where national firms are priced in every region.
+- Regions with more online buying did not move closer to the national price (p = 0.69).
+- For each 1% more regional income, shop prices are 0.35% higher for services, 0.25% for goods bought online and 0.04% for food (online-bought against services: p = 0.14). The kind of good whose price ignores local income is food, sold by national chains.
+- The file holds locally collected shop prices only: chains with one national price and items priced online are collected centrally and are not in it.
+
 **General question.** Does online trade even out prices across places while pulling buying power apart, and is that what tariffs defend against?
 
 **The argument to test.**
@@ -27,7 +34,7 @@
 
 **Starting case.** The United States let parcels under $800 in without duty, the route by which foreign sellers sold direct to American buyers, and ended that in 2025. A tariff on digital trade at a known date.
 
-**Data.** Eurostat price level indices by category, its survey of online buying and internet use, and its monthly consumer prices with and without tax changes (CC BY 4.0; `data/raw/eurostat/`, fetched by step 01 and kept by checksum, since Eurostat revises its tables).
+**Data.** Eurostat price level indices by category, its survey of online buying and internet use, its monthly consumer prices with and without tax changes, and its regional survey of online buying; the UK Office for National Statistics' price quotes and regional incomes (Open Government Licence v3.0; `data/raw/ons/`, large files ignored for size) (Eurostat: CC BY 4.0; `data/raw/eurostat/`, fetched by step 01 and kept by checksum, since Eurostat revises its tables).
 
 Related: [`trade/`](../trade/) tests whether trade and finance buy political alignment.
 

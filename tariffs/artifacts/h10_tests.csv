@@ -1,0 +1,21 @@
+quantity,value,p_shuffled
+"slope, online-heavy goods",0.24685,
+"slope, food",0.041198,
+"slope, services",0.35028,
+H10 online-heavy minus services,-0.10343,0.1479
+online-heavy minus food (description),0.20565,0.0422
+"slope, online-heavy goods, 2010-2012",0.25198,
+"slope, food, 2010-2012",0.094508,
+"slope, services, 2010-2012",0.31939,
+"slope, online-heavy goods, 2017-2019",0.25,
+"slope, food, 2017-2019",0.026668,
+"slope, services, 2017-2019",0.35842,
+"slope, online-heavy goods, chains only",0.15197,
+"slope, food, chains only",-0.012906,
+"slope, services, chains only",0.11219,
+"slope, online-heavy goods, independents only",0.48376,
+"slope, food, independents only",0.43359,
+"slope, services, independents only",0.46186,
+"London against the mean of regions, log points, online-heavy goods",0.088039,
+"London against the mean of regions, log points, food",0.012694,
+"London against the mean of regions, log points, services",0.11217,

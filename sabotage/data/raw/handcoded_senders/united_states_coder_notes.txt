@@ -1,0 +1,138 @@
+UNITED STATES: coder notes for united_states.csv (acts 2010-01-01 to 2026-12-25; compiled 2026-12-25)
+=====================================================================================================
+29 rows, compiled by one coder without helpers. The rows are rebuilt by
+.work/sab_senders/west/united_states/build.py (scratch, not tracked), which also checks the coded values.
+
+HOW IT WAS SOURCED, AND THE MAIN LIMIT
+- All 20 web searches allowed for this sender were used. Events were found from memory and from Wikipedia pages,
+  then checked on pages that opened without sign-in: Wikipedia, Al Jazeera, RFE/RL, VOA, UPI, The National, Meduza,
+  The Moscow Times, Euronews, PBS, CBS, Fox News, Yahoo (Miami Herald and AP copies), Mexico News Daily, the
+  Philadelphia Inquirer (Washington Post copy). NPR timed out three times, SecurityWeek answered 403 and The Register
+  redirected to a paid gateway: none was worked around. The New York Times and Washington Post, whose reporting
+  several rows rest on, were not opened at all; those rows cite the outlets that relayed them.
+- Every date in the file rests on a page opened in this session. Where only a search summary gave a day, the cell is
+  blank and the notes say so.
+- No leaked intelligence material was used and no row rests on it.
+
+WHAT THIS LIST IS, AND HOW IT DIFFERS FROM THE OTHER SENDERS' LISTS
+- For most senders the accusers are courts, prosecutors and security services of states with independent judiciaries.
+  For the United States the accusers are mostly the governments of Iran, Venezuela, North Korea, Russia, China and
+  Belarus, and in most rows nothing but the accusation is public. The brief's rule 1 ("as alleged by a government")
+  was applied as written and not tightened, as the addendum requires; but 10 of the 29 rows are marked in notes as
+  "target's claim only" or "the reader may drop it". No court outside the accusing state has established US direction
+  of any act in the file.
+- Rows on firm ground (US officials on or off the record, or later admission): Datta Khel 2011, Hakimullah Mehsud
+  2013, the Internet Research Agency 2018 (later admitted), Iran cyber attack June 2019, the Yemen strike of
+  January 2020, the Russian grid implants (press, denied by the president), the 2019 landing in North Korea (press
+  only). Stuxnet is in a class of its own: never confirmed, but not seriously disputed.
+- Rule used for accusations by adversary governments: listed when an official body said, of that specific act, that
+  the US ordered it, carried it out, or ran the people who did. Not listed when the US was blamed in general terms
+  ("global arrogance", "the West benefits"), or for "facilitating" or "creating the conditions". See exclusions.
+
+CODING DECISIONS
+- Iranian nuclear scientists (5 rows) and Stuxnet are alleged jointly against Israel and the US and are already in
+  israel.csv (ISR-001, -003, -005, -006, -009, -011). They are repeated here because Iran's government named the US
+  each time (addendum rule 3); notes give the ISR id. Anyone pooling senders must not count them twice. The
+  attribution dates here are the first naming of the US that I could open, which for 29 Nov 2010 and 11 Jan 2012 is
+  later than the date in the Israel file (where "Western governments" or Israel alone were named first).
+- Drone campaign in Pakistan (CIA, unacknowledged strike by strike): addendum rule 1 applied. Two single strikes are
+  rows: Datta Khel (17 Mar 2011: army chief's condemnation, talks cancelled) and Hakimullah Mehsud (1 Nov 2013:
+  ambassador summoned). Both are flagged armed_conflict_short_of_war. Yearly tallies are below.
+- sender_acknowledged: "denied" needs an explicit denial of that act on a page opened; "no" covers no comment and
+  neither-confirm-nor-deny; "later_admitted" only for the Internet Research Agency operation (president, July 2020).
+- target_state for acts against a state's officials or premises abroad is that state, with the place in `location`:
+  the Yemen strike on an Iranian officer (Iran), the Madrid embassy raid (North Korea), the Bolivian president's
+  aircraft over Europe (Bolivia), Russia's bases in Syria (Russia). Nord Stream is given to Russia as majority owner;
+  the waters are Danish and Swedish economic zones.
+- Imprecise dates follow the other files: first day of the month or year, with the precision column set.
+- Cyber rows: B where systems were reported disabled (Stuxnet, Internet Research Agency, Iran June 2019, the
+  Venezuelan blackout as alleged); C for the North Korean outage (no lasting damage); D for access said to be placed
+  for later use (Russian grid, China's time centre, Harbin). Hacking for information is out.
+- casualties counts killed plus injured where both are given (Zahedan 27 + 270; Datta Khel 44 + 10).
+- arrests are those made by the target state, except Madrid (one arrest, made by the US on Spain's warrant).
+
+BORDERLINE EXCLUSIONS (one line each; "not opened" means from memory, nothing verified this session)
+- Raymond Davis, Lahore, 27 Jan 2011: CIA contractor shot two men dead; a killing by a US agent but not a directed
+  act (self-defence claimed, charged with murder, freed 16 Mar 2011 after blood money). Opened: Wikipedia.
+- Strike on a Venezuelan dock, late Dec 2025: CIA drone strike by AP's sources, but the US president said publicly
+  on 26 and 29 Dec that the US had hit it: openly claimed, so out (rule 3). Venezuela did not acknowledge it.
+- US strikes on boats off Venezuela from Sept 2025, the capture of Venezuela's president in Jan 2026, strikes on
+  Iran in June 2025 and after, the killing of the Quds Force commander (3 Jan 2020), the raids on bin Laden (2011),
+  Abu Anas al-Libi (2013), Abu Khattala (2014), al-Zawahiri (2022): announced by the US. Out.
+- Caracas drone attack on the president, 4 Aug 2018: Venezuela blamed Colombia and exiles in Florida and asked for
+  US help; a minister said one drone was detonated from the US. No claim of US direction on the page. Out.
+- Abu Yahya al-Libi (4 June 2012, Pakistan): White House confirmed the death; counted in the tally only.
+- Wali-ur-Rehman (29 May 2013, Pakistan): no formal Pakistani response found on the page opened; tally only.
+- Hangu strike (21 Nov 2013, first outside the tribal areas; protests and a supply-route blockade): not opened.
+- Yemen, May 2010, deputy governor of Marib killed in a US strike; tribesmen attacked a pipeline and Yemen asked for
+  a pause (Wikipedia, citing The Times). No government attributed it publicly at the time, so it fails the
+  campaign rule. Likewise the wedding convoy strike at Rada, 12 Dec 2013 (15 dead).
+- Killing of al-Qaeda's deputy leader in Tehran, 7 Aug 2020 (ISR-036): press says Israel did it at US request; no
+  government names the US, so under addendum rule 3 it stays on Israel's list only.
+- Iranian petrol-station and railway cyber attacks of 2021 and 2023 (ISR-043, ISR-067): Iran's civil defence chief
+  is reported to have blamed the US and Israel for 2021; not opened here, left on Israel's list.
+- Chabahar bombing, Dec 2010 (Jundallah): Wikipedia says Iran blamed Pakistan's intelligence service. Out.
+- Tehran attacks 2017, Ahvaz parade 2018, Shiraz shrine 2022, Kerman 2024: Iranian leaders blamed the US and its
+  allies in general terms; claimed by other groups. Not opened; out as general blame.
+- Crocus City Hall, Moscow, 22 Mar 2024: Russia's security chief said Western services "facilitated" it. Not
+  opened; out as general blame, and tied to the Russia-Ukraine war.
+- Russian claims that the US guides Ukrainian strikes on Russia since 2022: acts of an open war. Out (rule 4).
+- Turkey, coup attempt of 15 July 2016, and the Istanbul bombing of Nov 2022: ministers hinted at or alleged a US
+  hand; never the government's formal position. Not opened; out.
+- Russians arrested abroad at US request and called "kidnappings" by Moscow (a pilot in Liberia 2010, a hacker in
+  the Maldives 2014): announced by the US as arrests. Not opened; out.
+- Capture of a Somali suspect at sea, April 2011, held on a ship for two months: not on a state's territory, and
+  announced later. Not opened; out.
+- Attacks on Cuba's embassies in Washington (2020, 2023) and Paris (2021): Cuba blamed US policy, not direction. Out.
+- Reported US plan to turn the Venezuelan president's pilot (press, Oct 2025): not carried out, press only. Out.
+- US overflights by surveillance drones (Iran 2011, Mexico 2025) and all hacking for information, including the
+  Chinese claims about a polytechnic university (2022) and an earthquake centre (2023): espionage. Out.
+- "Nitro Zeus" (reported plan to disable Iranian infrastructure) and arming of Syrian rebel groups: no dated act.
+
+TALLIES NOT BROKEN INTO ROWS
+- US drone strikes in Pakistan by year, New America Foundation as of 1 Jan 2018, from Wikipedia "Drone strikes in
+  Pakistan" (strikes / total killed): 2010 122/849; 2011 70/512; 2012 48/306; 2013 26/153; 2014 22/145; 2015 10/57;
+  2016 3/9; 2017 8/39. Wikipedia's infobox adds 1 strike in 2018 and none in 2019, and 430 strikes confirmed in all
+  (Bureau of Investigative Journalism). The president acknowledged the campaign on 30 Jan 2012.
+- US drone strikes in Yemen by year, from the estimate table in Wikipedia "Drone strikes in Yemen" (its source was
+  cut off in the copy read): 2010 2; 2011 12; 2012 56; 2013 25; 2014 18; 2015 24; 2016 43; 2017 48; 2018 41;
+  2019 11; 2020 4. New America's counts on the same page are lower (1, 9, 47, 24, 17, 24 for 2010-2015). Many of
+  the later strikes were announced by the US military and would be out in any case.
+- Somalia, Libya, Syria and Iraq strikes: not tallied; from 2016 on most were announced by the US military.
+- Venezuela: a July 2025 report speaks of 125 foreigners arrested as plotters (search summary, not opened); only
+  the September 2024 group, for which the CIA was named, is a row.
+- US sabotage of North Korean missile tests ("left of launch", press 2017) and of parts for Iran's missile
+  programme (press 2019): undated campaigns reported by newspapers; no rows.
+- China's computer emergency centre: "over 200,000" attacks on the Asian Winter Games systems (Wikipedia).
+
+SEARCHED AND NOT FOUND
+- 2026: two searches for acts in 2026 blamed on the US by a government (Venezuela, Cuba, Mexico, Iran, Russia,
+  Belarus, North Korea, Nicaragua, Colombia) found nothing that fits. The file has no row for 2026. After the
+  capture of Venezuela's president in January 2026 and the open fighting with Iran, most US uses of force in 2026
+  were announced, but a covert act reported only in the local press could have been missed.
+- No dedicated Wikipedia page was found for the Belarus plot of 2021, the North Korean outage of 2014, or the 2019
+  landing in North Korea (three title guesses returned 404).
+- Syria's claim that US helicopters set fire to wheat fields in Hasakah (May 2020) was not looked up.
+- The "Wiper" attack on Iran's oil ministry (April 2012) was not looked up.
+
+COMPLETENESS (honest estimate)
+- Acts the US has admitted or that US officials have described to the press: perhaps half are here. The gaps are
+  cyber operations (several against Iran in 2019-2024 were reported and not opened, e.g. September 2019 and a ship
+  in February 2024) and single unacknowledged strikes outside Pakistan.
+- Accusations by adversary governments: perhaps a third. Iran, Venezuela, Russia, North Korea, Cuba and China
+  announce "CIA-backed" plots often, mostly in their own languages and state media, and no list of them exists;
+  only those that reached English-language wire coverage and that I remembered are here. Venezuela alone has
+  announced many more than the five rows listed.
+- Years 2015-2016 and 2023 have no rows; that is more likely a gap in the search than a fact.
+- Counts are floors. Twenty searches were not enough to sweep year by year.
+
+NOT VERIFIED
+- Whether the US confirmed the Hakimullah Mehsud strike on the record; the review of ties after it (search summary).
+- The State Department "admission" of the Yemen strike of January 2020 that Wikipedia reports.
+- The handover day of Iran's letter of January 2012; the day of North Korea's statement on Madrid; the day of
+  China's statement on the time centre; the charge date in the September 2020 Venezuelan case; the first day
+  Venezuela's president blamed the US for the 2019 blackout; Mexico's first official statement on the 2024
+  abduction. All left blank or dated to the earliest page opened, as the notes column says.
+- The New York Times and Washington Post originals behind five rows (grid implants, Internet Research Agency,
+  Iran June 2019, Yemen 2020, North Korea 2019) were read only through other outlets.
+- Arrest numbers for the 2021 Belarus case (3, Meduza) and the Venezuelan cases come from the target governments.

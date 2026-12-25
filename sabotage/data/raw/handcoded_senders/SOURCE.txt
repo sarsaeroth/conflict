@@ -19,6 +19,20 @@ estimates of completeness:
   belarus.csv         33   half-two thirds second pass with search (see notes file)
   iran.csv           134   55-65%          second pass with search (see notes file)
 
+Added 25 December 2026 for the comparison of democratic and autocratic senders (conflict-9q8), under the
+same BRIEF.md with dates to 25 December 2026 and these extra rules: single strikes of a long campaign are
+listed only when a government attributed that strike and it killed a named senior figure or drew a notable
+response (the rule used for Israel's strikes in Syria); acts done with another state are listed only if an
+official body names this sender; no source resting on leaked intelligence material. FIRST PASS ONLY: these
+four have had no second pass, and most of their rows are accusations by the government that was hit, with
+no public evidence. Six United States rows are the same acts as Israel rows (Iran named both states).
+
+  file                 rows   estimate
+  united_states.csv      29   a third to a half
+  ukraine.csv            28   about half (acts outside its open war with Russia only)
+  united_kingdom.csv     14   half to two thirds of accusations reported in English
+  france.csv             13   about half
+
 Companion files: flags.csv (campaigns, weak state direction, non-state targets);
 attribution_source.csv (who made each attribution: the target state, an ally, a third
 state or media); recheck_blind_sample.csv, recheck_comparison.csv and recheck_notes.txt

@@ -1,0 +1,160 @@
+FRANCE - coder notes (compiled 2026-12-25; 13 rows, FRA-001 to FRA-013)
+Built by .work/sab_senders/west/france/build_france.py (rows held there as a list).
+
+READ THIS FIRST
+- The list is short and most of it is weak. Nine of the 13 rows are accusations by governments that had broken
+  with France (Mali, Niger, Burkina Faso, Central African Republic, Algeria, Madagascar's new rulers), usually
+  with no evidence made public and a flat French denial. Only two rows rest on something France itself conceded
+  (FRA-002, its missiles at a rebel base in Libya) or that a US official described (FRA-001).
+  No row has a French court, parliament or official inquiry behind it. The rows record what was alleged and
+  how the accuser answered; they are not findings that France did these things.
+- Working conditions: 18 of the 20 rationed web searches were used; all other pages were opened directly.
+  Refused (403) and left alone: nation.africa, barlamantoday.com, telquel.ma, afrik.com, modernghana.com,
+  afrique-sur7.fr. Not opened at all: Le Monde, Jeune Afrique, RFI, Mediapart, Africa Intelligence (paywalls or
+  sign-in expected), so French investigative reporting is under-used.
+- Placeholder days: FRA-001 (Nov 2016), FRA-002 (June 2019), FRA-007 (Dec 2024) and FRA-008 (Aug 2025) are known
+  to the month only; incident_date holds the first of the month. Never use those days in a day-level test.
+
+JUDGEMENT CALLS
+1. Proxy attacks blamed on France (mirror of the line used for India-Pakistan). The Sahel juntas say in general
+   terms that France arms and steers jihadists. That blanket claim is not listed. A row was written only where
+   a government named France for one dated attack within about a week, in a page I opened: Bourkou Bourkou
+   9 Aug 2023 (FRA-006), Niamey airport 29 Jan 2026 (FRA-010), the Mali attacks of 25 April 2026 (FRA-012).
+   All are conflict_context=proxy_conflict, perpetrator_type=militant_proxies. Islamic State claimed FRA-010
+   and al-Qaeda's affiliate and Tuareg separatists carried out FRA-012. A user who wants only acts with an
+   identified French hand should drop the proxy_conflict rows.
+2. FRA-012 is attributed by Niger, not by Mali. Niger is counted as "an ally acting with" the target because
+   the joint Sahel force it belongs to carried out air strikes in reply, and the statement was the Niger
+   government's own. No statement by Mali's government naming France for 25 April was found; a Malian
+   legislator said so to TASS on 10 July 2026. If only the target's own word counts, blank the attribution date.
+3. FRA-009 (Burkina Faso plot, 3 Jan 2026) is attributed to France only by Russia's foreign intelligence
+   service (2 Feb 2026). Burkina Faso's minister named a former ruler in Togo and money from Ivory Coast. It is
+   listed because rule 1 of the brief admits an allegation by any government or intelligence service, but
+   first_official_attribution_date is blank and attributed_by begins "THIRD STATE ONLY". Drop for a strict run.
+   The same Russian statement also alleges French plots in Mali, the Central African Republic and Madagascar,
+   without dated acts: not listed.
+4. Coup and mutiny plots (FRA-008, FRA-009, FRA-011, FRA-013). The brief's tiers do not name coups. Coded A
+   where killing was planned or shooting happened (FRA-009, FRA-013), D where the state says it caught
+   preparation only (FRA-008, FRA-011).
+5. FRA-013 (Niamey mutiny, 29 Aug 2026): the soldiers were Nigerien; coded recruited_locals because the
+   government says France instigated them. conflict_context=none (a mutiny, not the insurgency).
+6. FRA-008 attribution_level=court: a Malian court sentenced the French embassy employee to 20 years for
+   espionage and undermining state security (June 2026, day not found, so conviction_date is blank). He was
+   pardoned and released on 13 Aug 2026; Mali said the pardon did not undo the judgment. France says he was
+   an accredited embassy employee on a security-cooperation mission.
+7. FRA-002 (Javelin missiles at Gharyan): tier D (means present, not used by France). sender_acknowledged=
+   later_admitted for ownership only; France denies having handed them over. It is the one row where a covert
+   French military presence beside a force attacking the recognised government was conceded.
+8. FRA-001 (strike on an al-Qaeda-linked leader in Libya, Nov 2016): a single unacknowledged strike, so listed
+   as media_only (anonymous US officials). Under the addendum's rule for strike campaigns it would fail (no
+   on-record government attribution); it is kept because it is one strike, not a campaign. Wikipedia says the
+   US intelligence director's office later confirmed the man died in 2016 (date of that page not found).
+9. FRA-003 and FRA-004 (Central African Republic): both came amid a Russian-French contest for influence there.
+   In FRA-003 the prosecutor named no state and the man is a private ex-soldier: media_only. In FRA-004 the
+   four soldiers were UN peacekeepers from the Foreign Legion, three of them not French citizens; the
+   accusation came from the authorities and a prosecutor's inquiry: official_suspected. The UN denies both.
+10. FRA-005 (aircraft harassed, 15 June 2022): the only tier C row, taken from Mali's own table sent to the
+    Security Council. French forces were still in Mali under withdrawal, so this is an act by an openly present
+    force that Mali calls aggression. Flagged BORDERLINE.
+11. FRA-007 (Algeria): the whole case is one man's televised account on a state channel plus the summons.
+    Kept because the foreign ministry acted on it. Tier D, confidence low.
+12. FRA-011 (Madagascar): the prosecutors charged individuals and named no state; the link to France is the
+    foreign ministry's expulsion of an embassy agent "over acts linked to" the inquiry: official_suspected.
+    target_played_down=yes because the head of state then agreed with France's president to treat it as an
+    isolated incident.
+13. sender_acknowledged is "denied" where a French denial was read in a page opened, "no" otherwise.
+
+BORDERLINE EXCLUSIONS (one line each)
+- Benghazi, 17 July 2016: three French intelligence-service soldiers died in a helicopter brought down near
+  Benghazi while working with the eastern commander's forces; France admitted the presence on 20 July 2016
+  (Al Jazeera, opened). A covert presence, but no act in tiers A to D against the Libyan state is alleged.
+- Le Monde's February 2016 account of secret French operations in Libya, and the claim that France prompted
+  the November 2015 strike on the Islamic State leader in Libya: not opened; that strike was announced by the US.
+- Mali's letter to the Security Council (15 Aug 2022): besides FRA-005 it lists a helicopter said to have
+  picked up two jihadists near Lerneb on the night of 6-7 Aug 2022, and a "package dropped by Barkhane" near
+  Labezanga on 8 Aug 2022 that a patrol did not find. Alleged support, no physical effect on the target: not rows.
+- Gossi, 20-21 April 2022: Mali accused France of spying by drone and of "subversion" by publishing footage of
+  a mass grave. Espionage and information: out.
+- Niger, 31 July 2023 (junta says a French strike to free the deposed president was authorised) and 9 Sept 2023
+  (France said to be massing forces in neighbouring states): alleged plans, no act.
+- Niger, 3 Aug 2024 and 25 Dec 2024: the head of state said French intelligence officers expelled from Niger
+  had moved to Benin and Nigeria, that France armed Boko Haram near Lake Chad ("delivered on October 16") and
+  dealt with Islamic State's West Africa branch on 4 March 2024. No dated act against Niger is tied to France;
+  the pipeline attack at Gaya on 13 Dec 2024 was blamed on a Nigerian-based group and "foreign forces", not on
+  France by name in what I read.
+- Burkina Faso: four French intelligence-service staff arrested in Ouagadougou in December 2023 (1 Dec by one
+  search summary) and held a year on espionage charges; three French diplomats expelled in 2024 for
+  "subversive activities" (search summary only); the break of relations on 26 June 2026 citing support for
+  "subversive networks" and terrorists. Espionage or general accusation, no dated physical act: out.
+  The foiled plots announced in Sept 2023 and April 2025 were not blamed on France in what I read.
+- Niger, about Nov 2024: state television reported the arrest of a French former security manager of an oil
+  company as a presumed French intelligence agent (search summary only; page refused). Espionage: out.
+- Turkey, June 2020: four people arrested as spies for France (search result title only). Espionage: out.
+- Azerbaijan, Dec 2023: a French national held for espionage and two French diplomats expelled (from memory,
+  not opened). Espionage: out.
+- Madagascar, about 17 April 2026: a presidential adviser posted photographs of ten "French mercenaries" said
+  to have come on service passports to kill the head of state. A social-media claim, not taken up by the
+  prosecutors in what I read; mentioned in FRA-011's notes only. Prosecutors separately charged 13 people,
+  including a general, over a plot to kill him (search summary); no French link stated.
+- Madagascar, July 2021: two French nationals, one a former officer, arrested and later convicted over a plot
+  to kill the then president. No claim of French state direction found: out.
+- Equatorial Guinea, Dec 2017 coup attempt: the Wikipedia page read does not record any accusation against
+  France. Out.
+- Algeria, Feb 2023: the departure of a Franco-Algerian activist from Tunisia to France, which Algeria called a
+  clandestine exfiltration by French staff (from memory, not opened). No violence or damage: out.
+- Russia, 3 April 2024: the defence minister's remark to his French counterpart hoping French services were
+  not behind the Moscow concert-hall attack (from memory, not opened). An insinuation, not an allegation.
+- Open or announced French uses of force are out by rule: Libya 2011, Ivory Coast 2011, the Somalia hostage
+  raid of Jan 2013, operations in Mali and the Sahel from 2013, strikes in Syria and Iraq, the Chad strikes of
+  Feb 2019, hostage rescues, tanker boardings in 2025-26, help to Benin's government in Dec 2025.
+- Killings of jihadist leaders in the Sahel with the host government's consent at the time: not acts against
+  that state.
+- The 2010 attempted break-in at a hotel room in Toulouse by French intelligence officers: on French soil.
+- "Animal Farm" malware attributed to France: espionage, and the attribution rests on leaked material. Out.
+- Arms supplied to Syrian rebels from 2012 (later admitted by the then president, from memory): support to a
+  party, no act in tiers A to D by France.
+
+TALLIES NOT BROKEN INTO ROWS
+- Mali, letter S/2022/622 (read in full): "more than 50" deliberate violations of Malian airspace since the
+  start of 2022, mostly by French forces; the enclosed table dates 16 entries (11, 12, 18, 20 Jan; Feb-June;
+  15 June; 6, 6-7 and 8 Aug 2022). It also says Mali has evidence that France used the flights to gather
+  intelligence for terrorist groups and "to drop arms and ammunition to them"; no dated drop is given apart
+  from the unfound package of 8 Aug 2022.
+- Wikipedia's page on the French external intelligence service says its action branch killed three senior
+  leaders of the Sahel's al-Qaeda affiliate in 2017-19 (place not given). Not datable.
+- The former president's admission (book published 2016) that he had ordered at least four targeted
+  killings, and a journalist's count of about forty such operations in 2013-16: from memory only; the Wikipedia
+  page I tried did not open. Not verified, not datable, and mostly in theatres where France fought openly.
+- Niger's ruler, 13 Feb 2026: the airport attack was to be followed by seven simultaneous assaults in the
+  Tillaberi region. Not dated.
+
+SEARCHED AND NOT FOUND
+- No act attributed to France by any government in Europe, the Americas, Asia or the Pacific, and none against
+  exiles or dissidents anywhere. Nothing found for the Gulf, Lebanon, Iran or Turkey beyond spying arrests.
+- No sabotage, cable, jamming or destructive cyber act attributed to France by a government.
+- No abduction or poisoning attributed to France.
+- For 2010-2015 nothing met the rule: the first row is from 2016. I did not find, and did not have searches
+  left to look for, on-record attributions of covert French action in Syria, Somalia, Yemen or Chad.
+- Not searched specifically: Chad, Sudan, Guinea, Togo, Senegal, Cameroon, Gabon, Comoros, Djibouti, the Great
+  Lakes, Vanuatu and New Caledonia's neighbours, Venezuela, Iran, Russia and Belarus.
+
+NOT VERIFIED
+- FRA-001: the day; whether Airwars' 14 Nov 2016 entry is the same strike; any Libyan official reaction;
+  the Wall Street Journal article itself (date taken from Wikipedia).
+- FRA-002: the day the missiles were found; the number (four, from a press account).
+- FRA-003: trial and outcome. FRA-004: release date (recalled as within days) and end of the inquiry.
+- FRA-006: casualties (Wikipedia only); whether the attack happened as described.
+- FRA-007: date of the broadcast; France's reply; the summons is known through a state daily, not a communique.
+- FRA-008: arrest day; day of the June 2026 sentence; dates of France's counter-measures (Wikipedia says
+  September 2025, a press summary says "in the days following").
+- FRA-010: damage (Islamic State claimed "significant damage"; a headline, not opened, speaks of a damaged
+  airliner). FRA-012: toll, and the exact day of Niger's statement. FRA-013: toll and arrests.
+- Events of 2026 are after my own background knowledge and rest entirely on the pages listed.
+
+COMPLETENESS (honest estimate)
+- Official accusations by Sahel and other African governments tied to a dated act: perhaps 60 to 70 per cent
+  of what is on the public record; smaller Malian, Burkinabe and Nigerien claims in local-language or
+  state-media outlets are the likeliest gaps.
+- Acts documented by reporting rather than by an accusing government (covert strikes and special-forces
+  action in Libya 2015-19, the Sahel, Somalia, Syria): poor, perhaps a quarter; the French press was not read.
+- Overall roughly half. The count is a floor.

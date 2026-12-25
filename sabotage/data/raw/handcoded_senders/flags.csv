@@ -66,3 +66,36 @@ BLR-026,campaign,vilnius_balloons_2025_26,airport closures in one balloon campai
 BLR-027,campaign,vilnius_balloons_2025_26,airport closures in one balloon campaign; Lithuania's responses are to the campaign
 BLR-028,campaign,vilnius_balloons_2025_26,airport closures in one balloon campaign; Lithuania's responses are to the campaign
 BLR-029,campaign,vilnius_balloons_2025_26,airport closures in one balloon campaign; Lithuania's responses are to the campaign
+# Added 2026-12-25 for the four newer lists (France, Ukraine, United Kingdom, United States): proposed by a blind second coder from the rows and the coder notes, taken as proposed.
+FRA-003,weak_link,,row says WEAK ATTRIBUTION: no named official says he acted for France; prosecutor named no state
+FRA-009,weak_link,,only Russia's intelligence service named France; Burkina Faso blamed an exiled ex-ruler and Ivorian money
+GBR-001,weak_link,,coder marks it borderline: an allegation of backing an exile group not of direction
+GBR-006,weak_link,,coder calls it the weakest row: a claimed preparation with no event; named by Russia not by Syria
+GBR-012,weak_link,,matching the security chief's words to the 24 September attack is the coder's reading; may be a bare claim of intent
+GBR-007,campaign,russia_mod_2022_10_29,Russian defence ministry named Britain for Nord Stream and Sevastopol on the same day; one summons on 3 November answered both
+GBR-008,campaign,russia_mod_2022_10_29,Russian defence ministry named Britain for Nord Stream and Sevastopol on the same day; one summons on 3 November answered both
+UKR-010,weak_link,,only an unrecognised authority that is not the target's government named Ukraine and only as suspicion; Moldova blamed factions inside the region
+UKR-011,weak_link,,same attribution as UKR-010; local investigators named no country
+UKR-012,weak_link,,unverified claim by unrecognised authorities only; Moldova did not attribute
+UKR-015,weak_link,,unrecognised authorities only; Moldova's prime minister said there was no confirmation
+UKR-023,weak_link,,no government; press sources suspected Ukraine for the run of blasts and name Libyan factions as an alternative
+UKR-025,weak_link,,row says weak attribution: press sources only with Libyan actors as an alternative
+UKR-027,weak_link,,row says weak attribution: analysts only and one of them doubted it
+UKR-028,weak_link,,coder calls it the weakest row: only Hungary hinted; Serbia did not blame Ukraine
+UKR-010,campaign,transnistria_apr_2022,one statement by the Transnistrian leader on 26 April covers the Tiraspol and Maiac attacks
+UKR-011,campaign,transnistria_apr_2022,one statement by the Transnistrian leader on 26 April covers the Tiraspol and Maiac attacks
+UKR-022,campaign,tanker_blasts_2025,one press attribution (Financial Times 2 July 2025) for the run of tanker blasts
+UKR-023,campaign,tanker_blasts_2025,one press attribution (Financial Times 2 July 2025) for the run of tanker blasts
+UKR-025,campaign,tanker_blasts_2025,one press attribution (Financial Times 2 July 2025) for the run of tanker blasts
+UKR-001,not_another_state,,in Luhansk which is Ukraine's own territory in law; victim headed the Russian-backed local administration
+UKR-003,not_another_state,,in Donetsk which is Ukraine's own territory in law; victim a separatist commander (Russian-born)
+UKR-004,not_another_state,,alleged plot in Sevastopol in Russian-held Crimea which is Ukraine's own territory in law
+UKR-005,not_another_state,,in Donetsk which is Ukraine's own territory in law; victim a separatist commander
+UKR-006,not_another_state,,in Donetsk which is Ukraine's own territory in law; victim headed the Russian-backed local administration
+UKR-008,not_another_state,,village gas pipe in Russian-held Crimea which is Ukraine's own territory in law (it also supplied a military unit)
+USA-004,campaign,iran_scientists_2010_11_29,two car bombs of one morning named in one foreign ministry statement; row says same operation
+USA-005,campaign,iran_scientists_2010_11_29,two car bombs of one morning named in one foreign ministry statement; row says same operation
+USA-009,weak_link,,coder marks it borderline: airspace was closed by third states and the US role is Bolivia's allegation
+USA-016,weak_link,,Spanish judge found the exile group acted on its own; North Korea only suggested FBI involvement
+USA-029,weak_link,,coder calls it the weakest row: no names numbers places or evidence
+USA-029,not_another_state,,the alleged planned attack was on a US warship in Trinidad not on Venezuelan territory or assets

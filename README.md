@@ -109,7 +109,12 @@ compiled for this project.
   against the sender; interference brings almost no arrests. Democratic and autocratic targets name,
   arrest and answer at the same rates, and democracies are slower to name the sender.
 
-9 of 37 headline tests survive correction for multiple testing (5 under the strictest correction). The sender lists are half to two
+- **Democracies and autocracies do not differ in how violent their deniable acts are, or in how often they are
+  blamed or their agents arrested** (twelve senders, four of them democracies; p=0.50, 0.58, 0.70). Democracies
+  later admitted 8% of their acts and no autocracy admitted any (p=0.003). Noticed afterwards, so only a lead: the
+  democracies' listed acts are almost never on another democracy's soil, so their accusers are hostile governments.
+
+10 of 41 headline tests survive correction for multiple testing (5 under the strictest correction). The sender lists are half to two
 thirds complete by their coders' estimates, so counts are floors.
 
 ## Trade

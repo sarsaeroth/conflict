@@ -1,38 +1,42 @@
 group,claim,p,p_adjusted,p_any_dependence,survives_5pct
-targeting,larger economies see more operations (count model),2.33391429786925e-08,8.635482902116224e-07,3.6282725997579067e-06,True
-across senders,preparatory acts are answered less often than violent or destructive ones,9.999000099990002e-05,0.0009249075092490751,0.0038860786491701237,True
-across senders,preparatory acts bring arrests more often,9.999000099990002e-05,0.0009249075092490751,0.0038860786491701237,True
-across senders,interference brings arrests less often,9.999000099990002e-05,0.0009249075092490751,0.0038860786491701237,True
-targeting,border states see more operations (count model),0.00044594001365268573,0.0032999561010298743,0.013865050093303376,True
-answer,kind of act changes whether arrests follow,0.0030996900309969004,0.01911475519114755,0.08031229208284922,True
-across senders,democratic targets are slower to name the sender,0.003999600039996,0.021140743068550287,0.08882465483817426,True
-escalation,acts became more violent or destructive (2024-25 v 2022-23),0.009,0.041624999999999995,0.17489102656657682,True
-across senders,acts inside an armed conflict are played down less often,0.012098790120987902,0.0497394704973947,0.20898467402203777,True
-china signal,more Chinese aircraft around Taiwan after: Taiwan's president or vice-president transits the US,0.0203,0.07511,0.31558114127124526,False
-answer,border states name Russia more often,0.02838782693695074,0.0954863269697434,0.40119403595940506,False
-china signal,more Chinese aircraft around Taiwan after: foreign warship passes through the strait,0.0396,0.1221,0.5130136779286254,False
-answer,kind of act changes whether Russia is named,0.04709529047095291,0.1340404421096352,0.5631824750028087,False
-answer,kind of act changes whether a step is aimed at Russia,0.05929407059294071,0.156705757995629,0.6584127539879666,False
-across senders,"senders differ in how often they are answered, for the same kind of act",0.064993500649935,0.160317301603173,0.6735869658561547,False
-china signal,more Chinese vessels near the Senkakus after: minister visits Yasukuni,0.104,0.24049999999999996,1.0,False
-across senders,acts inside an armed conflict are answered more often,0.11178882111788821,0.2433050812565802,1.0,False
-signal,"operations follow aid announcements, by month",0.1252695197055847,0.25034163250341634,1.0,False
-answer,destructive acts are named more often,0.13979079729656166,0.25034163250341634,1.0,False
-signal,"acts follow aid announcements, by day (30 days)",0.1404,0.25034163250341634,1.0,False
-across senders,autocratic targets play acts down more often,0.14208579142085792,0.25034163250341634,1.0,False
-china signal,more Chinese aircraft around Taiwan after: leader of a diplomatic ally visits Taiwan,0.1534,0.2518831450188314,1.0,False
-quiet,fewer acts follow an arrest within 30 days,0.1624,0.2518831450188314,1.0,False
-across senders,interference is answered more often,0.1633836616338366,0.2518831450188314,1.0,False
-china signal,"more Chinese aircraft around Taiwan after: election, inauguration or national address",0.1746,0.258408,1.0,False
-escalation,acts did more damage (2024-25 v 2022-23),0.266,0.37853846153846155,1.0,False
-china signal,more Chinese vessels near the Senkakus after: minister's statement that Taiwan concerns Japan (list incomplete),0.3353,0.4476273176608276,1.0,False
-targeting,states giving more military aid see more operations (count model),0.3387449971487344,0.4476273176608276,1.0,False
-quiet,fewer acts follow an official naming within 30 days,0.3729,0.4757689655172414,1.0,False
-across senders,democratic targets answer more often,0.47185281471852814,0.5737638857794132,1.0,False
-answer,border states name Russia sooner after the public report,0.4807210934908597,0.5737638857794132,1.0,False
-china signal,more Chinese aircraft around Taiwan after: US congressional delegation visits Taiwan,0.521,0.60240625,1.0,False
-china signal,more Chinese vessels near the Senkakus after: Japan-US statement naming the Senkakus or Taiwan,0.6555,0.7318738714363857,1.0,False
-across senders,democratic targets name the sender more often,0.6725327467253275,0.7318738714363857,1.0,False
-china signal,more Chinese vessels near the Senkakus after: prime minister's Yasukuni offering or visit,0.7561,0.7922111111111111,1.0,False
-china signal,more Chinese vessels near the Senkakus after: national act on the Senkakus or south-western defences,0.7708,0.7922111111111111,1.0,False
+targeting,larger economies see more operations (count model),2.33391429786925e-08,9.569048621263925e-07,4.117497779753941e-06,True
+across senders,preparatory acts are answered less often than violent or destructive ones,9.999000099990002e-05,0.001024897510248975,0.0044100656083489505,True
+across senders,preparatory acts bring arrests more often,9.999000099990002e-05,0.001024897510248975,0.0044100656083489505,True
+across senders,interference brings arrests less often,9.999000099990002e-05,0.001024897510248975,0.0044100656083489505,True
+targeting,border states see more operations (count model),0.00044594001365268573,0.003656708111952023,0.015734571040545046,True
+sender's regime,democratic senders later admit more of their acts,0.0030303030303030303,0.018155327324410414,0.07812116220503855,True
+answer,kind of act changes whether arrests follow,0.0030996900309969004,0.018155327324410414,0.07812116220503855,True
+across senders,democratic targets are slower to name the sender,0.003999600039996,0.0204979502049795,0.08820131216697899,True
+escalation,acts became more violent or destructive (2024-25 v 2022-23),0.009,0.040999999999999995,0.1764202645963914,True
+across senders,acts inside an armed conflict are played down less often,0.012098790120987902,0.0496050394960504,0.21344717544408923,True
+china signal,more Chinese aircraft around Taiwan after: Taiwan's president or vice-president transits the US,0.0203,0.07566363636363635,0.3255755792097041,False
+answer,border states name Russia more often,0.02838782693695074,0.0969917420345817,0.4173489949611181,False
+china signal,more Chinese aircraft around Taiwan after: foreign warship passes through the strait,0.0396,0.1248923076923077,0.537403267539777,False
+answer,kind of act changes whether Russia is named,0.04709529047095291,0.13792192209350493,0.5934688290092445,False
+answer,kind of act changes whether a step is aimed at Russia,0.05929407059294071,0.1620704596207046,0.6973783748669141,False
+across senders,"senders differ in how often they are answered, for the same kind of act",0.064993500649935,0.16654584541545844,0.7166356613567043,False
+china signal,more Chinese vessels near the Senkakus after: minister visits Yasukuni,0.104,0.2508235294117647,1.0,False
+across senders,acts inside an armed conflict are answered more often,0.11178882111788821,0.2546300925463009,1.0,False
+signal,"operations follow aid announcements, by month",0.1252695197055847,0.26479624764796245,1.0,False
+answer,destructive acts are named more often,0.13979079729656166,0.26479624764796245,1.0,False
+signal,"acts follow aid announcements, by day (30 days)",0.1404,0.26479624764796245,1.0,False
+across senders,autocratic targets play acts down more often,0.14208579142085792,0.26479624764796245,1.0,False
+china signal,more Chinese aircraft around Taiwan after: leader of a diplomatic ally visits Taiwan,0.1534,0.26794920507949205,1.0,False
+quiet,fewer acts follow an arrest within 30 days,0.1624,0.26794920507949205,1.0,False
+across senders,interference is answered more often,0.1633836616338366,0.26794920507949205,1.0,False
+china signal,"more Chinese aircraft around Taiwan after: election, inauguration or national address",0.1746,0.2753307692307692,1.0,False
+escalation,acts did more damage (2024-25 v 2022-23),0.266,0.4039259259259259,1.0,False
+china signal,more Chinese vessels near the Senkakus after: minister's statement that Taiwan concerns Japan (list incomplete),0.3353,0.4789153407964866,1.0,False
+targeting,states giving more military aid see more operations (count model),0.3387449971487344,0.4789153407964866,1.0,False
+quiet,fewer acts follow an official naming within 30 days,0.3729,0.50963,1.0,False
+across senders,democratic targets answer more often,0.47185281471852814,0.6159239010351639,1.0,False
+answer,border states name Russia sooner after the public report,0.4807210934908597,0.6159239010351639,1.0,False
+sender's regime,autocratic senders commit more violent acts,0.498989898989899,0.6199571472298745,1.0,False
+china signal,more Chinese aircraft around Taiwan after: US congressional delegation visits Taiwan,0.521,0.628264705882353,1.0,False
+sender's regime,democratic senders' acts are officially attributed less often,0.5838383838383838,0.6839249639249639,1.0,False
+china signal,more Chinese vessels near the Senkakus after: Japan-US statement naming the Senkakus or Taiwan,0.6555,0.745238989614552,1.0,False
+across senders,democratic targets name the sender more often,0.6725327467253275,0.745238989614552,1.0,False
+sender's regime,democratic senders' acts bring arrests less often,0.694949494949495,0.7498139287612972,1.0,False
+china signal,more Chinese vessels near the Senkakus after: prime minister's Yasukuni offering or visit,0.7561,0.79007,1.0,False
+china signal,more Chinese vessels near the Senkakus after: national act on the Senkakus or south-western defences,0.7708,0.79007,1.0,False
 china signal,more Chinese aircraft around Taiwan after: US arms sale notified to Congress,0.9006,0.9006,1.0,False

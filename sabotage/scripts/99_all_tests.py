@@ -1,7 +1,7 @@
 """Sabotage step 99: one test per claim, corrected together (Benjamini-Hochberg).
 
 Collects the headline test for each claim made in the notebook from steps 03, 04, 07, 08,
-12 and 15 and reports which survive a 5% false-discovery rate. A new headline test goes here; it is numbered 99
+12, 15 and 19 and reports which survive a 5% false-discovery rate. A new headline test goes here; it is numbered 99
 so that it runs after every analysis step.
 Writes artifacts/headline_tests_adjusted.csv.
 """
@@ -62,6 +62,9 @@ def main() -> None:
             ("played down: inside an armed conflict against outside one", "acts inside an armed conflict are played down less often"),
             ("answered: do senders differ, among acts of the same tier", "senders differ in how often they are answered, for the same kind of act")):
         rows.append(("across senders", claim, pick("across_senders_tests.csv", {"test": test}, "p")))
+    for h, claim in (("H1", "autocratic senders commit more violent acts"), ("H2", "democratic senders' acts are officially attributed less often"),      # step 19: twelve senders
+                     ("H3", "democratic senders' acts bring arrests less often"), ("H4", "democratic senders later admit more of their acts")):
+        rows.append(("sender's regime", claim, pick("regime_tests.csv", {"hypothesis": h}, "p")))
     t = pd.DataFrame(rows, columns=["group", "claim", "p"])
     t["p_adjusted"] = multipletests(t["p"], method="fdr_bh")[1]
     t["p_any_dependence"] = multipletests(t["p"], method="fdr_by")[1]  # Benjamini-Yekutieli: holds however the tests depend on each other

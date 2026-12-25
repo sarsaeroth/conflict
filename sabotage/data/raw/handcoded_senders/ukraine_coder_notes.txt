@@ -1,0 +1,124 @@
+UKRAINE - coder notes (compiled 2026-12-25; 28 rows, UKR-001 to UKR-028)
+Built by .work/sab_senders/west/ukraine/build_ukraine.py (rows held there as a list).
+Made under BRIEF.md and the addendum of the "west" round (.work/sab_senders/west/ADDENDUM.md).
+
+READ THIS FIRST
+- Scope. Ukraine and Russia have been in open war since 24 February 2022. Acts against Russia, Russian-held
+  territory or Russian-flagged ships from that date are OUT (rule 4). Listed are (a) acts before that date in
+  Russian-held Crimea and Donbas or in Russia that a government attributed to Ukraine (9 rows, 2016-2021), and
+  (b) acts on the territory, waters or ships of third states at any date (19 rows, 2022-2026).
+- Who is accusing. In 17 of 28 rows the accuser is Russia, an authority installed or backed by Russia (Donetsk,
+  Luhansk, Crimea, Transnistria), or Belarus: parties to the conflict or their allies, with a record of
+  staged cases. They are listed at the level the brief gives (mostly official_definite), as instructed, and
+  each row's notes say so. A reader who wants only acts with independent support should keep:
+  UKR-007 (documented by Bellingcat), UKR-013 (German court and prosecutors), UKR-019 (the sender's own
+  statement), and, as press reports only, UKR-003, UKR-005, UKR-018, UKR-020.
+- Working conditions. 17 of the 20 rationed web searches were used. Opened without trouble: en.wikipedia.org,
+  aljazeera.com, themoscowtimes.com, meduza.io, tass.com, khpg.org, ecoi.net, bellingcat.com, civil.ge,
+  oc-media.org, maritime-executive.com, gcaptain.com, fortune.com, novayagazeta.eu, kyivpost.com,
+  pravda.com.ua (one page), euronews.com, unn.ua, militarnyi.com, pozirk.online, thedefensepost.com,
+  newdosh.media, yahoo.com (a Reuters copy). Refused and left alone: jurist.org (403), one pravda.com.ua
+  page (403), edition.cnn.com (451). No indictment, court text or ministry statement was read directly:
+  official statements are recorded as reported by the pages above. Seven rows rest on Wikipedia alone
+  (UKR-001, 003, 010, 011, 012, 018, 021) and their notes say so.
+
+JUDGEMENT CALLS
+1. target_state for occupied territory. For acts in Crimea, Donetsk and Luhansk before 2022 the column reads
+   "Russia (Russian-held ..., Ukraine)": Russia or its local authority is the party that was hit and could
+   answer, while the territory is Ukraine's in law. For Transnistria it reads "Moldova (Transnistria, ...)":
+   the attribution there is by the unrecognised local authority, and Moldova's own government never blamed
+   Ukraine (it blamed factions inside the region in 2022 and said "no confirmation" in 2023). Under the
+   project's rule that only the target's own attribution counts, a user may prefer to blank
+   first_official_attribution_date in UKR-010, 011, 012 and 015.
+2. conflict_context. armed_conflict_short_of_war = pre-2022 rows in Crimea, Donbas and Russia, and rows in
+   Belarus and Transnistria, where Russian forces were based while the war ran next door (17 rows).
+   proxy_conflict = Ukrainian action against Russian mercenaries inside a third state's civil war (Sudan,
+   Mali, Syria; 3 rows). none = Nord Stream, the tanker blasts, Georgia, Serbia (8 rows). All 19 rows from
+   2022 on are connected to the Russia-Ukraine war even where the column says none.
+3. Russian assets on third-state soil are IN; Russian-flagged ships at sea are OUT. The aircraft at
+   Machulishchy (UKR-014), the Russian consulate in Grodno (UKR-016), Russian mercenaries in Sudan and Mali
+   and a Russian-used base in Syria are listed because the act was on a third state's territory. Russian-
+   flagged or Russian state-owned ships on the high seas are treated as acts against Russia in wartime and
+   left out (see exclusions).
+4. Acts the sender openly claimed are OUT (rule 3; addendum rule 2). This removes the best-documented tanker
+   strikes (see exclusions). The Mali row (UKR-019) is kept although the intelligence agency's spokesman
+   said it had supplied information and help: that statement was about support, and the foreign ministry
+   denied involvement a week later. The Syria and Sudan rows rest on unofficial leaks and a "neither
+   confirm nor deny", coded sender_acknowledged = no.
+5. Tanker blasts of 2025 (UKR-022 to 025, 027). Five dated acts against third-state ships, so they are rows,
+   not a tally; I did not apply the addendum's campaign rule (written for hundreds of strikes). Only the
+   Savona case has anything official (Italian prosecutors reported to suspect a Ukrainian link); the rest
+   are media_only on the strength of security analysts quoted in the press, who also name Libyan actors.
+   target_state is the coastal state where the ship was in port or at anchor (Italy, Libya, Senegal) and
+   otherwise the operator's state (Greece).
+6. Nord Stream (UKR-013). target_state is Germany, whose prosecutors act; the blasts were in the Danish and
+   Swedish exclusive economic zones and the pipes were majority-owned by Gazprom. attribution_level = court
+   rests on a custody ruling of the Federal Court of Justice (10 Dec 2025, published 15 Jan 2026), not a
+   verdict. first_official_attribution_date is the publication of that ruling, the first official text
+   I could open that points at the Ukrainian state. A reference title on Wikipedia ("ordered by Ukraine,
+   say German prosecutors") suggests prosecutors said so earlier; I could not date it. The warrants naming
+   Ukrainian individuals were public on 14 Aug 2024. target_played_down = yes for Berlin's statement that
+   its support for Kyiv did not depend on the case and a minister's earlier false-flag caution; debatable.
+7. Tier where a "plot" was announced with arrests: B or A if the authority alleged a specific attack was
+   under way (UKR-002, 015, 016), D if only men, weapons or explosives were found (UKR-004, 009, 017, 026,
+   028). UKR-002 is tier B although two Russians were reported killed: the alleged aim was sabotage.
+8. Placeholder days. Month precision: UKR-017 (September 2023), UKR-022 (mid-January 2025), UKR-023 (early
+   February 2025). Week precision means the day is that of the announcement or an approximate day
+   (UKR-004, 009, 015, 016, 020, 021). Never use these days in a day-level test.
+9. arrests_n in UKR-014 is 20 for "more than 20". In UKR-007 the men Belarus arrested were the targets.
+
+BORDERLINE EXCLUSIONS (one line each)
+- Tankers Kairos and Virat, off Turkey, 28-29 Nov 2025: openly claimed by Ukraine's security service. Out (rule 3). Turkey protested.
+- Tanker Dashan, Black Sea, 10 Dec 2025, and tanker Qendil, central Mediterranean, 18-19 Dec 2025: claimed by the security service. Out.
+- Cargo ship Ursa Major, sunk off Spain, 24 Dec 2024: Russian state-linked ship; act against Russia in wartime. Out.
+- Tanker Midvolga-2, off Turkey, 2 Dec 2025: Russian ship; Ukraine denied it. Out.
+- LNG carrier Arctic Metagaz, between Malta and Libya, 3 Mar 2026: Russian-flagged; Russia's president blamed Ukraine. Out as an act against Russia; note the reported launch from the Libyan coast.
+- Tankers Koala (9 Feb 2025) and Eco Wizard (6 July 2025) at Ust-Luga: in a Russian port in wartime. Out.
+- Tanker Elbus, off Turkey's Black Sea coast, 8 Jan 2026, and WEST Horizon, 10 June 2026: seen only as lines on Wikipedia, Black Sea war zone, attribution unclear. Not listed.
+- Azov and Black Sea drone campaign from July 2026 and Aframax Rio off Sochi (6 Oct 2026): openly claimed, Russian waters. Out.
+- Power pylons to Crimea blown up, 21 Nov 2015: on Ukrainian-held territory by activists, no state attribution found. Out.
+- Seizure of a suspect in the MH17 case from separatist-held Snizhne, announced 8 July 2019: announced by Ukraine's security service as its own raid. Out (rule 3).
+- Commander of a Luhansk separatist brigade killed in an ambush, 23 May 2015: only his own unit's leaders blamed Ukrainian commandos; the local authority said "saboteurs" and most accounts blame his own side. Out.
+- Georgia, 5 Feb 2024: explosives said to have come from Odesa; the security service named a private organiser and alleged no Ukrainian state role. Out.
+- Georgia, 18 Sept 2023: alleged coup plot involving Ukrainian officials: no physical act. Out.
+- Belarus, 16 Feb 2024: president said saboteurs with explosives were caught on the Ukrainian border; no state direction alleged in the source opened. Out.
+- Belarus, Sept 2026: KGB said a Ukraine-run plot against a site in Russia used Belarus for transit: target in Russia, seen only in a search result. Out.
+- Transnistria: Tiraspol airfield (25 Apr 2022), Maiac (3 May 2022), Varancau (6 May 2022, 5 Apr 2024), Vladimirovca (5 June 2022), helicopter at Tiraspol (17 Mar 2024): no attribution to Ukraine in the source opened; Moldova called the 2024 helicopter video staged and Ukraine denied the April 2024 one. Not rows.
+- Crimea, cases announced after 24 Feb 2022 (e.g. rail blast 23 Feb 2023, gas pipe 23 June 2023): wartime. Out.
+- Stray Ukrainian drones or missiles landing in neighbouring states (e.g. Poland, Nov 2022): not directed acts. Out.
+- Hungary/Slovakia oil supply: strikes on the Druzhba pipeline were on Russian soil and claimed. Out.
+- Russia's general claim that Ukraine arms or trains Sahel and Syrian insurgents: not dated acts. Out.
+
+TALLIES NOT BROKEN INTO ROWS
+- Sudan: besides 8 Sept 2023 (UKR-018), Kyiv Post published videos on 6 Nov 2023, 30 Jan 2024 ("three drone
+  strikes in the preceding weeks") and 5 Feb 2024 (raid and prisoners) said to show Ukrainian special forces
+  against Russian mercenaries (Wikipedia, Foreign involvement in the Sudanese civil war). No dates of the acts.
+- Syria: Kyiv Post reported Ukrainian attacks on Russian posts in early June 2024 and "numerous strikes since
+  the start of the year"; Wikipedia lists another on 16 Sept 2024; the Washington Post (Dec 2024, seen only in a
+  search result) reported about 150 drones and 20 operators sent to Idlib. One row only (UKR-020).
+- Tanker blasts: press counts speak of five to seven tankers hit in the first half of 2025; four are rows,
+  two were in a Russian port, one unnamed in the Baltic.
+- Belarus: the president said in Feb 2024 that such border detentions happen "two to three times a week".
+- Crimea before 2022: a Ukrainian rights group says the FSB has announced "Ukrainian saboteur" plots regularly
+  since 2014; only three are rows (Aug 2016, Nov 2016, Aug 2021).
+
+SEARCHED AND NOT FOUND, OR NOT VERIFIED
+- A dated Russian or Donetsk statement blaming Ukraine for the Oct 2016 killing (UKR-003); the Luhansk
+  car-bomb killing of a militia chief in Feb 2017 (page would not open, no row); other killings of separatist
+  commanders 2015-2021.
+- FSB announcements of Ukrainian plots in Crimea and Russia for 2017-2020 (a 2017 power-line case and others
+  are known to exist; none opened, no rows). This is the largest known gap.
+- Arrest days and sentences for the Sevastopol group (UKR-004); the arrest day for Perevalne (UKR-008).
+- The first official Russian statement naming Ukrainian intelligence for Perevalne (UKR-008).
+- Any Senegalese, Libyan, Greek or Turkish government statement on the tanker blasts.
+- The killing of a former Ukrainian presidential aide in Madrid (May 2025): not researched; no official
+  attribution to Ukraine known to me.
+- A general search for 2026 accusations by other governments returned nothing beyond Serbia/Hungary.
+- Not opened: Der Spiegel, Wall Street Journal, Washington Post, Financial Times, Reuters, CNN originals.
+
+COMPLETENESS (honest estimate)
+- Third states, 2022-2026: perhaps two thirds of what the public record holds under this rule. Missing are
+  most likely more Belarusian and Transnistrian announcements, and dated strikes in Sudan and Syria.
+- Before 2022 (Crimea, Donbas, Russia): perhaps a third. Russian and separatist authorities announced many
+  more "saboteur" cases and blamed Ukraine for more killings than the nine rows here.
+- Overall about half. Counts are floors.

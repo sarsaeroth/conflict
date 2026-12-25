@@ -492,3 +492,87 @@ PAK-065,target,group_only,none,,police on record: Khalistan handlers; ISI only v
 PAK-066,target,yes,official_suspected,,government later tied it to network it calls ISI-backed; undated
 PAK-067,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
 PAK-068,target,group_only,none,,police on record: Khalistan handlers; ISI only via unnamed officers
+FRA-001,non_state_or_media,no,none,,unnamed US officials via newspaper and AFP; no Libyan statement found
+FRA-002,target,yes,official_definite,2019-07-12,recognised government's foreign minister asked France to explain its missiles; France admitted ownership
+FRA-003,target,unclear,none,,press citing authorities called him French agent; prosecutor named no state; no named official
+FRA-004,target,yes,official_suspected,2022-02-22,authorities said arrested French Foreign Legion soldiers meant to attack president; prosecutor's inquiry
+FRA-005,target,yes,official_definite,2022-08-15,"Mali's foreign minister, letter to UN Security Council: French combat aircraft"
+FRA-006,target,yes,official_definite,2023-08-09,Niger junta spokesman on television: French forces freed the attackers
+FRA-007,target,yes,official_definite,2024-12-15,foreign ministry summoned ambassador over French service's acts; known via state daily
+FRA-008,target,yes,court,2025-08-14,security minister on television: embassy employee worked for French intelligence; later Malian court
+FRA-009,third_state,group_only,none,,only Russia's intelligence service named France; Burkina blamed exiled ex-ruler and Ivorian money
+FRA-010,target,yes,official_definite,2026-01-29,Niger's head of state on television: French president among sponsors
+FRA-011,target,yes,official_suspected,2026-04-28,foreign ministry expelled French embassy agent over inquiry; prosecutors named no state
+FRA-012,ally_acting_with_target,no,none,,Niger's government named France; no Malian government statement; a legislator only later
+FRA-013,target,yes,official_definite,2026-09-04,Niger Council of Ministers: network headed by the French government
+UKR-001,third_state,no,none,,"only Luhansk de facto authorities, as a suggestion; no Russian government statement in row"
+UKR-002,target,yes,official_definite,2016-08-10,Russian security service statement: Ukrainian military intelligence group
+UKR-003,non_state_or_media,no,none,,de facto officials blamed a far-right group; state link only from newspaper
+UKR-004,target,yes,official_definite,2016-11-10,Russian security service: group sent by Ukraine's defence ministry
+UKR-005,third_state,no,none,,Donetsk de facto authorities accused Ukrainian forces; no Russian government statement in row
+UKR-006,target_and_other,yes,official_definite,2018-08-31,Russian foreign ministry: every reason to believe Kyiv responsible; de facto authorities too
+UKR-007,target,yes,official_definite,2020-08-27,President of Russia in television interview: Ukrainian and US special services
+UKR-008,target,yes,court,,Russian investigators and Russian-installed Crimean court: supervised by Ukrainian intelligence; date not given
+UKR-009,target,yes,official_definite,2021-12-02,Russian security service: recruited by Ukrainian military intelligence and security service
+UKR-010,third_state,no,none,,unrecognised Transnistrian leader only; Moldova's president blamed factions inside the region
+UKR-011,third_state,no,none,,unrecognised Transnistrian leader only; local investigators named no country; Moldova did not
+UKR-012,third_state,no,none,,unrecognised Transnistrian interior ministry only; no Moldovan attribution
+UKR-013,target,yes,court,2026-01-15,"German Federal Court of Justice custody ruling: ordered by foreign state, meaning Ukraine"
+UKR-014,target,yes,official_definite,2023-03-07,President of Belarus and Belarusian KGB: agent of Ukraine's security service
+UKR-015,third_state,no,none,,unrecognised Transnistrian security ministry only; Moldova's prime minister: no confirmation
+UKR-016,target,yes,official_definite,2023-04-04,Belarusian KGB: planned by Ukrainian military intelligence
+UKR-017,target,yes,official_definite,2023-09-01,Belarusian KGB: cells run by Ukraine's security services; date is month placeholder
+UKR-018,non_state_or_media,no,none,,CNN citing a Ukrainian military source; no Sudanese statement in row
+UKR-019,target,yes,official_definite,2024-08-04,Government of Mali broke off relations over Ukrainian help to rebels
+UKR-020,non_state_or_media,no,none,,Kyiv newspaper citing unnamed Ukrainian intelligence sources; no Syrian statement
+UKR-021,target,yes,official_definite,2024-08-10,President of Belarus and foreign ministry: Ukrainian drones entered airspace
+UKR-022,non_state_or_media,no,none,,shipping-security sources in press only; no government blamed Ukraine
+UKR-023,non_state_or_media,no,none,,press security sources only; no government attribution
+UKR-024,target,unclear,none,,Genoa prosecutors' suspicion of Ukrainian link known only through press reports
+UKR-025,non_state_or_media,no,none,,press security sources only; Libyan actors also named; no government
+UKR-026,target,yes,official_definite,2025-09-12,Georgia's State Security Service: Ukraine's security service gave the instruction
+UKR-027,non_state_or_media,no,none,,analysts quoted by AFP only; no government blamed Ukraine
+UKR-028,third_state,no,none,,only Hungary's foreign minister hinted; Serbia did not blame Ukraine
+GBR-001,target,yes,official_definite,,Iran's intelligence minister and foreign ministry accused Britain of backing; statement day not given
+GBR-002,target,yes,official_definite,,supreme leader and Guards deputy: attackers backed by US and Britain; day not given
+GBR-003,target,yes,official_definite,2010-11-30,Iran's foreign ministry spokesman: British intelligence had a hand
+GBR-004,target,yes,official_suspected,2012-01-14,"Iranian letter to Britain linked killings to British intelligence chief's words; implication, minister later"
+GBR-005,none,no,none,,Britain disclosed its own strike; no Syrian government statement found
+GBR-006,ally_acting_with_target,no,none,,Russian defence ministry as Syria's ally; no Syrian statement in row
+GBR-007,target,yes,official_definite,2022-10-29,Russian defence ministry: British navy personnel took part
+GBR-008,target,yes,official_definite,2022-10-29,Russian defence ministry same day: British specialists prepared the attack
+GBR-009,target,yes,official_definite,2023-10-11,Russian security service director: group trained and directed by British special forces
+GBR-010,target,yes,official_suspected,2024-03-26,"security service director: US, Britain and Ukraine behind it; no evidence, others named"
+GBR-011,target,yes,official_definite,2025-06-05,Russian ambassador in London: Britain supplied data and supervised; report day of interview
+GBR-012,target,yes,official_definite,2025-10-16,security service director: British instructors planned strike; match to act is coder's reading
+GBR-013,target,yes,official_definite,2025-11-11,Russia's security service: plot by Ukrainian intelligence and British handlers
+GBR-014,target,yes,official_suspected,2026-02-22,"security service director: Western supervision, a British connection visible; Ukraine blamed first"
+USA-001,target,yes,official_definite,2010-01-12,Iranian foreign ministry spokesman; chief prosecutor: CIA and Mossad very likely
+USA-002,target,yes,official_definite,2011-04-16,head of Iran's civil defence organisation via state news agency
+USA-003,target,yes,official_definite,,"Iran's president, supreme leader, Guards deputy: US-backed group; first accusation day not found"
+USA-004,target,yes,official_definite,2010-11-30,Iranian foreign ministry spokesman named United States and Israel
+USA-005,target,yes,official_definite,2010-11-30,same foreign ministry statement as the killing that morning
+USA-006,target,yes,official_definite,2011-03-17,Pakistan's army chief and prime minister condemned the US strike same day
+USA-007,target,yes,official_definite,2011-07-24,Speaker of Iran's parliament: American-Zionist terrorist act
+USA-008,target,yes,official_definite,2012-01-15,"Iranian foreign ministry letter: planned, guided and supported by the CIA"
+USA-009,target,yes,official_definite,2013-07-03,Bolivia's UN ambassador: European states acted under US pressure
+USA-010,target,yes,official_definite,2013-11-02,Pakistan's foreign office summoned US ambassador; interior minister
+USA-011,target,yes,official_definite,2014-12-27,North Korea's National Defence Commission via state news agency blamed the US
+USA-012,target,yes,official_definite,2017-05-05,North Korea's Ministry of State Security: CIA and South Korean service plot
+USA-013,target,yes,official_definite,,"deputy defence minister 25 Oct 2018; ministry hinted January 2018, day not found"
+USA-014,non_state_or_media,unclear,none,,"press from unnamed US officials, later admitted by president; Kremlin comment not read"
+USA-015,non_state_or_media,no,none,,newspaper account only; North Korea never commented
+USA-016,target,yes,official_suspected,,"North Korean foreign ministry suggested FBI involvement, about 31 March; day not given"
+USA-017,target,yes,official_definite,,"President of Venezuela blamed US; first statement earlier than dated one, day not given"
+USA-018,target,yes,official_suspected,2019-06-17,Kremlin spokesman: report shows signs of cyber war; reaction to press report
+USA-019,target,yes,official_definite,2019-06-24,Iran's communications minister said the US attacks happened and failed
+USA-020,non_state_or_media,no,none,,press from unnamed US officials; no Iranian statement in row
+USA-021,target,yes,official_definite,2020-05-06,President of Venezuela: orders came from the US president; attorney general
+USA-022,target,yes,official_definite,,President of Venezuela called him a CIA operative; attribution day not given
+USA-023,target,yes,official_suspected,2021-04-17,President of Belarus: most likely the CIA and FBI
+USA-024,target,yes,official_definite,,China's Ministry of State Security named the NSA; statement day not confirmed
+USA-025,target,yes,official_definite,2022-09-30,President of Russia blamed the Anglo-Saxons; foreign minister named US directly later
+USA-026,target,yes,official_suspected,2024-09-19,President of Mexico: US jointly responsible; prosecutors spoke of prior agreements
+USA-027,target,yes,official_definite,2024-09-14,Venezuela's interior minister on state television: CIA led the plot
+USA-028,target,yes,official_definite,2025-04-15,Harbin public security bureau via state agency named the NSA
+USA-029,target,yes,official_definite,2025-10-26,Government of Venezuela statement: captured mercenaries tied to the CIA

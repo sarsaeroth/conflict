@@ -1,0 +1,137 @@
+UNITED KINGDOM - coder notes (compiled 2026-12-25; 14 rows, GBR-001 to GBR-014)
+Built by .work/sab_senders/west/united_kingdom/build_united_kingdom.py (rows held there as a list).
+
+READ THIS FIRST: WHAT THIS LIST IS
+- No court, prosecutor or allied government has attributed a deniable physical act abroad to the United Kingdom
+  in 2010-2026 in anything I could open. Every row but one is an ACCUSATION BY THE TARGET STATE (Iran, or Russia
+  for itself and for Syria), in most cases with no evidence made public, and in most cases an accusation of
+  backing, training, planning or "a British trace" in an act carried out by someone else (Ukraine, Israel as
+  generally reported, Jundallah, Islamic State). The one exception is GBR-005, which Britain itself disclosed.
+- So `attribution_level` = official_definite here means "an official of the target state said so flatly", not
+  that the claim is established. 11 rows are official_definite, 2 official_suspected, 1 none (GBR-005).
+- A user who wants only acts with an identified British hand should keep GBR-005 alone.
+- The list is short because that is what the open record holds, not because it was cut.
+
+WORKING CONDITIONS
+- Web search was rationed at 20 for this sender; 17 were used. Pages opened: en.wikipedia.org (also as wikitext,
+  saved under .work/sab_senders/west/united_kingdom/wiki/), gov.uk, tass.com, aljazeera.com, meduza.io,
+  novayagazeta.eu, themoscowtimes.com, euronews.com, rferl.org, voanews.com, channel4.com, dawn.com,
+  timesofisrael.com, bellingcat.com, news.am, taipeitimes.com, tribune.com.pk, iran-times.com, cnbc.com,
+  kyivpost.com, liga.net, yahoo.com (Telegraph reprints).
+- Refused or empty, left alone: theguardian.com, web.archive.org, inkl.com (403), informat.ro (403),
+  marketscreener.com (empty page). Reuters, BBC and the Telegraph were not tried directly.
+- Several search results carried Moscow Times addresses with 2026 dates for 2022-2025 stories; those addresses
+  return 404 and were ignored. A search summary's "July 2026" repeat of the security chief's pipeline claim
+  rests on such an address and is NOT recorded.
+
+JUDGEMENT CALLS
+1. Accusations of sponsorship. Following the line taken for India (proxy attacks in Pakistan), a row was written
+   only where a named national official or agency of the target state tied that particular act or foiled plot
+   to Britain, in a source I opened. Blanket claims ("Britain supports terrorist groups") are not rows.
+2. Ukrainian attacks on Russia. Ukraine and Russia are at open war, so Ukraine's acts are out for Ukraine. Under
+   addendum rule 3 they are listed for Britain only where a Russian official body named Britain as a party to
+   that act: Sevastopol 29 Oct 2022, air bases 1 Jun 2025, Novorossiysk 24 Sep 2025, the August 2023 nuclear
+   plant group, the MiG-31 plot, the shooting of the general in February 2026. All ten Russian rows are
+   conflict_context = proxy_conflict (Britain is not a belligerent; it openly arms and trains Ukraine). Britain's
+   open supply of weapons, including drones used on Russian territory in 2026, is acknowledged and not a row.
+3. Bare claims of intent are not rows. A statement that Britain "is planning" something, with no event, arrest,
+   seizure or named means, was left out (list below). Two foiled-plot rows were kept because the target state
+   described a concrete operation it said it had stopped (GBR-001, GBR-013), and GBR-006 because specific means
+   were alleged to be in place (chlorine tanks, trained men arrived). GBR-006 is the weakest row in the file.
+4. Dates. Where a source gives only the day a statement was REPORTED and the statement was clearly earlier, the
+   attribution date is blank and the bound is in `notes` (GBR-001, GBR-002, GBR-006). GBR-011 uses the report
+   day of a television interview (5 Jun 2025) and GBR-004 the Saturday on which state television reported the
+   letter (14 Jan 2012); both say so in `notes`. GBR-013 has precision "unknown": its incident_date is the
+   announcement day. GBR-009 (month) and GBR-001, GBR-006 (week) hold placeholders: never use those days in a
+   day-level test.
+5. target_state for Nord Stream (GBR-007) is Russia: the accuser and majority owner. The blasts were in the
+   Danish and Swedish economic zones; neither state blamed Britain. Drop the row if target_state must be the
+   coastal state.
+6. GBR-005 (drone strike near Raqqa, 21 Aug 2015). Kept as later_admitted: unannounced for seventeen days,
+   outside any British campaign then approved for Syria. Against keeping it: Britain disclosed it unprompted,
+   reported it to the Security Council, and the target was an armed group. Addendum rule 1 (campaigns of
+   strikes) was read as not applying because it was a single strike, not one of a series.
+7. GBR-012. The security chief spoke of a strike on the Caspian Pipeline Consortium "last month" (Moscow Times)
+   or of British instructors "planning a series of drone strikes" on it (Novaya Gazeta Europe). I matched this
+   to the 24 September 2025 attack that damaged the consortium's Novorossiysk office. If the second reading is
+   right this is a bare claim of intent and the row should go.
+8. `sender_acknowledged`: "denied" where a British denial was seen in a source opened; "no" where none was
+   found (GBR-009, 011, 012, 013, 014).
+9. `target_played_down` = yes only for GBR-008 (Russia called the damage negligible; outside analysts counted
+   at least three ships hit).
+
+BORDERLINE EXCLUSIONS (one line each)
+- Libya, 4-6 Mar 2011: special forces and intelligence officers landed near Benghazi with arms to contact the
+  rebels and were held by the REBELS, then released; no act of harm, not directed against Libya's government,
+  acknowledged by the foreign secretary on 6-7 March. Out. (aljazeera.com/news/2011/3/7/uk-admits-libya-mission-failure)
+- Iran, Nov 2010: intelligence ministry said four Kurdish (Komala) men arrested for five killings over two
+  years were directed and paid by a commander living in Britain. Undated killings, cannot be broken into acts;
+  tally only. (channel4.com, 4 Nov 2010)
+- Iran, Chabahar mosque bombing, 15 Dec 2010: Britain and the US named as sponsors by the head of parliament's
+  foreign affairs committee only (Wikipedia, citing France 24). A member of parliament is not a government,
+  prosecutor, court or intelligence service. Out.
+- Iran, killings of scientists on 12 Jan 2010 and 23 Jul 2011: Iran blamed the US and Israel; Britain is named
+  only in the intelligence minister's blanket statement of 6 Jul 2012 about "two networks". No separate rows.
+- Iran, killing of Mohsen Fakhrizadeh, 27 Nov 2020: in January 2023 Iran said an executed former official who
+  spied for Britain was "implicated"; it did not say Britain took part, and officials blame Israel. Out.
+- Iran, Ahvaz parade attack, 22 Sep 2018: Iran asked Britain to extradite people linked to it (hosting, not
+  direction). Out.
+- Iran, 2022 protest arrests "linked to Britain", and the designation of MI6 as a "hostile group" on 1 Nov 2026:
+  no physical act alleged. Out.
+- 2026 Iran war: Britain's part (air defence, bases lent to the US) was announced. The Wikipedia article on
+  British involvement names no covert act alleged by Iran. Nothing listed.
+- Russia, Crimean Bridge, 8 Oct 2022: Wikipedia's article on Russia-UK relations says Russia accused Britain;
+  its only reference is a commentary piece, and the bridge article has no such statement. Not verified, no row.
+- Russia, Belgorod shelling, 30 Dec 2023: foreign ministry spokeswoman said Britain and the US were culpable
+  for "inciting" Kyiv (Wikipedia). Incitement, not a part in the act. Out.
+- Russia, Tendra Spit, 2024-25: security service said a Ukrainian landing party it stopped was supervised by
+  the Special Boat Service. A battlefield action on Ukrainian territory in the open war; the page did not open.
+  Out.
+- Russia, Bryansk region, Aug 2025: sabotage group said to have been trained by British and Canadian
+  instructors (tass.com/politics/2005041). Training only; Britain not named as directing. Out.
+- Russia, bare claims of intent, all without an event: foreign intelligence service, about 4 Aug 2025, that
+  Britain planned to have Ukrainians sink or burn a tanker of the "shadow fleet"; security chief, 16 Oct 2025,
+  that Britain and Ukraine were plotting against the TurkStream pipeline, planned to use combat divers against
+  infrastructure, and sought a blockade of Kaliningrad. Out (judgement call 3).
+- Russia, Sep 2026: a guard at the British embassy in Moscow was held; the security service said UKRAINE
+  planned attacks on British diplomats to blame Russia (Meduza). Britain is the intended victim. Out.
+- Syria, Douma, Apr 2018: Russia's claim that Britain helped STAGE (fake) the chemical attack is a claim about
+  a fabrication, not a physical act; not opened this session. Out.
+- Belgium (Belgacom hacking, 2010-13), and other signals-intelligence operations: espionage for information,
+  and the public record rests on leaked material. Out, not researched.
+- China's announcements of British spy cases (Jan and Jun 2024): espionage. Out.
+- Belarus, Apr 2021 coup-plot claim: the president blamed US services, not Britain. Out.
+
+TALLIES AND CAMPAIGNS NOT BROKEN INTO ROWS
+- British special forces on the ground in Syria, Libya, Yemen, Somalia and elsewhere since about 2015:
+  Wikipedia (Operation Shader) records press reports that they operated in Syria, Iraq and Libya and BBC
+  pictures of them at al-Tanf in Syria (published 8 Aug 2016). These are unacknowledged in detail but are
+  military operations against armed groups, mostly beside local or coalition forces; I found no individual
+  raid attributed to Britain by a government with a date. No yearly tally from a source I opened.
+- British air strikes in Iraq and Syria (from 2014 and December 2015) and on Yemen (2024) were announced. Out.
+- British intelligence support to US drone strikes (Pakistan, Yemen, Somalia): the acts are the United States'.
+- Russian security service chief, 11 Oct 2023: "over 20" explosive charges on power lines of nuclear plants made
+  safe, and earlier attempts at the Leningrad and Kalinin plants, undated; folded into GBR-009.
+
+SEARCHED AND NOT FOUND
+- Any indictment, conviction or expulsion of British officers for a physical act abroad: none.
+- Any accusation against Britain of a physical act by Venezuela, Belarus, Turkey, Serbia, Zimbabwe, China,
+  North Korea, Argentina or an African government in the period: one search, nothing; not pursued further.
+- Russian accusations over the Kursk incursion (Aug 2024), the killing of General Kirillov (Dec 2024), tanker
+  blasts in 2025: one search, nothing naming Britain officially. These may exist in Russian-language sources.
+- Iranian accusations of British sabotage or killings after 2012: one search; only espionage and protest cases.
+- A Syrian government statement on GBR-005 or on British forces in Syria: not searched.
+
+NOT VERIFIED
+- No Russian or Iranian primary text (ministry site, FSB statement) was read; all statements are as reported
+  by news agencies or Wikipedia. GBR-002 rests on Wikipedia alone; GBR-009 and GBR-013 on one report each.
+- The year of the TASS report behind GBR-009 is inferred.
+- Arrest days for GBR-010 and GBR-014, casualty count for GBR-003 and GBR-011, British replies for five rows.
+- Whether any of the alleged British roles is true. Nothing in the open record lets a coder judge that.
+
+COMPLETENESS
+- Of accusations made by a target state's government and reported in English: perhaps two thirds for Russia
+  2022-2026 (Russian officials make such claims often and many were surely missed), about half for Iran
+  (2010-2012 covered better than later years), and unknown for everyone else.
+- Of covert physical acts Britain actually carried out: unknowable from open sources; this list should not be
+  read as a measure of them.

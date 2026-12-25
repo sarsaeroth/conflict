@@ -1,5 +1,5 @@
 INDIA - coder notes (compiled 2026-12-14; 24 rows, IND-001 to IND-024)
-Built by /home/peter/conflict/.work/sab_senders/india_pakistan/build_india.py (rows held there as a list).
+Built by .work/sab_senders/india_pakistan/build_india.py (rows held there as a list).
 
 READ THIS FIRST: WORKING CONDITIONS
 - Web search was unavailable for almost the whole session (shared budget used up; one query succeeded).

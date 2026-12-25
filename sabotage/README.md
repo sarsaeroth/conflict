@@ -35,7 +35,7 @@ index from Our World in Data (`data/raw/regime_vdem_owid/`).
 Chinese pressure on Taiwan and Japan; `12` whether it rises after listed events (`data/raw/triggers/`);
 `13` China figures; `14` merge the sender lists with the Russian acts into `data/processed/acts_all_senders.csv`;
 `15` across senders, whether acts are named and answered by kind of act, target regime and setting; `16` its figures;
-`18` four checks suggested by the literature reading (re-tests, not in `99`). `99` all headline tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
+`18` four checks suggested by the literature reading (re-tests, not in `99`). `19` democratic against autocratic senders (twelve lists; design in conflict-9q8). `99` all headline tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
 
 **Findings so far** (tests and caveats in the notebook): a third of the list is doubtful or duplicated and its
 latest year is half complete; targets are large and front-line states, not states that have just announced
@@ -45,7 +45,12 @@ the US and foreign warship passages, not after arms sales; its coast guard near 
 Across eight senders (provisional): the kind of act decides the answer and the target's regime does not.
 Preparation caught before use brings arrests and seldom a step against the sender; interference brings almost no
 arrests; democratic and autocratic targets name, arrest and answer at the same rates, and democracies are slower
-to name. Nine of 37 headline tests survive correction (none of the China ones).
+to name. Ten of 41 headline tests survive correction (none of the China ones).
+
+By regime of the sender (twelve senders; France, Ukraine, the United Kingdom and the United States added on 25 December 2026, one pass only):
+no difference in the share of violent acts, in official attribution or in arrests (p=0.50, 0.58, 0.70); democracies later admit some acts
+(8%) and autocracies none (p=0.003). After the results it was noticed that the democracies' listed acts are almost never on a democracy's
+soil (1% against 62%): a lead, not a result.
 
 **Data rule.** Only openly downloadable, redistributable data. Where a dataset is closed, figures printed in
 published work are transcribed with their source (`data/raw/published_aggregates/`). Where no dataset exists, one is

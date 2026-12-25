@@ -1,0 +1,7 @@
+host,hypothesis,measure,senders,democracies,democracies_mean,autocracies_mean,difference,p
+autocratic host,H1,violent,10,4,0.5307592407592407,0.6153686854762124,-0.08460944471697163,0.6285714285714286
+autocratic host,H2,official,10,4,0.8673276723276723,0.7146703077885873,0.15265736453908496,0.23809523809523808
+autocratic host,H3,arrests,10,4,0.26986513486513486,0.3854036962639113,-0.11553856139877644,0.29523809523809524
+democratic host,H1,violent,8,1,,,,
+democratic host,H2,official,8,1,,,,
+democratic host,H3,arrests,8,1,,,,

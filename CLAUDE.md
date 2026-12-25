@@ -197,7 +197,10 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `flags.csv`, `attribution_source.csv`, blind re-check files) with the Russian acts into `acts_all_senders.csv`;
   `15` tests naming and answering by kind of act, target regime (V-Dem via Our World in Data) and setting, shuffling
   labels within sender; `16` its figures; `18` four checks from the literature reading (design in conflict-zdj.1.22; re-tests, so not in `99`): slower naming by democratic targets holds within setting, the border result weakens when whole states are resampled,
-  and after an arrest acts next door rise as much as acts at home fall (nothing significant). In `acts_all_senders.csv` use rows with `usable` set, one per `unit`
+  and after an arrest acts next door rise as much as acts at home fall (nothing significant).
+  `19` compares democratic and autocratic senders (design in conflict-9q8): twelve lists, the four newer ones (`france`, `ukraine`, `united_kingdom`, `united_states`; one pass, mostly bare accusations by the state hit)
+  enter only here, never steps 14 to 16. It keeps press-only acts, writes `acts_twelve_senders.csv`, and shuffles the regime label across senders (four democracies: the smallest p is 0.004). Only 'democracies later admit more' is shown;
+  the host-state pattern (democracies' listed acts are not on democracies' soil) was noticed after the results. Regime is fixed within a sender: never shuffle it within sender. In `acts_all_senders.csv` use rows with `usable` set, one per `unit`
   (382 acts); `named_by_target` is an outcome, and a third state's accusation is never the target's attribution.
   The sender lists are half to two thirds complete: counts are floors, results provisional. `99` all
   headline tests corrected together (a new headline test goes there; a new step takes the next
@@ -332,7 +335,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   the results). The reading reports are in `.work/lit/` (not tracked). `.work/tools/lit_patch.py` edits notebook cells by heading and `lit_refs.py` holds the reference lines of the methods papers.
   The cyber and war economy notebooks have no builder: edit them with `lit_patch.Notebook` and re-execute.
 - Every combined-correction table has a column `p_any_dependence` (Benjamini-Yekutieli, valid however the tests depend on each other) beside the Benjamini-Hochberg value. Report both counts:
-  cyber 6 and 4, drafting 4 and 1, war economy 10 and 3, markets 13 and 11, sabotage 9 and 5, trade 10 and 7, training 12 and 5.
+  cyber 6 and 4, drafting 4 and 1, war economy 10 and 3, markets 13 and 11, sabotage 10 and 5, trade 10 and 7, training 12 and 5.
 - A regression of a change on a treatment with the starting level and unit effects both held fixed must be bracketed (unit effects without the level; the level without unit effects) and repeated
   on non-overlapping windows before its result is stated. Training's arms result fails the bracket (`training/scripts/14_level_bias.py`, nine minutes): call it not secure.
 - Scripts locate files relative to `__file__`; no absolute paths. Run them from anywhere.

@@ -56,6 +56,7 @@ Steps 01, 04 and 06 are downloads: their snapshots in `data/raw/` are the source
 | `26_download_more_bonds.py` | London prices 1869-1929 (Yale) and US federal debt (Hall, Payne and Sargent); neither may be passed on |
 | `27_more_bonds.py` | Five more wars, for 27; the headline version of step 25's tests |
 | `28_wars_open.py` | The same wars from open pages: a table by war that can be published, and a check on the coding |
+| `29_by_theatre.py` | Four accuracy tests repeated with whole wars as the resampling unit (six minutes): nothing changes |
 | `99_headline_tests.py` | One test per claim, 36 in all, corrected together: 13 survive (`artifacts/headline_tests_adjusted.csv`) |
 
 First result (`artifacts/calibration_scores.csv`, `fig_calibration.png`): a week after opening, 2,277 conflict contracts in 885 events were priced at 0.277 on average and 28.5% resolved yes; the market's error was lower than a base-rate forecast's (Brier 0.137 against 0.199). Figures before 2026-12-15 left out 141 contracts that closed within a day of the reading, including 47 priced above 30% that all came true; that rule was wrong and is gone.

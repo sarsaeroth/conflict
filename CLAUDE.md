@@ -196,7 +196,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   the lists for seven other senders (`sabotage/data/raw/handcoded_senders/`, a hand-compiled source: per-sender CSVs,
   `flags.csv`, `attribution_source.csv`, blind re-check files) with the Russian acts into `acts_all_senders.csv`;
   `15` tests naming and answering by kind of act, target regime (V-Dem via Our World in Data) and setting, shuffling
-  labels within sender; `16` its figures. In `acts_all_senders.csv` use rows with `usable` set, one per `unit`
+  labels within sender; `16` its figures; `18` four checks from the literature reading (design in conflict-zdj.1.22; re-tests, so not in `99`): slower naming by democratic targets holds within setting, the border result weakens when whole states are resampled,
+  and after an arrest acts next door rise as much as acts at home fall (nothing significant). In `acts_all_senders.csv` use rows with `usable` set, one per `unit`
   (382 acts); `named_by_target` is an outcome, and a third state's accusation is never the target's attribution.
   The sender lists are half to two thirds complete: counts are floors, results provisional. `99` all
   headline tests corrected together (a new headline test goes there; a new step takes the next
@@ -219,7 +220,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   headline test goes there; a new step takes the next number below 99). `scripts/01`, `04`, `06`, `11` download from Polymarket,
   Manifold and Opinion. Kalshi was dropped on 2026-12-15 (its terms forbid storing its data): do not add it back; step `02` is unused. Their terms do not allow republishing, so the data and every table with one row per
   contract are git-ignored: the local copies are the only ones behind the results, and a re-run of a download
-  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23`, `25`, `27`, `28` and `99`.
+  step replaces them. The reproducibility check covers `03` (contracts coded by kind), `05` (calibration), `13` to `16`, `18`, `20`, `22`, `23`, `25`, `27`, `28`, `29` and `99`.
   Contracts in one event are not independent: bootstrap or cluster on `event`. Opinion's prices run on after a
   market resolves: cut at `resolved`. `12` fetches the Good Judgment Project archive (CC0, checksummed; large files
   ignored for size); `13` reads its markets and polls on the same questions (`KIND` is a hand coding; market prices always
@@ -238,6 +239,7 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `26` fetches Yale's London prices and US federal debt prices (not redistributable, git-ignored); `27` adds five wars and holds the headline
   version of `25`'s tests; `28` repeats them on `data/raw/handcoded_wars/` (own list, one open source per row) and writes `bond_wars_open.csv`, the
   table by war that may be published. The outbreak result changes with the list of wars: always report both.
+  `29` repeats four accuracy tests of `05` and `15` with whole wars (step `18`'s theatres) as the resampling unit (design in conflict-zdj.2.45; six minutes): nothing changes. A re-test, so no row in `99`.
   Follow a bond only against itself, and leave out debt a government had disowned (Soviet Russia from 1918, the People's Republic of China). Only settled
   questions were downloaded, so any comparison across years must use `same_window()` from `15`: otherwise the latest year looks too full of yes.
 - `drafting/` — `notebooks/who_fights.ipynb` only reads `artifacts/`; it is built by `.work/tools/nb_drafting.py`. `01` fetches CC0 deposits and V-Dem; `02` replicates two published studies (the legions file gives income and

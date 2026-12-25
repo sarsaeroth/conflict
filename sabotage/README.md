@@ -35,7 +35,7 @@ index from Our World in Data (`data/raw/regime_vdem_owid/`).
 Chinese pressure on Taiwan and Japan; `12` whether it rises after listed events (`data/raw/triggers/`);
 `13` China figures; `14` merge the sender lists with the Russian acts into `data/processed/acts_all_senders.csv`;
 `15` across senders, whether acts are named and answered by kind of act, target regime and setting; `16` its figures;
-`99` all headline tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
+`18` four checks suggested by the literature reading (re-tests, not in `99`). `99` all headline tests corrected together. Run them in order: `for s in sabotage/scripts/[0-9]*.py; do .venv/bin/python "$s"; done`.
 
 **Findings so far** (tests and caveats in the notebook): a third of the list is doubtful or duplicated and its
 latest year is half complete; targets are large and front-line states, not states that have just announced

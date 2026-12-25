@@ -1,0 +1,10 @@
+check,dataset,spec,outcome,group_1,n_1,rate_1,group_2,n_2,rate_2,p,cut,odds_ratio
+1 coercive replies only,DCID,all campaigns,next_is_reply,coercive,148,0.1891891891891892,espionage,205,0.06829268292682927,0.000740564357985,,
+1 coercive replies only,DCID,stratified by dyad,next_is_reply,coercive,340,,espionage,22,,0.02138233861171468,,2.5428737143517424
+1 coercive replies only,DCID,stratified by start year,next_is_reply,coercive,350,,espionage,18,,0.00455969693067082,,2.781274594254074
+1 coercive replies only,EuRepoC precise dates,all campaigns,next_is_reply,coercive,121,0.10743801652892562,espionage,285,0.028070175438596492,0.0022208288604798863,,
+1 coercive replies only,EuRepoC precise dates,stratified by dyad,next_is_reply,coercive,291,,espionage,24,,0.5434652835270039,,1.3795768137177942
+1 coercive replies only,EuRepoC precise dates,stratified by start year,next_is_reply,coercive,396,,espionage,18,,0.02681787565858007,,2.563407159990151
+2 severity at or above the median of its kind,DCID,all campaigns,next_is_reply,coercive,144,0.2986111111111111,espionage,174,0.15517241379310345,0.0026801439597917897,"coercive: severity 2 or more, 154 of 158 campaigns; espionage: severity 3 or more, 203 of 234 campaigns",
+2 severity at or above the median of its kind,DCID,stratified by dyad,next_is_reply,coercive,306,,espionage,22,,0.011167562448288426,,2.2541882859663698
+2 severity at or above the median of its kind,DCID,stratified by start year,next_is_reply,coercive,315,,espionage,18,,0.0066727903220459295,,2.27041818336536

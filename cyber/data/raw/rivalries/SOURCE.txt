@@ -1,0 +1,5 @@
+td_rivalries.rda   Strategic rivalries, 1494-2010, after Thompson and Dreyer (2011), as distributed in the R package
+                   peacesciencer (Steven V. Miller), https://github.com/svmiller/peacesciencer, file data/td_rivalries.rda.
+                   Fetched 2026-12-25 from the public repository; no sign-in. sha256 06875a5100a9aaf83a073d6b78078722be7a0ef1c8a851ee31ad36914553c68b
+                   The package is licensed GPL-2 (its DESCRIPTION file: "License: GPL-2"); it says nothing separate about this table,
+                   which reproduces a list from a published handbook. Kept out of git; cyber/scripts/28_literature_checks.py fetches it.

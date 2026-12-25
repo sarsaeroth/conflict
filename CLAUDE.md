@@ -150,6 +150,8 @@ start with `economy/`. `origin` is the private Forgejo at `http://git.localhost/
   `25` cuts them to excerpts with publishers masked, `26` tests `data/raw/handcoded_vendor_reports/codes.csv` (tracked; coded blind), `27` measures its power.
   Not answerable with these reports: 18 of 366 are on a company's own bloc, so a null there is not evidence of no bias. Do not use that corpus's
   `Threat_country` as what a report says: it is looked up from the group's name.
+- `scripts/28` — three checks from the literature reading (design in conflict-7cq.4; re-tests, not in the combined table): H3 holds counting only coercive replies; Kostyuk and Gartzke's independence
+  is reproduced on all rival pairs for 2001-2010 and not for 2001-2014. Fetches Thompson and Dreyer's rivalry list from the peacesciencer repository into `data/raw/rivalries/` (git-ignored).
 - `notebooks/cyber_conflict.ipynb` — the P1 deliverable: question, literature, theory,
   design, evidence, conclusion. It only reads `artifacts/`; run the scripts first.
 - `notebooks/working_log.ipynb` — the chronological record, including the original

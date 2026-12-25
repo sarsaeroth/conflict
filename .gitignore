@@ -141,3 +141,7 @@ tariffs/data/raw/ons/upload-pricequote*.csv
 tariffs/data/processed/uk_region_items.csv
 tariffs/data/raw/ons_early/*.zip
 tariffs/data/processed/uk_sellers.parquet
+
+# rivalry table from the peacesciencer package (GPL-2 software; nothing separate said on the data): fetched by cyber/scripts/28
+cyber/data/raw/rivalries/*
+!cyber/data/raw/rivalries/SOURCE.txt
